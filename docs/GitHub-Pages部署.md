@@ -114,7 +114,7 @@ git subtree push --prefix site origin gh-pages
 
 ## 5. 发布后验证清单
 
-> 2026-12-19 高考真题版已按本清单复验：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源（含 `js/mathfmt.js`、`vendor/katex/*`、`gaokao_import_report.json`）均 200；无头 Edge 打开线上地址通过线上验证（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」与 `verify_online_gaokao.log`）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
+> 2026-12-19 高考真题版已按本清单复验：重新发布 `main`（`ca6be14`）与 `gh-pages`（`5faca60`），GitHub Pages `status=built`；HTTP 侧首页/索引/全部分片/关键静态资源（含 `js/mathfmt.js`、`vendor/katex/*`、`gaokao_import_report.json`）均 200；无头 Edge 打开线上地址跑 `verify_online_gaokao.mjs` **34/34 通过**（含 10000 / 930 / 9070 统计、解答筛选 3303、线上真题 `gk-2016-shw-21` 的 TeX 题干/来源/结果页单解析，无 4xx/5xx 与 JS 异常；日志 `D:\math-idea-trainer-test\verify_online_gaokao.log`，线上 1280 截图 `shots\45_online_gaokao_result_1280.png`、`46_online_gaokao_home_1280.png`、`47_online_gaokao_question_1280.png`；详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
 
 - `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 10000 / 可追溯真题 930 / AI 生成题（非真题）9070 / 含 2016–2026 年高考真题精选说明）正确。
 - `GET .../data/questions/index.json`、任一分片、`js/static_backend.js`、`js/mathfmt.js`、`vendor/katex/katex.min.js`、`vendor/katex/katex.min.css` 均返回 200；页面出现 `.katex` 渲染节点，且题干/解析无原始 TeX 残留。
