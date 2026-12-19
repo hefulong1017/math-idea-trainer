@@ -1,0 +1,368 @@
+[
+  {
+    "id": "gk-2023-xg1-09",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "9",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计",
+      "不等式"
+    ],
+    "stem": "有一组样本数据 $x_1,x_2,\\cdots,x_6$，其中 $x_1$ 是最小值，$x_6$ 是最大值，则（　　）",
+    "options": [
+      "A. $x_2,x_3,x_4,x_5$ 的平均数等于 $x_1,x_2,\\cdots,x_6$ 的平均数",
+      "B. $x_2,x_3,x_4,x_5$ 的中位数等于 $x_1,x_2,\\cdots,x_6$ 的中位数",
+      "C. $x_2,x_3,x_4,x_5$ 的标准差不小于 $x_1,x_2,\\cdots,x_6$ 的标准差",
+      "D. $x_2,x_3,x_4,x_5$ 的极差不大于 $x_1,x_2,\\cdots,x_6$ 的极差"
+    ],
+    "answer": "BD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "为讨论方便，把数据按从小到大排序（题设已保证 $x_1$ 最小、$x_6$ 最大）：\n$$x_1\\le x_2\\le x_3\\le x_4\\le x_5\\le x_6$$\n\nA 项（平均数）✗\n\n去掉最大值和最小值后平均数未必不变。",
+          "反例：$1,2,3,4,5,100$。\n原六个数的平均数 $=\\dfrac{115}6\\approx19.17$；\n中间四个 $2,3,4,5$ 的平均数 $=3.5$。\n显然不等。✗\n\nB 项（中位数）✓",
+          "六个数的中位数：偶数个，取中间两个的平均，即 $\\dfrac{x_3+x_4}2$。\n中间四个数 $x_2,x_3,x_4,x_5$ 的中位数：也是偶数个，取中间两个的平均，即 $\\dfrac{x_3+x_4}2$。\n\n两者恒相等 ✓ 正确。\n这是中位数「抗极端值」特性的直接体现：去掉最大、最小各一个，中间位置不变。",
+          "C 项（标准差）✗\n\n去掉最大值和最小值后，数据变得更集中，标准差不会增大。C 断言\"不小于\"（即变大或不变），方向相反。",
+          "反例：$1,5,5,5,5,9$。\n原数据平均数 $5$，方差 $=\\dfrac{16+0+0+0+0+16}6=\\dfrac{32}6\\approx5.33$，标准差约 $2.31$；\n中间四个 $5,5,5,5$ 的方差 $=0$，标准差 $=0$。\n$0<2.31$，C 的断言不成立 ✗\n\nD 项（极差）✓",
+          "中间四个数的极差 $=x_5-x_2$\n全部六个数的极差 $=x_6-x_1$\n\n由 $x_1\\le x_2$ 与 $x_5\\le x_6$：\n$$x_5-x_2\\le x_6-x_2\\le x_6-x_1$$",
+          "故极差不大于原极差 ✓ 正确。\n方法总结：统计量的\"稳健性\"是本题的考点——中位数和极差对去掉两端极值的反应是可预测的（中位数不变、极差不增），而平均数和标准差会被极端值显著影响。记住这个结论，本题可以秒选。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-09",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "9",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知圆锥的顶点为 $P$，底面圆心为 $O$，$AB$ 为底面直径，$\\angle APB=120^\\circ$，$PA=2$，点 $C$ 在底面圆周上，且二面角 $P\\text{-}AC\\text{-}O$ 为 $45^\\circ$，则（　　）",
+    "options": [
+      "A. 该圆锥的体积为 $\\pi$",
+      "B. 该圆锥的侧面积为 $4\\sqrt3\\pi$",
+      "C. $AC=2\\sqrt2$",
+      "D. $\\triangle PAC$ 的面积为 $\\sqrt3$"
+    ],
+    "answer": "AC",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "先把圆锥的三个基本量算出来——四个选项全靠它们。\n\n$PA$、$PB$ 都是母线，故 $PA=PB=2$。在等腰 $\\triangle PAB$ 中，顶角 $\\angle APB=120^\\circ$：\n$$AB=2\\cdot PA\\cdot\\sin\\frac{\\angle APB}2=2\\times2\\times\\sin60^\\circ=2\\sqrt3$$",
+          "于是底面半径与高为\n$$r=OA=\\frac{AB}2=\\sqrt3,\\qquad h=PO=\\sqrt{PA^{2}-r^{2}}=\\sqrt{4-3}=1$$\n\n母线长 $l=PA=2$。\n\nA 项（体积）✓\n$$V=\\frac13\\pi r^{2}h=\\frac13\\pi\\times3\\times1=\\pi$$\n\n与选项一致 ✓\n\nB 项（侧面积）✗",
+          "圆锥侧面积公式 $S_{\\text{侧}}=\\pi rl$：\n$$S_{\\text{侧}}=\\pi\\times\\sqrt3\\times2=2\\sqrt3\\pi$$\n\n选项给的是 $4\\sqrt3\\pi$，恰好差 $2$ 倍 ✗\n\nC 项（$AC$ 的长）✓\n\n取 $AC$ 的中点 $M$，连 $OM$、$PM$。\n\n$OA=OC=r$（同为半径）$\\Rightarrow OM\\perp AC$；\n$PA=PC$（同为母线）$\\Rightarrow PM\\perp AC$。",
+          "故 $\\angle PMO$ 就是二面角 $P\\text{-}AC\\text{-}O$ 的平面角，等于 $45^\\circ$。又 $PO\\perp$ 底面，在 $\\mathrm{Rt}\\triangle PMO$ 中：\n$$\\tan45^\\circ=\\frac{PO}{OM}=\\frac1{OM}=1\\ \\Longrightarrow\\ OM=1$$",
+          "在 $\\mathrm{Rt}\\triangle OMA$ 中：\n$$AM=\\sqrt{OA^{2}-OM^{2}}=\\sqrt{3-1}=\\sqrt2\\ \\Longrightarrow\\ AC=2AM=2\\sqrt2$$\n\n与选项一致 ✓\n\nD 项（$\\triangle PAC$ 的面积）✗",
+          "$PM\\perp AC$，故 $PM$ 就是 $\\triangle PAC$ 中 $AC$ 边上的高。在 $\\mathrm{Rt}\\triangle PMO$ 中：\n$$PM=\\sqrt{PO^{2}+OM^{2}}=\\sqrt{1+1}=\\sqrt2$$\n\n$$S_{\\triangle PAC}=\\frac12\\cdot AC\\cdot PM=\\frac12\\times2\\sqrt2\\times\\sqrt2=2$$\n\n选项给的是 $\\sqrt3$ ✗",
+          "解题主线：本题四个选项是串联的——只要 $r$、$h$ 算错，四个全错。$\\angle APB=120^\\circ$ 给的是轴截面的顶角，$AB$ 是底面直径而非母线，这是第一个坑。\n二面角的找法：$P\\text{-}AC\\text{-}O$ 的棱是弦 $AC$，取中点 $M$ 后「两个等腰三角形的中线同时垂直于底」是标准套路，比建系更快。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg1-10",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "10",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "噪声污染问题越来越受到重视。用声压级来度量声音的强弱，定义声压级 $L_P=20\\times\\lg\\dfrac p{p_0}$，其中常数 $p_0\\ (p_0>0)$ 是听觉下限阈值，$p$ 是实际声压。下表为不同声源的声压级：\n\n声源 ｜ 与声源的距离 $/\\mathrm m$ ｜ 声压级 $/\\mathrm{dB}$\n燃油汽车 ｜ $10$ ｜ $60\\sim90$\n混合动力汽车 ｜ $10$ ｜ $50\\sim60$\n电动汽车 ｜ $10$ ｜ $40$\n\n已知在距离燃油汽车、混合动力汽车、电动汽车 $10\\ \\mathrm m$ 处测得实际声压分别为 $p_1$，$p_2$，$p_3$，则（　　）",
+    "options": [
+      "A. $p_1\\ge p_2$",
+      "B. $p_2>10p_3$",
+      "C. $p_3=100p_0$",
+      "D. $p_1\\le100p_2$"
+    ],
+    "answer": "ACD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，把声压级反解成声压比。\n\n由 $L_P=20\\lg\\dfrac p{p_0}$：\n$$\\lg\\frac p{p_0}=\\frac{L_P}{20}\\ \\Longrightarrow\\ \\frac p{p_0}=10^{L_P/20}$$\n\n第二步，逐个算出三者的范围。",
+          "声源 ｜ $L_P$ 范围 ｜ $\\dfrac p{p_0}$ 范围\n燃油车 ｜ $[60,90]$ ｜ $\\left[10^{3},\\ 10^{4.5}\\right]$\n混动车 ｜ $[50,60]$ ｜ $\\left[10^{2.5},\\ 10^{3}\\right]$\n电动车 ｜ $40$ ｜ $10^{2}=100$",
+          "（$10^{2.5}=10^2\\sqrt{10}\\approx316$，$10^{4.5}\\approx31623$。）\n\nA 项：$p_1\\ge p_2$ ✓\n\n$$p_1\\ge10^{3}p_0\\quad\\text{且}\\quad p_2\\le10^{3}p_0$$\n\n故必有 $p_1\\ge p_2$ ✓ 正确（两个区间恰好在 $10^3$ 处相接）。",
+          "B 项：$p_2>10p_3$ ✗\n\n$$10p_3=10\\times100p_0=1000p_0=10^{3}p_0$$\n\n而 $p_2$ 的下界为 $10^{2.5}p_0\\approx316p_0<10^{3}p_0$。\n\n取 $L_2=50$（混动车最安静的情形），则 $p_2\\approx316p_0<10p_3$，不满足 ✗ 错误。\n\nC 项：$p_3=100p_0$ ✓",
+          "$$\\frac{p_3}{p_0}=10^{40/20}=10^{2}=100$$\n\n✓ 正确（这是唯一确定值，因电动车声压级恰为 $40$）。\n\nD 项：$p_1\\le100p_2$ ✓",
+          "$$p_1\\le10^{4.5}p_0\\quad\\text{（上界）}$$\n$$100p_2\\ge100\\times10^{2.5}p_0=10^{2}\\times10^{2.5}p_0=10^{4.5}p_0\\quad\\text{（下界）}$$\n\n故恒有\n$$p_1\\le10^{4.5}p_0\\le100p_2$$",
+          "✓ 正确（两个界恰好相等，这是命题人精心设计的\"卡边\"）。\n方法总结：对数型应用题一律先反解成指数形式，把所有量化成 $p_0$ 的倍数后再比较。本题四个选项都是在比较区间的端点，所以只需算出每个量的上下界，逐项对照即可，不必考虑中间取值。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-10",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "10",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设 $O$ 为坐标原点，直线 $y=-\\sqrt3(x-1)$ 过抛物线 $C:y^{2}=2px\\ (p>0)$ 的焦点，且与 $C$ 交于 $M$，$N$ 两点，$l$ 为 $C$ 的准线，则（　　）",
+    "options": [
+      "A. $p=2$",
+      "B. $|MN|=\\dfrac83$",
+      "C. 以 $MN$ 为直径的圆与 $l$ 相切",
+      "D. $\\triangle OMN$ 为等腰三角形"
+    ],
+    "answer": "AC",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "先定 $p$，再求交点——后三个选项都依赖它们。\n\n直线 $y=-\\sqrt3(x-1)$ 恒过点 $(1,0)$，且这就是它与 $x$ 轴的唯一交点。抛物线焦点在 $x$ 轴正半轴上，故焦点为 $(1,0)$：\n$$\\frac p2=1\\ \\Longrightarrow\\ p=2$$\n\n抛物线为 $y^{2}=4x$，准线 $l:x=-1$。",
+          "联立（代入 $y=-\\sqrt3(x-1)$）：\n$$3(x-1)^{2}=4x\\ \\Longrightarrow\\ 3x^{2}-10x+3=0\\ \\Longrightarrow\\ x=3\\ \\text{或}\\ x=\\frac13$$\n\n对应\n$$M\\left(3,\\ -2\\sqrt3\\right),\\qquad N\\left(\\frac13,\\ \\frac{2\\sqrt3}3\\right)$$\n\nA 项（$p=2$）✓\n\n上面已经算出 ✓\n\nB 项（$|MN|=\\dfrac83$）✗",
+          "用焦点弦公式（焦半径 $=$ 到准线距离）：\n$$|MN|=\\left(x_1+\\frac p2\\right)+\\left(x_2+\\frac p2\\right)=x_1+x_2+p=3+\\frac13+2=\\frac{16}3$$\n\n选项给的是 $\\dfrac83$，正好是真值的一半 ✗\n\nC 项（以 $MN$ 为直径的圆与 $l$ 相切）✓",
+          "这是抛物线焦点弦的通性。设 $MN$ 的中点为 $G$，则圆心是 $G$、半径是 $\\dfrac{|MN|}2$。$G$ 到准线的距离为\n$$d_G=\\frac{x_1+x_2}2+\\frac p2=\\frac{x_1+x_2+p}2=\\frac{|MN|}2$$\n\n（第二个等号用的正是 B 项里的焦点弦公式。）圆心到准线的距离恰等于半径，故相切 ✓\n\n代入数值核验：$d_G=\\dfrac{3+\\frac13}2+1=\\dfrac{5}3+1=\\dfrac83$，而半径 $=\\dfrac{16/3}2=\\dfrac83$ ✓",
+          "D 项（$\\triangle OMN$ 为等腰三角形）✗\n\n直接算三边（表格内用 $\\lvert\\cdot\\rvert$ 记长度）：",
+          "边 ｜ 计算 ｜ 数值\n$\\lvert OM\\rvert$ ｜ $\\sqrt{3^{2}+\\left(2\\sqrt3\\right)^{2}}=\\sqrt{9+12}=\\sqrt{21}$ ｜ $\\approx4.583$\n$\\lvert ON\\rvert$ ｜ $\\sqrt{\\left(\\frac13\\right)^{2}+\\left(\\frac{2\\sqrt3}3\\right)^{2}}=\\sqrt{\\frac19+\\frac{12}9}=\\frac{\\sqrt{13}}3$ ｜ $\\approx1.202$\n$\\lvert MN\\rvert$ ｜ $\\frac{16}3$ ｜ $\\approx5.333$",
+          "三边两两不等，不是等腰三角形 ✗\n\n通性结论（值得背下来）：抛物线的焦点弦为直径的圆必与准线相切；对应地，准线上任一点看焦点弦的张角……这类性质的证明都只用一句「焦半径等于到准线的距离」。\nB 项的陷阱：$\\dfrac83$ 恰好是 $\\dfrac{16}3$ 的一半，命题人算准了会有人漏掉一条焦半径或把 $\\dfrac{|MN|}2$ 当成 $|MN|$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg1-11",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "11",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$，$f(xy)=y^{2}f(x)+x^{2}f(y)$，则（　　）",
+    "options": [
+      "A. $f(0)=0$",
+      "B. $f(1)=0$",
+      "C. $f(x)$ 是偶函数",
+      "D. $x=0$ 为 $f(x)$ 的极小值点"
+    ],
+    "answer": "ABC",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "抽象函数方程的通法：代入特殊值。\n\nA 项：令 $x=y=0$：\n$$f(0)=0^{2}\\cdot f(0)+0^{2}\\cdot f(0)=0$$\n✓ 正确。\n\nB 项：令 $x=y=1$：\n$$f(1)=1^{2}\\cdot f(1)+1^{2}\\cdot f(1)=2f(1)\\ \\Longrightarrow\\ f(1)=0$$\n✓ 正确。\n\nC 项（判断奇偶性）：",
+          "先求 $f(-1)$。令 $x=y=-1$：\n$$f(1)=(-1)^{2}f(-1)+(-1)^{2}f(-1)=2f(-1)$$\n\n由 B 项 $f(1)=0$，得\n$$f(-1)=0$$\n\n再令 $y=-1$（$x$ 任意）：\n$$f(-x)=(-1)^{2}f(x)+x^{2}f(-1)=f(x)+x^{2}\\times0=f(x)$$",
+          "故 $f(-x)=f(x)$ 对一切 $x\\in\\mathbf R$ 成立，$f$ 是偶函数 ✓ 正确。\n\nD 项（判断 $x=0$ 是否为极小值点）✗\n\n抽象函数方程通常不能唯一确定 $f$，因此判断\"是否一定成立\"要看能否找到反例。\n\n构造反例：取\n$$f(x)=\\begin{cases}x^{2}\\ln|x|,&x\\ne0\\\\ 0,&x=0\\end{cases}$$",
+          "验证它满足方程（$x,y\\ne0$ 时）：\n$$f(xy)=(xy)^{2}\\ln|xy|=x^{2}y^{2}\\left(\\ln|x|+\\ln|y|\\right)=y^{2}\\underbrace{\\left(x^{2}\\ln|x|\\right)}_{f(x)}+x^{2}\\underbrace{\\left(y^{2}\\ln|y|\\right)}_{f(y)}\\quad\\checkmark$$",
+          "（当 $x$ 或 $y$ 为 $0$ 时两边均为 $0$，也成立。）\n\n考察 $x=0$ 附近：当 $0<|x|<1$ 时 $\\ln|x|<0$，故\n$$f(x)=x^{2}\\ln|x|<0=f(0)$$",
+          "即在 $x=0$ 的去心邻域内 $f(x)<f(0)$，说明 $x=0$ 是极大值点而非极小值点 ✗ 错误。\n方法总结：抽象函数方程题分两类——\n① 可以推出的性质（A、B、C）：靠代特殊值（$0,1,-1$，或令 $y=-1$、$y=\\dfrac1x$ 等）逐步挖掘；\n② 不一定成立的性质（D）：必须构造反例。构造思路是找一个满足方程的具体函数，本题的 $x^2\\ln|x|$ 来自方程的\"乘法变加法\"结构——$f(xy)$ 中出现 $\\ln|xy|=\\ln|x|+\\ln|y|$ 正好对应。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-11",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "11",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若函数 $f(x)=a\\ln x+\\dfrac bx+\\dfrac c{x^{2}}\\ (a\\ne0)$ 既有极大值也有极小值，则（　　）",
+    "options": [
+      "A. $bc>0$",
+      "B. $ab>0$",
+      "C. $b^{2}+8ac>0$",
+      "D. $ac<0$"
+    ],
+    "answer": "BCD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，求导并通分——把问题化成二次方程的根的问题。\n\n定义域 $(0,+\\infty)$。\n$$f'(x)=\\frac ax-\\frac b{x^{2}}-\\frac{2c}{x^{3}}=\\frac{ax^{2}-bx-2c}{x^{3}}$$\n\n因 $x>0$ 时分母 $x^{3}>0$，$f'$ 的符号完全由分子决定。记\n$$g(x)=ax^{2}-bx-2c$$",
+          "「既有极大值也有极小值」$\\iff f'$ 在 $(0,+\\infty)$ 上变号两次 $\\iff g$ 在 $(0,+\\infty)$ 上有两个不同的零点（$a\\ne0$ 保证 $g$ 确为二次）。\n\n第二步，写出「两个不同正根」的充要条件。",
+          "设两根为 $x_1$、$x_2$，由韦达定理：\n$$\\Delta=b^{2}+8ac>0,\\qquad x_1+x_2=\\frac ba>0,\\qquad x_1x_2=\\frac{-2c}a>0$$\n\nC 项（$b^{2}+8ac>0$）✓\n\n$$\\Delta=(-b)^{2}-4\\cdot a\\cdot(-2c)=b^{2}+8ac>0$$\n\n这正是「两根不同」的条件 ✓\n\nB 项（$ab>0$）✓",
+          "$$x_1+x_2=\\frac ba>0\\ \\Longrightarrow\\ \\frac ba>0\\ \\Longrightarrow\\ ab>0$$\n\n（同号的两数之商为正，等价于其积为正。）✓\n\nD 项（$ac<0$）✓\n\n$$x_1x_2=\\frac{-2c}a>0\\ \\Longrightarrow\\ \\frac ca<0\\ \\Longrightarrow\\ ac<0$$\n✓\n\nA 项（$bc>0$）✗",
+          "把已证的 B、D 两式相乘：\n$$(ab)(ac)=a^{2}\\cdot bc<0$$\n\n而 $a^{2}>0$，故\n$$bc<0$$\n\n与 A 项断言方向相反 ✗\n\n具体反例：取 $a=1$，$b=3$，$c=-1$，则 $g(x)=x^{2}-3x+2$ 的两根为 $1$、$2$（均为正且不同），$f$ 确实既有极大值也有极小值；此时 $bc=-3<0$ ✗",
+          "方法总结：含 $\\ln x$、$\\dfrac1x$、$\\dfrac1{x^{2}}$ 的函数求导后必然能通分成「二次式 / $x^{3}$」，题目就退化为「二次方程有两个不同正根」的经典三条件（$\\Delta>0$、两根和 $>0$、两根积 $>0$）。\nA 项的设计：命题人把 B、D 相乘的必然推论取反做成选项。凡是多选题里出现「三个系数两两乘积」的组合，先把已确定的两条相乘看看能否推出第三条。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg1-12",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "12",
+    "type": "多选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "下列物体中，能被整体放入棱长为 $1$（单位：$\\mathrm m$）的正方体容器（容器壁厚度忽略不计）内的有（　　）",
+    "options": [
+      "A. 直径为 $0.99\\ \\mathrm m$ 的球体",
+      "B. 所有棱长均为 $1.4\\ \\mathrm m$ 的四面体",
+      "C. 底面直径为 $0.01\\ \\mathrm m$，高为 $1.8\\ \\mathrm m$ 的圆柱体",
+      "D. 底面直径为 $1.2\\ \\mathrm m$，高为 $0.01\\ \\mathrm m$ 的圆柱体"
+    ],
+    "answer": "ABD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "A 项：直径 $0.99\\ \\mathrm m$ 的球 ✓\n\n正方体的内切球直径为 $1\\ \\mathrm m$，而 $0.99<1$，直接正放即可 ✓\n\nB 项：棱长 $1.4\\ \\mathrm m$ 的正四面体 ✓",
+          "关键结论：在棱长为 $1$ 的正方体中，取四个两两不相邻的顶点（即一条体对角线两端以外的交错顶点），它们构成一个正四面体，其棱长就是正方体的面对角线：\n$$\\sqrt2\\approx1.41421$$\n\n因 $1.4<1.41421$，该正四面体可以放入 ✓\n这个\"正方体内嵌正四面体\"是立体几何的经典模型，四个顶点可取 $A_1BC_1D$ 之类的组合。",
+          "C 项：底面直径 $0.01\\ \\mathrm m$、高 $1.8\\ \\mathrm m$ 的圆柱 ✗\n\n这是一根很细但很长的杆。判断依据是：\n\n正方体内所能容纳的最长线段是体对角线，长度为\n$$\\sqrt{1^{2}+1^{2}+1^{2}}=\\sqrt3\\approx1.732$$\n\n而圆柱的高（即杆的长度）为 $1.8>1.732$，无论怎么摆放都放不进去 ✗",
+          "D 项：底面直径 $1.2\\ \\mathrm m$、高 $0.01\\ \\mathrm m$ 的圆柱 ✓\n\n这是一个很薄的圆盘，问题归结为：棱长 $1$ 的正方体内能否放下直径 $1.2$ 的圆？\n\n关键构造：作过正方体中心且垂直于体对角线的截面，得到一个正六边形。\n\n该正六边形的边长为\n$$\\frac{\\sqrt2}2$$\n\n（它的六个顶点是正方体六条棱的中点。）",
+          "正六边形的内切圆半径为边长的 $\\dfrac{\\sqrt3}2$ 倍：\n$$R=\\frac{\\sqrt3}2\\times\\frac{\\sqrt2}2=\\frac{\\sqrt6}4\\approx0.6124$$\n\n内切圆直径\n$$2R=\\frac{\\sqrt6}2\\approx1.2247>1.2\\quad\\checkmark$$",
+          "所以直径 $1.2$ 的圆盘可以沿这个\"斜截面\"方向放入；圆盘厚度仅 $0.01$，而余量约 $0.0247$，足够容纳 ✓ 正确\n方法总结：这是一道考\"正方体的三个极限尺寸\"的题，值得把这三个数记熟：\n最长线段（体对角线）：$\\sqrt3\\approx1.732$ → 判断细长杆\n最大内嵌正四面体棱长（面对角线）：$\\sqrt2\\approx1.414$ → 判断四面体\n最大内嵌圆直径（正六边形截面的内切圆）：$\\dfrac{\\sqrt6}2\\approx1.225$ → 判断薄圆盘\n三个数由大到小依次是 $1.732>1.414>1.225>1$，对应三类不同形状的物体。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-12",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "12",
+    "type": "多选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "在信道内传输 $0$，$1$ 信号，信号的传输相互独立。发送 $0$ 时，收到 $1$ 的概率为 $\\alpha\\ (0<\\alpha<1)$，收到 $0$ 的概率为 $1-\\alpha$；发送 $1$ 时，收到 $0$ 的概率为 $\\beta\\ (0<\\beta<1)$，收到 $1$ 的概率为 $1-\\beta$。考虑两种传输方案：单次传输和三次传输。单次传输是指每个信号只发送 $1$ 次，三次传输是指每个信号重复发送 $3$ 次。收到的信号需要译码，译码规则如下：单次传输时，收到的信号即为译码；三次传输时，收到的信号中出现次数多的即为译码（例如，若依次收到 $1,0,1$，则译码为 $1$）（　　）",
+    "options": [
+      "A. 采用单次传输方案，若依次发送 $1,0,1$，则依次收到 $1,0,1$ 的概率为 $(1-\\alpha)(1-\\beta)^{2}$",
+      "B. 采用三次传输方案，若发送 $1$，则依次收到 $1,0,1$ 的概率为 $\\beta(1-\\beta)^{2}$",
+      "C. 采用三次传输方案，若发送 $1$，则译码为 $1$ 的概率为 $\\beta(1-\\beta)^{2}+(1-\\beta)^{3}$",
+      "D. 当 $0<\\alpha<0.5$ 时，若发送 $0$，则采用三次传输方案译码为 $0$ 的概率大于采用单次传输方案译码为 $0$ 的概率"
+    ],
+    "answer": "ABD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "先把四个基本概率列清楚，避免张冠李戴：\n\n发送 ｜ 收到 $0$ ｜ 收到 $1$\n$0$ ｜ $1-\\alpha$ ｜ $\\alpha$\n$1$ ｜ $\\beta$ ｜ $1-\\beta$\n\nA 项 ✓",
+          "单次传输，依次发送 $1,0,1$ 并依次收到 $1,0,1$，三次传输相互独立：\n$$P=\\underbrace{(1-\\beta)}_{\\text{发}1\\text{收}1}\\times\\underbrace{(1-\\alpha)}_{\\text{发}0\\text{收}0}\\times\\underbrace{(1-\\beta)}_{\\text{发}1\\text{收}1}=(1-\\alpha)(1-\\beta)^{2}$$\n\n与选项一致 ✓\n\nB 项 ✓",
+          "三次传输、发送 $1$（即连发三个 $1$），依次收到 $1,0,1$——注意「依次」表示顺序已固定，不乘组合数：\n$$P=(1-\\beta)\\times\\beta\\times(1-\\beta)=\\beta(1-\\beta)^{2}$$\n\n与选项一致 ✓\n\nC 项 ✗\n\n三次传输、发送 $1$，译码为 $1$ 要求收到的三个信号中 $1$ 至少两个。设收到 $1$ 的个数为 $X\\sim B(3,1-\\beta)$：\n$$P(X=2)=C_3^{2}(1-\\beta)^{2}\\beta=3\\beta(1-\\beta)^{2},\\qquad P(X=3)=(1-\\beta)^{3}$$",
+          "$$P(\\text{译码为}1)=3\\beta(1-\\beta)^{2}+(1-\\beta)^{3}$$\n\n选项写的是 $\\beta(1-\\beta)^{2}+(1-\\beta)^{3}$，漏掉了组合数 $C_3^{2}=3$ ✗\n\n（数值核验：取 $\\beta=0.4$，真值 $=3\\times0.4\\times0.36+0.216=0.648$，选项值 $=0.36$，相差甚远。）\n\nD 项 ✓\n\n发送 $0$：",
+          "单次传输译码为 $0$ 的概率：$P_1=1-\\alpha$；\n三次传输译码为 $0$ 需至少两个 $0$，收到 $0$ 的个数 $Y\\sim B(3,1-\\alpha)$：\n$$P_3=C_3^{2}(1-\\alpha)^{2}\\alpha+(1-\\alpha)^{3}=3\\alpha(1-\\alpha)^{2}+(1-\\alpha)^{3}$$\n\n作差并提取公因式 $(1-\\alpha)$：\n$$P_3-P_1=(1-\\alpha)\\left[3\\alpha(1-\\alpha)+(1-\\alpha)^{2}-1\\right]$$",
+          "方括号内展开：\n$$3\\alpha-3\\alpha^{2}+1-2\\alpha+\\alpha^{2}-1=\\alpha-2\\alpha^{2}=\\alpha(1-2\\alpha)$$\n\n$$P_3-P_1=\\alpha(1-\\alpha)(1-2\\alpha)$$\n\n当 $0<\\alpha<0.5$ 时三个因子都为正，故 $P_3>P_1$ ✓\n\n（数值核验：$\\alpha=0.3$ 时 $P_3=0.784>P_1=0.7$；$\\alpha=0.49$ 时 $P_3=0.514998>P_1=0.51$，差值虽小但为正 ✓）",
+          "核心辨析——「依次收到」与「译码为」的区别：\n「依次收到 $1,0,1$」 指定了顺序，是一个确定的样本点，概率直接连乘，不乘组合数（B 项）；\n「译码为 $1$」 是若干样本点的并（三个 $1$，或恰两个 $1$ 的三种排法），必须乘 $C_3^{2}$（C 项）。\nD 项的意义：$\\alpha(1-\\alpha)(1-2\\alpha)$ 的符号说明——只有当单次出错率低于 $50\\%$ 时重复传输才更可靠；$\\alpha>0.5$ 时信道「错得比对得多」，重复三次反而放大错误。这是重复码的经典结论。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

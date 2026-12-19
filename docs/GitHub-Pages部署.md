@@ -59,7 +59,7 @@ python -m http.server 8765 --directory site
 ```
 
 - 构建脚本会校验：题库索引 `shards` 中列出的分片必须全部存在且是题目数组；分片合计与 `index.total` 不一致会打印警告。
-- 当前产物：90 个文件、约 24.7 MB，题库 10000 道（20 道可追溯真题 + 9980 道 AI 生成题（非真题），页面均有标注；其中 9928 道为参数化原创题），11 个分片；内置 `vendor/katex/`（KaTeX 0.16.11 脚本、样式与 60 个字体文件）和 `js/mathfmt.js`，全站题目/选项/答案/方法以 TeX 排版。
+- 当前产物：120 个文件、约 31.5 MB，题库 10000 道（930 道可追溯公开真题 = 原 20 道 + 2016–2026 高考真题精选 910 道；9070 道 AI 生成题（非真题），页面均有标注；其中 9018 道为参数化原创题、52 道早期示例），40 个分片；内置 `vendor/katex/`（KaTeX 0.16.11 脚本、样式与 60 个字体文件）和 `js/mathfmt.js`，全站题目/选项/答案/解析以 TeX 排版；`data/questions/gaokao_import_report.json` 与 `collection_report.json` 一并随站点公开用于审计。
 - 只改前端或题库后，需重新执行构建再发布；不要手工改 `site/`。
 
 无真实 Key 时如何本地验证 AI 链路：准备一个 OpenAI 兼容的本地 mock（`POST /chat/completions`，返回 `choices[0].message.content` 为判分/纠错 JSON，并带 `Access-Control-Allow-Origin: *` 与 `Access-Control-Allow-Headers: authorization, content-type`、响应 `OPTIONS`），然后：
@@ -114,13 +114,13 @@ git subtree push --prefix site origin gh-pages
 
 ## 5. 发布后验证清单
 
-> 2026-12-19 已按本清单实测：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源（含 `js/mathfmt.js`、`vendor/katex/*`）均 200；无头 Edge 打开线上地址 **23/23 通过**（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」与 `verify_online_10000.log`）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
+> 2026-12-19 高考真题版已按本清单复验：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源（含 `js/mathfmt.js`、`vendor/katex/*`、`gaokao_import_report.json`）均 200；无头 Edge 打开线上地址通过线上验证（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」与 `verify_online_gaokao.log`）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
 
-- `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 10000 / 可追溯真题 20 / AI 生成题（非真题）9980 / 真题缺口 9980）正确。
-- `GET .../data/questions/index.json`、任一分片、`js/static_backend.js`、`js/mathfmt.js`、`vendor/katex/katex.min.js`、`vendor/katex/katex.min.css` 均返回 200；页面出现 `.katex` 渲染节点。
+- `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 10000 / 可追溯真题 930 / AI 生成题（非真题）9070 / 含 2016–2026 年高考真题精选说明）正确。
+- `GET .../data/questions/index.json`、任一分片、`js/static_backend.js`、`js/mathfmt.js`、`vendor/katex/katex.min.js`、`vendor/katex/katex.min.css` 均返回 200；页面出现 `.katex` 渲染节点，且题干/解析无原始 TeX 残留。
 - 首页出现「GitHub Pages 公共静态版」说明条；设置页显示「自带 API Key、浏览器直连」说明，后端 ASR 勾选框禁用。
 - 不填 Key 进入任意题目提交：出现中文「AI 服务未配置…」且不记 0 分，可返回修改。
-- 用真实 DeepSeek Key 保存后：「测试 AI 连接」成功；提交一道题可完成纠错弹窗 → 判分 → 结果页 ≥3 种方法；刷新后历史仍在本机。
+- 用真实 DeepSeek Key 保存后：「测试 AI 连接」成功；提交一道题可完成纠错弹窗 → 判分 → 结果页参考解析（AI 题 3 种方法；高考真题 1 种完整解析并注明来源）；刷新后历史仍在本机。
 - 手机浏览器可直接用 HTTPS 打开，麦克风按钮在 Chrome/Edge 可用（Web Speech）。
 - 仓库为 Public，但不含 `.env`、API Key、日志等敏感文件。
 
@@ -134,9 +134,9 @@ git subtree push --prefix site origin gh-pages
 4. **不能在网页导入题库**：题库是构建时打包的静态文件，新增题需在本地完整版导入/编辑后重新运行 `build_static_site.py` 并推送 `gh-pages`。
 5. **缓存与判分只在当前浏览器**：历史、错题本、设置都在用户本机 `localStorage`；判分缓存是内存级，刷新即失效。
 6. **答案数据可被查看**：静态 JSON 对任何访问者可见，只是界面在判分前不渲染；请勿把需要保密的题目放进公开仓库。
-7. **题库规模口径**：总量 10000 道已达成，但其中真实公开题仍为 20 道、AI 生成题（非真题）9980 道（52 道手写示例 + 9928 道参数化原创题）；若以 10000 道可追溯真题为目标仍差 9980 道。首页与文档均分开显示，不因上线而改变。
-8. **静态包体积**：`site/` 约 24.7 MB（其中题库 JSON 约 23.6 MB，KaTeX 与字体约 1.4 MB），静态版浏览器会加载全部分片，首次打开比旧 72 题版慢，网络较慢时请耐心等待加载提示。
-9. **未用真实 DeepSeek Key 做线上实测**：静态版的完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」23/23 项 E2E 验证；线上站点另用无头 Edge 跑 23/23 项验证（含 14 项静态资源直查与 KaTeX 渲染检查）；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
+7. **题库规模口径**：总量 10000 道 = 930 道可追溯公开真题（原 20 道 + 2016–2026 高考真题精选 910 道）+ 9070 道 AI 生成题（非真题：52 道手写示例 + 9018 道参数化原创题）。910 道高考真题为 CC BY 4.0 开源项目整理、解析为作者独立推导（非官方标准答案），页面逐题标注来源链接与许可，不冒充模拟卷。
+8. **静态包体积**：`site/` 约 31.5 MB（题库 JSON 约 29.5 MB，KaTeX 与字体约 1.4 MB），静态版浏览器会加载全部分片（40 片），首次打开请耐心等待加载提示。
+9. **未用真实 DeepSeek Key 做线上实测**：静态版完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」双 E2E 验证（原有流程 23/23 + 高考真题专项 19/19）；线上站点另用无头 Edge 跑线上验证（含静态资源直查与 2016 高考真题页面 KaTeX 渲染检查）；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
 
 ---
 

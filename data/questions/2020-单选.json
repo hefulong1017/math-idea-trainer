@@ -1,0 +1,400 @@
+[
+  {
+    "id": "gk-2020-xg2-06",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年新高考 Ⅱ 卷数学真题",
+    "number": "6",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "$3$ 名大学生利用假期到 $2$ 个山村参加扶贫工作，每名大学生只去 $1$ 个村，每个村至少 $1$ 人，则不同的分配方案共有（　　）",
+    "options": [
+      "A. $4$ 种",
+      "B. $5$ 种",
+      "C. $6$ 种",
+      "D. $8$ 种"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "方法一（正难则反，最快）\n\n每名大学生各有 $2$ 种选择，不加限制时共\n\n$$2^{3}=8\\ \\text{种}$$\n\n其中不合要求的只有\"$3$ 人全去甲村\"和\"$3$ 人全去乙村\"两种（会使另一村无人）。故\n\n$$8-2=6\\ \\text{种}$$\n\n方法二（先分组再分配）",
+          "每村至少 $1$ 人且共 $3$ 人，人数只能按 $2+1$ 分配。\n\n先把 $3$ 人分成一个 $2$ 人组和一个 $1$ 人组：$\\mathrm C_3^{1}=3$ 种（选出单独的那一人即可）；\n再把两组分配到两个村（村是有区别的）：$\\mathrm A_2^{2}=2$ 种。",
+          "$$3\\times2=6\\ \\text{种}$$\n易错点：选项 D 的 $8$ 正是漏掉\"每村至少 $1$ 人\"限制的结果；选项 A 的 $4$ 则是把两个村当成无区别的（只数分组不数分配）。两个村是不同的地点，分组之后必须再乘以分配的顺序数。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg2-07",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年新高考 Ⅱ 卷数学真题",
+    "number": "7",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\lg\\left(x^{2}-4x-5\\right)$ 在 $(a,+\\infty)$ 单调递增，则 $a$ 的取值范围是（　　）",
+    "options": [
+      "A. $(-\\infty,-1]$",
+      "B. $(-\\infty,2]$",
+      "C. $[2,+\\infty)$",
+      "D. $[5,+\\infty)$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步（必须先做）：求定义域。\n\n$$x^{2}-4x-5>0\\ \\Longleftrightarrow\\ (x-5)(x+1)>0\\ \\Longleftrightarrow\\ x<-1\\ \\text{或}\\ x>5$$\n\n定义域为 $(-\\infty,-1)\\cup(5,+\\infty)$。",
+          "第二步，分析复合函数的单调性。\n\n外层 $y=\\lg u$ 在 $u>0$ 上递增，故 $f$ 的单调性与内层 $u=x^{2}-4x-5$ 一致（\"同增异减\"）。\n\n内层是开口向上、对称轴 $x=2$ 的抛物线：在 $(-\\infty,2)$ 递减、在 $(2,+\\infty)$ 递增。\n\n与定义域取交：",
+          "区间 ｜ $(-\\infty,-1)$ ｜ $(5,+\\infty)$\n内层 $u$ ｜ 递减（在对称轴左侧） ｜ 递增（在对称轴右侧）\n$f$ ｜ 递减 ｜ 递增\n\n所以 $f$ 的唯一单调递增区间是 $(5,+\\infty)$。\n\n第三步，翻译题目要求。",
+          "\"$f$ 在 $(a,+\\infty)$ 单调递增\"要求 $(a,+\\infty)$ 是递增区间的子集：",
+          "$$(a,+\\infty)\\subseteq(5,+\\infty)\\ \\Longleftrightarrow\\ a\\ge5$$\n易错点（本题最大的坑）：只盯着内层抛物线\"在 $x>2$ 递增\"而选 C 的 $[2,+\\infty)$——但 $x\\in(2,5]$ 时根本不在定义域内（对数的真数 $\\le0$），函数在那里没有定义，谈不上单调。\n通用纪律：含对数、根式、分式的单调性问题，第一步永远是求定义域，第二步才谈单调性，最后取交集。顺序反了就会掉进 C。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg2-08",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年新高考 Ⅱ 卷数学真题",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若定义在 $\\mathbf R$ 的奇函数 $f(x)$ 在 $(-\\infty,0)$ 单调递减，且 $f(2)=0$，则满足 $xf(x-1)\\ge0$ 的 $x$ 的取值范围是（　　）",
+    "options": [
+      "A. $[-1,1]\\cup[3,+\\infty)$",
+      "B. $[-3,-1]\\cup[0,1]$",
+      "C. $[-1,0]\\cup[1,+\\infty)$",
+      "D. $[-1,0]\\cup[1,3]$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，把 $f$ 的符号表补全。\n\n$f$ 是奇函数，且在 $(-\\infty,0)$ 递减 → 在 $(0,+\\infty)$ 也递减（奇函数在关于原点对称的两个区间上单调性相同）；\n$f(2)=0$，由奇性得 $f(-2)=-f(2)=0$；\n$f$ 定义在 $\\mathbf R$ 上且为奇函数 → $f(0)=0$。",
+          "在 $(0,+\\infty)$ 上 $f$ 递减且 $f(2)=0$：$0<x<2$ 时 $f>0$，$x>2$ 时 $f<0$。再由奇性翻到左边：\n\n$x$ ｜ $(-\\infty,-2)$ ｜ $-2$ ｜ $(-2,0)$ ｜ $0$ ｜ $(0,2)$ ｜ $2$ ｜ $(2,+\\infty)$\n$f(x)$ 的符号 ｜ $+$ ｜ $0$ ｜ $-$ ｜ $0$ ｜ $+$ ｜ $0$ ｜ $-$\n\n于是",
+          "$$f(t)\\ge0\\ \\Longleftrightarrow\\ t\\le-2\\ \\text{或}\\ 0\\le t\\le2$$\n$$f(t)\\le0\\ \\Longleftrightarrow\\ -2\\le t\\le0\\ \\text{或}\\ t\\ge2$$\n\n第二步，按 $x$ 的符号分三种情形解 $xf(x-1)\\ge0$。\n\n情形一：$x>0$。 需 $f(x-1)\\ge0$：",
+          "$$x-1\\le-2\\ \\text{或}\\ 0\\le x-1\\le2\\ \\Longrightarrow\\ x\\le-1\\ \\text{或}\\ 1\\le x\\le3$$\n\n与 $x>0$ 取交：$1\\le x\\le3$。\n\n情形二：$x=0$。 此时 $xf(x-1)=0\\ge0$ 成立，$x=0$ 是解。\n\n情形三：$x<0$。 需 $f(x-1)\\le0$：",
+          "$$-2\\le x-1\\le0\\ \\text{或}\\ x-1\\ge2\\ \\Longrightarrow\\ -1\\le x\\le1\\ \\text{或}\\ x\\ge3$$\n\n与 $x<0$ 取交：$-1\\le x<0$。\n\n第三步，合并。",
+          "$$[-1,0)\\cup\\{0\\}\\cup[1,3]=[-1,0]\\cup[1,3]$$\n易错点：\n① $x=0$ 必须单独讨论——它使乘积为 $0$，满足\"$\\ge0$\"。漏掉它会把答案写成 $[-1,0)\\cup[1,3]$，与四个选项都对不上。\n② 选项 C 的 $[1,+\\infty)$ 忽略了 $x>3$ 时 $f(x-1)<0$（因为 $x-1>2$）；选项 A 把 $[3,+\\infty)$ 当成解，正是这个错误的另一种写法。\n③ \"奇函数在两侧单调性相同、偶函数在两侧单调性相反\"——这条必须条件反射，否则第一步的符号表就是错的。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1w-10",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（文科）高考数学真题",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "设 $\\left\\{a_n\\right\\}$ 是等比数列，且 $a_1+a_2+a_3=1$，$a_2+a_3+a_4=2$，则 $a_6+a_7+a_8=$（　　）",
+    "options": [
+      "A. $12$",
+      "B. $24$",
+      "C. $30$",
+      "D. $32$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "核心思想：整体看待\"三项一组\"。",
+          "注意到\n$$a_2+a_3+a_4=a_1q+a_2q+a_3q=q\\left(a_1+a_2+a_3\\right)$$",
+          "即后一组是前一组的 $q$ 倍。故\n$$q=\\frac{a_2+a_3+a_4}{a_1+a_2+a_3}=\\frac21=2$$",
+          "同理，$a_6+a_7+a_8$ 相对于 $a_1+a_2+a_3$，每个下标后移 $5$ 位，故是它的 $q^{5}$ 倍：\n$$a_6+a_7+a_8=q^{5}\\left(a_1+a_2+a_3\\right)=2^{5}\\times1=32$$\n方法总结：等比数列题中，只要出现\"若干连续项之和\"，就把它当作一个整体——整体之间的比值就是 $q$ 的相应次幂。这比先求 $a_1$、$q$ 再逐项计算快得多，而且本题根本不需要知道 $a_1$。"
+        ],
+        "pitfalls": [
+          "注意到 $$a_2+a_3+a_4=a_1q+a_2q+a_3q=q\\left(a_1+a_2+a_3\\right)$$"
+        ],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-zj-10",
+    "year": 2020,
+    "region": "浙江",
+    "exam": "2020 年浙江高考数学",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "集合与逻辑"
+    ],
+    "stem": "设集合 $S$、$T$，$S\\subseteq\\mathbf N^*$，$T\\subseteq\\mathbf N^*$，$S$、$T$ 中至少有两个元素，且 $S$、$T$ 满足：\n\n① 对于任意 $x$、$y\\in S$，若 $x\\ne y$，都有 $xy\\in T$；\n\n② 对于任意 $x$、$y\\in T$，若 $x<y$，则 $\\dfrac yx\\in S$。\n\n下列命题正确的是（　　）",
+    "options": [
+      "A. 若 $S$ 有 $4$ 个元素，则 $S\\cup T$ 有 $7$ 个元素",
+      "B. 若 $S$ 有 $4$ 个元素，则 $S\\cup T$ 有 $6$ 个元素",
+      "C. 若 $S$ 有 $3$ 个元素，则 $S\\cup T$ 有 $4$ 个元素",
+      "D. 若 $S$ 有 $3$ 个元素，则 $S\\cup T$ 有 $5$ 个元素。"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $S=\\{a,b,c,d\\}$，$a<b<c<d$。由条件 ①，$T$ 含全部六个两两乘积。由条件 ②，对这些乘积两两取比值，得\n$$\\frac ba,\\ \\frac cb,\\ \\frac dc,\\ \\frac ca,\\ \\frac db,\\ \\frac da,\\ \\frac{cd}{ab}\\in S .$$\n记 $r_1=\\dfrac ba$，$r_2=\\dfrac cb$，$r_3=\\dfrac dc$，则 $r_1,r_2,r_3\\in S$，且\n$$r_1r_2=\\frac ca,\\quad r_2r_3=\\frac db,\\quad r_1r_3=\\frac{cd}{ab},\\quad r_1r_2r_3=\\frac da$$\n也都在 $S$ 中。",
+          "若 $r_1,r_2,r_3$ 两两不等，则 $r_1,r_2,r_3,r_1r_2,r_1r_3,r_2r_3,r_1r_2r_3$ 是七个互不相同的数（乘积严格大于其因子），与 $|S|=4$ 矛盾。逐一讨论可知只能 $r_1=r_2=r_3=r\\geqslant2$，即 $S=\\{a,ar,ar^2,ar^3\\}$；再由 $r,r^2,r^3,r^4\\in S$ 可推出 $a=r$。故\n$$S=\\{r,r^2,r^3,r^4\\},\\qquad T=\\{r^3,r^4,r^5,r^6,r^7\\},$$\n（$T$ 再多一个元素都会违反条件 ②），从而\n$$S\\cup T=\\{r,r^2,r^3,r^4,r^5,r^6,r^7\\},$$\n恰有 $7$ 个元素。例如 $r=2$ 时 $S=\\{2,4,8,16\\}$ 即满足条件。",
+          "又 $|S|=3$ 时反例 $S=\\{2,4,8\\}$、$T=\\{8,16,32,64\\}$ 满足条件且 $|S\\cup T|=6$，故（C）（D）均不恒成立；（B）与上面的结论矛盾。选 A。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1l-11",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（理科）高考数学真题",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何",
+      "函数与导数"
+    ],
+    "stem": "已知 $\\odot M:x^{2}+y^{2}-2x-2y-2=0$，直线 $l:2x+y+2=0$，$P$ 为 $l$ 上的动点。过点 $P$ 作 $\\odot M$ 的切线 $PA$，$PB$，切点为 $A$，$B$，当 $|PM|\\cdot|AB|$ 最小时，直线 $AB$ 的方程为（　　）",
+    "options": [
+      "A. $2x-y-1=0$",
+      "B. $2x+y-1=0$",
+      "C. $2x-y+1=0$",
+      "D. $2x+y+1=0$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，化圆的标准方程。\n$$(x-1)^{2}+(y-1)^{2}=4$$\n\n圆心 $M(1,1)$，半径 $r=2$。\n\n第二步，把 $|PM|\\cdot|AB|$ 化成只含 $|PM|$ 的式子（本题的关键化简）。",
+          "设 $|PM|=d$。在切线构型中：\n切线长 $|PA|=|PB|=\\sqrt{d^{2}-r^{2}}=\\sqrt{d^{2}-4}$\n切点弦 $AB$ 垂直平分 $PM$ 所在直线，由射影关系（$\\triangle PAM$ 中 $A$ 到斜边 $PM$ 的距离的两倍即 $|AB|$）：\n$$|AB|=\\frac{2\\times|PA|\\times r}{|PM|}=\\frac{4\\sqrt{d^{2}-4}}d$$",
+          "于是\n$$|PM|\\cdot|AB|=d\\times\\frac{4\\sqrt{d^{2}-4}}d=4\\sqrt{d^{2}-4}$$\n\n惊人的化简：这个乘积只与 $d$ 有关，且随 $d$ 单调递增！\n\n第三步，求 $d$ 的最小值。\n\n$P$ 在直线 $l$ 上，$d=|PM|$ 的最小值即 $M$ 到 $l$ 的距离：\n$$d_{\\min}=\\frac{|2\\times1+1+2|}{\\sqrt{2^{2}+1^{2}}}=\\frac5{\\sqrt5}=\\sqrt5$$",
+          "此时 $P$ 是 $M$ 在 $l$ 上的垂足。\n\n第四步，求出这个 $P$。\n\n$MP$ 沿 $l$ 的法向量 $(2,1)$ 方向，设\n$$P=(1+2t,\\ 1+t)$$\n\n代入 $l$ 的方程：\n$$2(1+2t)+(1+t)+2=0\\ \\Longrightarrow\\ 5t+5=0\\ \\Longrightarrow\\ t=-1$$\n\n$$P(-1,\\ 0)$$\n\n第五步，用切点弦（极线）公式求 $AB$。",
+          "对圆 $(x-a)^{2}+(y-b)^{2}=r^{2}$ 与圆外点 $P\\left(x_0,y_0\\right)$，切点弦方程为\n$$\\left(x_0-a\\right)(x-a)+\\left(y_0-b\\right)(y-b)=r^{2}$$",
+          "代入 $a=b=1$、$r^{2}=4$、$P(-1,0)$：\n$$(-1-1)(x-1)+(0-1)(y-1)=4$$\n$$-2x+2-y+1=4\\ \\Longrightarrow\\ -2x-y-1=0\\ \\Longrightarrow\\ 2x+y+1=0$$\n方法总结：本题有两个值得记住的工具——\n① $|PM|\\cdot|AB|=4\\sqrt{d^2-r^2}\\cdot\\dfrac{r}{r}$ 型化简：切点弦长公式 $|AB|=\\dfrac{2r\\sqrt{d^{2}-r^{2}}}d$，与 $|PM|=d$ 相乘后 $d$ 消掉，问题瞬间简化为\"求 $d$ 的最小值\"；\n② 切点弦（极线）方程：把圆方程中的 $(x-a)^2$ 换成 $(x_0-a)(x-a)$、$(y-b)^2$ 换成 $(y_0-b)(y-b)$ 即可，无需求出切点坐标。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1w-11",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（文科）高考数学真题",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设 $F_1$，$F_2$ 是双曲线 $C:x^{2}-\\dfrac{y^{2}}3=1$ 的两个焦点，$O$ 为坐标原点，点 $P$ 在 $C$ 上且 $|OP|=2$，则 $\\triangle PF_1F_2$ 的面积为（　　）",
+    "options": [
+      "A. $\\dfrac72$",
+      "B. $3$",
+      "C. $\\dfrac52$",
+      "D. $2$"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，求出基本量。\n$$a^{2}=1,\\quad b^{2}=3,\\quad c^{2}=a^{2}+b^{2}=4\\ \\Longrightarrow\\ c=2$$\n\n故 $F_1(-2,0)$、$F_2(2,0)$，$\\left|F_1F_2\\right|=2c=4$。",
+          "第二步（本题的题眼）：由 $|OP|=2$ 识别直角。\n\n注意 $|OP|=2=c$，而 $O$ 是 $F_1F_2$ 的中点、$\\left|OF_1\\right|=\\left|OF_2\\right|=c=2$。",
+          "这说明 $P$ 到 $F_1F_2$ 中点的距离等于该线段的一半，即 $P$ 在以 $F_1F_2$ 为直径的圆上。\n\n由\"直径所对的圆周角是直角\"：\n$$\\angle F_1PF_2=90^\\circ$$\n\n第三步，联立双曲线定义与勾股定理。",
+          "设 $m=\\left|PF_1\\right|$、$n=\\left|PF_2\\right|$。\n\n双曲线定义：$|m-n|=2a=2$\n勾股定理：$m^{2}+n^{2}=\\left|F_1F_2\\right|^{2}=16$",
+          "由 $(m-n)^{2}=m^{2}+n^{2}-2mn$：\n$$4=16-2mn\\ \\Longrightarrow\\ mn=6$$\n\n第四步，求面积。",
+          "直角三角形的面积等于两直角边乘积的一半：\n$$S=\\frac12mn=\\frac12\\times6=3$$\n方法总结：焦点三角形问题的通用套路是\"定义式（和或差） + 余弦定理（或勾股）\"联立，通过平方建立起 $mn$ 与已知量的关系，从而求出面积（面积公式 $S=\\dfrac12mn\\sin\\theta$ 只需 $mn$ 的乘积，不需要分别求出 $m$、$n$）。\n本题中\"$|OP|=c$ ⟹ 直角\"这个识别是关键——中线等于斜边一半的三角形是直角三角形。"
+        ],
+        "pitfalls": [
+          "注意 $|OP|=2=c$，而 $O$ 是 $F_1F_2$ 的中点、$\\left|OF_1\\right|=\\left|OF_2\\right|=c=2$。"
+        ],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1l-12",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（理科）高考数学真题",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若 $2^{a}+\\log_2 a=4^{b}+2\\log_4 b$，则（　　）",
+    "options": [
+      "A. $a>2b$",
+      "B. $a<2b$",
+      "C. $a>b^{2}$",
+      "D. $a<b^{2}$"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，把两边统一到同一个底数。\n$$4^{b}=\\left(2^{2}\\right)^{b}=2^{2b}$$\n$$2\\log_4 b=2\\times\\frac{\\log_2 b}{\\log_2 4}=2\\times\\frac{\\log_2 b}2=\\log_2 b$$",
+          "条件化为\n$$2^{a}+\\log_2 a=2^{2b}+\\log_2 b\\qquad(\\star)$$\n\n第二步，构造单调函数。\n\n令\n$$f(x)=2^{x}+\\log_2 x\\qquad(x>0)$$\n\n$f$ 是两个严格递增函数之和，故严格递增。\n\n$(\\star)$ 的左边正是 $f(a)$。",
+          "第三步（关键）：把右边也向 $f$ 靠拢。\n\n右边为 $2^{2b}+\\log_2 b$，而\n$$f(2b)=2^{2b}+\\log_2(2b)=2^{2b}+\\log_2 2+\\log_2 b=2^{2b}+\\log_2 b+1$$\n\n因此\n$$2^{2b}+\\log_2 b=f(2b)-1$$\n\n第四步，比较。",
+          "$(\\star)$ 变为\n$$f(a)=f(2b)-1<f(2b)$$",
+          "由 $f$ 严格递增：\n$$a<2b$$\n为什么 C、D 无法判断：题目条件只给出了 $a$ 与 $2b$ 的关系。要比较 $a$ 与 $b^{2}$，需要知道 $b$ 的具体范围（例如 $b<2$ 时 $b^2<2b$，$b>2$ 时相反），而条件并未限定，故 C、D 都不能确定。\n方法总结：这类\"隐藏的同构式\"题目，标准套路是——① 统一底数；② 观察两边是否可以写成同一个函数在不同点的值；③ 若差一个常数，就用不等号过渡；④ 用单调性比较自变量。识别出 $f(x)=2^{x}+\\log_2 x$ 这个\"同构母函数\"是全题的突破口。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1w-12",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（文科）高考数学真题",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "立体几何"
+    ],
+    "stem": "已知 $A$，$B$，$C$ 为球 $O$ 的球面上的三个点，$\\odot O_1$ 为 $\\triangle ABC$ 的外接圆。若 $\\odot O_1$ 的面积为 $4\\pi$，$AB=BC=AC=OO_1$，则球 $O$ 的表面积为（　　）",
+    "options": [
+      "A. $64\\pi$",
+      "B. $48\\pi$",
+      "C. $36\\pi$",
+      "D. $32\\pi$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "解析要点",
+          "由 $\\odot O_1$ 面积 $4\\pi$ 得 $r=2$；等边三角形边长 $=r\\sqrt3=2\\sqrt3$，故 $OO_1=2\\sqrt3$。",
+          "由核心公式 $R^{2}=OO_1^{2}+r^{2}=12+4=16$ 得 $R=4$，表面积\n$$S=4\\pi R^{2}=64\\pi$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

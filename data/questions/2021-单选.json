@@ -1,0 +1,677 @@
+[
+  {
+    "id": "gk-2021-xg1-06",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 I 卷数学真题",
+    "number": "6",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "若 $\\tan\\theta=-2$，则 $\\dfrac{\\sin\\theta(1+\\sin2\\theta)}{\\sin\\theta+\\cos\\theta}=$（　　）",
+    "options": [
+      "A. $-\\dfrac65$",
+      "B. $-\\dfrac25$",
+      "C. $\\dfrac25$",
+      "D. $\\dfrac65$"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步（本题的题眼）：把 $1+\\sin2\\theta$ 配成完全平方。\n$$1+\\sin2\\theta=\\underbrace{\\sin^{2}\\theta+\\cos^{2}\\theta}_{=1}+2\\sin\\theta\\cos\\theta=(\\sin\\theta+\\cos\\theta)^{2}$$",
+          "第二步，约分。\n$$\\frac{\\sin\\theta\\cdot(\\sin\\theta+\\cos\\theta)^{2}}{\\sin\\theta+\\cos\\theta}=\\sin\\theta(\\sin\\theta+\\cos\\theta)=\\sin^{2}\\theta+\\sin\\theta\\cos\\theta$$",
+          "第三步，齐次化（分母补上 $\\sin^{2}\\theta+\\cos^{2}\\theta=1$，使分子分母同为二次齐次式）：\n$$\\sin^{2}\\theta+\\sin\\theta\\cos\\theta=\\frac{\\sin^{2}\\theta+\\sin\\theta\\cos\\theta}{\\sin^{2}\\theta+\\cos^{2}\\theta}$$",
+          "分子分母同除以 $\\cos^{2}\\theta$：\n$$=\\frac{\\tan^{2}\\theta+\\tan\\theta}{\\tan^{2}\\theta+1}$$",
+          "第四步，代入 $\\tan\\theta=-2$。\n$$=\\frac{(-2)^{2}+(-2)}{(-2)^{2}+1}=\\frac{4-2}{4+1}=\\frac25$$\n方法总结：三角求值题的两个高频技巧本题都用到了——\n① $1\\pm\\sin2\\theta=(\\sin\\theta\\pm\\cos\\theta)^{2}$（\"1\"的代换 + 完全平方），用于约分；\n② 齐次化：只知道 $\\tan\\theta$ 时，把关于 $\\sin$、$\\cos$ 的齐次式（分子分母次数相同）同除以 $\\cos^{n}\\theta$，全部转成 $\\tan\\theta$。注意齐次化前必须先保证分子分母次数相同，本题通过给分子补分母 $1$ 实现。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg2-06",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 Ⅱ 卷数学真题",
+    "number": "6",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "某物理量的测量结果服从正态分布 $N\\left(10,\\sigma^{2}\\right)$，则下列结论中不正确的是（　　）",
+    "options": [
+      "A. $\\sigma$ 越小，该物理量一次测量结果落在 $(9.9,10.1)$ 内的概率越大",
+      "B. 该物理量一次测量结果大于 $10$ 的概率为 $0.5$",
+      "C. 该物理量一次测量结果小于 $9.99$ 的概率与大于 $10.01$ 的概率相等",
+      "D. 该物理量一次测量结果落在 $(9.9,10.2)$ 内的概率与落在 $(10,10.3)$ 内的概率相等"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "正态分布 $N\\left(10,\\sigma^{2}\\right)$ 的图象关于直线 $x=10$ 对称，且 $\\sigma$ 越小图象越\"高瘦\"（数据越向 $10$ 集中）。逐项检验：\n\nA ✓（正确）",
+          "区间 $(9.9,10.1)$ 关于 $10$ 对称，\n$$P(9.9<X<10.1)=2\\Phi\\left(\\frac{0.1}\\sigma\\right)-1$$\n\n$\\sigma$ 越小，$\\dfrac{0.1}\\sigma$ 越大，$\\Phi$ 是增函数，故概率越大。这正是\"$\\sigma$ 越小越集中\"的直接表述。\n\nB ✓（正确）",
+          "$10$ 是对称轴（也是均值），故\n$$P(X>10)=0.5$$\n\nC ✓（正确）\n\n$9.99$ 与 $10.01$ 关于 $10$ 对称（都距 $10$ 为 $0.01$），由对称性\n$$P(X<9.99)=P(X>10.01)$$\n\nD ✗（不正确，即所求）\n\n两个区间长度相同（都是 $0.3$），但相对于对称轴 $10$ 的位置不同：",
+          "$$(9.9,10.2)=(10-0.1,\\ 10+0.2),\\qquad (10,10.3)=(10+0,\\ 10+0.3)$$\n\n作差（把公共部分 $(10,10.2)$ 消掉）：",
+          "$$P(9.9<X<10.2)-P(10<X<10.3)=\\underbrace{P(9.9<X<10)}_{\\text{离对称轴 }0\\sim0.1}-\\underbrace{P(10.2<X<10.3)}_{\\text{离对称轴 }0.2\\sim0.3}$$\n\n由对称性 $P(9.9<X<10)=P(10<X<10.1)$，于是上式等于",
+          "$$P(10<X<10.1)-P(10.2<X<10.3)$$\n\n两个区间长度相等，但正态密度函数在 $x>10$ 上严格递减，靠近对称轴的那段密度更高，所以\n\n$$P(10<X<10.1)>P(10.2<X<10.3)>0$$",
+          "差为正，两概率不相等，D 错误。\n方法总结：正态分布选择题只需两个事实——关于均值对称、密度在均值两侧单调。判断两个等长区间的概率大小，看谁离对称轴更近即可，完全不必查表。\n本题四个选项中 A、B、C 都是\"对称/集中\"的标准结论，D 则偷换成\"等长但不等距\"，是唯一的破绽。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg1-07",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 I 卷数学真题",
+    "number": "7",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若过点 $(a,b)$ 可以作曲线 $y=\\mathrm e^{x}$ 的两条切线，则（　　）",
+    "options": [
+      "A. $\\mathrm e^{b}<a$",
+      "B. $\\mathrm e^{a}<b$",
+      "C. $0<a<\\mathrm e^{b}$",
+      "D. $0<b<\\mathrm e^{a}$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，写出\"过定点的切线\"条件。\n\n设切点为 $\\left(t,\\mathrm e^{t}\\right)$。由 $y'=\\mathrm e^{x}$ 知切线斜率为 $\\mathrm e^{t}$，切线方程：\n$$y-\\mathrm e^{t}=\\mathrm e^{t}(x-t)$$",
+          "过点 $(a,b)$：\n$$b-\\mathrm e^{t}=\\mathrm e^{t}(a-t)\\ \\Longrightarrow\\ b=\\mathrm e^{t}(a-t)+\\mathrm e^{t}=\\mathrm e^{t}(a+1-t)$$\n\n\"有两条切线\"等价于方程 $b=h(t)$ 有两个不同的实根，其中\n$$h(t)=\\mathrm e^{t}(a+1-t)$$",
+          "第二步，研究 $h(t)$ 的图象。\n$$h'(t)=\\mathrm e^{t}(a+1-t)+\\mathrm e^{t}\\cdot(-1)=\\mathrm e^{t}(a-t)$$\n\n因 $\\mathrm e^{t}>0$，符号由 $a-t$ 决定：\n\n$t$ ｜ $(-\\infty,a)$ ｜ $a$ ｜ $(a,+\\infty)$\n$h'$ ｜ $+$ ｜ $0$ ｜ $-$\n$h$ ｜ 增 ｜ 极大 ｜ 减",
+          "最大值：\n$$h(a)=\\mathrm e^{a}(a+1-a)=\\mathrm e^{a}$$\n\n两端的极限：\n$t\\to-\\infty$：$\\mathrm e^{t}\\to0$ 而 $(a+1-t)\\to+\\infty$，但指数衰减占优，故 $h(t)\\to0^{+}$\n$t\\to+\\infty$：$\\mathrm e^{t}\\to+\\infty$ 而 $(a+1-t)\\to-\\infty$，故 $h(t)\\to-\\infty$\n\n第三步，数交点。",
+          "左分支（$t<a$）：从 $0^{+}$ 单调增到 $\\mathrm e^{a}$，值域 $\\left(0,\\mathrm e^{a}\\right)$\n右分支（$t>a$）：从 $\\mathrm e^{a}$ 单调减到 $-\\infty$，值域 $\\left(-\\infty,\\mathrm e^{a}\\right)$",
+          "水平线 $y=b$ 要与图象有两个交点，必须同时被两个分支取到，即 $b$ 落在两值域的交集：\n$$\\left(0,\\mathrm e^{a}\\right)\\cap\\left(-\\infty,\\mathrm e^{a}\\right)=\\left(0,\\mathrm e^{a}\\right)$$",
+          "$$0<b<\\mathrm e^{a}$$\n几何直观：$y=\\mathrm e^{x}$ 的图象整体在 $x$ 轴上方且是凸函数。要能作出两条切线，点 $(a,b)$ 必须位于\"曲线下方、$x$ 轴上方\"的区域。$b\\le0$ 时只能作一条（或零条），$b\\ge\\mathrm e^{a}$ 时点在曲线上或上方，也作不出两条。选项 D 正是这个区域的代数描述。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg2-07",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 Ⅱ 卷数学真题",
+    "number": "7",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若 $a=\\log_52$，$b=\\log_83$，$c=\\dfrac12$，则（　　）",
+    "options": [
+      "A. $c<b<a$",
+      "B. $b<a<c$",
+      "C. $a<c<b$",
+      "D. $a<b<c$"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "策略：全部与中间量 $c=\\dfrac12$ 比较（$\\dfrac12$ 恰好是\"开平方\"的对数形式）。\n\n比较 $a$ 与 $\\dfrac12$：\n\n$$a=\\log_52<\\frac12\\iff 2<5^{\\frac12}=\\sqrt5$$\n\n因 $2=\\sqrt4<\\sqrt5$，成立，故\n$$a<c$$",
+          "比较 $b$ 与 $\\dfrac12$：\n\n$$b=\\log_83>\\frac12\\iff 3>8^{\\frac12}=2\\sqrt2$$\n\n比较 $3$ 与 $2\\sqrt2$，平方得 $9>8$，成立，故\n$$b>c$$",
+          "综合：\n$$a<c<b$$\n方法总结：不同底的对数比较大小，首选插入中间值（常用 $0$、$\\dfrac12$、$1$）。$\\log_ab$ 与 $\\dfrac12$ 比较等价于 $b$ 与 $\\sqrt a$ 比较，把对数问题降级成开方比较，是最省力的一步。\n校验：$a=\\log_52\\approx0.431$，$b=\\log_83\\approx0.528$，$c=0.5$，确实 $a<c<b$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg1-08",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 I 卷数学真题",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "有 $6$ 个相同的球，分别标有数字 $1,2,3,4,5,6$，从中有放回的随机取两次，每次取 $1$ 个球。甲表示事件\"第一次取出的球的数字是 $1$\"，乙表示事件\"第二次取出的球的数字是 $2$\"，丙表示事件\"两次取出的球的数字之和是 $8$\"，丁表示事件\"两次取出的球的数字之和是 $7$\"，则（　　）",
+    "options": [
+      "A. 甲与丙相互独立",
+      "B. 甲与丁相互独立",
+      "C. 乙与丙相互独立",
+      "D. 丙与丁相互独立"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "样本空间：有放回取两次，共 $6\\times6=36$ 个等可能结果。\n\n先算各事件的概率：\n$$P(\\text{甲})=\\frac6{36}=\\frac16,\\qquad P(\\text{乙})=\\frac6{36}=\\frac16$$\n\n和为 $8$ 的结果：$(2,6),(3,5),(4,4),(5,3),(6,2)$ 共 $5$ 个：\n$$P(\\text{丙})=\\frac5{36}$$",
+          "和为 $7$ 的结果：$(1,6),(2,5),(3,4),(4,3),(5,2),(6,1)$ 共 $6$ 个：\n$$P(\\text{丁})=\\frac6{36}=\\frac16$$\n\n逐项用独立性定义 $P(XY)=P(X)P(Y)$ 检验：\n\nA（甲与丙）✗\n\n甲∩丙 = \"第一次为 $1$ 且和为 $8$\" → 第二次需为 $7$，不可能：\n$$P(\\text{甲}\\cap\\text{丙})=0$$",
+          "而\n$$P(\\text{甲})P(\\text{丙})=\\frac16\\times\\frac5{36}=\\frac5{216}\\ne0$$\n\n不独立。\n\nB（甲与丁）✓\n\n甲∩丁 = \"第一次为 $1$ 且和为 $7$\" → 第二次为 $6$，恰好 $1$ 个结果：\n$$P(\\text{甲}\\cap\\text{丁})=\\frac1{36}$$",
+          "而\n$$P(\\text{甲})P(\\text{丁})=\\frac16\\times\\frac16=\\frac1{36}\\quad\\checkmark$$\n\n相互独立 ✓\n\nC（乙与丙）✗\n\n乙∩丙 = \"第二次为 $2$ 且和为 $8$\" → 第一次为 $6$，$1$ 个结果：\n$$P(\\text{乙}\\cap\\text{丙})=\\frac1{36}=\\frac6{216}$$",
+          "而\n$$P(\\text{乙})P(\\text{丙})=\\frac16\\times\\frac5{36}=\\frac5{216}$$\n\n$\\dfrac6{216}\\ne\\dfrac5{216}$，不独立。\n\nD（丙与丁）✗\n\n和不可能既是 $8$ 又是 $7$，两事件互斥：\n$$P(\\text{丙}\\cap\\text{丁})=0\\ne P(\\text{丙})P(\\text{丁})$$",
+          "不独立。\n关键洞察：为什么只有\"和为 $7$\"与单次结果独立？因为 $7=1+6=2+5=\\cdots$，每个首次取值都恰好有一个第二次取值使和为 $7$，所以知道第一次的结果不改变\"和为 $7$\"的概率（始终是 $\\dfrac16$）。而和为 $8$ 时，首次取 $1$ 就绝无可能，首次取 $4$ 却有 $\\dfrac16$ 的机会——信息发生了改变，故不独立。\n另一个易错点：互斥 ≠ 独立，事实上两个概率非零的事件若互斥，则一定不独立（D 项）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg2-08",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 Ⅱ 卷数学真题",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)$ 的定义域为 $\\mathbf R$，且 $f(x+2)$ 为偶函数，$f(2x+1)$ 为奇函数，则（　　）",
+    "options": [
+      "A. $f\\left(-\\dfrac12\\right)=0$",
+      "B. $f(-1)=0$",
+      "C. $f(2)=0$",
+      "D. $f(4)=0$"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，把两个条件翻译成 $f$ 自身的对称性。\n\n条件一：$f(x+2)$ 为偶函数，即 $f(-x+2)=f(x+2)$ 对一切 $x$ 成立。这说明 $f$ 的图象关于直线 $x=2$ 轴对称：\n\n$$f(2-t)=f(2+t)\\quad\\Longleftrightarrow\\quad f(x)=f(4-x)\\tag{i}$$",
+          "条件二：$f(2x+1)$ 为奇函数，即 $f(-2x+1)=-f(2x+1)$。令 $u=2x$（$u$ 取遍 $\\mathbf R$）得 $f(1-u)=-f(1+u)$，这说明 $f$ 的图象关于点 $(1,0)$ 中心对称：\n\n$$f(x)=-f(2-x)\\tag{ii}$$\n\n第二步，由 (ii) 直接读出一个零点。\n\n在 (ii) 中令 $x=1$：\n$$f(1)=-f(1)\\ \\Longrightarrow\\ f(1)=0$$\n\n第三步，把两个对称性合成周期。",
+          "由 (i)：$f(4-x)=f(x)$；由 (ii) 把 $x$ 换成 $2-x$ 得 $f(2-x)=-f(x)$，即 $f(x)=-f(2-x)$。\n\n在 (i) 中令 $x\\to x+2$：$f(x+2)=f(4-(x+2))=f(2-x)=-f(x)$，即\n\n$$f(x+2)=-f(x)\\tag{iii}$$\n\n再用一次：\n$$f(x+4)=-f(x+2)=f(x)$$\n\n故 $f$ 是周期为 $4$ 的函数。\n\n第四步，逐项检验。",
+          "B ✓：由 (iii) 得 $f(3)=f(1+2)=-f(1)=0$；再由周期 $4$，\n$$f(-1)=f(-1+4)=f(3)=0$$\nA ✗：$f\\left(-\\dfrac12\\right)$ 由已知条件推不出为 $0$。\nC ✗：由 (iii) 得 $f(2)=-f(0)$，而 $f(0)$ 的值不确定。\nD ✗：由周期 $4$ 得 $f(4)=f(0)$，同样不确定。\n\n反例（说明 A、C、D 确实不恒成立）：取\n$$f(x)=\\cos\\frac{\\pi x}2$$",
+          "检验：$f(x+2)=\\cos\\left(\\dfrac{\\pi x}2+\\pi\\right)=-\\cos\\dfrac{\\pi x}2$ 是偶函数 ✓；$f(2x+1)=\\cos\\left(\\pi x+\\dfrac\\pi2\\right)=-\\sin\\pi x$ 是奇函数 ✓。",
+          "而 $f\\left(-\\dfrac12\\right)=\\cos\\left(-\\dfrac\\pi4\\right)=\\dfrac{\\sqrt2}2\\ne0$，$f(2)=\\cos\\pi=-1\\ne0$，$f(4)=\\cos2\\pi=1\\ne0$，但 $f(-1)=\\cos\\left(-\\dfrac\\pi2\\right)=0$ ✓。\n方法总结：抽象函数题的通法是把复合函数的奇偶性翻译成 $f$ 自身的对称性——\n$f(x+a)$ 为偶函数 $\\Longrightarrow$ $f$ 关于直线 $x=a$ 对称；\n$f(x+a)$ 为奇函数 $\\Longrightarrow$ $f$ 关于点 $(a,0)$ 对称。\n注意本题第二个条件里的 $2x$ 只是\"横向压缩\"，不改变对称中心的横坐标（$2x+1=0$ 给出 $x=-\\dfrac12$，但对 $f$ 而言对称中心仍是 $1$）——这是本题最大的陷阱，选项 A 正为此设置。\n又：一线一点两种对称并存必产生周期，周期为对称轴与对称中心横坐标之差的 $4$ 倍（本题 $4\\times|2-1|=4$）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jiaw-10",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年 全国甲文 高考真题",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "将 $3$ 个 $1$ 和 $2$ 个 $0$ 随机排成一行，则 $2$ 个 $0$ 不相邻的概率为（　　）",
+    "options": [
+      "A. $0.3$",
+      "B. $0.5$",
+      "C. $0.6$",
+      "D. $0.8$"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$3$ 个 $1$ 与 $2$ 个 $0$ 排成一行，$2$ 个 $0$ 不相邻的概率",
+          "总数 $\\mathrm C_5^2=10$；$3$ 个 $1$ 形成 $4$ 个空位，插入 $2$ 个 $0$ 共 $\\mathrm C_4^2=6$ 种，$P=0.6$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yiw-10",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·文科",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$P$ 为 $B_1D_1$ 的中点，则直线 $PB$ 与 $AD_1$ 所成的角为（　　）",
+    "options": [
+      "A. $\\dfrac{\\pi}{2}$",
+      "B. $\\dfrac{\\pi}{3}$",
+      "C. $\\dfrac{\\pi}{4}$",
+      "D. $\\dfrac{\\pi}{6}$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设棱长为 $1$，取 $A=(0,0,0),B=(1,0,0),D_1=(0,1,1)$，则\n$P=(\\frac12,\\frac12,1)$。可取方向向量\n\\[\n\\overrightarrow{PB}=\\left(\\frac12,-\\frac12,-1\\right),\\qquad\n\\overrightarrow{AD_1}=(0,1,1).\n\\]\n两向量点积为 $-\\frac32$，模的乘积为 $\\sqrt{\\frac32}\\sqrt2=\\sqrt3$，故两直线夹角 $\\theta$ 满足 $\\cos\\theta=\\frac{\\sqrt3}{2}$，即 $\\theta=\\frac\\pi6$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jial-11",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年全国甲卷高考数学真题·理科",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知 $A$，$B$，$C$ 是半径为 $1$ 的球 $O$ 的球面上的三个点，且 $AC\\perp BC$，$AC=BC=1$，则三棱锥 $O\\text{-}ABC$ 的体积为（　　）",
+    "options": [
+      "A. $\\dfrac{\\sqrt2}{12}$",
+      "B. $\\dfrac{\\sqrt3}{12}$",
+      "C. $\\dfrac{\\sqrt2}{4}$",
+      "D. $\\dfrac{\\sqrt3}{12}$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$AC\\perp BC$ 且 $AC=BC=1$，所以 $\\triangle ABC$ 面积为 $1/2$，斜边 $AB=\\sqrt2$，其外接圆半径为 $\\sqrt2/2$。平面 $ABC$ 截单位球所得圆的圆心是球心 $O$ 在该平面上的投影，因此球心到平面的距离为\n$$\nh=\\sqrt{1-\\left(\\frac{\\sqrt2}{2}\\right)^2}=\\frac1{\\sqrt2}.\n$$\n四面体体积为\n$$\nV=\\frac13\\cdot\\frac12\\cdot\\frac1{\\sqrt2}=\\frac{\\sqrt2}{12},\n$$\n选 A。原题 B、D 两个选项按题面图像均印作 $\\sqrt3/12$，此处照录。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jiaw-11",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年 全国甲文 高考真题",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "若 $\\alpha\\in\\left(0,\\dfrac\\pi2\\right)$，$\\tan2\\alpha=\\dfrac{\\cos\\alpha}{2-\\sin\\alpha}$，则 $\\tan\\alpha=$（　　）",
+    "options": [
+      "A. $\\dfrac{\\sqrt{15}}{15}$",
+      "B. $\\dfrac{\\sqrt5}5$",
+      "C. $\\dfrac{\\sqrt5}3$",
+      "D. $\\dfrac{\\sqrt{15}}5$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$\\alpha\\in\\left(0,\\tfrac\\pi2\\right)$，$\\tan2\\alpha=\\dfrac{\\cos\\alpha}{2-\\sin\\alpha}$，求 $\\tan\\alpha$",
+          "$\\tan2\\alpha=\\dfrac{2\\sin\\alpha\\cos\\alpha}{1-2\\sin^2\\alpha}$，$\\cos\\alpha\\ne0$ 可约去，得 $2\\sin\\alpha(2-\\sin\\alpha)=1-2\\sin^2\\alpha$，即 $4\\sin\\alpha=1$。\n故 $\\sin\\alpha=\\tfrac14$，$\\cos\\alpha=\\tfrac{\\sqrt{15}}4$，$\\tan\\alpha=\\dfrac1{\\sqrt{15}}=\\dfrac{\\sqrt{15}}{15}$。（$\\cos2\\alpha=\\tfrac78\\ne0$，无增根。）"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yil-11",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·理科",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设 $B$ 是椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的上顶点，若 $C$ 上任意一点 $P$ 都满足 $|PB|\\leqslant2b$，则 $C$ 的离心率的取值范围是（　　）",
+    "options": [
+      "A. $\\left[\\dfrac{\\sqrt2}{2},1\\right)$",
+      "B. $\\left[\\dfrac12,1\\right)$",
+      "C. $\\left(0,\\dfrac{\\sqrt2}{2}\\right]$",
+      "D. $\\left(0,\\dfrac12\\right]$"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $c^2=a^2-b^2$，并令 $t=\\sin\\theta$。椭圆点 $P=(a\\cos\\theta,b\\sin\\theta)$ 到上顶点 $B=(0,b)$ 的距离满足\n$|PB|^2=a^2+b^2-c^2t^2-2b^2t$，其中 $-1\\leqslant t\\leqslant1$。",
+          "这是关于 $t$ 的开口向下二次函数，顶点在 $t_0=-b^2/c^2$。若 $c^2\\leqslant b^2$，顶点不在区间内部，区间最大值在 $t=-1$ 处取 $4b^2$，满足条件；若 $c^2>b^2$，顶点在区间内部，最大值为 $a^2+b^2+b^4/c^2$，严格大于 $4b^2$，不满足条件。",
+          "所以条件等价于 $c^2\\leqslant b^2$，即 $e^2=c^2/a^2\\leqslant1/2$。结合椭圆 $e>0$，取值范围为 $(0,\\sqrt2/2]$，选 C。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yiw-11",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·文科",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设 $B$ 是椭圆 $C:\\dfrac{x^2}{5}+y^2=1$ 的上顶点，点 $P$ 在 $C$ 上，则 $|PB|$ 的最大值是（　　）",
+    "options": [
+      "A. $\\dfrac52$",
+      "B. $\\sqrt6$",
+      "C. $\\sqrt5$",
+      "D. $2$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $P=(x,y)$。由椭圆方程，$x^2=5(1-y^2)$，所以\n\\[\n|PB|^2=x^2+(y-1)^2=6-4y^2-2y\n=\\frac{25}{4}-4\\left(y+\\frac14\\right)^2.\n\\]\n当 $y=-\\frac14$ 时取最大值 $\\frac{25}{4}$，故最大距离为 $\\frac52$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jial-12",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年全国甲卷高考数学真题·理科",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)$ 的定义域为 $\\mathbf R$，$f(x+1)$ 为奇函数，$f(x+2)$ 为偶函数。当 $x\\in[1,2]$ 时，$f(x)=ax^2+b$。若 $f(0)+f(3)=6$，则 $f\\left(\\dfrac92\\right)=$（　　）",
+    "options": [
+      "A. $-\\dfrac94$",
+      "B. $-\\dfrac32$",
+      "C. $\\dfrac74$",
+      "D. $\\dfrac52$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$f(x+1)$ 为奇函数，故 $f(1-x)=-f(1+x)$；$f(x+2)$ 为偶函数，故 $f(2-x)=f(2+x)$。先令 $x=0$ 得 $f(1)=0$；令第二个关系中的 $x=1$ 得 $f(3)=f(1)=0$。由 $f(0)+f(3)=6$ 得 $f(0)=6$，再由第一个关系取 $x=-1$ 得 $f(0)=-f(2)$，所以 $f(2)=-6$。",
+          "在 $[1,2]$ 上，$f(x)=ax^2+b$，于是\n$$\na+b=0,\\qquad 4a+b=-6,\n$$\n解得 $a=-2,b=2$。",
+          "利用两个对称关系，\n$$\nf\\left(\\frac92\\right)=f\\left(-\\frac12\\right)\n=-f\\left(\\frac52\\right)=-f\\left(\\frac32\\right)\n=-\\left(-2\\cdot\\frac94+2\\right)=\\frac52.\n$$\n对应 D。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jiaw-12",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年 全国甲文 高考真题",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $f(x)$ 是定义域为 $\\mathbf R$ 的奇函数，且 $f(1+x)=f(-x)$。若 $f\\left(-\\dfrac13\\right)=\\dfrac13$，则 $f\\left(\\dfrac53\\right)=$（　　）",
+    "options": [
+      "A. $-\\dfrac53$",
+      "B. $-\\dfrac13$",
+      "C. $\\dfrac13$",
+      "D. $\\dfrac53$"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "奇函数且 $f(1+x)=f(-x)$，$f\\left(-\\tfrac13\\right)=\\tfrac13$，求 $f\\left(\\tfrac53\\right)$",
+          "由奇性 $f(-x)=-f(x)$ 得 $f(1+x)=-f(x)$，再迭代得 $f(x+2)=f(x)$，周期为 $2$。\n故 $f\\left(\\tfrac53\\right)=f\\left(\\tfrac53-2\\right)=f\\left(-\\tfrac13\\right)=\\tfrac13$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yil-12",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·理科",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $a=2\\ln1.01$，$b=\\ln1.02$，$c=\\sqrt{1.04}-1$，则（　　）",
+    "options": [
+      "A. $a<b<c$",
+      "B. $b<c<a$",
+      "C. $b<a<c$",
+      "D. $c<a<b$"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$a=2\\ln1.01=\\ln(1.01)^2=\\ln1.0201>\\ln1.02=b$。另外\n$b\\approx0.01980263$，$c=\\sqrt{1.04}-1\\approx0.01980390$，所以 $b<c<a$，选 B。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yiw-12",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·文科",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $a\\ne0$，若 $x=a$ 是函数 $f(x)=a(x-a)^2(x-b)$ 的极大值点，则（　　）",
+    "options": [
+      "A. $a<b$",
+      "B. $a>b$",
+      "C. $ab<a^2$",
+      "D. $ab>a^2$ \\enlargethispage{2cm}"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "\\[\nf'(x)=a(x-a)(3x-a-2b),\\qquad f''(a)=2a(a-b).\n\\]\n由于 $a\\ne0$，$x=a$ 为极大值点当且仅当 $f''(a)<0$，即 $a(a-b)<0$，等价于 $ab>a^2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

@@ -377,7 +377,7 @@ async function renderHome() {
     <div class="callout success mt-16">
       <span class="c-ico">${icon('check')}</span>
       <div>当前题库共 <strong>${total}</strong> 道，已达到 ${BANNER_QUESTION_TOTAL_TARGET} 道规模目标。
-        其中可追溯公开真题 <strong>${realCount}</strong> 道、AI 参数化原创题（非真题）<strong>${aiCount}</strong> 道；AI 题均已标注“AI 生成 / 非真题”，不计入真题数。若以 ${BANNER_QUESTION_TOTAL_TARGET} 道可追溯真题为目标，仍差 <strong>${Math.max(0, BANNER_QUESTION_TOTAL_TARGET - realCount)}</strong> 道。
+        其中可追溯公开真题 <strong>${realCount}</strong> 道（含 2016–2026 年高考真题精选，来源为开源项目 LightYourJourney/gaokao-math-latex，CC BY 4.0，均附来源链接与署名）、AI 参数化原创题（非真题）<strong>${aiCount}</strong> 道；AI 题均已标注“AI 生成 / 非真题”，不计入真题数。
       </div>
     </div>`;
 
@@ -395,7 +395,7 @@ async function renderHome() {
     <section class="hero">
       <div class="hero-kicker">${icon('zap')} 高考压轴 · 限时思路训练</div>
       <h1>看到压轴题，30 秒内说出你的思路</h1>
-      <p>随机抽取压轴题 → 按题目难度自适应倒计时 → 语音说出解题思路 → AI 按阅卷标准打分并指出命中点与缺失点 → 判分后才展示至少 3 种正确思路。</p>
+      <p>随机抽取压轴题 → 按题目难度自适应倒计时 → 语音说出解题思路 → AI 按阅卷标准打分并指出命中点与缺失点 → 判分后才展示参考答案与详细解析（AI 题附 3 种思路，高考真题附开源作者完整解析）。</p>
       <div class="hero-actions">
         <button type="button" class="btn btn-white btn-lg" id="startPracticeBtn">${icon('play')} 开始练习</button>
         <button type="button" class="btn btn-ghost-light" id="importBankBtn">${icon('upload')} 导入题库</button>
@@ -405,7 +405,7 @@ async function renderHome() {
 
     <section class="stat-grid">
       <div class="stat-card accent"><div class="s-label">${icon('book')} 题库总量</div><div class="s-value">${total}</div><div class="s-sub">四类压轴题 · 10 个知识点</div></div>
-      <div class="stat-card"><div class="s-label">${icon('flag')} 可追溯真题</div><div class="s-value">${realCount}</div><div class="s-sub">公开来源 · 附来源链接</div></div>
+      <div class="stat-card"><div class="s-label">${icon('flag')} 可追溯真题</div><div class="s-value">${realCount}</div><div class="s-sub">含近十年高考真题 · 附来源链接</div></div>
       <div class="stat-card"><div class="s-label">${icon('sparkles')} AI 生成题（非真题）</div><div class="s-value">${aiCount}</div><div class="s-sub">参数化原创 · 已标“非真题”</div></div>
       <div class="stat-card"><div class="s-label">${icon('target')} 已做 / 平均分</div><div class="s-value">${seen.length}</div><div class="s-sub">${stats.count ? `有效判分 ${stats.count} 次 · 平均 ${stats.avgScore} 分` : '还没有练习记录'}</div></div>
     </section>
@@ -1053,7 +1053,7 @@ function questionCardHtml(q) {
   if (q.origin === 'ai_example' || q.ai_generated) {
     originNote = `<div class="callout warn q-note"><span class="c-ico">${icon('sparkles')}</span><div><strong>AI 生成题（非真题）：</strong>${esc(q.generation_note || '本题由 AI 原创生成，仅用于思路训练，不是各地模考/联考真题，请勿当作真题引用。')}</div></div>`;
   } else if (q.origin === 'real_exam') {
-    originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实公开试题：</strong>题干与参考答案整理自公开试卷页面${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。整理说明与存疑之处见下方折叠说明。</div></div>`;
+    originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实公开试题：</strong>题干、答案与解析整理自公开可追溯来源${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。来源署名、整理说明与存疑之处见下方折叠说明。</div></div>`;
   }
   const curation = q.curation_note ? `<details class="mt-12"><summary class="small muted" style="cursor:pointer">整理 / 来源说明（含人工校正与存疑标注）</summary><div class="small muted mt-8" style="line-height:1.75">${esc(q.curation_note)}</div></details>` : '';
   const metaCount = Number(q.methods_count) || 0;
@@ -1069,7 +1069,7 @@ function questionCardHtml(q) {
       <span>${esc(safeText(q.exam))}</span>
       <span>第 ${esc(safeText(q.number))} 题</span>
       ${srcUrl ? `<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>` : ''}
-      ${metaCount ? `<span class="muted">· 判分后展示 ${metaCount} 种思路</span>` : ''}
+      ${metaCount ? `<span class="muted">· 判分后展示 ${metaCount} 种${(q.origin === 'real_exam' || q.methods_limited) ? '参考解析' : '思路'}</span>` : ''}
     </div>
     <div class="q-stem">${fmtMath(q.stem || '')}</div>
     ${opts}
@@ -1122,7 +1122,7 @@ function renderPracticeView() {
         <h2 style="font-size:19px">${p.mode === 'demo' ? '演示模式' : '限时思路训练'}</h2>
         <span class="chip ${p.mode === 'demo' ? 'violet' : 'primary'}" id="practiceModeChip">${p.mode === 'demo' ? 'AI 示范中' : '练习模式'}</span>
       </div>
-      <span class="small muted">先口述思路，再对照多种解法</span>
+      <span class="small muted">先口述思路，再对照参考解析</span>
     </div>
     <div class="practice-layout">
       <div class="practice-main">
@@ -1261,7 +1261,7 @@ function renderAnswerPanel() {
   }
   // running · practice
   if (p.submitting) {
-    const txt = p.submitStage === 'solution' ? '判分完成，正在获取参考答案与多种思路…' : 'AI 老师正在判分…（约 3–10 秒，请稍候）';
+    const txt = p.submitStage === 'solution' ? '判分完成，正在获取参考答案与解析…' : 'AI 老师正在判分…（约 3–10 秒，请稍候）';
     el.innerHTML = `<div class="card lg"><div class="inline-loading"><span class="spinner sm"></span> ${esc(txt)}</div>
       <p class="small muted mt-8">请保持页面打开；若网络超时，会给出中文提示并保留你的作答，可点击重试。</p></div>`;
     return;
@@ -1516,7 +1516,7 @@ async function loadDemoSolution() {
   renderDemoPanel();
   try {
     let sol = await getSolution(p.qid);
-    if (sol && Array.isArray(sol.methods) && sol.methods.length < 3) {
+    if (sol && Array.isArray(sol.methods) && sol.methods.length < 3 && !sol.methods_limited) {
       try {
         const extra = await supplementMethods({ questionId: p.qid, creds: credsFromSettings(app.settings) });
         if (extra && Array.isArray(extra.methods)) {
@@ -2248,7 +2248,7 @@ async function judgeAndFinish() {
     if (app.practice !== p) return;
     p.submitStage = 'solution';
     const se = stageEl();
-    if (se) se.innerHTML = `<span class="spinner sm"></span> 判分完成，正在获取参考答案与多种思路…`;
+    if (se) se.innerHTML = `<span class="spinner sm"></span> 判分完成，正在获取参考答案与解析…`;
 
     let solution = null;
     let solutionError = null;
@@ -2258,7 +2258,7 @@ async function judgeAndFinish() {
       solutionError = (e && e.message) ? e.message : '获取参考答案失败，可在结果页重试。';
     }
     if (app.practice !== p) return;
-    if (solution && Array.isArray(solution.methods) && solution.methods.length < 3) {
+    if (solution && Array.isArray(solution.methods) && solution.methods.length < 3 && !solution.methods_limited) {
       try {
         const extra = await supplementMethods({ questionId: p.qid, creds: credsFromSettings(app.settings) });
         if (extra && Array.isArray(extra.methods)) {
@@ -2447,7 +2447,7 @@ function methodCardHtml(m, i) {
 
 function solutionHtml(sol, loading, error, retryBtnId) {
   if (loading) {
-    return `<div class="card lg"><div class="inline-loading"><span class="spinner sm"></span> 正在获取参考答案与多种思路…</div></div>`;
+    return `<div class="card lg"><div class="inline-loading"><span class="spinner sm"></span> 正在获取参考答案与解析…</div></div>`;
   }
   if (!sol) {
     if (!error) return '';
@@ -2455,8 +2455,10 @@ function solutionHtml(sol, loading, error, retryBtnId) {
   }
   const methods = Array.isArray(sol.methods) ? sol.methods : [];
   const hasAI = methods.some((m) => m && (m.ai_supplemented || m.source === 'AI 补充')) || sol.methods_ai_supplemented;
+  const limitedReal = !!sol.methods_limited;
+  const solLabel = limitedReal ? '参考解析' : '正确思路';
   let html = `<div class="card lg">
-    <div class="card-title"><span class="ico">${icon('target')}</span>正确思路 <span class="chip primary">${methods.length} 种方法</span>${hasAI ? '<span class="chip badge-ai">含 AI 补充方法</span>' : ''}</div>`;
+    <div class="card-title"><span class="ico">${icon('target')}</span>${solLabel} <span class="chip primary">${methods.length} 种${limitedReal ? '解析' : '方法'}</span>${hasAI ? '<span class="chip badge-ai">含 AI 补充方法</span>' : ''}</div>`;
   if (error) {
     html += `<div class="callout warn mb-12"><span class="c-ico">${icon('alert')}</span><div class="grow">${esc(error)}<div class="mt-8"><button type="button" class="btn btn-sm btn-primary" id="${escAttr(retryBtnId)}">${icon('refresh')} 重试加载 / 补充方法</button></div></div></div>`;
   }
@@ -2469,7 +2471,11 @@ function solutionHtml(sol, loading, error, retryBtnId) {
     html += `<div class="methods-list">${methods.map((m, i) => methodCardHtml(m, i)).join('')}</div>`;
   }
   if (methods.length < 3) {
-    html += `<div class="callout warn mt-12"><span class="c-ico">${icon('info')}</span><div>本题目前只有 ${methods.length} 种方法${sol.methods_limited ? '（题库标记 methods_limited：公开资料仅能整理出较少的不同方法）' : ''}。${hasAI ? '' : '可点击上方“重试加载 / 补充方法”尝试让 AI 补充（补充的方法会标“AI 补充”）。'}</div></div>`;
+    if (limitedReal) {
+      html += `<div class="callout info mt-12"><span class="c-ico">${icon('info')}</span><div>本题为 2016–2026 高考真题精选：题库仅收录 ${methods.length} 种来自公开来源的完整解析（由开源作者独立推导，非官方标准答案），不自动用 AI 补写“多种思路”，以免混淆来源；如需更多解法，可结合解析进一步思考。</div></div>`;
+    } else {
+      html += `<div class="callout warn mt-12"><span class="c-ico">${icon('info')}</span><div>本题目前只有 ${methods.length} 种方法。${hasAI ? '' : '可点击上方“重试加载 / 补充方法”尝试让 AI 补充（补充的方法会标“AI 补充”）。'}</div></div>`;
+    }
   }
   html += `</div>`;
   return html;
@@ -2672,7 +2678,7 @@ async function retryLoadSolution() {
   renderResult();
   try {
     let sol = await getSolution(rec.questionId);
-    if (sol && Array.isArray(sol.methods) && sol.methods.length < 3) {
+    if (sol && Array.isArray(sol.methods) && sol.methods.length < 3 && !sol.methods_limited) {
       try {
         const extra = await supplementMethods({ questionId: rec.questionId, creds: credsFromSettings(app.settings) });
         if (extra && Array.isArray(extra.methods)) {

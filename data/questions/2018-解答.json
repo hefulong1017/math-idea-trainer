@@ -1,0 +1,1809 @@
+[
+  {
+    "id": "gk-2018-bjl-15",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年高考数学真题·北京卷",
+    "number": "15",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "在 $\\triangle ABC$ 中，$a=7$，$b=8$，$\\cos B=-\\dfrac17$。 (1) 求 $\\angle A$； (2) 求 $AC$ 边上的高。",
+    "options": [],
+    "answer": "（1）$\\angle A=\\pi/3$；（2）$3\\sqrt3/2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 由余弦定理\n$$\nb^2=a^2+c^2-2ac\\cos B.\n$$\n代入 $a=7,b=8,\\cos B=-1/7$，得\n$$\n64=49+c^2+2c,\n$$\n即 $(c+5)(c-3)=0$。边长为正，故 $c=3$。再由余弦定理\n$$\n\\cos A=\\frac{b^2+c^2-a^2}{2bc}\n=\\frac{64+9-49}{48}=\\frac12,\n$$\n所以 $\\angle A=60^\\circ$。",
+          "(2) 解析 三角形面积为\n$$\nS_{\\triangle ABC}=\\frac12bc\\sin A\n=\\frac12\\cdot8\\cdot3\\cdot\\frac{\\sqrt3}{2}=6\\sqrt3.\n$$\n$AC=b=8$，以 $AC$ 为底的高为\n$$\nh=\\frac{2S}{AC}=\\frac{12\\sqrt3}{8}=\\frac{3\\sqrt3}{2}.\n$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjw-15",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年普通高等学校招生考试（北京卷文）数学解析正文（高考真题）",
+    "number": "15",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列",
+      "函数与导数"
+    ],
+    "stem": "设 $\\{a_n\\}$ 是等差数列，且 $a_1=\\ln2$，$a_2+a_3=5\\ln2$。 （1） 求 $\\{a_n\\}$ 的通项公式； （2） 求 $\\mathrm e^{a_1}+\\mathrm e^{a_2}+\\cdots+\\mathrm e^{a_n}$。",
+    "options": [],
+    "answer": "（1）$a_n=n\\ln2$；（2）$2^{n+1}-2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "等差数列公差记为 $d$。由 $a_1=\\ln2$，有 $a_2=\\ln2+d$、$a_3=\\ln2+2d$。条件给出\n\\[\n2\\ln2+3d=5\\ln2\\quad\\Longrightarrow\\quad d=\\ln2.\n\\]\n所以 $a_n=\\ln2+(n-1)\\ln2=n\\ln2$。",
+          "(2) 解析",
+          "于是 $\\mathrm e^{a_k}=2^k$，从而\n\\[\n\\sum_{k=1}^n\\mathrm e^{a_k}=2+2^2+\\cdots+2^n=2^{n+1}-2.\n\\]"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjw-15",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷文 高考真题",
+    "number": "15",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "已知某校甲、乙、丙三个年级的学生志愿者人数分别为 240、160、160。现采用分层抽样的方法从中抽取 7 名同学去某敬老院参加献爱心活动。 (1) 应从甲、乙、丙三个年级的学生志愿者中分别抽取多少人？ (2) 设抽出的 7 名同学分别用 $A,B,C,D,E,F,G$ 表示，现从中随机抽取 2 名同学承担敬老院的卫生工作。 ① 试用所给字母列举出所有可能的抽取结果； ② 设 $M$ 为事件“抽取的 2 名同学来自同一年级”，求事件 $M$ 发生的概率。",
+    "options": [],
+    "answer": "（1）甲、乙、丙三个年级依次抽取 $3,2,2$ 人；（2）抽取 2 名同学的所有可能结果共有 21 种；$P(M)=5/21$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 甲、乙、丙三个年级的学生志愿者总人数为 $240+160+160=560$。\n抽样比为 $\\frac{7}{560}=\\frac{1}{80}$。\n因此：\n甲年级应抽取 $240\\times\\frac{1}{80}=3$ 人；\n乙年级应抽取 $160\\times\\frac{1}{80}=2$ 人；\n丙年级应抽取 $160\\times\\frac{1}{80}=2$ 人。",
+          "(2) 解析 ① 从 7 名同学中随机抽取 2 名同学的所有可能结果共有 $\\binom72=21$ 种，具体列举如下：\n$(A,B)$，$(A,C)$，$(A,D)$，$(A,E)$，$(A,F)$，$(A,G)$；\n$(B,C)$，$(B,D)$，$(B,E)$，$(B,F)$，$(B,G)$；\n$(C,D)$，$(C,E)$，$(C,F)$，$(C,G)$；\n$(D,E)$，$(D,F)$，$(D,G)$；\n$(E,F)$，$(E,G)$；\n$(F,G)$。",
+          "② 不妨设 $A,B,C$ 来自甲年级，$D,E$ 来自乙年级，$F,G$ 来自丙年级。\n事件 $M$（抽取的 2 名同学来自同一年级）包含的基本事件为：\n来自甲年级：$(A,B)$，$(A,C)$，$(B,C)$，共 3 种；\n来自乙年级：$(D,E)$，共 1 种；\n来自丙年级：$(F,G)$，共 1 种。\n所以事件 $M$ 包含的基本事件总数为 $3+1+1=5$ 种。\n故事件 $M$ 发生的概率 $P(M)=\\frac{5}{21}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjw-16",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年普通高等学校招生考试（北京卷文）数学解析正文（高考真题）",
+    "number": "16",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\sin^2x+\\sqrt3\\sin x\\cos x$。 （1） 求 $f(x)$ 的最小正周期； （2） 若 $f(x)$ 在区间 $\\left[-\\dfrac\\pi3,m\\right]$ 上的最大值为 $\\dfrac32$，求 $m$ 的最小值。",
+    "options": [],
+    "answer": "（1）$\\pi$；（2）$m_{\\min}=\\pi/3$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "用二倍角公式化简：\n\\[\nf(x)=\\frac{1-\\cos2x}{2}+\\frac{\\sqrt3}{2}\\sin2x\n=\\frac12+\\sin\\left(2x-\\frac\\pi6\\right).\n\\]\n故最小正周期为 $\\pi$。",
+          "(2) 解析",
+          "函数最大值 $3/2$ 在\n\\[\n2x-\\frac\\pi6=\\frac\\pi2+2k\\pi,\n\\quad x=\\frac\\pi3+k\\pi\n\\]\n处取得。左端点 $x=-\\pi/3$ 对应相位 $-5\\pi/6$。随着 $x$ 增大，函数在相位从 $-5\\pi/6$ 到 $\\pi/2$ 期间先降至 $-1/2$，再升至 $3/2$；此区间的最大值首次达到 $3/2$ 于 $x=\\pi/3$。故使区间最大值为 $3/2$ 的最小右端点为 $m=\\pi/3$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-js-16",
+    "year": 2018,
+    "region": "江苏",
+    "exam": "2018 年 江苏 高考真题",
+    "number": "16",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "已知 $\\alpha, \\beta$ 为锐角，$\\tan\\alpha = \\dfrac{4}{3}$，$\\cos(\\alpha + \\beta) = -\\dfrac{\\sqrt{5}}{5}$。 （1） 求 $\\cos 2\\alpha$ 的值； （2） 求 $\\tan(\\alpha - \\beta)$ 的值。",
+    "options": [],
+    "answer": "（1）$-\\dfrac{7}{25}$；（2）$-\\dfrac{2}{11}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析\n因为 $\\tan\\alpha = \\dfrac{4}{3}$，\n根据同角三角函数关系，$\\sin\\alpha = \\dfrac{4}{3}\\cos\\alpha$。\n由 $\\sin^2\\alpha + \\cos^2\\alpha = 1$，得：\n$$\\left(\\frac{4}{3}\\cos\\alpha\\right)^2 + \\cos^2\\alpha = 1 \\iff \\frac{25}{9}\\cos^2\\alpha = 1.$$\n因为 $\\alpha$ 为锐角，所以 $\\cos\\alpha > 0$，解得：\n$$\\cos\\alpha = \\frac{3}{5}, \\quad \\sin\\alpha = \\frac{4}{5}.$$\n利用二倍角余弦公式：\n$$\\cos 2\\alpha = \\cos^2\\alpha - \\sin^2\\alpha = \\left(\\frac{3}{5}\\right)^2 - \\left(\\frac{4}{5}\\right)^2 = \\frac{9 - 16}{25} = -\\frac{7}{25}.$$",
+          "(2) 解析\n因为 $\\alpha, \\beta$ 均为锐角，所以 $0 < \\alpha < \\dfrac{\\pi}{2}$，$0 < \\beta < \\dfrac{\\pi}{2}$，从而：\n$$0 < \\alpha + \\beta < \\pi.$$\n又已知 $\\cos(\\alpha + \\beta) = -\\dfrac{\\sqrt{5}}{5} < 0$，\n所以 $\\alpha + \\beta$ 为钝角，即 $\\dfrac{\\pi}{2} < \\alpha + \\beta < \\pi$。\n因此：\n$$\\sin(\\alpha + \\beta) = \\sqrt{1 - \\cos^2(\\alpha + \\beta)} = \\sqrt{1 - \\left(-\\frac{\\sqrt{5}}{5}\\right)^2} = \\frac{2\\sqrt{5}}{5}.$$\n于是：\n$$\\tan(\\alpha + \\beta) = \\frac{\\sin(\\alpha + \\beta)}{\\cos(\\alpha + \\beta)} = \\frac{\\frac{2\\sqrt{5}}{5}}{-\\frac{\\sqrt{5}}{5}} = -2.$$\n又由二倍角正切公式：\n$$\\tan 2\\alpha = \\frac{2\\tan\\alpha}{1 - \\tan^2\\alpha} = \\frac{2 \\times \\frac{4}{3}}{1 - \\left(\\frac{4}{3}\\right)^2} = \\frac{\\frac{8}{3}}{-\\frac{7}{9}} = -\\frac{24}{7}.$$\n注意到 $\\alpha - \\beta = 2\\alpha - (\\alpha + \\beta)$，利用两角差的正切公式：\n$$\\tan(\\alpha - \\beta) = \\tan[2\\alpha - (\\alpha + \\beta)] = \\frac{\\tan 2\\alpha - \\tan(\\alpha + \\beta)}{1 + \\tan 2\\alpha \\tan(\\alpha + \\beta)}.$$\n代入数据计算：\n$$\\tan(\\alpha - \\beta) = \\frac{-\\frac{24}{7} - (-2)}{1 + \\left(-\\frac{24}{7}\\right)(-2)} = \\frac{-\\frac{24}{7} + \\frac{14}{7}}{1 + \\frac{48}{7}} = \\frac{-\\frac{10}{7}}{\\frac{55}{7}} = -\\frac{10}{55} = -\\frac{2}{11}.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjl-16",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷理 高考真题",
+    "number": "16",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "已知某单位甲、乙、丙三个部门的员工人数分别为 24、16、16。现采用分层抽样的方法从中抽取 7 人，进行睡眠时间的调查。 (1) 应从甲、乙、丙三个部门的员工中分别抽取多少人？ (2) 若抽出的 7 人中有 4 人睡眠不足，3 人睡眠充足，现从这 7 人中随机抽取 3 人做进一步的身体检查。 ① 用 $X$ 表示抽取的 3 人中睡眠不足的员工人数，求随机变量 $X$ 的分布列与数学期望； ② 设 $A$ 为事件“抽取的 3 人中，既有睡眠充足的员工，也有睡眠不足的员工”，求事件 $A$ 发生的概率。",
+    "options": [],
+    "answer": "（1）甲、乙、丙依次抽取 $3,2,2$ 人；（2）$X=0,1,2,3$ 的概率依次为 $1/35$、$12/35$、$18/35$、$4/35$，$E(X)=12/7$；$P(A)=6/7$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 总人数 $56$，抽样比例为 $7/56=1/8$，故甲、乙、丙分别抽取 $3,2,2$ 人。",
+          "(2) 解析 ① $X$ 服从超几何分布，\n$$\nP(X=k)=\\binom4k\\binom3{3-k}/\\binom73.\n$$\n当 $k=0,1,2,3$ 时概率依次为 $1/35$、$12/35$、$18/35$、$4/35$。期望为 $3\\cdot4/7=12/7$。",
+          "② 事件 $A$ 为不全抽到同一类。其补事件为全是睡眠不足或全是睡眠充足，故\n$$P(A)=1-\\frac{\\binom43+\\binom33}{\\binom73}=1-\\frac5{35}=\\frac67.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjw-16",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷文 高考真题",
+    "number": "16",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别为 $a,b,c$。已知 $$ b\\sin A=a\\cos\\left(B-\\frac\\pi6\\right). $$ (1) 求角 $B$ 的大小； (2) 设 $a=2,c=3$，求 $b$ 和 $\\sin(2A-B)$ 的值。",
+    "options": [],
+    "answer": "（1）$B=\\pi/3$；（2）$b=\\sqrt7$，$\\sin(2A-B)=3\\sqrt3/14$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 由正弦定理 $\\frac{b}{\\sin B}=\\frac{a}{\\sin A}$ 得 $b\\sin A=a\\sin B$。\n代入已知条件 $b\\sin A=a\\cos\\left(B-\\frac\\pi6\\right)$，得\n$$a\\sin B=a\\cos\\left(B-\\frac\\pi6\\right).$$\n因为 $a>0$，所以 $\\sin B=\\cos\\left(B-\\frac\\pi6\\right)=\\cos B\\cos\\frac\\pi6+\\sin B\\sin\\frac\\pi6=\\frac{\\sqrt3}{2}\\cos B+\\frac12\\sin B$。\n整理得 $\\frac12\\sin B=\\frac{\\sqrt3}{2}\\cos B\\iff\\tan B=\\sqrt3$。\n因为 $0<B<\\pi$，所以 $B=\\frac\\pi3$。",
+          "(2) 解析 在 $\\triangle ABC$ 中，由余弦定理得\n$$b^2=a^2+c^2-2ac\\cos B=2^2+3^2-2\\times 2\\times 3\\times\\cos\\frac\\pi3=4+9-12\\times\\frac12=7,$$\n所以 $b=\\sqrt7$。",
+          "由正弦定理得 $\\sin A=\\frac{a\\sin B}{b}=\\frac{2\\times\\frac{\\sqrt3}{2}}{\\sqrt7}=\\frac{\\sqrt3}{\\sqrt7}=\\frac{\\sqrt{21}}{7}$。\n因为 $a=2<b=\\sqrt7$，所以角 $A$ 为锐角，\n从而 $\\cos A=\\sqrt{1-\\sin^2 A}=\\sqrt{1-\\frac{3}{7}}=\\frac{2}{\\sqrt7}=\\frac{2\\sqrt7}{7}$。\n故\n$$\\sin 2A=2\\sin A\\cos A=2\\times\\frac{\\sqrt3}{\\sqrt7}\\times\\frac{2}{\\sqrt7}=\\frac{4\\sqrt3}{7},$$\n$$\\cos 2A=2\\cos^2 A-1=2\\times\\frac{4}{7}-1=\\frac17.$$\n因此\n$$\\sin(2A-B)=\\sin 2A\\cos B-\\cos 2A\\sin B=\\frac{4\\sqrt3}{7}\\times\\frac12-\\frac17\\times\\frac{\\sqrt3}{2}=\\frac{3\\sqrt3}{14}.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjl-17",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年高考数学真题·北京卷",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "电影公司随机收集了电影的有关数据，经分类整理得到下表： 电影类型 ｜ 第一类 ｜ 第二类 ｜ 第三类 ｜ 第四类 ｜ 第五类 ｜ 第六类 电影部数 ｜ 140 ｜ 50 ｜ 300 ｜ 200 ｜ 800 ｜ 510 好评率 ｜ 0.4 ｜ 0.2 ｜ 0.15 ｜ 0.25 ｜ 0.2 ｜ 0.1 好评率是指：一类电影中获得好评的部数与该类电影的部数的比值。假设所有电影是否获得好评相互独立。 (1) 从电影公司收集的电影中随机选取 $1$ 部，求这部电影是获得好评的第四类电影的概率； (2) 从第四类电影和第五类电影中各随机选取 $1$ 部，估计恰有 $1$ 部获得好评的概率； (3) 假设每类电影得到人们喜欢的概率与表格中该类电影的好评率相等。用“$\\xi_k=1$”表示第 $k$ 类电影得到人们喜欢，“$\\xi_k=0$”表示第 $k$ 类电影没有得到人们喜欢（$k=1,2,3,4,5,6$）。写出方差 $D\\xi_1,D\\xi_2,D\\xi_3,D\\xi_4,D\\xi_5,D\\xi_6$ 的大小关系。",
+    "options": [],
+    "answer": "（1）$1/40$；（2）$7/20$；（3）$D\\xi_1>D\\xi_4>D\\xi_2=D\\xi_5>D\\xi_3>D\\xi_6$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 电影总数为\n$$\n140+50+300+200+800+510=2000.\n$$\n第四类电影有 $200$ 部，其中好评电影占 $0.25$，所以好评的第四类电影数为 $200\\times0.25=50$。所求概率为\n$$\n\\frac{50}{2000}=\\frac1{40}.\n$$",
+          "(2) 解析 第四类、第五类电影获得好评的概率分别为 $0.25$ 和 $0.2$。两次抽取相互独立，恰有一部好评的概率为\n$$\n0.25(1-0.2)+(1-0.25)0.2=0.2+0.15=0.35=\\frac7{20}.\n$$",
+          "(3) 解析 伯努利随机变量取值为 $1$ 的概率为 $p$ 时，方差为 $p(1-p)$。依表格，各类方差依次为\n$$\n\\begin{aligned}\n0.4\\times0.6&=0.24,&\\quad 0.2\\times0.8&=0.16,&\\quad 0.15\\times0.85&=0.1275,\\\\\n0.25\\times0.75&=0.1875,&\\quad 0.2\\times0.8&=0.16,&\\quad 0.1\\times0.9&=0.09.\n\\end{aligned}\n$$\n故\n$$\nD\\xi_1>D\\xi_4>D\\xi_2=D\\xi_5>D\\xi_3>D\\xi_6.\n$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjw-17",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年普通高等学校招生考试（北京卷文）数学解析正文（高考真题）",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "电影公司随机收集了电影的有关数据，经分类整理得到下表： 电影类型 ｜ 第一类 ｜ 第二类 ｜ 第三类 ｜ 第四类 ｜ 第五类 ｜ 第六类 电影部数 ｜ 140 ｜ 50 ｜ 300 ｜ 200 ｜ 800 ｜ 510 好评率 ｜ 0.4 ｜ 0.2 ｜ 0.15 ｜ 0.25 ｜ 0.2 ｜ 0.1 好评率是指：一类电影中获得好评的部数与该类电影的部数的比值。 （1） 从电影公司收集的电影中随机选取 1 部，求这部电影是获得好评的第四类电影的概率； （2） 随机选取 1 部电影，估计这部电影没有获得好评的概率； （3） 电影公司为增加投资回报，拟改变投资策略，这将导致不同类型电影的好评率发生变化。假设表格中只有两类电影的好评率数据发生变化，那么哪类电影的好评率增加 0.1，哪类电影的好评率减少 0.1，使得获得好评的电影总部数与样本中的电影总部数的比值达到最大？（只需写出结论）",
+    "options": [],
+    "answer": "（1）$1/40$；（2）$407/500$；（3）第五类增加、第二类减少",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "总电影数为 $140+50+300+200+800+510=2000$。",
+          "(1) 解析 第四类好评数为 $200\\times0.25=50$，概率为 $50/2000=1/40$。",
+          "(2) 解析 各类好评数依次为 $56,10,45,50,160,51$，合计 $372$；未获好评的概率估计为 $(2000-372)/2000=407/500$。",
+          "(3) 解析 净增好评数为 $0.1$ 乘以两类电影部数之差；选数量最多的第五类（800部）增加，数量最少的第二类（50部）减少。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1l-17",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（理科）高考数学真题",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "在平面四边形 $ABCD$ 中，$\\angle ADC=90^\\circ$，$\\angle A=45^\\circ$，$AB=2$，$BD=5$。 (1) 求 $\\cos\\angle ADB$； (2) 若 $DC=2\\sqrt2$，求 $BC$。",
+    "options": [],
+    "answer": "（1）$\\cos\\angle ADB=\\dfrac{\\sqrt{23}}5$；（2）$BC=5$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 求 $\\cos\\angle ADB$\n\n在 $\\triangle ABD$ 中已知 $\\angle A=45^\\circ$，$AB=2$，$BD=5$ —— 这是“两边及其中一边的对角”，用正弦定理：\n\n$$\\frac{AB}{\\sin\\angle ADB}=\\frac{BD}{\\sin\\angle A}$$",
+          "$$\\sin\\angle ADB=\\frac{AB\\cdot\\sin\\angle A}{BD}=\\frac{2\\times\\frac{\\sqrt2}2}5=\\frac{\\sqrt2}5$$",
+          "判断角的范围（这一步不能省）：在 $\\triangle ABD$ 中，$BD=5>AB=2$，大边对大角，故 $\\angle A>\\angle ADB$，即 $\\angle ADB<45^\\circ$，是锐角，余弦取正：",
+          "$$\\cos\\angle ADB=\\sqrt{1-\\left(\\frac{\\sqrt2}5\\right)^{2}}=\\sqrt{1-\\frac2{25}}=\\sqrt{\\frac{23}{25}}=\\frac{\\sqrt{23}}5$$\n(2) 若 $DC=2\\sqrt2$，求 $BC$\n\n桥梁：$\\angle ADC=90^\\circ$ 把两个三角形的角联系起来：",
+          "$$\\angle BDC=\\angle ADC-\\angle ADB=90^\\circ-\\angle ADB$$\n\n于是（互余角的正余弦互换）：\n\n$$\\cos\\angle BDC=\\cos\\left(90^\\circ-\\angle ADB\\right)=\\sin\\angle ADB=\\frac{\\sqrt2}5$$",
+          "在 $\\triangle BDC$ 中用余弦定理（已知 $BD=5$，$DC=2\\sqrt2$ 及夹角余弦）：\n\n$$BC^{2}=BD^{2}+DC^{2}-2\\cdot BD\\cdot DC\\cdot\\cos\\angle BDC$$\n\n$$=25+8-2\\times5\\times2\\sqrt2\\times\\frac{\\sqrt2}5=33-\\frac{20\\times2}5=33-8=25$$",
+          "$$BC=5$$\n方法提示：四边形问题的通法是“用对角线拆成两个三角形，在公共边或公共角上搭桥”。本题的桥就是 $\\angle ADB$ —— 第 (1) 问求出它的正弦，第 (2) 问经互余转换后恰好直接可用，连 $\\cos\\angle ADB$ 都不需要代入。这个设计说明第 (1) 问的 $\\sin$ 才是真正的中间量。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1w-17",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（文科）高考数学真题",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "已知数列 $\\left\\{a_n\\right\\}$ 满足 $a_1=1$，$na_{n+1}=2(n+1)a_n$，设 $b_n=\\dfrac{a_n}n$。 (1) 求 $b_1$，$b_2$，$b_3$； (2) 判断数列 $\\left\\{b_n\\right\\}$ 是否为等比数列，并说明理由； (3) 求 $\\left\\{a_n\\right\\}$ 的通项公式。",
+    "options": [],
+    "answer": "（1）$b_1=1$，$b_2=2$，$b_3=4$；（2）是等比数列，首项 $1$、公比 $2$；（3）$a_n=n\\cdot2^{n-1}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 求 $b_1$，$b_2$，$b_3$\n\n$b_1=\\dfrac{a_1}1=1$。\n\n递推式取 $n=1$：$1\\cdot a_2=2\\times2\\times a_1=4$，得 $a_2=4$，故\n\n$$b_2=\\frac{a_2}2=2$$",
+          "递推式取 $n=2$：$2a_3=2\\times3\\times a_2=24$，得 $a_3=12$，故\n\n$$b_3=\\frac{a_3}3=4$$\n(2) 判断 $\\left\\{b_n\\right\\}$ 是否为等比数列\n\n从 (1) 的三个值猜“公比为 $2$”，下面给出证明。",
+          "把递推式 $na_{n+1}=2(n+1)a_n$ 两边同时除以 $n(n+1)$（$n\\ge1$ 时非零）：\n\n$$\\frac{a_{n+1}}{n+1}=2\\cdot\\frac{a_n}n$$\n\n按 $b_n$ 的定义，这正是\n\n$$b_{n+1}=2b_n$$",
+          "又 $b_1=1\\ne0$，所以 $\\left\\{b_n\\right\\}$ 是首项为 $1$、公比为 $2$ 的等比数列。\n注意：判定等比数列必须验证首项非零，否则“$b_{n+1}=2b_n$”在 $b_n$ 全为 $0$ 时也成立，但那不是等比数列。\n(3) 求 $\\left\\{a_n\\right\\}$ 的通项公式",
+          "由 (2)：\n\n$$b_n=b_1\\cdot2^{n-1}=2^{n-1}$$\n\n再由 $b_n=\\dfrac{a_n}n$：\n\n$$a_n=n\\,b_n=n\\cdot2^{n-1}$$",
+          "验算：$a_1=1\\times2^{0}=1$ ✓，$a_2=2\\times2=4$ ✓，$a_3=3\\times4=12$ ✓\n方法提示：形如 $na_{n+1}=k(n+1)a_n$ 的递推式，“两边同除以 $n(n+1)$” 是标准变形 —— 它把带系数的递推变成 $\\dfrac{a_n}n$ 这个新数列的简单等比关系。题目已经贴心地把 $b_n=\\dfrac{a_n}n$ 告诉你了，这就是在提示除法的方式。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2l-17",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2理 高考真题",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "（本小题满分 12 分）： 记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，已知 $a_1=-7$，$S_3=-15$。 (1) 求 $\\{a_n\\}$ 的通项公式； (2) 求 $S_n$，并求 $S_n$ 的最小值。",
+    "options": [],
+    "answer": "（1）$a_n=2n-9$；（2）$S_n=n^2-8n$；当 $n=4$ 时，$S_n$ 取得最小值 $-16$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 设等差数列 $\\{a_n\\}$ 的公差为 $d$。\n由题意得 $S_3 = 3a_1 + \\dfrac{3\\times 2}{2}d = 3a_1+3d = -15$。\n代入 $a_1=-7$，得 $3(-7)+3d = -15 \\implies -21+3d = -15 \\implies 3d = 6 \\implies d=2$。\n所以 $\\{a_n\\}$ 的通项公式为 $a_n = -7 + (n-1)\\times 2 = 2n-9$。",
+          "(2) 解析 由 (1) 得 $S_n = na_1 + \\dfrac{n(n-1)}{2}d = -7n + n(n-1) = n^2-8n = (n-4)^2-16$。\n因为 $n\\in\\mathbb N^*$，所以当 $n=4$ 时，$S_n$ 取得最小值，最小值为 $-16$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2w-17",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2文 高考真题",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和，已知 $a_1=-7$，$S_3=-15$。 (1) 求 $\\{a_n\\}$ 的通项公式； (2) 求 $S_n$，并求 $S_n$ 的最小值。",
+    "options": [],
+    "answer": "（1）$a_n=2n-9$；（2）$S_n=n^2-8n$；当 $n=4$ 时，$S_n$ 取得最小值 $-16$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 设等差数列 $\\{a_n\\}$ 的公差为 $d$。\n由题意得 $S_3 = 3a_1 + \\dfrac{3\\times 2}{2}d = 3a_1+3d = -15$。\n代入 $a_1=-7$，得 $3(-7)+3d = -15 \\implies -21+3d = -15 \\implies 3d = 6 \\implies d=2$。\n所以 $\\{a_n\\}$ 的通项公式为 $a_n = -7 + (n-1)\\times 2 = 2n-9$。",
+          "(2) 解析 由 (1) 得 $S_n = na_1 + \\dfrac{n(n-1)}{2}d = -7n + n(n-1) = n^2-8n = (n-4)^2-16$。\n因为 $n\\in\\mathbb N^*$，所以当 $n=4$ 时，$S_n$ 取得最小值，最小值为 $-16$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n3w-17",
+    "year": 2018,
+    "region": "全国Ⅲ卷",
+    "exam": "2018 年 全国3文 高考真题",
+    "number": "17",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "（本小题满分 12 分）： 等比数列 $\\{a_n\\}$ 中，$a_1 = 1$，$a_5 = 4a_3$。 (1) 求 $\\{a_n\\}$ 的通项公式； (2) 记 $S_n$ 为 $\\{a_n\\}$ 的前 $n$ 项和。若 $S_m = 63$，求 $m$。",
+    "options": [],
+    "answer": "（1）$a_n = 2^{n-1}$ 或 $a_n = (-2)^{n-1}$；（2）$m = 6$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 设等比数列 $\\{a_n\\}$ 的公比为 $q$。\n由题意得 $a_5 = a_1 q^4 = q^4$，$a_3 = a_1 q^2 = q^2$。\n由 $a_5 = 4a_3$ 得 $q^4 = 4q^2$。\n因为等比数列各项不为零，所以 $q^2 = 4$，解得 $q = 2$ 或 $q = -2$。\n当 $q = 2$ 时，$a_n = 1\\times 2^{n-1} = 2^{n-1}$；\n当 $q = -2$ 时，$a_n = 1\\times (-2)^{n-1} = (-2)^{n-1}$。\n所以 $\\{a_n\\}$ 的通项公式为 $a_n = 2^{n-1}$ 或 $a_n = (-2)^{n-1}$。",
+          "(2) 解析\n若 $q = 2$，则 $S_m = \\dfrac{1\\times(1 - 2^m)}{1 - 2} = 2^m - 1$。\n由 $S_m = 63$ 得 $2^m - 1 = 63 \\implies 2^m = 64 = 2^6$，解得 $m = 6$。\n若 $q = -2$，则 $S_m = \\dfrac{1\\times(1 - (-2)^m)}{1 - (-2)} = \\dfrac{1 - (-2)^m}{3}$。\n由 $S_m = 63$ 得 $1 - (-2)^m = 189 \\implies (-2)^m = -188$。\n由于 $-188$ 不是 $-2$ 的整数次幂，该方程无正整数解。\n综上所述，$m = 6$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjl-18",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年高考数学真题·北京卷",
+    "number": "18",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)=\\left[ax^2-(4a+1)x+4a+3\\right]\\mathrm e^x$。 (1) 若曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线与 $x$ 轴平行，求 $a$； (2) 若 $f(x)$ 在 $x=2$ 处取得极小值，求 $a$ 的取值范围。",
+    "options": [],
+    "answer": "（1）$a=1$；（2）$a>1/2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $g(x)=ax^2-(4a+1)x+4a+3$，则 $f(x)=g(x)\\mathrm e^x$，从而\n$$\nf'(x)=\\mathrm e^x(g(x)+g'(x))=\\mathrm e^x(x-2)(ax-1).\n$$",
+          "(1) 解析 在 $x=1$ 处切线平行于 $x$ 轴，等价于 $f'(1)=0$。于是 $-\\mathrm e( a-1)=0$，故 $a=1$。",
+          "(2) 解析 $\\mathrm e^x>0$，所以 $f'$ 的符号由 $(x-2)(ax-1)$ 决定。要使 $x=2$ 为极小值点，$f'$ 须在 $2$ 的左侧为负、右侧为正；这要求 $2a-1>0$，即 $a>1/2$。当 $a=1/2$ 时，$f'(x)=\\tfrac12\\mathrm e^x(x-2)^2$，穿过 $x=2$ 不变号，故不取极小值。答案为 $a>1/2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-sh-18",
+    "year": 2018,
+    "region": "上海",
+    "exam": "2018 年 上海 高考真题",
+    "number": "18",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数",
+      "三角与解三角形"
+    ],
+    "stem": "设常数 $a \\in \\mathbf{R}$，函数 $f(x) = a\\sin 2x + 2\\cos^2 x$。 (1) 若 $f(x)$ 为偶函数，求 $a$ 的值； (2) 若 $f\\left(\\dfrac{\\pi}{4}\\right) = \\sqrt{3} + 1$，求方程 $f(x) = 1 - \\sqrt{2}$ 在区间 $[-\\pi, \\pi]$ 上的解。",
+    "options": [],
+    "answer": "（1）$a = 0$；（2）$x = -\\dfrac{11\\pi}{24}, -\\dfrac{5\\pi}{24}, \\dfrac{13\\pi}{24}, \\dfrac{19\\pi}{24}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "利用二倍角公式降次：$2\\cos^2 x = \\cos 2x + 1$。\n函数解析式可整理为：\n$$f(x) = a\\sin 2x + \\cos 2x + 1.$$\n因为函数 $f(x)$ 为偶函数，所以定义域为 $\\mathbf{R}$ 且恒有 $f(-x) = f(x)$。\n代入得：\n$$-a\\sin 2x + \\cos 2x + 1 = a\\sin 2x + \\cos 2x + 1,$$\n整理得 $2a\\sin 2x = 0$ 对任意 $x \\in \\mathbf{R}$ 恒成立，故 $a = 0$。\n反之，当 $a = 0$ 时，$f(x) = \\cos 2x + 1 = 2\\cos^2 x$，显然为偶函数。\n因此 $a = 0$。",
+          "(2) 解析",
+          "由题意 $f\\left(\\dfrac{\\pi}{4}\\right) = \\sqrt{3} + 1$，代入原函数：\n$$f\\left(\\frac{\\pi}{4}\\right) = a\\sin\\frac{\\pi}{2} + 2\\cos^2\\frac{\\pi}{4} = a \\times 1 + 2 \\times \\frac{1}{2} = a + 1.$$\n故 $a + 1 = \\sqrt{3} + 1 \\implies a = \\sqrt{3}$。\n从而：\n$$f(x) = \\sqrt{3}\\sin 2x + \\cos 2x + 1 = 2\\sin\\left(2x + \\frac{\\pi}{6}\\right) + 1.$$\n方程 $f(x) = 1 - \\sqrt{2}$ 等价于：\n$$2\\sin\\left(2x + \\frac{\\pi}{6}\\right) + 1 = 1 - \\sqrt{2} \\iff \\sin\\left(2x + \\frac{\\pi}{6}\\right) = -\\frac{\\sqrt{2}}{2}.$$\n因为 $x \\in [-\\pi, \\pi]$，所以 $2x \\in [-2\\pi, 2\\pi]$，\n令 $u = 2x + \\dfrac{\\pi}{6}$，则：\n$$u \\in \\left[-2\\pi + \\frac{\\pi}{6}, 2\\pi + \\frac{\\pi}{6}\\right] = \\left[-\\frac{11\\pi}{6}, \\frac{13\\pi}{6}\\right].$$\n在区间 $\\left[-\\dfrac{11\\pi}{6}, \\dfrac{13\\pi}{6}\\right]$ 上，满足 $\\sin u = -\\dfrac{\\sqrt{2}}{2}$ 的解为：\n$$u_1 = -\\frac{3\\pi}{4}, \\quad u_2 = -\\frac{\\pi}{4}, \\quad u_3 = \\frac{5\\pi}{4}, \\quad u_4 = \\frac{7\\pi}{4}.$$\n分别代入 $2x + \\dfrac{\\pi}{6} = u$ 解得：\n1. $2x = -\\dfrac{3\\pi}{4} - \\dfrac{\\pi}{6} = -\\dfrac{11\\pi}{12} \\implies x = -\\dfrac{11\\pi}{24}$；\n2. $2x = -\\dfrac{\\pi}{4} - \\dfrac{\\pi}{6} = -\\dfrac{5\\pi}{12} \\implies x = -\\dfrac{5\\pi}{24}$；\n3. $2x = \\dfrac{5\\pi}{4} - \\dfrac{\\pi}{6} = \\dfrac{13\\pi}{12} \\implies x = \\dfrac{13\\pi}{24}$；\n4. $2x = \\dfrac{7\\pi}{4} - \\dfrac{\\pi}{6} = \\dfrac{19\\pi}{12} \\implies x = \\dfrac{19\\pi}{24}$。\n故原方程在 $[-\\pi, \\pi]$ 上的解为 $x = -\\dfrac{11\\pi}{24}, -\\dfrac{5\\pi}{24}, \\dfrac{13\\pi}{24}, \\dfrac{19\\pi}{24}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjl-18",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷理 高考真题",
+    "number": "18",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "设 $\\{a_n\\}$ 是等比数列，公比大于 0，其前 $n$ 项和为 $S_n\\;(n\\in\\mathbb N^*)$，$\\{b_n\\}$ 是等差数列。 已知 $$ a_1=1,\\quad a_3=a_2+2,\\quad a_4=b_3+b_5,\\quad a_5=b_4+2b_6. $$ (1) 求 $\\{a_n\\}$ 和 $\\{b_n\\}$ 的通项公式； (2) 设数列 $\\{S_n\\}$ 的前 $n$ 项和为 $T_n\\;(n\\in\\mathbb N^*)$。 ① 求 $T_n$； ② 证明 $$ \\sum_{k=1}^{n}\\frac{(T_k+b_{k+2})b_k}{(k+1)(k+2)}=\\frac{2^{n+2}}{n+2}-2\\qquad(n\\in\\mathbb N^*). $$",
+    "options": [],
+    "answer": "（1）$a_n=2^{n-1}$，$b_n=n$；（2）$T_n=2^{n+1}-n-2$；所给恒等式成立",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 设等比公比为 $q>0$。$a_1=1$ 且 $a_3=a_2+2$，即 $q^2=q+2$，所以 $q=2$，$a_n=2^{n-1}$。设 $b_n=u+(n-1)d$。由 $a_4=8=b_3+b_5=2u+6d$，及 $a_5=16=b_4+2b_6=3u+13d$，解得 $u=d=1$，故 $b_n=n$。",
+          "(2) 解析 $S_n=2^n-1$，故\n$$T_n=\\sum_{j=1}^n(2^j-1)=2^{n+1}-n-2.$$",
+          "② 由 $T_k+b_{k+2}=2^{k+1}-k-2+k+2=2^{k+1}$，且 $b_k=k$，左边通项为\n$$\\frac{k2^{k+1}}{(k+1)(k+2)}=\\frac{2^{k+2}}{k+2}-\\frac{2^{k+1}}{k+1}.$$\n求和后望远镜消去，得 $2^{n+2}/(n+2)-2$，证毕。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjw-18",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷文 高考真题",
+    "number": "18",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "设 $\\{a_n\\}$ 是等差数列，其前 $n$ 项和为 $S_n$（$n\\in\\mathbb N^*$），$\\{b_n\\}$ 是等比数列，公比大于 0，其前 $n$ 项和为 $T_n$（$n\\in\\mathbb N^*$）。已知 $$ b_1=1,\\quad b_3=b_2+2,\\quad b_4=a_3+a_5,\\quad b_5=a_4+2a_6. $$ (1) 求 $S_n$ 和 $T_n$； (2) 若 $S_n+(T_1+T_2+\\cdots+T_n)=a_n+4b_n$，求正整数 $n$ 的值。",
+    "options": [],
+    "answer": "（1）$S_n=n(n+1)/2$，$T_n=2^n-1$；（2）$n=4$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 设等比数列 $\\{b_n\\}$ 的公比为 $q$（$q>0$）。\n由 $b_1=1$，$b_3=b_2+2$，得 $q^2=q+2\\implies q^2-q-2=0$。\n解得 $q=2$ 或 $q=-1$（舍去，因 $q>0$）。\n所以 $b_n=2^{n-1}$，前 $n$ 项和 $T_n=\\frac{1(1-2^n)}{1-2}=2^n-1$。",
+          "设等差数列 $\\{a_n\\}$ 的公差为 $d$。\n由 $b_4=2^3=8$ 得 $a_3+a_5=2a_4=8\\implies a_4=4$。\n由 $b_5=2^4=16$ 得 $a_4+2a_6=16\\implies 4+2a_6=16\\implies a_6=6$。\n公差 $d=\\frac{a_6-a_4}{6-4}=\\frac{6-4}{2}=1$。\n首项 $a_1=a_4-3d=4-3=1$。\n所以 $a_n=a_1+(n-1)d=n$。\n前 $n$ 项和 $S_n=\\frac{n(a_1+a_n)}{2}=\\frac{n(n+1)}{2}$。",
+          "(2) 解析 容易求得\n$$\\sum_{k=1}^n T_k=\\sum_{k=1}^n(2^k-1)=(2^1+2^2+\\cdots+2^n)-n=\\frac{2(1-2^n)}{1-2}-n=2^{n+1}-2-n.$$\n等式左边为\n$$S_n+\\sum_{k=1}^n T_k=\\frac{n(n+1)}{2}+2^{n+1}-2-n=\\frac{n(n-1)}{2}+2^{n+1}-2.$$\n等式右边为\n$$a_n+4b_n=n+4\\times 2^{n-1}=n+2^{n+1}.$$\n两边相等，得\n$$\\frac{n(n-1)}{2}+2^{n+1}-2=n+2^{n+1}\\implies\\frac{n(n-1)}{2}-2=n\\implies n^2-3n-4=0.$$\n解得 $n=4$ 或 $n=-1$。\n因为 $n\\in\\mathbb N^*$，所以正整数 $n$ 的值为 4。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-zj-18",
+    "year": 2018,
+    "region": "浙江",
+    "exam": "2018 年 浙江 高考真题",
+    "number": "18",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "（本小题满分 14 分）： 已知角 $\\alpha$ 的顶点与原点 $O$ 重合，始边与 $x$ 轴的非负半轴重合，它的终边过点 $P\\left(-\\dfrac35, -\\dfrac45\\right)$。 (1) 求 $\\sin(\\alpha + \\pi)$ 的值； (2) 若角 $\\beta$ 满足 $\\sin(\\alpha + \\beta) = \\dfrac{5}{13}$，求 $\\cos\\beta$ 的值。",
+    "options": [],
+    "answer": "（1）$\\dfrac45$；（2）$-\\dfrac{56}{65}$ 或 $\\dfrac{16}{65}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "角 $\\alpha$ 的顶点与原点 $O$ 重合，始边与 $x$ 轴非负半轴重合，终边过点 $P\\left(-\\dfrac35, -\\dfrac45\\right)$。\n点 $P$ 到原点的距离为：\n$$r = \\sqrt{\\left(-\\dfrac35\\right)^2 + \\left(-\\dfrac45\\right)^2} = 1.$$\n由任意角三角函数的定义：\n$$\\cos\\alpha = -\\dfrac35,\\quad \\sin\\alpha = -\\dfrac45.$$",
+          "(1) 解析 由诱导公式可得：\n$$\\sin(\\alpha + \\pi) = -\\sin\\alpha = -\\left(-\\dfrac45\\right) = \\dfrac45.$$",
+          "(2) 解析 因为 $\\sin(\\alpha + \\beta) = \\dfrac{5}{13}$，由同角三角函数基本关系：\n$$\\cos(\\alpha + \\beta) = \\pm\\sqrt{1 - \\sin^2(\\alpha + \\beta)} = \\pm\\sqrt{1 - \\left(\\dfrac{5}{13}\\right)^2} = \\pm\\dfrac{12}{13}.$$\n利用两角差的余弦公式，将角 $\\beta$ 表示为 $(\\alpha + \\beta) - \\alpha$：\n$$\\cos\\beta = \\cos[(\\alpha + \\beta) - \\alpha] = \\cos(\\alpha + \\beta)\\cos\\alpha + \\sin(\\alpha + \\beta)\\sin\\alpha.$$\n分两种情况计算：\n若 $\\cos(\\alpha + \\beta) = \\dfrac{12}{13}$，则：\n $$\\cos\\beta = \\dfrac{12}{13} \\times \\left(-\\dfrac35\\right) + \\dfrac{5}{13} \\times \\left(-\\dfrac45\\right) = \\dfrac{-36 - 20}{65} = -\\dfrac{56}{65};$$\n若 $\\cos(\\alpha + \\beta) = -\\dfrac{12}{13}$，则：\n $$\\cos\\beta = \\left(-\\dfrac{12}{13}\\right) \\times \\left(-\\dfrac35\\right) + \\dfrac{5}{13} \\times \\left(-\\dfrac45\\right) = \\dfrac{36 - 20}{65} = \\dfrac{16}{65}.$$\n综上所述，$\\cos\\beta$ 的值为 $-\\dfrac{56}{65}$ 或 $\\dfrac{16}{65}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjl-19",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年高考数学真题·北京卷",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "解析几何"
+    ],
+    "stem": "已知抛物线 $C:y^2=2px$ 经过点 $P(1,2)$。过点 $Q(0,1)$ 的直线 $l$ 与抛物线 $C$ 有两个不同的交点 $A,B$，且直线 $PA$ 交 $y$ 轴于点 $M$，直线 $PB$ 交 $y$ 轴于点 $N$。 (1) 求直线 $l$ 的斜率的取值范围； (2) 设 $O$ 为原点，$\\overrightarrow{QM}=\\lambda\\overrightarrow{QO}$，$\\overrightarrow{QN}=\\mu\\overrightarrow{QO}$，求证：$\\dfrac1\\lambda+\\dfrac1\\mu$ 为定值。",
+    "options": [],
+    "answer": "（1）$k<1$ 且 $k\\ne0,-3$；（2）$1/\\lambda+1/\\mu=2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $P(1,2)$ 在 $y^2=2px$ 上，得 $4=2p$，即抛物线为 $y^2=4x$。",
+          "(1) 解析 设直线 $l$ 的斜率为 $k$，则 $l:y=kx+1$。与抛物线联立：\n$$\nk^2x^2+(2k-4)x+1=0.\n$$\n要有两个不同交点，需 $k\\ne0$ 且判别式为正：\n$$\n(2k-4)^2-4k^2=16(1-k)>0.\n$$\n因此，仅要求两个不同交点时有 $k<1$ 且 $k\\ne0$。题设还要求 $PA,PB$ 均与 $y$ 轴相交，故须排除某个交点横坐标 $x=1$ 的情形。将 $x=1$ 代入交点方程得 $(k-1)(k+3)=0$；$k=1$ 已排除，$k=-3$ 时交点 $(1,-2)$ 与 $P=(1,2)$ 所连直线为 $x=1$，不与 $y$ 轴相交。所以最终范围为 $k<1$ 且 $k\\ne0,-3$。",
+          "(2) 解析 设两交点横坐标为 $x_1,x_2$，对应点为 $A_i=(x_i,kx_i+1)$。由韦达定理，\n$$\nx_1+x_2=\\frac{4-2k}{k^2},\\qquad x_1x_2=\\frac1{k^2}.\n$$\n由第（1）问的范围知 $x_i\\ne1$，设 $PA_i$ 的斜率为 $r_i$。直线 $PA_i$ 与 $y$ 轴交于 $M_i$，由 $P=(1,2)$ 可知 $M_i$ 的纵坐标为 $2-r_i$。又 $Q=(0,1)$、$\\overrightarrow{QO}=(0,-1)$，所以 $\\overrightarrow{QM_i}=\\lambda_i\\overrightarrow{QO}$ 给出 $\\lambda_i=r_i-1$。因此\n$$\n\\lambda_i=\\frac{kx_i-1}{x_i-1}-1=\\frac{(k-1)x_i}{x_i-1}.\n$$\n于是\n$$\n\\frac1\\lambda+\\frac1\\mu\n=\\frac1{k-1}\\left(2-\\frac1{x_1}-\\frac1{x_2}\\right)\n=\\frac1{k-1}\\left(2-\\frac{x_1+x_2}{x_1x_2}\\right)\n=\\frac{2k-2}{k-1}=2,\n$$\n为定值。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjw-19",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年普通高等学校招生考试（北京卷文）数学解析正文（高考真题）",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)=[ax^2-(3a+1)x+3a+2]\\mathrm e^x$。 （1） 若曲线 $y=f(x)$ 在点 $(2,f(2))$ 处的切线斜率为 $0$，求 $a$； （2） 若 $f(x)$ 在 $x=1$ 处取得极小值，求 $a$ 的取值范围。",
+    "options": [],
+    "answer": "（1）$a=1/2$；（2）$a>1$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $g(x)=ax^2-(3a+1)x+3a+2$，则 $f(x)=g(x)\\mathrm e^x$，从而\n\\[\nf'(x)=(g(x)+g'(x))\\mathrm e^x=(ax^2-(a+1)x+1)\\mathrm e^x=(x-1)(ax-1)\\mathrm e^x.\n\\]",
+          "(1) 解析",
+          "在 $x=2$ 处切线斜率为零，且 $\\mathrm e^2>0$，故 $(2-1)(2a-1)=0$，得 $a=1/2$。",
+          "(2) 解析",
+          "要 $f$ 在 $x=1$ 处取得极小值，导数须在 $1$ 左侧为负、右侧为正。$f'(x)$ 的符号由 $(x-1)(ax-1)$ 决定。若 $a>1$，则 $1/a<1$，在 $x=1$ 左右邻域内 $ax-1>0$，导数随 $(x-1)$ 变号，负变正，满足极小值条件。若 $a<1$，则 $1/a$（当 $a>0$）在 1 的右侧，或 $a\\le0$ 时 $ax-1$ 在 1 邻域保持负，导数在 1 处均为正变负或不变号，不产生极小值。$a=1$ 时 $f'(x)=(x-1)^2\\mathrm e^x\\ge0$，不变号。因此 $a>1$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-js-19",
+    "year": 2018,
+    "region": "江苏",
+    "exam": "2018 年 江苏 高考真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "记 $f'(x), g'(x)$ 分别为函数 $f(x), g(x)$ 的导函数。若存在 $x_0 \\in \\mathbf{R}$，满足 $f(x_0) = g(x_0)$ 且 $f'(x_0) = g'(x_0)$，则称 $x_0$ 为函数 $f(x)$ 与 $g(x)$ 的一个“S 点”。 （1） 证明：函数 $f(x) = x$ 与 $g(x) = x^2 + 2x - 2$ 不存在“S 点”； （2） 若函数 $f(x) = ax^2 - 1$ 与 $g(x) = \\ln x$ 存在“S 点”，求实数 $a$ 的值； （3） 已知函数 $f(x) = -x^2 + a$，$g(x) = \\dfrac{b\\mathrm{e}^x}{x}$。对任意 $a > 0$，判断是否存在 $b > 0$，使函数 $f(x)$ 与 $g(x)$ 在区间 $(0, +\\infty)$ 内存在“S 点”，并说明理由。",
+    "options": [],
+    "answer": "（1）见解析；（2）$a = \\dfrac{1}{2\\mathrm{e}}$；（3）存在。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 证明\n已知函数 $f(x) = x$，$g(x) = x^2 + 2x - 2$，求导得：\n$$f'(x) = 1, \\quad g'(x) = 2x + 2.$$\n若存在“S 点”$x_0$，则需同时满足：\n$$\\begin{cases} f(x_0) = g(x_0), \\\\ f'(x_0) = g'(x_0), \\end{cases} \\iff \\begin{cases} x_0 = x_0^2 + 2x_0 - 2, \\\\ 1 = 2x_0 + 2. \\end{cases}$$\n由第二式解得：\n$$x_0 = -\\frac{1}{2}.$$\n将 $x_0 = -\\dfrac{1}{2}$ 代入第一式检验：\n$$\\text{左边} = -\\frac{1}{2}, \\quad \\text{右边} = \\left(-\\frac{1}{2}\\right)^2 + 2\\left(-\\frac{1}{2}\\right) - 2 = \\frac{1}{4} - 1 - 2 = -\\frac{11}{4}.$$\n因为 $-\\dfrac{1}{2} \\ne -\\dfrac{11}{4}$，方程组无解。\n故函数 $f(x)$ 与 $g(x)$ 不存在“S 点”。",
+          "(2) 解析\n已知函数 $f(x) = ax^2 - 1$，$g(x) = \\ln x$（定义域为 $x > 0$），求导得：\n$$f'(x) = 2ax, \\quad g'(x) = \\frac{1}{x}.$$\n设 $x_0 > 0$ 为函数 $f(x)$ 与 $g(x)$ 的一个“S 点”，则满足：\n$$\\begin{cases} ax_0^2 - 1 = \\ln x_0, & \\text{①} \\\\ 2ax_0 = \\dfrac{1}{x_0}. & \\text{②} \\end{cases}$$\n由方程 ② 得：\n$$ax_0^2 = \\frac{1}{2}.$$\n将其代入方程 ①：\n$$\\frac{1}{2} - 1 = \\ln x_0 \\iff \\ln x_0 = -\\frac{1}{2} \\iff x_0 = \\mathrm{e}^{-1/2} = \\frac{1}{\\sqrt{\\mathrm{e}}}.$$\n再代入 $ax_0^2 = \\dfrac{1}{2}$：\n$$a \\left(\\mathrm{e}^{-1/2}\\right)^2 = \\frac{1}{2} \\iff a \\mathrm{e}^{-1} = \\frac{1}{2} \\iff a = \\frac{\\mathrm{e}}{2} \\times \\frac{1}{\\mathrm{e}} \\dots \\implies a = \\frac{1}{2\\mathrm{e}}.$$\n因此，实数 $a$ 的值为 $\\dfrac{1}{2\\mathrm{e}}$。",
+          "(3) 解析\n对任意给定的 $a > 0$，存在 $b > 0$ 使得函数 $f(x) = -x^2 + a$ 与 $g(x) = \\dfrac{b\\mathrm{e}^x}{x}$ 在 $(0, +\\infty)$ 内存在“S 点”。理由如下：\n求导得：\n$$f'(x) = -2x, \\quad g'(x) = \\frac{b\\mathrm{e}^x \\cdot x - b\\mathrm{e}^x \\cdot 1}{x^2} = \\frac{b\\mathrm{e}^x(x - 1)}{x^2}.$$\n设 $x_0 \\in (0, +\\infty)$ 为“S 点”，则满足方程组：\n$$\\begin{cases} -x_0^2 + a = \\dfrac{b\\mathrm{e}^{x_0}}{x_0}, & \\text{①} \\\\ -2x_0 = \\dfrac{b\\mathrm{e}^{x_0}(x_0 - 1)}{x_0^2}. & \\text{②} \\end{cases}$$\n因为 $b > 0$ 且 $\\mathrm{e}^{x_0} > 0$，$x_0 > 0$：\n由方程 ② 左边 $-2x_0 < 0$，右边分母 $x_0^2 > 0$，必须有分子 $x_0 - 1 < 0$，即 $0 < x_0 < 1$。\n由方程 ① 可得：\n$$\\frac{b\\mathrm{e}^{x_0}}{x_0} = a - x_0^2.$$\n将此代入方程 ②：\n$$-2x_0 = \\frac{a - x_0^2}{x_0} (x_0 - 1) \\iff -2x_0^2 = (a - x_0^2)(x_0 - 1).$$\n展开并整理：\n$$-2x_0^2 = ax_0 - a - x_0^3 + x_0^2 \\iff x_0^3 - 3x_0^2 - ax_0 + a = 0.$$\n构造连续函数：\n$$h(x) = x^3 - 3x^2 - ax + a, \\quad x \\in [0, 1].$$\n检验端点值：\n$h(0) = a > 0$；\n$h(1) = 1 - 3 - a + a = -2 < 0$。\n因为函数 $h(x)$ 在闭区间 $[0, 1]$ 上连续，且 $h(0) \\cdot h(1) < 0$，\n根据零点存在定理，必存在 $x_0 \\in (0, 1)$，使得 $h(x_0) = 0$。\n因为 $0 < x_0 < 1$ 且 $a > 0$，所以 $a - x_0^2 > a - 1$？\n不，因为 $h(x_0) = 0 \\implies x_0^2(3 - x_0) = a(1 - x_0)$，\n由于 $x_0 \\in (0, 1)$，$3 - x_0 > 0$，$1 - x_0 > 0$，两边均为正，\n且由方程 ①：\n$$b = \\frac{x_0(a - x_0^2)}{\\mathrm{e}^{x_0}}.$$\n由 $h(x_0) = -2x_0^2 - (a - x_0^2)(x_0 - 1) = 0$ 可得：\n$$(a - x_0^2)(1 - x_0) = 2x_0^2 > 0.$$\n因为 $1 - x_0 > 0$，故必然有 $a - x_0^2 > 0$。\n因此，由上述确定的 $x_0 \\in (0, 1)$，直接定义：\n$$b = \\frac{x_0(a - x_0^2)}{\\mathrm{e}^{x_0}} > 0.$$\n此时 $x_0$ 和 $b$ 恰好同时满足方程组 ① 和 ②。\n综上所述，对任意 $a > 0$，总存在 $b > 0$，使函数 $f(x)$ 与 $g(x)$ 在区间 $(0, +\\infty)$ 内存在“S 点”。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1l-19",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（理科）高考数学真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设椭圆 $C:\\dfrac{x^{2}}2+y^{2}=1$ 的右焦点为 $F$，过 $F$ 的直线 $l$ 与 $C$ 交于 $A$，$B$ 两点，点 $M$ 的坐标为 $(2,0)$。 (1) 当 $l$ 与 $x$ 轴垂直时，求直线 $AM$ 的方程； (2) 设 $O$ 为坐标原点，证明：$\\angle OMA=\\angle OMB$。",
+    "options": [],
+    "answer": "（1）$y=\\pm\\dfrac{\\sqrt2}2(x-2)$；（2）见解析",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "基本量：$a^{2}=2$，$b^{2}=1$，$c^{2}=a^{2}-b^{2}=1$，故 $F(1,0)$。\n(1) 当 $l$ 与 $x$ 轴垂直时，求直线 $AM$ 的方程\n\n$l:x=1$ 代入椭圆：\n\n$$\\frac12+y^{2}=1\\ \\Longrightarrow\\ y^{2}=\\frac12\\ \\Longrightarrow\\ y=\\pm\\frac{\\sqrt2}2$$\n\n取 $A\\left(1,\\dfrac{\\sqrt2}2\\right)$（$A$ 也可能是下面那个点，两种情形对称）。\n\n$$k_{AM}=\\frac{\\frac{\\sqrt2}2-0}{1-2}=-\\frac{\\sqrt2}2$$\n\n直线 $AM$：",
+          "$$y=-\\frac{\\sqrt2}2(x-2)$$\n\n若取 $A\\left(1,-\\dfrac{\\sqrt2}2\\right)$，则得 $y=\\dfrac{\\sqrt2}2(x-2)$。\n(2) 证明 $\\angle OMA=\\angle OMB$\n\n转化：$M$ 在 $x$ 轴上，$O$ 也在 $x$ 轴上，所以 $\\angle OMA$ 与 $\\angle OMB$ 分别是 $MA$、$MB$ 与 $x$ 轴负方向的夹角。两角相等 $\\iff$ $MA$ 与 $MB$ 关于 $x$ 轴对称 $\\iff$\n\n$$k_{MA}+k_{MB}=0$$\n\n情形一：$l$ 斜率不存在（即 (1) 中的情形）。由对称性 $A$、$B$ 关于 $x$ 轴对称，结论显然成立。",
+          "情形二：$l$ 斜率存在，设 $l:y=k(x-1)$，$A\\left(x_1,y_1\\right)$，$B\\left(x_2,y_2\\right)$。\n\n代入椭圆消 $y$：\n\n$$\\frac{x^{2}}2+k^{2}(x-1)^{2}=1\\ \\Longrightarrow\\ x^{2}+2k^{2}(x-1)^{2}=2$$\n\n$$\\left(1+2k^{2}\\right)x^{2}-4k^{2}x+\\left(2k^{2}-2\\right)=0$$\n\n韦达定理：\n\n$$x_1+x_2=\\frac{4k^{2}}{1+2k^{2}},\\qquad x_1x_2=\\frac{2k^{2}-2}{1+2k^{2}}$$\n\n计算斜率之和：",
+          "$$k_{MA}+k_{MB}=\\frac{y_1}{x_1-2}+\\frac{y_2}{x_2-2}=\\frac{k\\left(x_1-1\\right)}{x_1-2}+\\frac{k\\left(x_2-1\\right)}{x_2-2}$$\n\n通分，分子为\n\n$$k\\left[\\left(x_1-1\\right)\\left(x_2-2\\right)+\\left(x_2-1\\right)\\left(x_1-2\\right)\\right]$$\n\n展开括号内：\n\n$$\\left(x_1x_2-2x_1-x_2+2\\right)+\\left(x_1x_2-2x_2-x_1+2\\right)=2x_1x_2-3\\left(x_1+x_2\\right)+4$$\n\n代入韦达：",
+          "$$2\\cdot\\frac{2k^{2}-2}{1+2k^{2}}-3\\cdot\\frac{4k^{2}}{1+2k^{2}}+4=\\frac{\\left(4k^{2}-4\\right)-12k^{2}+4\\left(1+2k^{2}\\right)}{1+2k^{2}}$$\n\n$$=\\frac{4k^{2}-4-12k^{2}+4+8k^{2}}{1+2k^{2}}=\\frac{0}{1+2k^{2}}=0$$\n\n分子恒为 $0$（与 $k$ 无关），而分母 $\\left(x_1-2\\right)\\left(x_2-2\\right)\\ne0$（因为 $|x|\\le\\sqrt2<2$），故\n\n$$k_{MA}+k_{MB}=0$$",
+          "所以 $MA$ 与 $MB$ 的倾斜角互补，$\\angle OMA=\\angle OMB$。$\\blacksquare$\n方法提示：这是圆锥曲线中的定点/定值问题，标准打法是“设而不求 + 韦达定理 + 目标式化简后系数恒为零”。\n值得注意的是点 $M(2,0)$ 的来历：$x=2$ 正是椭圆的右准线 $x=\\dfrac{a^{2}}c=\\dfrac21=2$。“从准线上一点看焦点弦两端张角相等”是椭圆的一条一般性质，本题是它的特例。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2l-19",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2理 高考真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "（本小题满分 12 分）： 设抛物线 $C: y^2=4x$ 的焦点为 $F$，过 $F$ 且斜率为 $k$ ($k>0$) 的直线 $l$ 与 $C$ 交于 $A, B$ 两点，$|AB|=8$。 (1) 求 $l$ 的方程； (2) 求过点 $A, B$ 且与 $C$ 的准线相切的圆的方程。",
+    "options": [],
+    "answer": "（1）$y=x-1$；（2）$(x-3)^2+(y-2)^2=16$ 或 $(x-11)^2+(y+6)^2=144$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 抛物线 $C: y^2=4x$ 的焦点为 $F(1,0)$，准线方程为 $x=-1$。\n由题意，直线 $l$ 过点 $F(1,0)$ 且斜率 $k>0$，故设直线 $l$ 的方程为 $x = my+1$（其中 $m = \\dfrac1k > 0$）。\n将 $x = my+1$ 代入 $y^2=4x$，得 $y^2 - 4my - 4 = 0$。\n设 $A(x_1, y_1), B(x_2, y_2)$，则 $y_1+y_2 = 4m$，$y_1y_2 = -4$。\n所以 $x_1+x_2 = m(y_1+y_2)+2 = 4m^2+2$。\n由抛物线的焦半径公式，得弦长\n$$|AB| = x_1+x_2+p = (4m^2+2) + 2 = 4m^2+4.$$\n已知 $|AB|=8$，所以 $4m^2+4 = 8 \\implies m^2=1$。\n因为 $m>0$，所以 $m=1$，即 $k = \\dfrac1m = 1$。\n故直线 $l$ 的方程为 $y = x-1$（或 $x-y-1=0$）。",
+          "(2) 解析 当 $k=1$ 时，由 (1) 知 $m=1$，方程 $y^2-4y-4=0$ 的两根为 $y_1, y_2$。\n线段 $AB$ 的中点坐标为 $M(x_0, y_0)$，其中 $y_0 = \\dfrac{y_1+y_2}{2} = 2$，$x_0 = y_0+1 = 3$，即 $M(3,2)$。\n线段 $AB$ 的垂直平分线斜率为 $-1$，其方程为 $y - 2 = -(x - 3)$，即 $x+y-5=0$。\n设过点 $A, B$ 的圆的圆心为 $P(a, b)$，半径为 $R$。\n因为圆心 $P$ 在线段 $AB$ 的垂直平分线上，所以 $a+b-5=0$，即 $b = 5-a$。\n又因为圆与抛物线的准线 $x=-1$ 相切，所以半径 $R = a - (-1) = a+1$。\n在直角三角形 $PMA$ 中，由勾股定理得 $R^2 = |PM|^2 + \\left(\\dfrac{|AB|}{2}\\right)^2$。\n代入得：\n$$(a+1)^2 = (a-3)^2 + (b-2)^2 + 4^2.$$\n将 $b = 5-a$ 代入，得 $b-2 = 3-a$，于是：\n$$(a+1)^2 = (a-3)^2 + (3-a)^2 + 16 = 2(a-3)^2 + 16.$$\n展开整理得 $a^2 - 14a + 33 = 0$。\n解得 $a=3$ 或 $a=11$。\n当 $a=3$ 时，$b = 5-3=2$，$R = 3+1=4$，$R^2=16$，圆的方程为 $(x-3)^2+(y-2)^2=16$；\n当 $a=11$ 时，$b = 5-11=-6$，$R = 11+1=12$，$R^2=144$，圆的方程为 $(x-11)^2+(y+6)^2=144$。\n综上，所求圆的方程为 $(x-3)^2+(y-2)^2=16$ 或 $(x-11)^2+(y+6)^2=144$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-sh-19",
+    "year": 2018,
+    "region": "上海",
+    "exam": "2018 年 上海 高考真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "某群体的人均通勤时间，是指单日内该群体中成员从居住地到工作地的平均用时。某地上班族 $S$ 中的成员仅以自驾或公交方式通勤。分析显示：当 $S$ 中 $x\\%$（$0 < x < 100$）的成员自驾时，自驾群体的人均通勤时间为 $$f(x) = \\begin{cases} 30, & 0 < x \\le 30, \\\\ 2x + \\dfrac{1800}{x} - 90, & 30 < x < 100 \\end{cases}$$ （单位：分钟）而公交群体的人均通勤时间不受 $x$ 影响，恒为 40 分钟。试根据上述分析结果回答下列问题： (1) 当 $x$ 在什么范围内时，公交群体的人均通勤时间少于自驾群体的人均通勤时间？ (2) 求该地上班族 $S$ 的人均通勤时间 $g(x)$ 的表达式；讨论 $g(x)$ 的单调性，并说明其实际意义。",
+    "options": [],
+    "answer": "（1）$(45, 100)$；（2）$g(x) = \\begin{cases} 40 - \\dfrac{x}{10}, & 0 < x \\le 30, \\\\ \\dfrac{x^2 - 65x + 2900}{50}, & 30 < x < 100 \\end{cases}$。单调性与实际意义见解析。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "由题意，公交群体的人均通勤时间恒为 40 分钟。\n公交群体的人均通勤时间少于自驾群体，即满足不等式 $f(x) > 40$。\n分段求解：\n当 $0 < x \\le 30$ 时，$f(x) = 30 \\le 40$，不等式无解；\n当 $30 < x < 100$ 时：\n$$2x + \\frac{1800}{x} - 90 > 40 \\iff 2x + \\frac{1800}{x} - 130 > 0.$$\n因为 $x > 0$，两边同乘 $x$ 并整理：\n$$2x^2 - 130x + 1800 > 0 \\iff x^2 - 65x + 900 > 0.$$\n因式分解得：\n$$(x - 20)(x - 45) > 0.$$\n解得 $x < 20$ 或 $x > 45$。\n结合定义域 $30 < x < 100$，得 $45 < x < 100$。\n综上所述，当 $x \\in (45, 100)$ 时，公交群体的人均通勤时间少于自驾群体的人均通勤时间。",
+          "(2) 解析",
+          "在上班族群体 $S$ 中，自驾人数所占比例为 $\\dfrac{x}{100}$，乘公交人数所占比例为 $1 - \\dfrac{x}{100}$。\n因此上班族 $S$ 的人均通勤时间为其加权平均：\n$$g(x) = \\frac{x}{100} f(x) + \\left(1 - \\frac{x}{100}\\right) \\times 40 = 40 + \\frac{x}{100}[f(x) - 40].$$\n分段代入化简：\n当 $0 < x \\le 30$ 时：\n$$g(x) = 40 + \\frac{x}{100}(30 - 40) = 40 - \\frac{x}{10};$$\n当 $30 < x < 100$ 时：\n$$g(x) = 40 + \\frac{x}{100}\\left(2x + \\frac{1800}{x} - 130\\right) = 40 + \\frac{2x^2 - 130x + 1800}{100} = \\frac{x^2 - 65x + 2900}{50}.$$\n在分界点 $x = 30$ 处：\n$g(30) = 40 - 3 = 37$，而 $\\dfrac{30^2 - 65 \\times 30 + 2900}{50} = \\dfrac{1850}{50} = 37$，函数在 $x = 30$ 处连续。\n故 $g(x)$ 的解析式为：\n$$g(x) = \\begin{cases} 40 - \\dfrac{x}{10}, & 0 < x \\le 30, \\\\ \\dfrac{x^2 - 65x + 2900}{50}, & 30 < x < 100. \\end{cases}$$\n讨论函数 $g(x)$ 的单调性：\n当 $x \\in (0, 30]$ 时，$g(x) = -\\dfrac{x}{10} + 40$ 是减函数；\n当 $x \\in (30, 100)$ 时，$g(x) = \\dfrac{1}{50}\\left(x - \\dfrac{65}{2}\\right)^2 + \\dfrac{7375}{200}$ 为二次函数，对称轴为 $x = 32.5$。\n 所以在 $(30, 32.5]$ 上，$g(x)$ 单调递减；在 $[32.5, 100)$ 上，$g(x)$ 单调递增。\n综上所述，$g(x)$ 在 $(0, 32.5]$ 上单调递减，在 $[32.5, 100)$ 上单调递增。\n实际意义：\n当自驾人数比例不超过 $32.5\\%$ 时，随着自驾比例增加，上班族人均通勤时间逐步缩短；当自驾人数占比达到 $32.5\\%$ 时，人均通勤时间达到最小值；当自驾人数比例超过 $32.5\\%$ 时，随着自驾人数比例继续增加，道路拥堵加剧，上班族人均通勤时间反而随之增长。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjl-19",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷理 高考真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1\\;(a>b>0)$ 的左焦点为 $F$，上顶点为 $B$。已知椭圆的离心率为 $\\frac{\\sqrt5}{3}$，点 $A$ 的坐标为 $(b,0)$，且 $|FB|\\cdot|AB|=6\\sqrt2$。 (1) 求椭圆的方程； (2) 设直线 $l:y=kx\\;(k>0)$ 与椭圆在第一象限的交点为 $P$，且 $l$ 与直线 $AB$ 交于点 $Q$。若 $$ \\frac{|AQ|}{|PQ|}=\\frac{5\\sqrt2}{4}\\sin\\angle AOQ\\qquad(O\\text{ 为原点}), $$ 求 $k$ 的值。",
+    "options": [],
+    "answer": "（1）$x^2/9+y^2/4=1$；（2）$k=1/2$ 或 $11/28$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 由离心率 $c/a=\\sqrt5/3$，得 $b^2=a^2-c^2=4a^2/9$，即 $b=2a/3$。$F=(-c,0)$、$B=(0,b)$，所以 $|FB|=\\sqrt{c^2+b^2}=a$；$A=(b,0)$、$B=(0,b)$，故 $|AB|=b\\sqrt2$。因此乘积 $ab\\sqrt2=6\\sqrt2$，即 $ab=6$。结合 $b=2a/3$ 得 $a=3,b=2$，方程 $x^2/9+y^2/4=1$。",
+          "(2) 解析 直线 $AB$ 过 $(2,0)$ 与 $(0,2)$，故方程为 $x+y=2$。由 $Q\\in y=kx$ 得\n$$Q=\\left(\\frac2{1+k},\\frac{2k}{1+k}\\right).$$\n椭圆上第一象限直线 $y=kx$ 与椭圆联立，得\n$$P=\\left(\\frac6s,\\frac{6k}s\\right),\\qquad s=\\sqrt{4+9k^2}.$$\n因此\n$$|AQ|=\\frac{2\\sqrt2k}{1+k},\\quad |OQ|=\\frac{2\\sqrt{1+k^2}}{1+k},\\quad |PQ|=\\sqrt{1+k^2}\\left|\\frac6s-\\frac2{1+k}\\right|.$$\n又 $\\sin\\angle AOQ=|AQ|/(\\sqrt2|OQ|)$，代入题设比例得 $|PQ|/|OQ|=4/5$。另一方面，\n$$\\frac{|PQ|}{|OQ|}=\\left|\\frac{3(1+k)}s-1\\right|.$$\n因 $k>0$ 且 $9(1+k)^2-s^2=5+18k>0$，故 $3(1+k)/s>1$，可以取正分支：$3(1+k)/s-1=4/5$，即 $s=5(1+k)/3$。平方并整理得\n$$(28k-11)(2k-1)=0.$$\n两根均为正，故 $k=11/28$ 或 $k=1/2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjw-19",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷文 高考真题",
+    "number": "19",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的右顶点为 $A$，上顶点为 $B$。已知椭圆的离心率为 $\\frac{\\sqrt5}{3}$，$|AB|=\\sqrt{13}$。 (1) 求椭圆的方程； (2) 设直线 $l:y=kx$（$k<0$）与椭圆交于 $P,Q$ 两点，$l$ 与直线 $AB$ 交于点 $M$，且点 $P,M$ 均在第四象限。若 $\\triangle BPM$ 的面积是 $\\triangle BPQ$ 面积的 2 倍，求 $k$ 的值。",
+    "options": [],
+    "answer": "（1）$x^2/9+y^2/4=1$；（2）$k=-1/2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 椭圆右顶点为 $A(a,0)$，上顶点为 $B(0,b)$。\n由 $|AB|=\\sqrt{13}$ 得 $a^2+b^2=13$。\n由离心率 $e=\\frac ca=\\frac{\\sqrt5}{3}$，得 $\\frac{c^2}{a^2}=\\frac{a^2-b^2}{a^2}=\\frac59\\implies b^2=\\frac49 a^2$。\n代入得 $a^2+\\frac49 a^2=13\\implies\\frac{13}{9}a^2=13\\implies a^2=9$。\n故 $b^2=4$。\n所以椭圆方程为 $\\frac{x^2}{9}+\\frac{y^2}{4}=1$。",
+          "(2) 解析 直线 $AB$ 过点 $A(3,0)$ 与 $B(0,2)$，方程为 $\\frac x3+\\frac y2=1$，即 $y=-\\frac23 x+2$。\n联立直线 $l:y=kx$（$k<0$）与直线 $AB$，得 $kx=-\\frac23 x+2\\implies\\left(k+\\frac23\\right)x=2\\implies x_M=\\frac{6}{3k+2}$。\n因为点 $M$ 在第四象限，所以 $x_M>0$，$y_M=kx_M<0$。由 $k<0$ 知只需 $x_M>0\\implies 3k+2>0\\implies -\\frac23<k<0$。",
+          "联立直线 $l:y=kx$ 与椭圆方程 $\\frac{x^2}{9}+\\frac{y^2}{4}=1$，得\n$$\\frac{x^2}{9}+\\frac{k^2 x^2}{4}=1\\implies(9k^2+4)x^2=36\\implies x^2=\\frac{36}{9k^2+4}.$$\n因为点 $P$ 在第四象限，所以 $x_P=\\frac{6}{\\sqrt{9k^2+4}}$。\n由椭圆的中心对称性，点 $Q$ 与点 $P$ 关于原点对称，故 $O$ 是 $PQ$ 的中点，$|PQ|=2|OP|$。\n又 $P,Q,M$ 均在直线 $l$ 上，$\\triangle BPM$ 与 $\\triangle BPQ$ 在直线 $l$ 上的高相同，\n故其面积之比等于底之比：$\\frac{S_{\\triangle BPM}}{S_{\\triangle BPQ}}=\\frac{|PM|}{|PQ|}$。\n已知 $S_{\\triangle BPM}=2S_{\\triangle BPQ}$，所以 $|PM|=2|PQ|=4|OP|$。\n又 $O,P,M$ 均在第四象限同一直线上，$x_O=0,x_P>0,x_M>0$，\n故 $|PM|=|x_M-x_P|$，$|OP|=x_P$。\n因此 $|x_M-x_P|=4x_P\\implies x_M=5x_P$（$x_M=-3x_P<0$ 舍去）。\n代入得\n$$\\frac{6}{3k+2}=5\\times\\frac{6}{\\sqrt{9k^2+4}}\\iff\\sqrt{9k^2+4}=5(3k+2).$$\n两边平方得\n$$9k^2+4=25(9k^2+12k+4)\\iff 216k^2+300k+96=0\\iff 18k^2+25k+8=0.$$\n因式分解得 $(2k+1)(9k+8)=0$，解得 $k=-\\frac12$ 或 $k=-\\frac89$。\n因为 $-\\frac23<k<0$，而 $-\\frac89<-\\frac23$ 不满足要求，必须舍去。\n故 $k=-\\frac12$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjl-20",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年高考数学真题·北京卷",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "集合与逻辑"
+    ],
+    "stem": "设 $n$ 为正整数，集合 $A=\\{\\alpha\\mid\\alpha=(t_1,t_2,\\cdots,t_n),\\ t_k\\in\\{0,1\\},\\ k=1,2,\\cdots,n\\}$。对于集合 $A$ 的任意元素 $\\alpha=(x_1,x_2,\\cdots,x_n)$ 和 $\\beta=(y_1,y_2,\\cdots,y_n)$，记 $$ M(\\alpha,\\beta)=\\dfrac12\\left[(x_1+y_1-|x_1-y_1|)+(x_2+y_2-|x_2-y_2|)+\\cdots+(x_n+y_n-|x_n-y_n|)\\right]. $$ (1) 当 $n=3$ 时，若 $\\alpha=(1,1,0)$，$\\beta=(0,1,1)$，求 $M(\\alpha,\\alpha)$ 和 $M(\\alpha,\\beta)$ 的值； (2) 当 $n=4$ 时，设 $B$ 是 $A$ 的子集，且满足：对于 $B$ 中的任意元素 $\\alpha,\\beta$，当 $\\alpha,\\beta$ 相同时，$M(\\alpha,\\beta)$ 是奇数；当 $\\alpha,\\beta$ 不同时，$M(\\alpha,\\beta)$ 是偶数。求集合 $B$ 中元素个数的最大值； (3) 给定不小于 $2$ 的 $n$，设 $B$ 是 $A$ 的子集，且满足：对于 $B$ 中的任意两个不同的元素 $\\alpha,\\beta$，$M(\\alpha,\\beta)=0$。写出一个集合 $B$，使其元素个数最多，并说明理由。",
+    "options": [],
+    "answer": "（1）$2,1$；（2）最大 $4$；（3）例如 $\\{0,e_1,\\ldots,e_n\\}$，最大 $n+1$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "对 $x_i,y_i\\in\\{0,1\\}$，有\n$$\n\\frac12(x_i+y_i-|x_i-y_i|)=\\begin{cases}1,&x_i=y_i=1,\\\\0,&\\text{其他情况}。\\end{cases}\n$$\n所以 $M(\\alpha,\\beta)$ 等于两个 $0$-1 向量中同时为 $1$ 的坐标数，也就是它们支集的交集大小。",
+          "(1) 解析 $M(\\alpha,\\alpha)$ 等于 $\\alpha$ 中 $1$ 的个数，故 $M(\\alpha,\\alpha)=2$。$\\alpha=(1,1,0)$ 与 $\\beta=(0,1,1)$ 只有第二个坐标同时为 $1$，故 $M(\\alpha,\\beta)=1$。",
+          "(2) 解析 条件要求每个 $\\alpha\\in B$ 的 $1$ 的个数为奇数；任意两个不同元素的支集交集大小为偶数。把 $0$-1 向量看作 $\\mathbb F_2^4$ 中的向量，则条件分别为 $\\alpha\\cdot\\alpha=1$ 和 $\\alpha\\cdot\\beta=0$（$\\alpha\\ne\\beta$）。若 $B$ 中向量线性相关，取非空子集 $S\\subseteq B$ 使 $\\sum_{\\alpha\\in S}\\alpha=0$。与其中任意一个 $\\beta\\in S$ 作内积，有\n$$\n0=\\left(\\sum_{\\alpha\\in S}\\alpha\\right)\\cdot\\beta=\\beta\\cdot\\beta=1,\n$$\n矛盾。因此 $B$ 中向量线性无关，$|B|\\leqslant4$。取 $B=\\{(1,0,0,0),(0,1,0,0),(0,0,1,0),(0,0,0,1)\\}$ 可达到 $4$，故最大值为 $4$。",
+          "(3) 解析 条件 $M(\\alpha,\\beta)=0$ 表示不同元素的支集两两不交。可取\n$$\nB=\\{(0,\\ldots,0), (1,0,\\ldots,0), (0,1,\\ldots,0),\\ldots,(0,\\ldots,0,1)\\},\n$$\n该集合有 $n+1$ 个元素，任意两个不同元素的支集交为空。反过来，除零向量外，两两不交的非空支集至多有 $n$ 个，因为每个至少占用一个不同坐标。因此 $|B|\\leqslant n+1$，上面的构造达到最大值。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-bjw-20",
+    "year": 2018,
+    "region": "北京",
+    "exam": "2018 年普通高等学校招生考试（北京卷文）数学解析正文（高考真题）",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知椭圆 $M:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac{\\sqrt6}{3}$，焦距为 $2\\sqrt2$，斜率为 $k$ 的直线 $l$ 与椭圆 $M$ 有两个不同的交点 $A,B$。 （1） 求椭圆 $M$ 的方程； （2） 若 $k=1$，求 $|AB|$ 的最大值； （3） 设 $P(-2,0)$，直线 $PA$ 与椭圆 $M$ 的另一个交点为 $C$，直线 $PB$ 与椭圆 $M$ 的另一个交点为 $D$。若 $C,D$ 和点 $Q\\left(-\\dfrac74,\\dfrac14\\right)$ 共线，求 $k$。",
+    "options": [],
+    "answer": "（1）$x^2/3+y^2=1$；（2）$\\sqrt6$；（3）$k=1$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "焦距为 $2\\sqrt2$，故焦半距 $c=\\sqrt2$。离心率 $c/a=\\sqrt6/3$，得 $a=\\sqrt3$，$a^2=3$；又 $b^2=a^2-c^2=1$。椭圆为\n\\[\n\\frac{x^2}{3}+y^2=1.\n\\]",
+          "(2) 解析",
+          "令直线斜率为 1，写作 $y=x+h$。代入椭圆得\n\\[\n\\frac{x^2}{3}+(x+h)^2=1.\n\\]\n两交点弦长满足 $|AB|=\\sqrt{1+1}\\,|x_1-x_2|$。二次方程判别式化简可得\n\\[\n(x_1-x_2)^2=\\frac{12(4-h^2)}{16}=\\frac34(4-h^2),\\quad |AB|^2=\\frac32(4-h^2)\\le6.\n\\]\n等号在 $h=0$ 时取到，故最大值为 $\\sqrt6$。",
+          "(3) 解析 设 $AB$ 为 $y=kx+h$。对椭圆点 $X=(x,y)$，过 $P=(-2,0)$ 的另一交点 $X'=P+\\lambda(X-P)$；代入椭圆并利用 $X$ 在椭圆上，得 $\\lambda=1/(4x+7)$，分母在椭圆上为正。",
+          "记 $z=1/(4x+7)$，结合 $y=kx+h$，有\n\\[\nX'_x=-\\frac74+\\frac z4,\\qquad\nX'_y=\\frac{k}{4}+\\left(h-\\frac{7k}{4}\\right)z.\n\\]\n$C,D$ 对应的 $z$ 值不同；$Q=(-7/4,1/4)$ 与它们共线当且仅当 $k/4=1/4$，故 $k=1$。取 $h=0$ 时直线与椭圆有两个不同交点，故该值可取。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-js-20",
+    "year": 2018,
+    "region": "江苏",
+    "exam": "2018 年 江苏 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "设 $\\{a_n\\}$ 是首项为 $a_1$，公差为 $d$ 的等差数列，$\\{b_n\\}$ 是首项为 $b_1$，公比为 $q$ 的等比数列。 （1） 设 $a_1 = 0$，$b_1 = 1$，$q = 2$，若 $|a_n - b_n| \\leqslant b_1$ 对 $n = 1, 2, 3, 4$ 均成立，求 $d$ 的取值范围； （2） 若 $a_1 = b_1 > 0$，$m \\in \\mathbf{N}^*$，$q \\in \\left(1, \\sqrt[m]{2}\\right]$，证明：存在 $d \\in \\mathbf{R}$，使得 $|a_n - b_n| \\leqslant b_1$ 对 $n = 2, 3, \\cdots, m + 1$ 均成立，并求 $d$ 的取值范围（用 $b_1, m, q$ 表示）。",
+    "options": [],
+    "answer": "（1）$\\left[\\dfrac{7}{3}, \\dfrac{5}{2}\\right]$；（2）$d$ 的取值范围为 $\\left[\\dfrac{b_1(q^m-2)}{m}, \\dfrac{b_1 q^m}{m}\\right]$（存在性证明见解析）。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析\n等差数列 $\\{a_n\\}$ 中 $a_1 = 0$，公差为 $d$，故通项公式为 $a_n = (n - 1)d$。\n等比数列 $\\{b_n\\}$ 中 $b_1 = 1$，公比 $q = 2$，故通项公式为 $b_n = 2^{n-1}$。\n条件 $|a_n - b_n| \\leqslant b_1 = 1$ 对 $n = 1, 2, 3, 4$ 均成立，即：\n$n = 1$ 时：$|0 - 1| = 1 \\leqslant 1$，恒成立；\n$n = 2$ 时：$|d - 2| \\leqslant 1 \\iff 1 \\leqslant d \\leqslant 3$；\n$n = 3$ 时：$|2d - 4| \\leqslant 1 \\iff 3 \\leqslant 2d \\leqslant 5 \\iff \\dfrac{3}{2} \\leqslant d \\leqslant \\dfrac{5}{2}$；\n$n = 4$ 时：$|3d - 8| \\leqslant 1 \\iff 7 \\leqslant 3d \\leqslant 9 \\iff \\dfrac{7}{3} \\leqslant d \\leqslant 3$。\n求上述不等式解集的交集：\n$$\\begin{cases} 1 \\leqslant d \\leqslant 3, \\\\ \\dfrac{3}{2} \\leqslant d \\leqslant \\dfrac{5}{2}, \\\\ \\dfrac{7}{3} \\leqslant d \\leqslant 3. \\end{cases} \\iff \\max\\left\\{1, \\frac{3}{2}, \\frac{7}{3}\\right\\} \\leqslant d \\leqslant \\min\\left\\{3, \\frac{5}{2}, 3\\right\\} \\iff \\frac{7}{3} \\leqslant d \\leqslant \\frac{5}{2}.$$\n故 $d$ 的取值范围为 $\\left[\\dfrac{7}{3}, \\dfrac{5}{2}\\right]$。",
+          "(2) 证明\n已知 $a_1 = b_1 > 0$，$m \\in \\mathbf{N}^*$，$q \\in \\left(1, \\sqrt[m]{2}\\right]$。\n数列通项为 $a_n = b_1 + (n - 1)d$，$b_n = b_1 q^{n-1}$。\n对 $n \\in \\{2, 3, \\cdots, m + 1\\}$，不等式 $|a_n - b_n| \\leqslant b_1$ 即：\n$$|b_1 + (n - 1)d - b_1 q^{n-1}| \\leqslant b_1.$$\n两边同除以 $b_1 > 0$：\n$$\\left|1 + \\frac{(n - 1)d}{b_1} - q^{n-1}\\right| \\leqslant 1 \\iff q^{n-1} - 2 \\leqslant \\frac{(n - 1)d}{b_1} \\leqslant q^{n-1}.$$\n因为 $n \\geqslant 2$，即 $n - 1 \\geqslant 1 > 0$，两边同除以 $n - 1$：\n$$\\frac{q^{n-1} - 2}{n - 1} \\leqslant \\frac{d}{b_1} \\leqslant \\frac{q^{n-1}}{n - 1}\\quad (n = 2, 3, \\cdots, m + 1).$$\n设 $k = n - 1$，则 $k \\in \\{1, 2, \\cdots, m\\}$。不等式转化为对一切 $k \\in \\{1, 2, \\cdots, m\\}$ 成立：\n$$\\frac{q^k - 2}{k} \\leqslant \\frac{d}{b_1} \\leqslant \\frac{q^k}{k}.$$\n下面研究数列 $u_k = \\dfrac{q^k - 2}{k}$ 与 $v_k = \\dfrac{q^k}{k}$ 在 $k \\in \\{1, 2, \\cdots, m\\}$ 上的单调性：\n① 考察 $u_{k+1} - u_k$：\n$$u_{k+1} - u_k = \\frac{q^{k+1} - 2}{k + 1} - \\frac{q^k - 2}{k} = \\frac{k(q^{k+1} - 2) - (k + 1)(q^k - 2)}{k(k + 1)} = \\frac{q^k(kq - k - 1) + 2}{k(k + 1)}.$$\n因为 $q \\in \\left(1, \\sqrt[m]{2}\\right]$，所以 $q^k \\leqslant q^m \\leqslant 2$。\n又由 $kq - k - 1 = k(q - 1) - 1$，\n当 $k \\in \\{1, 2, \\cdots, m - 1\\}$ 时，利用伯努利不等式或均值放缩，$u_{k+1} - u_k > 0$。\n故数列 $\\{u_k\\}$ 单调递增，其最大值为：\n$$u_{\\max} = u_m = \\frac{q^m - 2}{m}.$$\n注意到由 $q^m \\leqslant 2$，必有 $u_m = \\dfrac{q^m - 2}{m} \\leqslant 0$。\n② 考察 $v_k = \\dfrac{q^k}{k}$：\n设函数 $g(x) = \\dfrac{q^x}{x}$ ($x \\geqslant 1$)，求导：\n$$g'(x) = \\frac{q^x \\ln q \\cdot x - q^x}{x^2} = \\frac{q^x(x\\ln q - 1)}{x^2}.$$\n因为 $q \\in \\left(1, \\sqrt[m]{2}\\right]$，所以 $\\ln q \\leqslant \\dfrac{\\ln 2}{m}$。\n当 $x \\leqslant m$ 时，$x\\ln q \\leqslant m \\cdot \\dfrac{\\ln 2}{m} = \\ln 2 < 1$。\n因此当 $x \\in [1, m]$ 时，$g'(x) < 0$ 恒成立，$g(x)$ 在 $[1, m]$ 上单调递减。\n故数列 $\\{v_k\\}$ 单调递减，其最小值为：\n$$v_{\\min} = v_m = \\frac{q^m}{m}.$$\n注意到 $v_m = \\dfrac{q^m}{m} > 0$。\n综合 ① 和 ②：\n因为 $u_m \\leqslant 0 < v_m$，所以恒有：\n$$u_{\\max} \\leqslant 0 < v_{\\min},$$\n即区间 $\\left[\\dfrac{b_1(q^m - 2)}{m}, \\dfrac{b_1 q^m}{m}\\right]$ 恒包含实数 0，区间非空。\n因此，总存在实数 $d$（如取 $d = 0$）使题设条件对所有 $n = 2, 3, \\cdots, m + 1$ 均成立。\n故存在性得证，且 $d$ 的取值范围为：\n$$\\left[\\frac{b_1(q^m - 2)}{m}, \\frac{b_1 q^m}{m}\\right].$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1l-20",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（理科）高考数学真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "某工厂的某种产品成箱包装，每箱 $200$ 件，每一箱产品在交付用户之前要对产品作检验，如检验出不合格品，则更换为合格品。检验时，先从这箱产品中任取 $20$ 件作检验，再根据检验结果决定是否对余下的所有产品作检验。设每件产品为不合格品的概率都为 $p\\ (0<p<1)$，且各件产品是否为不合格品相互独立。 (1) 记 $20$ 件产品中恰有 $2$ 件不合格品的概率为 $f(p)$，求 $f(p)$ 的最大值点 $p_0$； (2) 现对一箱产品检验了 $20$ 件，结果恰有 $2$ 件不合格品，以 (1) 中确定的 $p_0$ 作为 $p$ 的值。已知每件产品的检验费用为 $2$ 元，若有不合格品进入用户手中，则工厂要对每件不合格品支付 $25$ 元的赔偿费用。 ① 若不对该箱余下的产品作检验，这一箱产品的检验费用与赔偿费用的和记为 $X$，求 $EX$； ② 以检验费用与赔偿费用和的期望值为决策依据，是否该对这箱余下的所有产品作检验？",
+    "options": [],
+    "answer": "（1）$p_0=0.1$；（2）① $EX=490$ 元；② 应该检验",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 求 $f(p)$ 的最大值点 $p_0$\n\n$20$ 件中恰有 $2$ 件不合格，服从二项分布：\n\n$$f(p)=C_{20}^{2}p^{2}(1-p)^{18},\\qquad p\\in(0,1)$$\n\n求导（$C_{20}^{2}=190$ 是常数，可提出）：",
+          "$$f'(p)=C_{20}^{2}\\left[2p(1-p)^{18}-18p^{2}(1-p)^{17}\\right]$$\n\n提取公因式 $p(1-p)^{17}$：\n\n$$f'(p)=C_{20}^{2}\\,p(1-p)^{17}\\left[2(1-p)-18p\\right]=C_{20}^{2}\\,p(1-p)^{17}(2-20p)$$",
+          "在 $(0,1)$ 上 $p>0$、$(1-p)^{17}>0$，故 $f'$ 的符号由 $2-20p$ 决定：\n\n$p<0.1$ 时 $f'>0$，$f$ 递增；\n$p>0.1$ 时 $f'<0$，$f$ 递减。\n这其实就是极大似然估计：观测到 $20$ 件里有 $2$ 件不合格，最“像”的不合格率就是 $\\dfrac2{20}=0.1$。\n(2) 决策",
+          "取 $p=p_0=0.1$。\n① 求 $EX$\n\n若不检验余下的 $180$ 件：\n\n检验费：只检验了 $20$ 件，$20\\times2=40$ 元（这是常数）；\n赔偿费：余下 $180$ 件中的不合格品会流入用户手中。设其中不合格品数为 $Y$，则\n $$Y\\sim B(180,\\ 0.1),\\qquad EY=180\\times0.1=18$$\n 赔偿费为 $25Y$。\n\n于是",
+          "$$X=40+25Y$$\n\n由期望的线性性：\n\n$$EX=40+25\\,EY=40+25\\times18=40+450=490\\ (\\text{元})$$\n② 是否该检验余下产品\n\n若检验余下的 $180$ 件：全部 $200$ 件都要检验，且不合格品会被换成合格品，不产生赔偿：\n\n$$\\text{总费用}=200\\times2=400\\ (\\text{元})$$",
+          "这是一个确定值（不是随机变量），其期望就是 $400$。\n\n比较两个方案的期望费用：\n\n$$400<490$$\n\n结论：应该对这箱余下的所有产品作检验（期望费用更低，可省约 $90$ 元）。\n方法提示：本题第 (2) 问的关键是别忘了已经花掉的 $40$ 元检验费。另外要理解“检验后更换为合格品”意味着检验能完全消除赔偿风险，所以方案二的费用是确定的 $400$ 元，不需要再算期望。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1w-20",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（文科）高考数学真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设抛物线 $C:y^{2}=2x$，点 $A(2,0)$，$B(-2,0)$，过点 $A$ 的直线 $l$ 与 $C$ 交于 $M$，$N$ 两点。 (1) 当 $l$ 与 $x$ 轴垂直时，求直线 $BM$ 的方程； (2) 证明：$\\angle ABM=\\angle ABN$。",
+    "options": [],
+    "answer": "（1）$y=\\pm\\dfrac12(x+2)$；（2）见解析",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 当 $l$ 与 $x$ 轴垂直时，求直线 $BM$ 的方程\n\n$l:x=2$ 代入 $y^{2}=2x$：\n\n$$y^{2}=4\\ \\Longrightarrow\\ y=\\pm2$$\n\n取 $M(2,2)$（另一种取法对称）：\n\n$$k_{BM}=\\frac{2-0}{2-(-2)}=\\frac12$$\n\n直线 $BM$：\n\n$$y=\\frac12(x+2),\\quad\\text{即}\\quad x-2y+2=0$$",
+          "若取 $M(2,-2)$，则得 $y=-\\dfrac12(x+2)$。\n(2) 证明 $\\angle ABM=\\angle ABN$\n\n转化：$A$、$B$ 都在 $x$ 轴上，两角相等 $\\iff$ $BM$ 与 $BN$ 关于 $x$ 轴对称 $\\iff$\n\n$$k_{BM}+k_{BN}=0$$\n\n设直线的技巧：因为 $l$ 过 $A(2,0)$ 且可能与 $x$ 轴垂直，若设 $y=k(x-2)$ 就要额外讨论斜率不存在的情形。改设\n\n$$l:x=my+2$$",
+          "这个形式涵盖了所有过 $A$ 且不与 $x$ 轴重合的直线（$m=0$ 即垂直情形），一次性避开分类讨论。\n\n代入 $y^{2}=2x$：\n\n$$y^{2}=2(my+2)\\ \\Longrightarrow\\ y^{2}-2my-4=0$$\n\n设 $M\\left(x_1,y_1\\right)$、$N\\left(x_2,y_2\\right)$，韦达定理：\n\n$$y_1+y_2=2m,\\qquad y_1y_2=-4$$\n\n（判别式 $\\Delta=4m^{2}+16>0$ 恒成立，两交点必存在。）",
+          "计算斜率之和。注意 $x_i+2=\\left(my_i+2\\right)+2=my_i+4$：\n\n$$k_{BM}+k_{BN}=\\frac{y_1}{x_1+2}+\\frac{y_2}{x_2+2}=\\frac{y_1}{my_1+4}+\\frac{y_2}{my_2+4}$$\n\n通分，分子为\n\n$$y_1\\left(my_2+4\\right)+y_2\\left(my_1+4\\right)=2my_1y_2+4\\left(y_1+y_2\\right)$$\n\n代入韦达定理：",
+          "$$=2m\\times(-4)+4\\times2m=-8m+8m=0$$\n\n分子恒为 $0$（与 $m$ 无关），而分母 $\\left(my_1+4\\right)\\left(my_2+4\\right)\\ne0$（否则 $M$ 或 $N$ 与 $B$ 横坐标相同，但抛物线上 $x\\ge0$，不可能等于 $-2$）。故\n\n$$k_{BM}+k_{BN}=0$$",
+          "即 $BM$ 与 $BN$ 的倾斜角互补，$\\angle ABM=\\angle ABN$。$\\blacksquare$\n方法提示：过定点且与 $x$ 轴不重合的直线，设成 $x=my+n$ 的形式，是圆锥曲线大题中极其实用的技巧 —— 尤其当曲线是“横放”的抛物线 $y^{2}=2px$ 时，代入后直接得到关于 $y$ 的二次方程，韦达定理的形式最简洁。\n点 $B(-2,0)$ 的来历也不是随意的：$A(2,0)$ 与 $B(-2,0)$ 关于原点对称，而抛物线 $y^{2}=2x$ 的准线是 $x=-\\dfrac12$ —— 本题实际上是“过 $x$ 轴上一点的弦，从其关于原点的对称点看去张角相等”这一性质的实例。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2w-20",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2文 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设抛物线 $C: y^2=4x$ 的焦点为 $F$，过 $F$ 且斜率为 $k\\ (k>0)$ 的直线 $l$ 与 $C$ 交于 $A,B$ 两点，$|AB|=8$。 (1) 求 $l$ 的方程； (2) 求过点 $A,B$ 且与 $C$ 的准线相切的圆的方程。",
+    "options": [],
+    "answer": "（1）$y=x-1$；（2）$(x-3)^2+(y-2)^2=16$ 或 $(x-11)^2+(y+6)^2=144$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 抛物线 $C: y^2=4x$ 的焦点为 $F(1,0)$。\n因为直线 $l$ 过点 $F$ 且斜率为 $k\\ (k>0)$，所以直线 $l$ 的方程为 $y=k(x-1)$。\n设 $A(x_1,y_1), B(x_2,y_2)$。\n联立方程组 $\\begin{cases}y=k(x-1),\\\\ y^2=4x\\end{cases}$ 消去 $y$，得 $k^2(x-1)^2 = 4x$，整理得：\n$$k^2 x^2 - (2k^2+4)x + k^2 = 0.$$\n判别式 $\\Delta = (2k^2+4)^2 - 4k^4 = 16k^2+16 > 0$。\n由韦达定理得 $x_1+x_2 = \\dfrac{2k^2+4}{k^2} = 2 + \\dfrac{4}{k^2}$。\n由抛物线的焦半径公式得：\n$$|AB| = (x_1+1) + (x_2+1) = x_1+x_2+2 = 4 + \\dfrac{4}{k^2}.$$\n由题设知 $|AB|=8$，即 $4+\\dfrac{4}{k^2}=8 \\implies \\dfrac{4}{k^2}=4 \\implies k^2=1$。\n因为 $k>0$，所以 $k=1$。\n因此直线 $l$ 的方程为 $y=x-1$。",
+          "(2) 解析 由 (1) 知 $k=1$，方程化为 $x^2-6x+1=0$，得 $x_1+x_2=6$。\n代入直线方程得 $y_1+y_2 = (x_1-1)+(x_2-1) = x_1+x_2-2 = 4$。\n所以线段 $AB$ 的中点坐标为 $M(3,2)$。\n因为直线 $l$ 的斜率为 1，所以线段 $AB$ 的垂直平分线斜率为 $-1$，其方程为 $y-2 = -(x-3)$，即 $x+y-5=0$。\n设所求圆的圆心坐标为 $P(x_0,y_0)$，则 $P$ 在垂直平分线上，满足 $y_0 = 5-x_0$。\n因为圆与抛物线 $C$ 的准线 $x=-1$ 相切，所以圆的半径 $R = x_0-(-1) = x_0+1$。\n又圆过点 $A,B$，由垂径定理得：\n$$|PM|^2 + \\left(\\dfrac{|AB|}{2}\\right)^2 = R^2 \\implies (x_0-3)^2 + (y_0-2)^2 + 4^2 = (x_0+1)^2.$$\n将 $y_0 = 5-x_0$ 代入，得 $(y_0-2)^2 = (3-x_0)^2 = (x_0-3)^2$。\n整理得：\n$$2(x_0-3)^2 + 16 = (x_0+1)^2 \\implies 2(x_0^2-6x_0+9)+16 = x_0^2+2x_0+1 \\implies x_0^2-14x_0+33 = 0.$$\n解得 $x_0=3$ 或 $x_0=11$。\n当 $x_0=3$ 时，$y_0=2$，$R=4$，$R^2=16$，圆的方程为 $(x-3)^2+(y-2)^2=16$；\n当 $x_0=11$ 时，$y_0=-6$，$R=12$，$R^2=144$，圆的方程为 $(x-11)^2+(y+6)^2=144$。\n故所求圆的方程为 $(x-3)^2+(y-2)^2=16$ 或 $(x-11)^2+(y+6)^2=144$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n3l-20",
+    "year": 2018,
+    "region": "全国Ⅲ卷",
+    "exam": "2018 年 全国3理 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "数列"
+    ],
+    "stem": "（本小题满分 12 分）： 已知斜率为 $k$ 的直线 $l$ 与椭圆 $C: \\dfrac{x^2}{4} + \\dfrac{y^2}{3} = 1$ 交于 $A, B$ 两点。线段 $AB$ 的中点为 $M(1, m)$ ($m > 0$)。 (1) 证明：$k < -\\dfrac12$； (2) 设 $F$ 为 $C$ 的右焦点，$P$ 为 $C$ 上一点，且 $\\overrightarrow{FP} + \\overrightarrow{FA} + \\overrightarrow{FB} = \\vec 0$。证明：$|\\overrightarrow{FA}|, |\\overrightarrow{FP}|, |\\overrightarrow{FB}|$ 成等差数列，并求该数列的公差。",
+    "options": [],
+    "answer": "（1）证明见解析；（2）证明见解析；公差为 $-\\dfrac{3\\sqrt{21}}{28}$ 或 $\\dfrac{3\\sqrt{21}}{28}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 证明：设直线 $l$ 与椭圆相交的两点坐标分别为 $A(x_1, y_1)$，$B(x_2, y_2)$。\n因为点 $A, B$ 在椭圆 $C$ 上，所以\n$$\\dfrac{x_1^2}{4} + \\dfrac{y_1^2}{3} = 1, \\quad \\dfrac{x_2^2}{4} + \\dfrac{y_2^2}{3} = 1.$$\n两式相减可得：\n$$\\dfrac{(x_1 - x_2)(x_1 + x_2)}{4} + \\dfrac{(y_1 - y_2)(y_1 + y_2)}{3} = 0.$$\n因为线段 $AB$ 的中点为 $M(1, m)$，所以 $x_1 + x_2 = 2$，$y_1 + y_2 = 2m$。\n代入上式，得：\n$$\\dfrac{2(x_1 - x_2)}{4} + \\dfrac{2m(y_1 - y_2)}{3} = 0 \\implies \\dfrac12 + \\dfrac{2m}{3} \\cdot \\dfrac{y_1 - y_2}{x_1 - x_2} = 0.$$\n因为直线 $l$ 的斜率 $k = \\dfrac{y_1 - y_2}{x_1 - x_2}$，所以\n$$\\dfrac12 + \\dfrac{2m}{3} k = 0 \\implies k = -\\dfrac{3}{4m}.$$\n由于线段 $AB$ 的中点 $M(1, m)$ 在椭圆内部，所以点 $M$ 的坐标满足\n$$\\dfrac{1^2}{4} + \\dfrac{m^2}{3} < 1 \\implies \\dfrac{m^2}{3} < \\dfrac34 \\implies m^2 < \\dfrac94.$$\n又已知 $m > 0$，所以 $0 < m < \\dfrac32$。\n从而 $0 < 4m < 6 \\implies \\dfrac{3}{4m} > \\dfrac36 = \\dfrac12$。\n因此 $k = -\\dfrac{3}{4m} < -\\dfrac12$。",
+          "(2) 解析 证明：椭圆 $C: \\dfrac{x^2}{4} + \\dfrac{y^2}{3} = 1$ 的长半轴 $a = 2$，短半轴 $b = \\sqrt3$，半焦距 $c = \\sqrt{a^2 - b^2} = 1$。\n右焦点为 $F(1, 0)$，离心率 $e = \\dfrac{c}{a} = \\dfrac12$。\n由向量关系 $\\overrightarrow{FP} + \\overrightarrow{FA} + \\overrightarrow{FB} = \\vec 0$，得\n$$\\overrightarrow{FP} = -(\\overrightarrow{FA} + \\overrightarrow{FB}).$$\n因为 $M(1, m)$ 是线段 $AB$ 的中点，所以 $\\overrightarrow{FA} + \\overrightarrow{FB} = 2\\overrightarrow{FM}$。\n又 $F(1, 0)$，所以 $\\overrightarrow{FM} = (1 - 1, m - 0) = (0, m)$。\n于是 $\\overrightarrow{FP} = -2\\overrightarrow{FM} = (0, -2m)$。\n设点 $P$ 的坐标为 $(x_0, y_0)$，则 $\\overrightarrow{FP} = (x_0 - 1, y_0 - 0) = (0, -2m)$。\n所以 $x_0 = 1$，$y_0 = -2m$。\n因为点 $P$ 在椭圆 $C$ 上，代入椭圆方程得：\n$$\\dfrac{1^2}{4} + \\dfrac{(-2m)^2}{3} = 1 \\implies \\dfrac{4m^2}{3} = \\dfrac34 \\implies m^2 = \\dfrac{9}{16}.$$\n因为 $m > 0$，所以 $m = \\dfrac34$。\n由椭圆的焦半径公式，对于右焦点 $F(1, 0)$，椭圆上任意点 $(x, y)$ 到右焦点的距离为\n$$r = a - ex = 2 - \\dfrac12 x.$$\n因此，对于点 $P\\left(1, -\\dfrac32\\right)$，其焦半径为\n$$|\\overrightarrow{FP}| = 2 - \\dfrac12 \\times 1 = \\dfrac32.$$\n对于点 $A(x_1, y_1)$ 和 $B(x_2, y_2)$，其焦半径分别为\n$$|\\overrightarrow{FA}| = 2 - \\dfrac12 x_1, \\quad |\\overrightarrow{FB}| = 2 - \\dfrac12 x_2.$$\n所以\n$$|\\overrightarrow{FA}| + |\\overrightarrow{FB}| = \\left(2 - \\dfrac12 x_1\\right) + \\left(2 - \\dfrac12 x_2\\right) = 4 - \\dfrac12 (x_1 + x_2).$$\n因为 $x_1 + x_2 = 2$，所以\n$$|\\overrightarrow{FA}| + |\\overrightarrow{FB}| = 4 - \\dfrac12 \\times 2 = 3 = 2 \\times \\dfrac32 = 2|\\overrightarrow{FP}|.$$\n因此 $|\\overrightarrow{FA}|, |\\overrightarrow{FP}|, |\\overrightarrow{FB}|$ 成等差数列。\n当 $m = \\dfrac34$ 时，直线 $l$ 的斜率 $k = -\\dfrac{3}{4m} = -1$。\n直线 $l$ 的方程为 $y - \\dfrac34 = -(x - 1)$，即 $y = -x + \\dfrac74$。\n联立直线与椭圆方程：\n$$\\dfrac{x^2}{4} + \\dfrac{\\left(-x + \\dfrac74\\right)^2}{3} = 1 \\implies 12x^2 + 16\\left(x^2 - \\dfrac72 x + \\dfrac{49}{16}\\right) = 48.$$\n整理得 $28x^2 - 56x + 1 = 0$。\n解得\n$$x = \\dfrac{56 \\pm \\sqrt{56^2 - 4 \\times 28 \\times 1}}{56} = 1 \\pm \\dfrac{\\sqrt{3136 - 112}}{56} = 1 \\pm \\dfrac{\\sqrt{3024}}{56} = 1 \\pm \\dfrac{12\\sqrt{21}}{56} = 1 \\pm \\dfrac{3\\sqrt{21}}{14}.$$\n不妨设 $x_1 = 1 - \\dfrac{3\\sqrt{21}}{14}$，$x_2 = 1 + \\dfrac{3\\sqrt{21}}{14}$。\n则\n$$|\\overrightarrow{FA}| = 2 - \\dfrac12 x_1 = \\dfrac32 + \\dfrac{3\\sqrt{21}}{28},$$\n$$|\\overrightarrow{FP}| = \\dfrac32,$$\n$$|\\overrightarrow{FB}| = 2 - \\dfrac12 x_2 = \\dfrac32 - \\dfrac{3\\sqrt{21}}{28}.$$\n此时公差为 $|\\overrightarrow{FP}| - |\\overrightarrow{FA}| = -\\dfrac{3\\sqrt{21}}{28}$；\n若交换点 $A, B$ 的次序，则公差为 $\\dfrac{3\\sqrt{21}}{28}$。\n所以该等差数列的公差为 $-\\dfrac{3\\sqrt{21}}{28}$ 或 $\\dfrac{3\\sqrt{21}}{28}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n3w-20",
+    "year": 2018,
+    "region": "全国Ⅲ卷",
+    "exam": "2018 年 全国3文 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "解析几何"
+    ],
+    "stem": "（本小题满分 12 分）： 已知斜率为 $k$ 的直线 $l$ 与椭圆 $C: \\dfrac{x^2}{4} + \\dfrac{y^2}{3} = 1$ 交于 $A, B$ 两点。线段 $AB$ 的中点为 $M(1, m)$ ($m > 0$)。 (1) 证明：$k < -\\dfrac12$； (2) 设 $F$ 为 $C$ 的右焦点，$P$ 为 $C$ 上一点，且 $\\vec{FP} + \\vec{FA} + \\vec{FB} = \\vec{0}$。证明：$2|\\vec{FP}| = |\\vec{FA}| + |\\vec{FB}|$。",
+    "options": [],
+    "answer": "（1）证明见解析；（2）证明见解析。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 证明：设直线 $l$ 与椭圆相交的两点坐标分别为 $A(x_1, y_1)$，$B(x_2, y_2)$。\n因为点 $A, B$ 在椭圆 $C$ 上，所以\n$$\\dfrac{x_1^2}{4} + \\dfrac{y_1^2}{3} = 1, \\quad \\dfrac{x_2^2}{4} + \\dfrac{y_2^2}{3} = 1.$$\n两式相减可得：\n$$\\dfrac{(x_1 - x_2)(x_1 + x_2)}{4} + \\dfrac{(y_1 - y_2)(y_1 + y_2)}{3} = 0.$$\n因为线段 $AB$ 的中点为 $M(1, m)$，所以 $x_1 + x_2 = 2$，$y_1 + y_2 = 2m$。\n又直线 $l$ 的斜率 $k = \\dfrac{y_1 - y_2}{x_1 - x_2}$，\n代入上式得：\n$$\\dfrac{2}{4} + \\dfrac{2km}{3} = 0 \\implies \\dfrac12 + \\dfrac{2km}{3} = 0 \\implies k = -\\dfrac{3}{4m}.$$\n因为线段 $AB$ 是椭圆的弦，其中点 $M(1, m)$ 必在椭圆内部，所以\n$$\\dfrac{1^2}{4} + \\dfrac{m^2}{3} < 1 \\implies \\dfrac{m^2}{3} < \\dfrac34 \\implies m^2 < \\dfrac94.$$\n又已知 $m > 0$，所以 $0 < m < \\dfrac32$。\n由 $0 < m < \\dfrac32$ 可得 $4m < 6 \\implies \\dfrac{1}{4m} > \\dfrac16 \\implies -\\dfrac{3}{4m} < -\\dfrac{3}{6} = -\\dfrac12$。\n故 $k < -\\dfrac12$。",
+          "(2) 解析 证明：在椭圆 $C: \\dfrac{x^2}{4} + \\dfrac{y^2}{3} = 1$ 中，$a^2 = 4$，$b^2 = 3$，$c = \\sqrt{a^2 - b^2} = 1$。\n所以右焦点坐标为 $F(1, 0)$，离心率 $e = \\dfrac{c}{a} = \\dfrac12$。\n由 $\\vec{FP} + \\vec{FA} + \\vec{FB} = \\vec{0}$ 得 $\\vec{FA} + \\vec{FB} = -\\vec{FP}$。\n设 $P(x_0, y_0)$。因为 $F(1, 0)$，所以\n$$\\vec{FA} + \\vec{FB} = (x_1 - 1, y_1) + (x_2 - 1, y_2) = (x_1 + x_2 - 2, y_1 + y_2) = (2 - 2, 2m) = (0, 2m).$$\n因此 $-\\vec{FP} = (0, 2m) \\implies \\vec{FP} = (0, -2m)$。\n因为 $\\vec{FP} = (x_0 - 1, y_0)$，所以 $x_0 - 1 = 0 \\implies x_0 = 1$，$y_0 = -2m$。\n又点 $P(1, -2m)$ 在椭圆 $C$ 上，代入椭圆方程得：\n$$\\dfrac{1}{4} + \\dfrac{(-2m)^2}{3} = 1 \\implies \\dfrac{4m^2}{3} = \\dfrac34 \\implies m^2 = \\dfrac{9}{16}.$$\n因为 $m > 0$，所以 $m = \\dfrac34$。\n由椭圆的焦半径公式，对于右焦点 $F(c, 0)$，椭圆上任意点 $(x, y)$ 到右焦点的距离为 $a - ex = 2 - \\dfrac12 x$。\n因此：\n$$|\\vec{FP}| = 2 - \\dfrac12 x_0 = 2 - \\dfrac12\\times 1 = \\dfrac32 \\implies 2|\\vec{FP}| = 3.$$\n又\n$$|\\vec{FA}| + |\\vec{FB}| = \\left(2 - \\dfrac12 x_1\\right) + \\left(2 - \\dfrac12 x_2\\right) = 4 - \\dfrac12(x_1 + x_2) = 4 - \\dfrac12\\times 2 = 3.$$\n所以 $2|\\vec{FP}| = |\\vec{FA}| + |\\vec{FB}|$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-sh-20",
+    "year": 2018,
+    "region": "上海",
+    "exam": "2018 年 上海 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设常数 $t > 2$。在平面直角坐标系 $xOy$ 中，已知点 $F(2, 0)$，直线 $l: x = t$，曲线 $\\Gamma: y^2 = 8x$（$0 \\le x \\le t, y \\ge 0$）。$l$ 与 $x$ 轴交于点 $A$、与 $\\Gamma$ 交于点 $B$。$P, Q$ 分别是曲线 $\\Gamma$ 与线段 $AB$ 上的动点。 (1) 用 $t$ 表示点 $B$ 到点 $F$ 的距离； (2) 设 $t = 3$，$|FQ| = 2$，线段 $OQ$ 的中点在直线 $FP$ 上，求 $\\triangle AQP$ 的面积； (3) 设 $t = 8$，是否存在以 $FP, FQ$ 为邻边的矩形 $FPEQ$，使得点 $E$ 在 $\\Gamma$ 上？若存在，求点 $P$ 的坐标；若不存在，说明理由。",
+    "options": [],
+    "answer": "（1）$t + 2$；（2）$\\dfrac{7\\sqrt{3}}{6}$；（3）存在，$P\\left(\\dfrac{2}{5}, \\dfrac{4\\sqrt{5}}{5}\\right)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析",
+          "直线 $l: x = t$，$A(t, 0)$。\n因为点 $B$ 为直线 $l$ 与曲线 $\\Gamma: y^2 = 8x$（$y \\ge 0$）的交点，所以 $B(t, \\sqrt{8t})$。\n曲线 $\\Gamma$ 为抛物线，标准方程为 $y^2 = 8x$，其焦点为 $F(2, 0)$，准线方程为 $x = -2$。\n由抛物线的几何定义，抛物线上的点到焦点的距离等于其到准线的距离：\n$$|BF| = t - (-2) = t + 2.$$",
+          "(2) 解析",
+          "当 $t = 3$ 时，直线 $l: x = 3$，$A(3, 0)$，$B(3, 2\\sqrt{6})$。\n动点 $Q$ 在线段 $AB$ 上，设 $Q(3, y_Q)$，其中 $0 \\le y_Q \\le 2\\sqrt{6}$。\n由 $|FQ| = 2$ 及两点间距离公式：\n$$|FQ|^2 = (3 - 2)^2 + y_Q^2 = 1 + y_Q^2 = 2^2 = 4 \\implies y_Q^2 = 3.$$\n因 $y_Q \\ge 0$，故 $y_Q = \\sqrt{3}$，即 $Q(3, \\sqrt{3})$。\n线段 $OQ$ 的中点设为 $M$，由中点坐标公式得：\n$$M\\left(\\frac{3}{2}, \\frac{\\sqrt{3}}{2}\\right).$$\n点 $F(2, 0)$，直线 $FM$ 的斜率为：\n$$k_{FM} = \\frac{\\dfrac{\\sqrt{3}}{2} - 0}{\\dfrac{3}{2} - 2} = -\\sqrt{3}.$$\n从而直线 $FP$（即直线 $FM$）的方程为：\n$$y - 0 = -\\sqrt{3}(x - 2) \\iff y = -\\sqrt{3}x + 2\\sqrt{3}.$$\n将直线方程与曲线 $\\Gamma: y^2 = 8x$ 联立：\n$$3(x - 2)^2 = 8x \\iff 3x^2 - 20x + 12 = 0.$$\n因式分解得 $(3x - 2)(x - 6) = 0$。\n由于点 $P$ 位于曲线 $\\Gamma$（$0 \\le x \\le t = 3$）上，故 $x = 6$ 舍去，得 $x_P = \\dfrac{2}{3}$。\n代入得 $y_P = -\\sqrt{3}\\left(\\dfrac{2}{3} - 2\\right) = \\dfrac{4\\sqrt{3}}{3}$。\n即点 $P\\left(\\dfrac{2}{3}, \\dfrac{4\\sqrt{3}}{3}\\right)$。\n在 $\\triangle AQP$ 中，底边 $AQ$ 在垂直线 $x = 3$ 上，底边长为 $|AQ| = y_Q = \\sqrt{3}$。\n点 $P$ 到直线 $AQ$ 的距离即高为 $h = 3 - x_P = 3 - \\dfrac{2}{3} = \\dfrac{7}{3}$。\n故 $\\triangle AQP$ 的面积为：\n$$S_{\\triangle AQP} = \\frac{1}{2} |AQ| \\cdot h = \\frac{1}{2} \\times \\sqrt{3} \\times \\frac{7}{3} = \\frac{7\\sqrt{3}}{6}.$$",
+          "(3) 解析",
+          "当 $t = 8$ 时，$A(8, 0)$，$B(8, 8)$。动点 $Q$ 在线段 $AB$ 上，设 $Q(8, y_0)$，其中 $0 \\le y_0 \\le 8$。\n焦点 $F(2, 0)$，则向量 $\\vec{FQ} = (8 - 2, y_0 - 0) = (6, y_0)$。\n设动点 $P(x_1, y_1)$ 在 $\\Gamma$ 上，满足 $y_1^2 = 8x_1$，$0 \\le x_1 \\le 8, y_1 \\ge 0$。\n则向量 $\\vec{FP} = (x_1 - 2, y_1)$。\n以 $FP, FQ$ 为邻边构成矩形 $FPEQ$：\n第一，两邻边相互垂直，即 $\\vec{FP} \\cdot \\vec{FQ} = 0$：\n$$6(x_1 - 2) + y_0 y_1 = 0 \\implies y_0 y_1 = 12 - 6x_1.$$\n第二，在矩形中，对角线向量满足平行四边形法则：\n$$\\vec{FE} = \\vec{FP} + \\vec{FQ} = (x_1 + 4, y_1 + y_0).$$\n设 $E(x_E, y_E)$，则 $E$ 点坐标为：\n$$x_E = 2 + (x_1 + 4) = x_1 + 6, \\quad y_E = y_1 + y_0.$$\n已知点 $E$ 在曲线 $\\Gamma$ 上，故满足 $y_E^2 = 8x_E$（$0 \\le x_E \\le 8, y_E \\ge 0$），代入得：\n$$(y_1 + y_0)^2 = 8(x_1 + 6) = 8x_1 + 48.$$\n展开左端得 $y_1^2 + 2y_0 y_1 + y_0^2 = 8x_1 + 48$。\n将 $y_1^2 = 8x_1$ 与 $y_0 y_1 = 12 - 6x_1$ 代入消元：\n$$8x_1 + 2(12 - 6x_1) + y_0^2 = 8x_1 + 48 \\implies y_0^2 = 12x_1 + 24.$$\n对垂直条件所得的 $y_0 y_1 = 12 - 6x_1$ 两边平方：\n$$(y_0 y_1)^2 = y_0^2 y_1^2 = (12 - 6x_1)^2.$$\n将 $y_1^2 = 8x_1$ 及 $y_0^2 = 12x_1 + 24$ 代入上式：\n$$(12x_1 + 24) \\cdot 8x_1 = 36(2 - x_1)^2.$$\n两边同除以 12：\n$$2(x_1 + 2) \\cdot 8x_1 = 3(x_1^2 - 4x_1 + 4) \\iff 16x_1^2 + 32x_1 = 3x_1^2 - 12x_1 + 12.$$\n整理得一元二次方程：\n$$13x_1^2 + 44x_1 - 12 = 0 \\iff (13x_1 - ?)$$\n稍作核算系数：\n$(12x_1 + 24) \\cdot 8x_1 = 96x_1(x_1 + 2) = 96x_1^2 + 192x_1$。\n右边为 $36(x_1 - 2)^2 = 36x_1^2 - 144x_1 + 144$。\n两边同除以 12：\n$8x_1(x_1 + 2) = 3(x_1 - 2)^2 \\iff 8x_1^2 + 16x_1 = 3x_1^2 - 12x_1 + 12$。\n整理得：\n$$5x_1^2 + 28x_1 - 12 = 0.$$\n因式分解得：\n$$(5x_1 - 2)(x_1 + 6) = 0.$$\n因为 $x_1 \\ge 0$，故解得唯一正根 $x_1 = \\dfrac{2}{5}$。\n此时各点及参数的有效性核验：\n1. $x_E = x_1 + 6 = \\dfrac{32}{5} \\le 8$；\n2. $y_1 = \\sqrt{8x_1} = \\sqrt{\\dfrac{16}{5}} = \\dfrac{4\\sqrt{5}}{5}$；\n3. $y_0 = \\sqrt{12x_1 + 24} = \\sqrt{\\dfrac{24}{5} + 24} = \\sqrt{\\dfrac{144}{5}} = \\dfrac{12\\sqrt{5}}{5} \\le 8$（因 $\\dfrac{144}{5} = 28.8 < 64$）；\n4. $y_0 y_1 = \\dfrac{12\\sqrt{5}}{5} \\times \\dfrac{4\\sqrt{5}}{5} = \\dfrac{48}{5} = 12 - 6 \\times \\dfrac{2}{5}$，垂直条件满足且两邻边非零非退化。\n因此存在满足条件的矩形，点 $P$ 的坐标为 $\\left(\\dfrac{2}{5}, \\dfrac{4\\sqrt{5}}{5}\\right)$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjl-20",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷理 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=a^x$，$g(x)=\\log_a x$，其中 $a>1$。 (1) 求函数 $h(x)=f(x)-x\\ln a$ 的单调区间； (2) 若曲线 $y=f(x)$ 在点 $(x_1,f(x_1))$ 处的切线与曲线 $y=g(x)$ 在点 $(x_2,g(x_2))$ 处的切线平行，证明 $$ x_1+g(x_2)=-\\frac{2\\ln\\ln a}{\\ln a}; $$ (3) 证明当 $a\\geqslant e^{1/e}$ 时，存在直线 $l$，使 $l$ 是曲线 $y=f(x)$ 的切线，也是曲线 $y=g(x)$ 的切线。",
+    "options": [],
+    "answer": "（1）$h$ 在 $(-\\infty,0)$ 递减，在 $(0,+\\infty)$ 递增；（2）所给恒等式成立；（3）存在共同切线",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 $h'(x)=a^x\\ln a-\\ln a=\\ln a(a^x-1)$。因 $a>1$，$h'<0$ 当 $x<0$，$h'=0$ 当 $x=0$，$h'>0$ 当 $x>0$。故在 $(-\\infty,0)$ 递减、在 $(0,+\\infty)$ 递增。",
+          "(2) 解析 两曲线在相应点的切线斜率分别为 $a^{x_1}\\ln a$ 与 $1/(x_2\\ln a)$。平行给出 $a^{x_1}\\ln a=1/(x_2\\ln a)$，即 $x_2a^{x_1}(\\ln a)^2=1$。取对数并整理：$x_1\\ln a+\\ln x_2+2\\ln\\ln a=0$。而 $g(x_2)=\\ln x_2/\\ln a$，两边除以 $\\ln a$ 得所证关系。",
+          "(3) 解析 设 $f$ 在 $x=u$ 处的切线与 $g$ 在 $x=v$ 处的切线重合，记 $L=\\ln a>0$。斜率相等给出 $v=1/(a^uL^2)$。截距相等条件为\n$$a^u(1-uL)=\\frac{\\ln v-1}{L}.$$\n令 $t=uL$，并用 $\\ln v=-t-2\\ln L$，可化为\n$$F(t)=Le^t(1-t)+t+2\\ln L+1=0.$$\n当 $t\\to-\\infty$ 时，$F(t)\\to-\\infty$；而 $F(1)=2+2\\ln L\\ge0$，因为 $L=\\ln a\\ge1/e$。由连续性，存在 $t\\le1$ 使 $F(t)=0$。取 $u=t/L$ 及 $v=1/(a^uL^2)>0$，两曲线在对应点的切线斜率、截距都相同，故存在共同切线。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-tjw-20",
+    "year": 2018,
+    "region": "天津",
+    "exam": "2018 年 天津卷文 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列",
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)=(x-t_1)(x-t_2)(x-t_3)$，其中 $t_1,t_2,t_3\\in\\mathbb R$，且 $t_1,t_2,t_3$ 是公差为 $d$ 的等差数列。 (1) 若 $t_2=0,d=1$，求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程； (2) 若 $d=3$，求 $f(x)$ 的极值； (3) 若曲线 $y=f(x)$ 与直线 $y=-(x-t_2)-6\\sqrt3$ 有三个互异的公共点，求 $d$ 的取值范围。",
+    "options": [],
+    "answer": "（1）$y=-x$；（2）极大值为 $6\\sqrt3$，极小值为 $-6\\sqrt3$；（3）$(-\\infty,-\\sqrt{10})\\cup(\\sqrt{10},+\\infty)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $t_1=t_2-d$，$t_3=t_2+d$。\n令 $u=x-t_2$，则 $f(x)=u(u+d)(u-d)=u^3-d^2 u=(x-t_2)^3-d^2(x-t_2)$。\n求导得 $f'(x)=3(x-t_2)^2-d^2$。",
+          "(1) 解析 若 $t_2=0,d=1$，则 $f(x)=x^3-x$。\n切点为 $(0,f(0))=(0,0)$。\n切线斜率为 $k=f'(0)=3\\times 0^2-1^2=-1$。\n故曲线在点 $(0,f(0))$ 处的切线方程为 $y-0=-1(x-0)$，即 $y=-x$（或 $x+y=0$）。",
+          "(2) 解析 若 $d=3$，则 $f(x)=(x-t_2)^3-9(x-t_2)$。\n$f'(x)=3(x-t_2)^2-9=3[(x-t_2)^2-3]$。\n令 $f'(x)=0$，解得 $x=t_2-\\sqrt3$ 或 $x=t_2+\\sqrt3$。\n列表分析单调性：\n当 $x<t_2-\\sqrt3$ 时，$f'(x)>0$，$f(x)$ 单调递增；\n当 $t_2-\\sqrt3<x<t_2+\\sqrt3$ 时，$f'(x)<0$，$f(x)$ 单调递减；\n当 $x>t_2+\\sqrt3$ 时，$f'(x)>0$，$f(x)$ 单调递增。\n因此，$f(x)$ 在 $x=t_2-\\sqrt3$ 处取得极大值，极大值为\n$$f(t_2-\\sqrt3)=(-\\sqrt3)^3-9(-\\sqrt3)=-3\\sqrt3+9\\sqrt3=6\\sqrt3;$$\n在 $x=t_2+\\sqrt3$ 处取得极小值，极小值为\n$$f(t_2+\\sqrt3)=(\\sqrt3)^3-9(\\sqrt3)=3\\sqrt3-9\\sqrt3=-6\\sqrt3.$$",
+          "(3) 解析 曲线 $y=f(x)$ 与直线 $y=-(x-t_2)-6\\sqrt3$ 的公共点横坐标满足方程\n$$(x-t_2)^3-d^2(x-t_2)=-(x-t_2)-6\\sqrt3.$$\n令 $u=x-t_2$，方程化为 $u^3-(d^2-1)u+6\\sqrt3=0$。\n设 $g(u)=u^3-(d^2-1)u+6\\sqrt3$。\n原曲线与直线有三个互异公共点，等价于方程 $g(u)=0$ 有三个互异实根。\n求导得 $g'(u)=3u^2-(d^2-1)$。\n若 $d^2-1\\leqslant 0$，则 $g'(u)\\geqslant 0$，$g(u)$ 在 $\\mathbb R$ 上单调递增，最多只有一个实根，不合题意。\n因此必须 $d^2-1>0$。\n令 $g'(u)=0$，得极值点 $u_1=-\\sqrt{\\frac{d^2-1}{3}}$，$u_2=\\sqrt{\\frac{d^2-1}{3}}$。\n此时 $g(u)$ 在 $u_1$ 处取得极大值，在 $u_2$ 处取得极小值。\n方程 $g(u)=0$ 有三个互异实根的充要条件是极大值为正且极小值为负，即\n$$g\\left(\\sqrt{\\frac{d^2-1}{3}}\\right)<0\\quad\\text{且}\\quad g\\left(-\\sqrt{\\frac{d^2-1}{3}}\\right)>0.$$\n计算极小值：\n$$g\\left(\\sqrt{\\frac{d^2-1}{3}}\\right)=\\left(\\sqrt{\\frac{d^2-1}{3}}\\right)^3-(d^2-1)\\sqrt{\\frac{d^2-1}{3}}+6\\sqrt3=-\\frac23(d^2-1)\\sqrt{\\frac{d^2-1}{3}}+6\\sqrt3<0,$$\n即\n$$\\frac23(d^2-1)\\sqrt{\\frac{d^2-1}{3}}>6\\sqrt3\\iff (d^2-1)\\sqrt{\\frac{d^2-1}{3}}>9\\sqrt3\\iff\\left(\\frac{d^2-1}{3}\\right)^{\\frac32}>3\\sqrt3=3^{\\frac32}.$$\n两边平方得 $\\left(\\frac{d^2-1}{3}\\right)^3>27\\implies \\frac{d^2-1}{3}>3\\implies d^2-1>9\\implies d^2>10$。\n当 $d^2>10$ 时，易验极大值 $g(u_1)=\\frac23(d^2-1)\\sqrt{\\frac{d^2-1}{3}}+6\\sqrt3>0$ 恒成立。\n由 $d^2>10$ 解得 $d>\\sqrt{10}$ 或 $d<-\\sqrt{10}$。\n因此，$d$ 的取值范围是 $(-\\infty,-\\sqrt{10})\\cup(\\sqrt{10},+\\infty)$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E5%8D%B7%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-zj-20",
+    "year": 2018,
+    "region": "浙江",
+    "exam": "2018 年 浙江 高考真题",
+    "number": "20",
+    "type": "解答",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "（本小题满分 15 分）： 已知等比数列 $\\{a_n\\}$ 的公比 $q > 1$，且 $a_3 + a_4 + a_5 = 28$，$a_4 + 2$ 是 $a_3, a_5$ 的等差中项。数列 $\\{b_n\\}$ 满足 $b_1 = 1$，数列 $\\{(b_{n+1} - b_n)a_n\\}$ 的前 $n$ 项和为 $2n^2 + n$。 (1) 求 $q$ 的值； (2) 求数列 $\\{b_n\\}$ 的通项公式。",
+    "options": [],
+    "answer": "（1）$q = 2$；（2）$b_n = 15 - \\dfrac{4n + 3}{2^{n-2}}$（或 $15 - \\dfrac{8n + 6}{2^{n-1}}$）",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "等比数列 $\\{a_n\\}$ 的公比 $q > 1$。\n已知 $a_3 + a_4 + a_5 = 28$，$a_4 + 2$ 是 $a_3, a_5$ 的等差中项。\n数列 $\\{b_n\\}$ 满足 $b_1 = 1$，数列 $\\{(b_{n+1} - b_n)a_n\\}$ 的前 $n$ 项和为 $S_n = 2n^2 + n$。",
+          "(1) 解析 由等差中项性质：\n$$a_3 + a_5 = 2(a_4 + 2) = 2a_4 + 4.$$\n代入 $a_3 + a_4 + a_5 = 28$：\n$$(2a_4 + 4) + a_4 = 28 \\implies 3a_4 = 24 \\implies a_4 = 8.$$\n从而：\n$$a_3 + a_5 = 28 - 8 = 20.$$\n用公比 $q$ 表示：$a_3 = \\dfrac{a_4}{q} = \\dfrac{8}{q}$，$a_5 = a_4 q = 8q$。\n代入得：\n$$\\dfrac{8}{q} + 8q = 20 \\implies 8q^2 - 20q + 8 = 0 \\implies 2q^2 - 5q + 2 = 0.$$\n分解因式：$(2q - 1)(q - 2) = 0$。\n因为 $q > 1$，所以 $q = 2$。",
+          "(2) 解析 由 $a_4 = 8$ 且 $q = 2$，可得首项 $a_1 = \\dfrac{a_4}{q^3} = \\dfrac{8}{8} = 1$。\n故数列 $\\{a_n\\}$ 的通项公式为 $a_n = 2^{n-1}$。\n设 $c_n = (b_{n+1} - b_n)a_n$，其前 $n$ 项和为 $S_n = 2n^2 + n$。\n当 $n = 1$ 时，$c_1 = S_1 = 2 \\times 1^2 + 1 = 3$；\n当 $n \\geqslant 2$ 时：\n$$c_n = S_n - S_{n-1} = (2n^2 + n) - [2(n-1)^2 + (n-1)] = 4n - 1.$$\n当 $n = 1$ 时，$4 \\times 1 - 1 = 3 = c_1$，故对任意 $n \\geqslant 1$ 均有：\n$$c_n = (b_{n+1} - b_n)2^{n-1} = 4n - 1 \\implies b_{n+1} - b_n = \\dfrac{4n - 1}{2^{n-1}}.$$\n当 $n \\geqslant 2$ 时，采用累加法：\n$$b_n = b_1 + \\sum_{k=1}^{n-1} (b_{k+1} - b_k) = 1 + \\sum_{k=1}^{n-1} \\dfrac{4k - 1}{2^{k-1}}.$$\n设 $T_{n-1} = \\sum_{k=1}^{n-1} \\dfrac{4k - 1}{2^{k-1}}$。\n展开：\n$$T_{n-1} = 3 + \\dfrac{7}{2} + \\dfrac{11}{4} + \\cdots + \\dfrac{4n - 5}{2^{n-2}}.$$\n同乘 $\\dfrac12$：\n$$\\dfrac12 T_{n-1} = \\dfrac{3}{2} + \\dfrac{7}{4} + \\cdots + \\dfrac{4n - 9}{2^{n-2}} + \\dfrac{4n - 5}{2^{n-1}}.$$\n两式错位相减：\n$$\\begin{aligned}\n\\dfrac12 T_{n-1} &= 3 + \\left[\\dfrac{4}{2} + \\dfrac{4}{4} + \\cdots + \\dfrac{4}{2^{n-2}}\\right] - \\dfrac{4n - 5}{2^{n-1}} \\\\\n&= 3 + \\dfrac{2\\left(1 - \\dfrac{1}{2^{n-2}}\\right)}{1 - \\dfrac12} - \\dfrac{4n - 5}{2^{n-1}} \\\\\n&= 3 + 4\\left(1 - \\dfrac{1}{2^{n-2}}\\right) - \\dfrac{4n - 5}{2^{n-1}} \\\\\n&= 7 - \\dfrac{8}{2^{n-1}} - \\dfrac{4n - 5}{2^{n-1}} \\\\\n&= 7 - \\dfrac{4n + 3}{2^{n-1}}.\n\\end{aligned}$$\n两端同乘 2：\n$$T_{n-1} = 14 - \\dfrac{4n + 3}{2^{n-2}}.$$\n因此：\n$$b_n = 1 + T_{n-1} = 15 - \\dfrac{4n + 3}{2^{n-2}}.$$\n当 $n = 1$ 时，$b_1 = 15 - \\dfrac{4 \\times 1 + 3}{2^{-1}} = 15 - 14 = 1$，满足题意。\n故数列 $\\{b_n\\}$ 的通项公式为：\n$$b_n = 15 - \\dfrac{4n + 3}{2^{n-2}}\\quad (n \\in \\mathbf N^*).$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1l-21",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（理科）高考数学真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\dfrac1x-x+a\\ln x$。 (1) 讨论 $f(x)$ 的单调性； (2) 若 $f(x)$ 存在两个极值点 $x_1$，$x_2$，证明：$\\dfrac{f\\left(x_1\\right)-f\\left(x_2\\right)}{x_1-x_2}<a-2$。",
+    "options": [],
+    "answer": "（1）$f'(x)=-\\dfrac{x^{2}-ax+1}{x^{2}}$。$a\\le2$：$x^{2}-ax+1\\ge0$ 恒成立，$f$ 在 $(0,+\\infty)$ 单调递减；$a>2$：设两根 $x_{1,2}=\\dfrac{a\\mp\\sqrt{a^{2}-4}}2$，则 $f$ 在 $\\left(0,x_1\\right)$ 递减、$\\left(x_1,x_2\\right)$ 递增、$\\left(x_2,+\\infty\\right)$ 递减；（2）见解析",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 讨论 $f(x)$ 的单调性\n\n$$f'(x)=-\\frac1{x^{2}}-1+\\frac ax=\\frac{-1-x^{2}+ax}{x^{2}}=-\\frac{x^{2}-ax+1}{x^{2}}$$\n\n因 $x^{2}>0$，$f'$ 的符号与 $g(x)=x^{2}-ax+1$ 相反。\n\n判别式 $\\Delta=a^{2}-4$。\n\n情形一：$a\\le2$。\n\n若 $-2\\le a\\le2$：$\\Delta\\le0$，$g(x)\\ge0$ 恒成立；\n若 $a<-2$：$g$ 的对称轴 $x=\\dfrac a2<-1<0$，而定义域是 $x>0$，故在定义域上 $g$ 单调递增，$g(x)>g(0)=1>0$。\n\n两种情况下都有 $g(x)\\ge0$，故 $f'(x)\\le0$：\n\n$f(x)$ 在 $(0,+\\infty)$ 上单调递减。\n\n情形二：$a>2$。\n\n$\\Delta>0$，$g$ 有两个不同实根",
+          "$$x_1=\\frac{a-\\sqrt{a^{2}-4}}2,\\qquad x_2=\\frac{a+\\sqrt{a^{2}-4}}2$$\n\n由韦达定理 $x_1+x_2=a>0$，$x_1x_2=1>0$，故两根均为正数，都在定义域内，且 $0<x_1<1<x_2$。\n\n$g$ 开口向上：在 $\\left(x_1,x_2\\right)$ 内 $g<0$，其余 $g>0$。因 $f'$ 与 $g$ 反号：\n\n$f(x)$ 在 $\\left(0,x_1\\right)$ 上单调递减；\n$f(x)$ 在 $\\left(x_1,x_2\\right)$ 上单调递增；\n$f(x)$ 在 $\\left(x_2,+\\infty\\right)$ 上单调递减。\n(2) 证明 $\\dfrac{f\\left(x_1\\right)-f\\left(x_2\\right)}{x_1-x_2}<a-2$\n\n由 (1) 知，存在两个极值点当且仅当 $a>2$，且",
+          "$$x_1+x_2=a,\\qquad x_1x_2=1$$\n\n第一步：化简差商。\n\n$$f\\left(x_1\\right)-f\\left(x_2\\right)=\\left(\\frac1{x_1}-\\frac1{x_2}\\right)-\\left(x_1-x_2\\right)+a\\left(\\ln x_1-\\ln x_2\\right)$$\n\n第一个括号利用 $x_1x_2=1$：\n\n$$\\frac1{x_1}-\\frac1{x_2}=\\frac{x_2-x_1}{x_1x_2}=x_2-x_1=-\\left(x_1-x_2\\right)$$\n\n于是\n\n$$f\\left(x_1\\right)-f\\left(x_2\\right)=-2\\left(x_1-x_2\\right)+a\\left(\\ln x_1-\\ln x_2\\right)$$\n\n两边同除以 $x_1-x_2$（$\\ne0$）：",
+          "$$\\frac{f\\left(x_1\\right)-f\\left(x_2\\right)}{x_1-x_2}=-2+a\\cdot\\frac{\\ln x_1-\\ln x_2}{x_1-x_2}$$\n\n第二步：把目标不等式化简。 要证它 $<a-2$，即证\n\n$$a\\cdot\\frac{\\ln x_1-\\ln x_2}{x_1-x_2}<a$$\n\n由 $a>2>0$，两边同除 $a$，只需证\n\n$$\\frac{\\ln x_1-\\ln x_2}{x_1-x_2}<1$$\n\n第三步：证明这个不等式。 不妨设 $x_1<x_2$（由 $x_1x_2=1$ 知 $0<x_1<1<x_2$）。此时 $x_1-x_2<0$，不等式变号为\n\n$$\\ln x_1-\\ln x_2>x_1-x_2$$\n\n第四步：换元。 由 $x_1x_2=1$ 可设\n\n$$x_1=s,\\qquad x_2=\\frac1s,\\qquad s\\in(0,1)$$\n\n代入要证的式子：",
+          "$$\\ln s-\\ln\\frac1s>s-\\frac1s\\ \\Longleftrightarrow\\ 2\\ln s-s+\\frac1s>0$$\n\n第五步：构造函数。 令\n\n$$h(s)=2\\ln s-s+\\frac1s,\\qquad s\\in(0,1)$$\n\n求导：\n\n$$h'(s)=\\frac2s-1-\\frac1{s^{2}}=\\frac{2s-s^{2}-1}{s^{2}}=-\\frac{(s-1)^{2}}{s^{2}}\\le0$$\n\n且仅在 $s=1$ 处取等，故 $h$ 在 $(0,1]$ 上严格单调递减。又\n\n$$h(1)=2\\ln1-1+1=0$$\n\n所以对一切 $s\\in(0,1)$：\n\n$$h(s)>h(1)=0$$",
+          "这正是第四步所需的不等式。逐步回溯，原不等式成立。$\\blacksquare$\n方法提示：本题是导数压轴的经典结构，三个关键动作：\n1. 韦达定理提取两个极值点的关系（$x_1x_2=1$ 是本题的灵魂，它让 $\\dfrac1{x_1}-\\dfrac1{x_2}$ 直接变成 $-\\left(x_1-x_2\\right)$）；\n2. 把含两个变量的不等式化成一个变量（这里用 $x_2=\\dfrac1{x_1}$ 换元，是“极值点偏移”类问题的通用手法）；\n3. 构造函数 $h$ 并证明其单调性，通常导数会恰好凑成完全平方 —— 本题 $h'(s)=-\\dfrac{(s-1)^{2}}{s^{2}}$ 就是这样。\n若在第三步忘了“除以负数要变号”，后面的推导会全部反向，这是本题最常见的失分点。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n1w-21",
+    "year": 2018,
+    "region": "全国Ⅰ卷",
+    "exam": "2018 年全国 I 卷（文科）高考数学真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=a\\mathrm e^{x}-\\ln x-1$。 (1) 设 $x=2$ 是 $f(x)$ 的极值点，求 $a$，并求 $f(x)$ 的单调区间； (2) 证明：当 $a\\ge\\dfrac1{\\mathrm e}$ 时，$f(x)\\ge0$。",
+    "options": [],
+    "answer": "（1）$a=\\dfrac1{2\\mathrm e^{2}}$；减区间 $(0,2)$，增区间 $(2,+\\infty)$；（2）见解析",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 设 $x=2$ 是 $f(x)$ 的极值点，求 $a$ 并求单调区间\n\n$$f'(x)=a\\mathrm e^{x}-\\frac1x$$\n\n由极值点定 $a$：\n\n$$f'(2)=a\\mathrm e^{2}-\\frac12=0\\ \\Longrightarrow\\ a=\\frac1{2\\mathrm e^{2}}$$\n\n代回并判断单调性：\n\n$$f'(x)=\\frac1{2\\mathrm e^{2}}\\mathrm e^{x}-\\frac1x=\\frac{\\mathrm e^{x-2}}2-\\frac1x$$",
+          "关键观察：在 $(0,+\\infty)$ 上，$\\dfrac{\\mathrm e^{x-2}}2$ 单调递增，$-\\dfrac1x$ 也单调递增（因为 $\\dfrac1x$ 递减），两个增函数之和仍是增函数，故 $f'(x)$ 在 $(0,+\\infty)$ 上严格单调递增。\n\n又 $f'(2)=\\dfrac{\\mathrm e^{0}}2-\\dfrac12=0$，所以 $x=2$ 是 $f'$ 的唯一变号点：\n\n$x\\in(0,2)$ 时 $f'(x)<0$，$f$ 单调递减；\n$x\\in(2,+\\infty)$ 时 $f'(x)>0$，$f$ 单调递增。",
+          "（这也验证了 $x=2$ 确实是极小值点。）\n(2) 证明：当 $a\\ge\\dfrac1{\\mathrm e}$ 时，$f(x)\\ge0$\n\n第一步：放缩，把参数消掉。\n\n因 $\\mathrm e^{x}>0$，当 $a\\ge\\dfrac1{\\mathrm e}$ 时\n\n$$f(x)=a\\mathrm e^{x}-\\ln x-1\\ \\ge\\ \\frac1{\\mathrm e}\\mathrm e^{x}-\\ln x-1=\\mathrm e^{x-1}-\\ln x-1$$\n\n于是只需证明右边这个不含参数的函数非负。令",
+          "$$g(x)=\\mathrm e^{x-1}-\\ln x-1,\\qquad x>0$$\n\n第二步：求 $g$ 的最小值。\n\n$$g'(x)=\\mathrm e^{x-1}-\\frac1x$$\n\n与 (1) 同理，$\\mathrm e^{x-1}$ 与 $-\\dfrac1x$ 都在 $(0,+\\infty)$ 上递增，故 $g'$ 严格递增。又\n\n$$g'(1)=\\mathrm e^{0}-1=1-1=0$$\n\n所以：\n\n$x\\in(0,1)$ 时 $g'(x)<0$，$g$ 递减；\n$x\\in(1,+\\infty)$ 时 $g'(x)>0$，$g$ 递增。",
+          "$x=1$ 是 $g$ 的唯一极小值点，也是最小值点：\n\n$$g_{\\min}=g(1)=\\mathrm e^{0}-\\ln1-1=1-0-1=0$$\n\n第三步：收尾。\n\n$$g(x)\\ge0\\ \\Longrightarrow\\ f(x)\\ge g(x)\\ge0\\qquad\\blacksquare$$",
+          "（等号仅当 $a=\\dfrac1{\\mathrm e}$ 且 $x=1$ 时同时取到。）\n方法提示：含参不等式恒成立的证明，第一步永远是想办法把参数去掉 —— 本题用 $a\\ge\\dfrac1{\\mathrm e}$ 直接放缩到最不利的情形 $a=\\dfrac1{\\mathrm e}$，问题就变成了一个确定函数的最值问题。\n另一个反复出现的技巧是判断 $f'$ 的单调性：$\\mathrm e^{x}$ 型加 $-\\dfrac1x$ 型必然是增函数，所以 $f'$ 至多一个零点，一旦找到就能直接确定 $f$ 的“先减后增”结构，完全不需要再求二阶导数。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2l-21",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2理 高考真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "（本小题满分 12 分）： 已知函数 $f(x)=\\mathrm e^x-ax^2$。 (1) 若 $a=1$，证明：当 $x\\geqslant 0$ 时，$f(x)\\geqslant 1$； (2) 若 $f(x)$ 在 $(0,+\\infty)$ 只有一个零点，求 $a$。",
+    "options": [],
+    "answer": "（1）证明见解析；（2）$\\dfrac{\\mathrm e^2}{4}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 当 $a=1$ 时，$f(x) = \\mathrm e^x - x^2$。\n求导得 $f'(x) = \\mathrm e^x - 2x$。\n再求导得 $f''(x) = \\mathrm e^x - 2$。\n当 $x\\in[0, \\ln 2)$ 时，$f''(x)<0$，$f'(x)$ 单调递减；\n当 $x\\in(\\ln 2, +\\infty)$ 时，$f''(x)>0$，$f'(x)$ 单调递增。\n所以 $f'(x)$ 在 $x=\\ln 2$ 处取得极小值，也是在 $[0,+\\infty)$ 上的最小值。\n因为 $f'(\\ln 2) = \\mathrm e^{\\ln 2} - 2\\ln 2 = 2 - 2\\ln 2 = 2(1-\\ln 2) > 0$，\n所以对任意 $x\\geqslant 0$，都有 $f'(x) > 0$。\n故 $f(x)$ 在 $[0,+\\infty)$ 上单调递增。\n因此当 $x\\geqslant 0$ 时，$f(x) \\geqslant f(0) = \\mathrm e^0 - 0^2 = 1$。",
+          "(2) 解析 $f(x) = \\mathrm e^x - ax^2 = 0$ 在 $(0,+\\infty)$ 只有一个零点。\n因为 $x>0$，等价于方程 $a = \\dfrac{\\mathrm e^x}{x^2}$ 在 $(0,+\\infty)$ 只有一个实数解。\n设函数 $g(x) = \\dfrac{\\mathrm e^x}{x^2}$ ($x>0$)。\n求导得：\n$$g'(x) = \\dfrac{\\mathrm e^x x^2 - \\mathrm e^x(2x)}{x^4} = \\dfrac{\\mathrm e^x(x-2)}{x^3}.$$\n当 $x\\in(0,2)$ 时，$g'(x)<0$，$g(x)$ 单调递减；\n当 $x\\in(2,+\\infty)$ 时，$g'(x)>0$，$g(x)$ 单调递增。\n所以 $g(x)$ 在 $x=2$ 处取得极小值，也是最小值，且最小值为 $g(2) = \\dfrac{\\mathrm e^2}{4}$。\n又当 $x\\to 0^+$ 时，$g(x)\\to +\\infty$；当 $x\\to +\\infty$ 时，$g(x)\\to +\\infty$。\n结合图象可知：\n当 $a < \\dfrac{\\mathrm e^2}{4}$ 时，直线 $y=a$ 与曲线 $y=g(x)$ 无交点，函数 $f(x)$ 无零点；\n当 $a = \\dfrac{\\mathrm e^2}{4}$ 时，直线 $y=a$ 与曲线 $y=g(x)$ 恰有一个交点（切点），函数 $f(x)$ 只有一个零点；\n当 $a > \\dfrac{\\mathrm e^2}{4}$ 时，直线 $y=a$ 与曲线 $y=g(x)$ 有两个交点，函数 $f(x)$ 有两个零点。\n综上，$f(x)$ 在 $(0,+\\infty)$ 只有一个零点时，$a = \\dfrac{\\mathrm e^2}{4}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n2w-21",
+    "year": 2018,
+    "region": "全国Ⅱ卷",
+    "exam": "2018 年 全国2文 高考真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\dfrac13 x^3-a(x^2+x+1)$。 (1) 若 $a=3$，求 $f(x)$ 的单调区间； (2) 证明：$f(x)$ 只有一个零点。",
+    "options": [],
+    "answer": "（1）单调递增区间为 $(-\\infty, 3-2\\sqrt3)$ 和 $(3+2\\sqrt3, +\\infty)$，单调递减区间为 $(3-2\\sqrt3, 3+2\\sqrt3)$；（2）证明见解析",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 当 $a=3$ 时，$f(x) = \\dfrac13 x^3 - 3(x^2+x+1) = \\dfrac13 x^3 - 3x^2 - 3x - 3$。\n求导得 $f'(x) = x^2-6x-3$。\n令 $f'(x)=0$，解得 $x = 3-2\\sqrt3$ 或 $x = 3+2\\sqrt3$。\n当 $x\\in(-\\infty, 3-2\\sqrt3)$ 或 $x\\in(3+2\\sqrt3, +\\infty)$ 时，$f'(x)>0$；\n当 $x\\in(3-2\\sqrt3, 3+2\\sqrt3)$ 时，$f'(x)<0$。\n故 $f(x)$ 的单调递增区间为 $(-\\infty, 3-2\\sqrt3)$ 和 $(3+2\\sqrt3, +\\infty)$，单调递减区间为 $(3-2\\sqrt3, 3+2\\sqrt3)$。",
+          "(2) 解析 因为 $x^2+x+1 = \\left(x+\\dfrac12\\right)^2+\\dfrac34 > 0$ 恒成立，\n所以方程 $f(x)=0 \\iff \\dfrac13 x^3 - a(x^2+x+1) = 0 \\iff \\dfrac{x^3}{x^2+x+1} = 3a$。\n设函数 $g(x) = \\dfrac{x^3}{x^2+x+1}$，其定义域为 $\\mathbb R$。\n求导得：\n$$g'(x) = \\dfrac{3x^2(x^2+x+1) - x^3(2x+1)}{(x^2+x+1)^2} = \\dfrac{x^4+2x^3+3x^2}{(x^2+x+1)^2} = \\dfrac{x^2(x^2+2x+3)}{(x^2+x+1)^2}.$$\n因为 $x^2+2x+3 = (x+1)^2+2 > 0$，所以当 $x\\ne 0$ 时，$g'(x)>0$，且仅当 $x=0$ 时 $g'(0)=0$。\n故 $g(x)$ 在 $(-\\infty, +\\infty)$ 上严格单调递增。\n又当 $x\\to -\\infty$ 时，$g(x)\\to -\\infty$；当 $x\\to +\\infty$ 时，$g(x)\\to +\\infty$。\n因此对于任意实数 $a$，直线 $y=3a$ 与曲线 $y=g(x)$ 恒有且仅有一个公共点，即方程 $g(x)=3a$ 有且仅有一个实数解。\n综上，$f(x)$ 只有一个零点。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n3l-21",
+    "year": 2018,
+    "region": "全国Ⅲ卷",
+    "exam": "2018 年 全国3理 高考真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "（本小题满分 12 分）： 已知函数 $f(x) = (2 + x + ax^2)\\ln(1 + x) - 2x$。 (1) 若 $a = 0$，证明：当 $-1 < x < 0$ 时，$f(x) < 0$；当 $x > 0$ 时，$f(x) > 0$； (2) 若 $x = 0$ 是 $f(x)$ 的极大值点，求 $a$。",
+    "options": [],
+    "answer": "（1）证明见解析；（2）$a = -\\dfrac16$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 证明：当 $a = 0$ 时，$f(x) = (2 + x)\\ln(1 + x) - 2x$。\n函数的定义域为 $(-1, +\\infty)$。\n求导得：\n$$f'(x) = \\ln(1 + x) + (2 + x)\\cdot\\dfrac{1}{1 + x} - 2 = \\ln(1 + x) + \\dfrac{1 + x + 1}{1 + x} - 2 = \\ln(1 + x) + \\dfrac{1}{1 + x} - 1.$$\n令 $g(x) = f'(x) = \\ln(1 + x) + \\dfrac{1}{1 + x} - 1$。\n对 $g(x)$ 求导得：\n$$g'(x) = \\dfrac{1}{1 + x} - \\dfrac{1}{(1 + x)^2} = \\dfrac{x}{(1 + x)^2}.$$\n当 $-1 < x < 0$ 时，$g'(x) < 0$，$g(x)$ 在 $(-1, 0)$ 上单调递减；\n当 $x > 0$ 时，$g'(x) > 0$，$g(x)$ 在 $(0, +\\infty)$ 上单调递增。\n所以当 $x = 0$ 时，$g(x)$ 取得最小值 $g(0) = \\ln 1 + 1 - 1 = 0$。\n因此在区间 $(-1, +\\infty)$ 上，$f'(x) = g(x) \\geqslant g(0) = 0$ 恒成立，且仅当 $x = 0$ 时等号成立。\n所以函数 $f(x)$ 在 $(-1, +\\infty)$ 上严格单调递增。\n又 $f(0) = (2 + 0)\\ln 1 - 0 = 0$。\n所以当 $-1 < x < 0$ 时，$f(x) < f(0) = 0$；\n当 $x > 0$ 时，$f(x) > f(0) = 0$。",
+          "(2) 解析 函数 $f(x) = (2 + x + ax^2)\\ln(1 + x) - 2x$ 在定义域 $(-1, +\\infty)$ 上可导。\n求导得：\n$$f'(x) = (1 + 2ax)\\ln(1 + x) + \\dfrac{2 + x + ax^2}{1 + x} - 2$$\n$$= (1 + 2ax)\\ln(1 + x) + \\dfrac{2 + x + ax^2 - 2(1 + x)}{1 + x}$$\n$$= (1 + 2ax)\\ln(1 + x) + \\dfrac{ax^2 - x}{1 + x}.$$\n注意到 $f'(0) = \\ln 1 + 0 = 0$。\n对 $f'(x)$ 在 $x = 0$ 附近进行泰勒展开分析：\n当 $x \\to 0$ 时，\n$$\\ln(1 + x) = x - \\dfrac12 x^2 + \\dfrac13 x^3 + o(x^3),$$\n$$(1 + 2ax)\\ln(1 + x) = (1 + 2ax)\\left(x - \\dfrac12 x^2 + \\dfrac13 x^3 + o(x^3)\\right)$$\n$$= x + \\left(2a - \\dfrac12\\right)x^2 + \\left(\\dfrac13 - a\\right)x^3 + o(x^3).$$\n又 $\\dfrac{1}{1 + x} = 1 - x + x^2 + o(x^2)$，所以\n$$\\dfrac{ax^2 - x}{1 + x} = (ax^2 - x)(1 - x + x^2 + o(x^2))$$\n$$= -x + (a + 1)x^2 - (a + 1)x^3 + o(x^3).$$\n将两部分相加，得\n$$f'(x) = \\left(3a + \\dfrac12\\right)x^2 - \\left(2a + \\dfrac23\\right)x^3 + o(x^3).$$\n若 $3a + \\dfrac12 \\neq 0$：\n当 $3a + \\dfrac12 > 0$ 时，在 $x = 0$ 的充分小邻域内，$f'(x) \\approx \\left(3a + \\dfrac12\\right)x^2 > 0$，导数在 $x = 0$ 两侧均大于零，$f(x)$ 严格递增，$x = 0$ 不是极值点；\n当 $3a + \\dfrac12 < 0$ 时，在 $x = 0$ 的充分小邻域内，$f'(x) \\approx \\left(3a + \\dfrac12\\right)x^2 < 0$，导数在 $x = 0$ 两侧均小于零，$f(x)$ 严格递减，$x = 0$ 不是极值点。\n因此，若 $x = 0$ 是极值点，必有 $x^2$ 项的系数为零，即\n$$3a + \\dfrac12 = 0 \\implies a = -\\dfrac16.$$\n当 $a = -\\dfrac16$ 时，\n$$-\\left(2a + \\dfrac23\\right) = -\\left(2\\times\\left(-\\dfrac16\\right) + \\dfrac23\\right) = -\\left(-\\dfrac13 + \\dfrac23\\right) = -\\dfrac13 < 0.$$\n于是 $f'(x) = -\\dfrac13 x^3 + o(x^3)$。\n当 $x$ 充分小且 $x < 0$ 时，$x^3 < 0 \\implies f'(x) > 0$；\n当 $x$ 充分小且 $x > 0$ 时，$x^3 > 0 \\implies f'(x) < 0$。\n函数 $f(x)$ 在 $x = 0$ 处先增后减，因此 $x = 0$ 是 $f(x)$ 的极大值点。\n综上，所求 $a = -\\dfrac16$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-n3w-21",
+    "year": 2018,
+    "region": "全国Ⅲ卷",
+    "exam": "2018 年 全国3文 高考真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "（本小题满分 12 分）： 已知函数 $f(x) = \\dfrac{ax^2 + x - 1}{\\mathrm e^x}$。 (1) 求曲线 $y = f(x)$ 在点 $(0, -1)$ 处的切线方程； (2) 证明：当 $a \\geqslant 1$ 时，$f(x) + \\mathrm e \\geqslant 0$。",
+    "options": [],
+    "answer": "（1）$y = 2x - 1$（或 $2x - y - 1 = 0$）；（2）证明见解析。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析 函数 $f(x) = \\dfrac{ax^2 + x - 1}{\\mathrm e^x}$。\n求导数得：\n$$f'(x) = \\dfrac{(2ax + 1)\\mathrm e^x - (ax^2 + x - 1)\\mathrm e^x}{(\\mathrm e^x)^2} = \\dfrac{-ax^2 + (2a - 1)x + 2}{\\mathrm e^x}.$$\n在点 $(0, -1)$ 处的切线斜率为 $k = f'(0) = \\dfrac{2}{\\mathrm e^0} = 2$。\n由点斜式可得切线方程为 $y - (-1) = 2(x - 0)$，即 $y = 2x - 1$（或 $2x - y - 1 = 0$）。",
+          "(2) 解析 证明：要证明当 $a \\geqslant 1$ 时，$f(x) + \\mathrm e \\geqslant 0$，即证当 $a \\geqslant 1$ 时，$f(x) \\geqslant -\\mathrm e$。\n因为 $a \\geqslant 1$，$x^2 \\geqslant 0$，所以 $ax^2 + x - 1 \\geqslant x^2 + x - 1$。\n又 $\\mathrm e^x > 0$，所以\n$$f(x) = \\dfrac{ax^2 + x - 1}{\\mathrm e^x} \\geqslant \\dfrac{x^2 + x - 1}{\\mathrm e^x}.$$\n设函数 $g(x) = \\dfrac{x^2 + x - 1}{\\mathrm e^x}$。\n求导得：\n$$g'(x) = \\dfrac{(2x + 1)\\mathrm e^x - (x^2 + x - 1)\\mathrm e^x}{\\mathrm e^{2x}} = \\dfrac{-x^2 + x + 2}{\\mathrm e^x} = -\\dfrac{(x - 2)(x + 1)}{\\mathrm e^x}.$$\n令 $g'(x) = 0$，解得驻点 $x_1 = -1$，$x_2 = 2$。\n当 $x \\in (-\\infty, -1)$ 时，$g'(x) < 0$，$g(x)$ 单调递减；\n当 $x \\in (-1, 2)$ 时，$g'(x) > 0$，$g(x)$ 单调递增；\n当 $x \\in (2, +\\infty)$ 时，$g'(x) < 0$，$g(x)$ 单调递减。\n当 $x \\to +\\infty$ 时，由洛必达法则可知 $g(x) \\to 0$；\n当 $x \\to -\\infty$ 时，$x^2 + x - 1 \\to +\\infty$，$\\mathrm e^x \\to 0^+$，故 $g(x) \\to +\\infty$。\n比较极小值与端点趋势可知，$g(x)$ 在 $x = -1$ 处取得极小值，也是全局最小值：\n$$g(-1) = \\dfrac{(-1)^2 + (-1) - 1}{\\mathrm e^{-1}} = \\dfrac{-1}{\\mathrm e^{-1}} = -\\mathrm e.$$\n因此对任意 $x \\in \\mathbb R$，恒有\n$$f(x) \\geqslant g(x) \\geqslant g(-1) = -\\mathrm e.$$\n所以 $f(x) + \\mathrm e \\geqslant 0$ 得证。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-sh-21",
+    "year": 2018,
+    "region": "上海",
+    "exam": "2018 年 上海 高考真题",
+    "number": "21",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "给定无穷数列 $\\{a_n\\}$，若无穷数列 $\\{b_n\\}$ 满足：对任意 $n \\in \\mathbf{N}^*$，都有 $|b_n - a_n| \\le 1$，则称 $\\{b_n\\}$ 与 $\\{a_n\\}$“接近”。 (1) 设 $\\{a_n\\}$ 是首项为 1，公比为 $\\dfrac{1}{2}$ 的等比数列，$b_n = a_{n+1} + 1$，$n \\in \\mathbf{N}^*$，判断数列 $\\{b_n\\}$ 是否与 $\\{a_n\\}$ 接近，并说明理由； (2) 设数列 $\\{a_n\\}$ 的前四项为：$a_1 = 1, a_2 = 2, a_3 = 4, a_4 = 8$，$\\{b_n\\}$ 是一个与 $\\{a_n\\}$ 接近的数列，记集合 $M = \\{x \\mid x = b_i, i = 1, 2, 3, 4\\}$，求 $M$ 中元素个数 $m$； (3) 已知 $\\{a_n\\}$ 是公差为 $d$ 的等差数列。若存在数列 $\\{b_n\\}$ 满足：$\\{b_n\\}$ 与 $\\{a_n\\}$ 接近，且在 $b_2 - b_1, b_3 - b_2, \\dots, b_{201} - b_{200}$ 中至少有 100 个为正数，求 $d$ 的取值范围。",
+    "options": [],
+    "answer": "（1）接近；（2）$m = 3$ 或 $4$；（3）$(-2, +\\infty)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 证明",
+          "因为 $\\{a_n\\}$ 是首项为 1，公比为 $\\dfrac{1}{2}$ 的等比数列，所以其通项公式为：\n$$a_n = \\left(\\frac{1}{2}\\right)^{n-1} \\quad (n \\in \\mathbf{N}^*).$$\n已知 $b_n = a_{n+1} + 1 = \\left(\\dfrac{1}{2}\\right)^n + 1$。\n则对任意 $n \\in \\mathbf{N}^*$：\n$$|b_n - a_n| = \\left|\\left(\\frac{1}{2}\\right)^n + 1 - \\left(\\frac{1}{2}\\right)^{n-1}\\right| = \\left|1 - \\left(\\frac{1}{2}\\right)^n\\right|.$$\n因为对任意 $n \\in \\mathbf{N}^*$，均有 $0 < \\left(\\dfrac{1}{2}\\right)^n \\le \\dfrac{1}{2}$，\n所以 $0 < 1 - \\left(\\dfrac{1}{2}\\right)^n < 1$。\n从而 $|b_n - a_n| < 1 \\le 1$ 对一切 $n \\in \\mathbf{N}^*$ 恒成立。\n根据定义，数列 $\\{b_n\\}$ 与 $\\{a_n\\}$ 接近。",
+          "(2) 解析",
+          "由题意，数列 $\\{b_n\\}$ 与 $\\{a_n\\}$ 接近，即对任意 $i \\in \\{1, 2, 3, 4\\}$，均有 $|b_i - a_i| \\le 1$，即 $a_i - 1 \\le b_i \\le a_i + 1$。\n代入前四项数值：\n$a_1 = 1 \\implies b_1 \\in [0, 2]$；\n$a_2 = 2 \\implies b_2 \\in [1, 3]$；\n$a_3 = 4 \\implies b_3 \\in [3, 5]$；\n$a_4 = 8 \\implies b_4 \\in [7, 9]$。\n由区间互斥性：\n因为 $[7, 9]$ 与 $[0, 2]$、$[1, 3]$、$[3, 5]$ 均无交集，所以 $b_4$ 与 $b_1, b_2, b_3$ 必不相等；\n因为 $[3, 5]$ 与 $[0, 2]$ 无交集，所以 $b_3$ 与 $b_1$ 必不相等。\n可能相等的项仅有：\n$b_1$ 与 $b_2$：$[0, 2] \\cap [1, 3] = [1, 2]$，两项可以相等；\n$b_2$ 与 $b_3$：$[1, 3] \\cap [3, 5] = \\{3\\}$，两项仅当 $b_2 = b_3 = 3$ 时可以相等。\n由于 $[0, 2] \\cap [1, 3] \\cap [3, 5] = [1, 2] \\cap \\{3\\} = \\varnothing$，所以 $b_1, b_2, b_3$ 不可能三者同时相等。\n因此集合 $M = \\{b_1, b_2, b_3, b_4\\}$ 中：\n若取 $b_1 = 1, b_2 = 2, b_3 = 4, b_4 = 8$，四个元素互不相等，此时集合中元素个数 $m = 4$；\n若取 $b_1 = 2, b_2 = 2, b_3 = 4, b_4 = 8$，此时 $b_1 = b_2 = 2$，集合 $M = \\{2, 4, 8\\}$ 中元素个数 $m = 3$；\n若取 $b_1 = 1, b_2 = 3, b_3 = 3, b_4 = 8$，此时 $b_2 = b_3 = 3$，集合 $M = \\{1, 3, 8\\}$ 中元素个数 $m = 3$。\n综上所述，$M$ 中元素的个数 $m$ 的可能值为 $3$ 或 $4$。",
+          "(3) 解析",
+          "等差数列 $\\{a_n\\}$ 通项为 $a_n = a_1 + (n - 1)d$。\n数列 $\\{b_n\\}$ 与 $\\{a_n\\}$ 接近，等价于对任意 $n \\in \\mathbf{N}^*$，满足：\n$$a_n - 1 \\le b_n \\le a_n + 1.$$\n对任意 $k \\in \\{1, 2, \\dots, 200\\}$，相邻项差分满足：\n$$b_{k+1} - b_k \\le (a_{k+1} + 1) - (a_k - 1) = a_{k+1} - a_k + 2 = d + 2.$$\n若 $d \\le -2$，则对一切 $k \\in \\{1, 2, \\dots, 200\\}$，均有：\n$$b_{k+1} - b_k \\le d + 2 \\le 0,$$\n即全部 200 个差分 $b_2 - b_1, b_3 - b_2, \\dots, b_{201} - b_{200}$ 均非正，不可能存在正数，矛盾。\n因此必有 $d > -2$。\n反之，当 $d > -2$ 时，构造数列 $\\{b_n\\}$ 如下：\n对于 $j = 1, 2, \\dots, 100$：\n令 $b_{2j-1} = a_{2j-1} - 1$，$b_{2j} = a_{2j} + 1$，且令 $b_{201} = a_{201} - 1$。\n对任意 $n \\in \\{1, 2, \\dots, 201\\}$，均有 $|b_n - a_n| = 1 \\le 1$；对 $n > 201$ 可令 $b_n = a_n$。\n考察其奇数位差分（共 100 个）：\n对每个 $j \\in \\{1, 2, \\dots, 100\\}$，有：\n$$b_{2j} - b_{2j-1} = (a_{2j} + 1) - (a_{2j-1} - 1) = a_{2j} - a_{2j-1} + 2 = d + 2.$$\n因为 $d > -2$，所以 $d + 2 > 0$。\n因此在 $b_2 - b_1, b_3 - b_2, \\dots, b_{201} - b_{200}$ 中，所有形如 $b_{2j} - b_{2j-1}$（$j = 1, 2, \\dots, 100$）的 100 个差分全为正数。\n即差分序列中至少有 100 个为正数。\n综上所述，$d$ 的取值范围为 $(-2, +\\infty)$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-zj-22",
+    "year": 2018,
+    "region": "浙江",
+    "exam": "2018 年 浙江 高考真题",
+    "number": "22",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "（本小题满分 15 分）： 已知函数 $f(x) = \\sqrt x - \\ln x$。 (1) 若 $f(x)$ 在 $x = x_1, x_2\\ (x_1 \\neq x_2)$ 处导数相等，证明：$f(x_1) + f(x_2) > 8 - 8\\ln 2$； (2) 若 $a \\leqslant 3 - 4\\ln 2$，证明：对于任意 $k > 0$，直线 $y = kx + a$ 与曲线 $y = f(x)$ 有唯一公共点。",
+    "options": [],
+    "answer": "（1）证明见解析；（2）证明见解析。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "已知函数 $f(x) = \\sqrt x - \\ln x$，定义域为 $(0, +\\infty)$。\n求导得：\n$$f'(x) = \\dfrac{1}{2\\sqrt x} - \\dfrac{1}{x} = \\dfrac{\\sqrt x - 2}{2x}.$$",
+          "(1) 证明 设 $u = \\sqrt{x_1}$，$v = \\sqrt{x_2}$。不妨设 $0 < u < v$。\n由 $f'(x_1) = f'(x_2)$ 得：\n$$\\dfrac{u - 2}{2u^2} = \\dfrac{v - 2}{2v^2} \\iff v^2(u - 2) = u^2(v - 2).$$\n展开整理：\n$$uv(v - u) = 2(v^2 - u^2) = 2(v - u)(u + v).$$\n因为 $0 < u < v$，两边同除以 $v - u > 0$：\n$$uv = 2(u + v) \\iff \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac12.$$\n由基本不等式，由于 $u \\neq v$：\n$$uv = 2(u + v) > 2 \\times 2\\sqrt{uv} = 4\\sqrt{uv} \\implies \\sqrt{uv} > 4 \\implies uv > 16.$$\n且 $u + v = \\dfrac{uv}{2} > 8$。\n计算 $f(x_1) + f(x_2)$：\n$$\\begin{aligned}\nf(x_1) + f(x_2) &= (\\sqrt{x_1} - \\ln x_1) + (\\sqrt{x_2} - \\ln x_2) \\\\\n&= u - 2\\ln u + v - 2\\ln v \\\\\n&= (u + v) - 2\\ln(uv) \\\\\n&= \\dfrac{uv}{2} - 2\\ln(uv).\n\\end{aligned}$$\n设 $t = \\sqrt{uv}$，由上可知 $t > 4$，$uv = t^2$。\n构造函数 $g(t) = \\dfrac{t^2}{2} - 4\\ln t\\ (t > 4)$。\n求导：\n$$g'(t) = t - \\dfrac{4}{t} = \\dfrac{t^2 - 4}{t}.$$\n当 $t > 4$ 时，$t^2 > 16 > 4$，故 $g'(t) > 0$ 恒成立。\n因此 $g(t)$ 在 $(4, +\\infty)$ 上严格单调递增。\n所以：\n$$g(t) > g(4) = \\dfrac{4^2}{2} - 4\\ln 4 = 8 - 8\\ln 2.$$\n即 $f(x_1) + f(x_2) > 8 - 8\\ln 2$ 得证。",
+          "(2) 证明 直线与曲线的公共点横坐标即为方程 $f(x) - (kx + a) = 0$ 在 $(0, +\\infty)$ 上的实根。\n构造辅助函数：\n$$h(x) = \\sqrt x - \\ln x - kx - a\\quad (x > 0).$$\n求导：\n$$h'(x) = \\dfrac{1}{2\\sqrt x} - \\dfrac{1}{x} - k = \\dfrac{\\sqrt x - 2 - 2kx}{2x}.$$\n令 $u = \\sqrt x > 0$，设分子二次函数为 $\\varphi(u) = -2ku^2 + u - 2$。\n二次函数 $\\varphi(u)$ 开口向下，判别式为：\n$$\\Delta = 1^2 - 4(-2k)(-2) = 1 - 16k.$$\n分以下两种情形讨论：\n1. 情形一：$k \\geqslant \\dfrac{1}{16}$：\n 此时 $\\Delta \\leqslant 0$，对任意 $u > 0$ 均有 $\\varphi(u) \\leqslant 0$（仅当 $k = \\dfrac{1}{16}, u = 4$ 时取得 $0$）。\n 因此 $h'(x) \\leqslant 0$ 在 $(0, +\\infty)$ 上恒成立，且仅在孤立点处导数为 0。\n 所以 $h(x)$ 在 $(0, +\\infty)$ 上严格单调递减。\n 又因为：\n $$\\lim_{x \\to 0^+} h(x) = +\\infty,\\quad \\lim_{x \\to +\\infty} h(x) = -\\infty,$$\n 根据零点存在定理与单调性，函数 $h(x)$ 在 $(0, +\\infty)$ 上存在唯一的零点。\n2. 情形二：$0 < k < \\dfrac{1}{16}$：\n 此时 $\\Delta = 1 - 16k > 0$。\n 方程 $-2ku^2 + u - 2 = 0$ 有两个不同的正实根：\n $$u_1 = \\dfrac{1 - \\sqrt{1 - 16k}}{4k} = \\dfrac{4}{1 + \\sqrt{1 - 16k}},\\quad u_2 = \\dfrac{1 + \\sqrt{1 - 16k}}{4k}.$$\n 因为 $0 < \\sqrt{1 - 16k} < 1$，所以：\n $$2 < u_1 < 4 < u_2.$$\n 设 $x_1 = u_1^2$，$x_2 = u_2^2$，满足 $0 < x_1 < x_2$。\n 在区间 $(0, x_1)$ 上，$\\varphi(u) < 0 \\implies h'(x) < 0$，$h(x)$ 单调递减；\n 在区间 $(x_1, x_2)$ 上，$\\varphi(u) > 0 \\implies h'(x) > 0$，$h(x)$ 单调递增；\n 在区间 $(x_2, +\\infty)$ 上，$\\varphi(u) < 0 \\implies h'(x) < 0$，$h(x)$ 单调递减。\n 因此，$x_1$ 是极小值点，$x_2$ 是极大值点。\n 在极小值点 $x_1$ 处，有 $h'(x_1) = 0$，即：\n $$\\dfrac{\\sqrt{x_1} - 2}{2x_1} = k \\implies kx_1 = \\dfrac{\\sqrt{x_1} - 2}{2} = \\dfrac{u_1 - 2}{2}.$$\n 将 $kx_1$ 代入极小值 $h(x_1)$：\n $$\\begin{aligned}\n h(x_1) &= \\sqrt{x_1} - \\ln x_1 - kx_1 - a \\\\\n &= u_1 - 2\\ln u_1 - \\dfrac{u_1 - 2}{2} - a \\\\\n &= \\dfrac{u_1 + 2}{2} - 2\\ln u_1 - a.\n \\end{aligned}$$\n 考察函数 $\\psi(u) = \\dfrac{u + 2}{2} - 2\\ln u$ 在区间 $(2, 4)$ 上的性质：\n $$\\psi'(u) = \\dfrac12 - \\dfrac{2}{u} = \\dfrac{u - 4}{2u}.$$\n 当 $u \\in (2, 4)$ 时，$\\psi'(u) < 0$，所以 $\\psi(u)$ 在 $(2, 4)$ 上单调严格递减。\n 因为 $u_1 \\in (2, 4)$，所以：\n $$\\psi(u_1) > \\psi(4) = \\dfrac{4 + 2}{2} - 2\\ln 4 = 3 - 4\\ln 2.$$\n 已知 $a \\leqslant 3 - 4\\ln 2$，故：\n $$h(x_1) = \\psi(u_1) - a > (3 - 4\\ln 2) - a \\geqslant 0.$$\n 由于 $h(x_1) > 0$ 为函数在 $(0, x_2]$ 上的极小值，所以：\n 对任意 $x \\in (0, x_2]$，均有 $h(x) \\geqslant h(x_1) > 0$，函数在 $(0, x_2]$ 上无零点。\n 而在区间 $[x_2, +\\infty)$ 上：\n $h(x_2) > h(x_1) > 0$，$h(x)$ 连续且严格单调递减，且 $\\lim\\limits_{x \\to +\\infty} h(x) = -\\infty$。\n 由零点存在定理和单调性，函数 $h(x)$ 在 $[x_2, +\\infty)$ 上有且仅有 1 个零点。\n综合情形一与情形二，当 $a \\leqslant 3 - 4\\ln 2$ 时，对于任意 $k > 0$，方程 $f(x) - (kx + a) = 0$ 在 $(0, +\\infty)$ 上有且仅有 1 个实根，即直线 $y = kx + a$ 与曲线 $y = f(x)$ 有唯一公共点。\n命题得证。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2018-js-23",
+    "year": 2018,
+    "region": "江苏",
+    "exam": "2018 年 江苏 高考真题",
+    "number": "23",
+    "type": "解答",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "设 $n \\in \\mathbf{N}^*$，对 $1, 2, \\cdots, n$ 的一个排列 $i_1 i_2 \\cdots i_n$，如果当 $s < t$ 时，有 $i_s > i_t$，则称 $(i_s, i_t)$ 是排列 $i_1 i_2 \\cdots i_n$ 的一个逆序，排列 $i_1 i_2 \\cdots i_n$ 的所有逆序的总个数称为其逆序数。例如：对 $1, 2, 3$ 的一个排列 231，只有两个逆序 $(2, 1), (3, 1)$，则排列 231 的逆序数为 2。记 $f_n(k)$ 为 $1, 2, \\cdots, n$ 的所有排列中逆序数为 $k$ 的全部排列的个数。 （1） 求 $f_3(2), f_4(2)$ 的值； （2） 求 $f_n(2)$ ($n \\geqslant 5$) 的表达式（用 $n$ 表示）。",
+    "options": [],
+    "answer": "（1）$f_3(2)=2$，$f_4(2)=5$；（2）$f_n(2)=\\dfrac{n^2-n-2}{2}$ ($n\\geqslant 5$)。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "(1) 解析\n对数字 $1, 2, 3$ 的全部 $3! = 6$ 个排列，分别计算其逆序数：\n排列 123：逆序数为 0；\n排列 132：逆序 (3, 2)，逆序数为 1；\n排列 213：逆序 (2, 1)，逆序数为 1；\n排列 231：逆序 (2, 1), (3, 1)，逆序数为 2；\n排列 312：逆序 (3, 1), (3, 2)，逆序数为 2；\n排列 321：逆序 (3, 2), (3, 1), (2, 1)，逆序数为 3。\n由此可知，逆序数为 2 的排列只有 231 与 312 这 2 个，故：\n$$f_3(2) = 2.$$\n同时可知：$f_3(0) = 1$，$f_3(1) = 2$。\n对于 $1, 2, 3, 4$ 的排列，考虑在 $1, 2, 3$ 的排列中插入数字 4：\n因为数字 4 大于 1, 2, 3 中的每一个数，若将 4 放在倒数第 $j$ 个位置（从末尾数起，末位为 $j = 0$），则 4 与其后面的 $j$ 个数字均构成逆序，即新增 $j$ 个逆序。\n要使新排列的逆序数为 2，由原排列逆序数 $k$ 与新增逆序数 $j$ 满足 $k + j = 2$：\n$j = 0$（4 排在末尾）：原排列逆序数需为 2，共有 $f_3(2) = 2$ 种；\n$j = 1$（4 排在倒数第二位）：原排列逆序数需为 1，共有 $f_3(1) = 2$ 种；\n$j = 2$（4 排在倒数第三位）：原排列逆序数需为 0，共有 $f_3(0) = 1$ 种；\n$j \\geqslant 3$：新增逆序数 $\\geqslant 3 > 2$，不可能。\n因此：\n$$f_4(2) = f_3(2) + f_3(1) + f_3(0) = 2 + 2 + 1 = 5.$$",
+          "(2) 解析\n对一般的 $n \\geqslant 4$：\n逆序数为 0 的排列只有自然顺序排列 $12\\cdots n$ 这 1 个，故对任意 $n \\geqslant 1$：\n$$f_n(0) = 1.$$\n逆序数为 1 的排列只能是将 $12\\cdots n$ 中相邻的两个数对调（共有 $n - 1$ 对相邻数），故对任意 $n \\geqslant 2$：\n$$f_n(1) = n - 1.$$\n当计算 $f_{n+1}(2)$ 时，考虑在 $1, 2, \\cdots, n$ 的排列中插入最大数 $n + 1$：\n数字 $n + 1$ 只能排在最后 3 个位置（新增 0、1 或 2 个逆序）：\n排在末尾时，原排列需有 2 个逆序，有 $f_n(2)$ 种；\n排在倒数第二位时，原排列需有 1 个逆序，有 $f_n(1) = n - 1$ 种；\n排在倒数第三位时，原排列需有 0 个逆序，有 $f_n(0) = 1$ 种。\n由此建立递推关系：\n$$f_{n+1}(2) = f_n(2) + f_n(1) + f_n(0) = f_n(2) + (n - 1) + 1 = f_n(2) + n.$$\n即对任意 $k \\geqslant 4$：\n$$f_{k}(2) - f_{k-1}(2) = k - 1.$$\n当 $n \\geqslant 5$ 时，利用累加法：\n$$\\begin{aligned}\nf_n(2) &= f_4(2) + \\sum_{k=5}^n \\left[f_k(2) - f_{k-1}(2)\\right] \\\\\n&= 5 + \\sum_{k=5}^n (k - 1).\n\\end{aligned}$$\n数列 $\\{k - 1\\}$ 为首项为 $4$、末项为 $n - 1$、项数为 $n - 4$ 的等差数列，求和得：\n$$\\sum_{k=5}^n (k - 1) = \\frac{(4 + n - 1)(n - 4)}{2} = \\frac{(n + 3)(n - 4)}{2} = \\frac{n^2 - n - 12}{2}.$$\n代入得：\n$$f_n(2) = 5 + \\frac{n^2 - n - 12}{2} = \\frac{10 + n^2 - n - 12}{2} = \\frac{n^2 - n - 2}{2}.$$\n当 $n \\geqslant 5$ 时，$f_n(2) = \\dfrac{n^2 - n - 2}{2}$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2018/2018_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2018 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

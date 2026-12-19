@@ -764,7 +764,7 @@ async def api_methods(req: MethodsRequest, request: Request):
     if not question:
         raise HTTPException(status_code=404, detail="题目不存在")
     existing = list(question.get("methods") or [])
-    if len(existing) >= 3:
+    if len(existing) >= 3 or (question.get("methods_limited") and question.get("origin") == "real_exam"):
         return {"methods": existing, "ai_supplemented": False, "cached": True}
     cache = _load_method_cache()
     cached = cache.get(req.question_id)

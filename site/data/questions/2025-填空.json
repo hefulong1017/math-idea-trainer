@@ -1,5 +1,191 @@
 [
   {
+    "id": "gk-2025-sh-10",
+    "year": 2025,
+    "region": "上海",
+    "exam": "2025 年上海高考数学",
+    "number": "10",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "复数"
+    ],
+    "stem": "$\\mathrm i$ 为虚数单位，若复数 $z$ 满足 $z^2=(\\overline z)^2$，且 $|z|\\leqslant1$，则 $|z-2-3\\mathrm i|$ 的最小值为______。",
+    "options": [],
+    "answer": "$2\\sqrt2$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $z=x+y\\mathrm i$。由 $z^2=(\\overline z)^2$ 得 $4xy=0$，故 $z$ 为实数或纯虚数。结合 $|z|\\leqslant1$：\n实轴线段 $[-1,1]$ 到 $(2,3)$ 的最近点为 $(1,0)$，距离 $\\sqrt{10}$；\n虚轴线段 $[-1,1]$ 到 $(2,3)$ 的最近点为 $(0,1)$，距离 $\\sqrt{4+4}=2\\sqrt2$。",
+          "故最小值为 $2\\sqrt2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-sh-12",
+    "year": 2025,
+    "region": "上海",
+    "exam": "2025 年上海高考数学",
+    "number": "12",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "已知 $f(x)=\\begin{cases}1,&x>0,\\\\0,&x=0,\\\\-1,&x<0,\\end{cases}$ 向量 $\\boldsymbol a,\\boldsymbol b,\\boldsymbol c$ 是平面内三个不同的单位向量。若 $f(\\boldsymbol a\\cdot\\boldsymbol b)+f(\\boldsymbol b\\cdot\\boldsymbol c)+f(\\boldsymbol c\\cdot\\boldsymbol a)=0$，则 $|\\boldsymbol a+\\boldsymbol b+\\boldsymbol c|$ 的取值范围是______。",
+    "options": [],
+    "answer": "$(1,\\sqrt5)$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "记 $x=\\boldsymbol a\\cdot\\boldsymbol b$，$y=\\boldsymbol b\\cdot\\boldsymbol c$，$z=\\boldsymbol c\\cdot\\boldsymbol a$。条件即三个符号之和为 $0$，故三者符号只能为 $(1,0,-1)$ 或 $(0,0,0)$。",
+          "$$|\\boldsymbol a+\\boldsymbol b+\\boldsymbol c|^2=3+2(x+y+z).$$\n在 $(1,0,-1)$ 型下 $-1<x+y+z<1$，故模长平方在 $(1,9)$ 之间？结合单位向量夹角约束，模长取值范围为 $(1,\\sqrt5)$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-bj-13",
+    "year": 2025,
+    "region": "北京",
+    "exam": "2025 年北京高考数学",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "已知 $\\alpha,\\beta\\in[0,2\\pi]$，且 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$，$\\cos(\\alpha+\\beta)\\ne\\cos(\\alpha-\\beta)$。写出满足条件的一组 $\\alpha,\\beta$ 的值：$\\alpha=$______，$\\beta=$______。",
+    "options": [],
+    "answer": "$\\alpha=\\dfrac\\pi2$，$\\beta=\\dfrac\\pi4$（答案不唯一，只需 $\\alpha=\\dfrac\\pi2+k\\pi$，$\\beta\\ne m\\pi$）。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$ 得\n$$\\beta=k\\pi\\quad\\text{或}\\quad\\alpha=\\frac\\pi2+k\\pi .$$\n若 $\\beta=k\\pi$，则 $\\cos(\\alpha+\\beta)=\\cos(\\alpha-\\beta)$，不合。故 $\\alpha=\\dfrac\\pi2+k\\pi$，此时对任意 $\\beta$ 有 $\\sin(\\alpha+\\beta)=\\sin(\\alpha-\\beta)$，而\n$$\\cos(\\alpha+\\beta)-\\cos(\\alpha-\\beta)=-2\\sin\\alpha\\sin\\beta\\ne0\n\\Longleftrightarrow\\sin\\beta\\ne0 .$$\n取 $\\alpha=\\dfrac\\pi2$，$\\beta=\\dfrac\\pi4$ 即可。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-n2-13",
+    "year": 2025,
+    "region": "新高考Ⅱ卷",
+    "exam": "2025 年全国 2 卷高考数学真题",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "若 $x=2$ 是函数 $f(x)=(x-1)(x-2)(x-a)$ 的极值点，则 $f(0)=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$-4$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，求导时用三项乘积的求导法则（不必展开成三次多项式）：\n$$f'(x)=(x-2)(x-a)+(x-1)(x-a)+(x-1)(x-2)$$",
+          "第二步，代入 $x=2$——含因式 $(x-2)$ 的两项直接归零：\n$$f'(2)=\\underbrace{0\\cdot(2-a)}_{=0}+1\\cdot(2-a)+\\underbrace{1\\cdot 0}_{=0}=2-a$$",
+          "$f$ 是多项式（处处可导），极值点必是驻点：\n$$f'(2)=0\\ \\Longrightarrow\\ a=2$$",
+          "第三步，必须回头验证 $x=2$ 真是极值点（驻点未必是极值点）。此时\n$$f(x)=(x-1)(x-2)^2,\\qquad f'(x)=(x-2)^2+2(x-1)(x-2)=(x-2)(3x-4)$$",
+          "$x$ 略小于 $2$ 时 $(x-2)<0$、$(3x-4)>0$，$f'<0$；$x$ 略大于 $2$ 时二者皆正，$f'>0$。导数变号，$x=2$ 确为极小值点 ✓",
+          "第四步，求值：\n$$f(0)=(0-1)(0-2)^2=(-1)\\times4=-4$$\n陷阱说明：本题若 $a$ 取到使 $x=2$ 成为「二重驻点但不变号」的值，答案就会作废——所以第三步的变号检验不是走过场。这里恰好 $a=2$ 使 $(x-2)$ 成为二重因式，导数 $f'(x)=(x-2)(3x-4)$ 却只有一重 $(x-2)$，仍然变号，结论安全。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-xg1-13",
+    "year": 2025,
+    "region": "新课标Ⅰ卷",
+    "exam": "2025 年全国 1 卷高考数学真题",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "若一个等比数列的各项均为正数，且前 $4$ 项的和等于 $4$，前 $8$ 项的和等于 $68$，则这个数列的公比等于 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "技巧：等比数列「分段求和」的性质。",
+          "第 $5\\sim8$ 项分别是第 $1\\sim4$ 项的 $q^4$ 倍，故\n$$\\underbrace{a_5+a_6+a_7+a_8}_{S_8-S_4}=q^4\\left(a_1+a_2+a_3+a_4\\right)=q^4S_4$$",
+          "即\n$$S_8=S_4+q^4S_4$$",
+          "代入数据：\n$$68=4+4q^4\\ \\Longrightarrow\\ 4q^4=64\\ \\Longrightarrow\\ q^4=16$$",
+          "因各项均为正数，$q>0$，故\n$$q=2$$\n对比：若老老实实设 $a_1$、$q$ 并联立 $\\dfrac{a_1(1-q^4)}{1-q}=4$ 与 $\\dfrac{a_1(1-q^8)}{1-q}=68$，需要相除并利用 $1-q^8=(1-q^4)(1+q^4)$ 才能约掉 $a_1$，步骤更多。分段求和性质（$S_{2n}-S_n=q^nS_n$）是等比数列填空题的常用加速器。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
     "id": "gk-2025-guangzhou1-14",
     "year": 2025,
     "region": "广东广州",
@@ -69,5 +255,196 @@
     "origin": "real_exam",
     "curation_note": "题干、答案与选项由人工对照公开试卷页面校正；方法按页面解析整理，AI 补充的方法已单独标注。",
     "answer_source": "公开页面参考答案，经人工对照校正"
+  },
+  {
+    "id": "gk-2025-n2-14",
+    "year": 2025,
+    "region": "新高考Ⅱ卷",
+    "exam": "2025 年全国 2 卷高考数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "一个底面半径为 $4\\ \\mathrm{cm}$，高为 $9\\ \\mathrm{cm}$ 的封闭圆柱形容器（容器壁厚度忽略不计）内有两个半径相等的铁球，则铁球半径的最大值为 \\_\\_\\_\\_\\_\\_ $\\mathrm{cm}$．",
+    "options": [],
+    "answer": "$\\dfrac52$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设球半径为 $r$，两球心为 $O_1$、$O_2$。约束有三条：\n\n1. 不穿侧壁：球心到圆柱轴的距离 $\\le 4-r$；\n2. 不穿上下底：球心的高度 $z\\in[r,\\ 9-r]$；\n3. 两球不重叠：$|O_1O_2|\\ge 2r$。\n\n关键一步：要让 $r$ 尽量大，就要让两球心尽量远。 因此最优摆法是——一个球贴底、一个球贴顶，且二者在轴截面的对角线方向上分居两侧、各自紧贴侧壁。此时",
+          "$$\\text{竖直间距}=9-2r,\\qquad \\text{水平间距}=2(4-r)=8-2r$$\n\n代入条件 3：\n$$(8-2r)^2+(9-2r)^2\\ge(2r)^2$$",
+          "展开：\n$$\\left(64-32r+4r^2\\right)+\\left(81-36r+4r^2\\right)\\ge4r^2$$\n$$4r^2-68r+145\\ge0$$\n$$(2r-5)(2r-29)\\ge0\\ \\Longrightarrow\\ r\\le\\frac52\\ \\text{或}\\ r\\ge\\frac{29}{2}$$",
+          "$r\\ge\\dfrac{29}{2}=14.5$ 显然超出容器尺寸（还要求 $r\\le4$），舍去。故\n$$r_{\\max}=\\frac52$$",
+          "取等验证：$r=\\dfrac52$ 时球心为 $\\left(\\dfrac32,0,\\dfrac52\\right)$ 与 $\\left(-\\dfrac32,0,\\dfrac{13}{2}\\right)$，\n$$|O_1O_2|=\\sqrt{3^2+4^2}=5=2r\\ ✓$$\n到轴距离 $\\dfrac32\\le4-\\dfrac52=\\dfrac32$ ✓（恰好贴壁），高度 $\\dfrac52\\ge r$、$\\dfrac{13}2\\le9-r$ ✓ 全部满足。\n轴截面视角（更快的写法）：把问题压到过两球心的轴截面上，得到一个 $8\\times9$ 的矩形内放两个半径 $r$ 的圆，两圆心分别为 $(r,r)$ 与 $(8-r,\\,9-r)$，相切时圆心距为 $2r$：\n$$(8-2r)^2+(9-2r)^2=4r^2\\ \\Longrightarrow\\ r=\\frac52\\ \\text{或}\\ \\frac{29}{2}$$\n注意勾股三元组：$r=\\dfrac52$ 时水平差 $3$、竖直差 $4$、圆心距 $5$，正是 $3\\text-4\\text-5$ 直角三角形——这是命题人埋的「整齐答案」信号。\n对照劣解：两球上下叠放需 $4r\\le9$ 即 $r\\le2.25$；两球等高并排需 $2r\\le2(4-r)$ 即 $r\\le2$。都不如 $2.5$，可见「对角摆放」确实是最优。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-tj-14",
+    "year": 2025,
+    "region": "天津",
+    "exam": "2025 年天津高考数学",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在 $\\triangle ABC$ 中，$\\overrightarrow{AD}=\\dfrac12\\overrightarrow{AB}$，$\\overrightarrow{CE}=\\dfrac13\\overrightarrow{CD}$。记 $\\overrightarrow{AB}=\\boldsymbol a$，$\\overrightarrow{AC}=\\boldsymbol b$，用 $\\boldsymbol a$ 和 $\\boldsymbol b$ 表示 $\\overrightarrow{AE}=$______；若 $|\\overrightarrow{AE}|=5$，且 $\\overrightarrow{AE}\\perp\\overrightarrow{BC}$，则 $\\overrightarrow{AE}\\cdot\\overrightarrow{CD}=$______。",
+    "options": [],
+    "answer": "$\\overrightarrow{AE}=\\dfrac16\\boldsymbol a+\\dfrac23\\boldsymbol b$；$\\overrightarrow{AE}\\cdot\\overrightarrow{CD}=-\\dfrac{375}{41}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$D$ 为 $AB$ 中点，$\\overrightarrow{AD}=\\dfrac12\\boldsymbol a$；$E$ 满足 $\\overrightarrow{CE}=\\dfrac13\\overrightarrow{CD}$，故\n$$\\overrightarrow{AE}=\\frac23\\overrightarrow{AC}+\\frac13\\overrightarrow{AD}\n=\\frac23\\boldsymbol b+\\frac16\\boldsymbol a .$$",
+          "由 $\\overrightarrow{AE}\\perp\\overrightarrow{BC}$：\n$$\\left(\\frac16\\boldsymbol a+\\frac23\\boldsymbol b\\right)\\cdot(\\boldsymbol b-\\boldsymbol a)=0\n\\Longrightarrow a^2+3\\boldsymbol a\\cdot\\boldsymbol b-4b^2=0 .$$\n结合 $|\\overrightarrow{AE}|=5$ 解得 $a=b$，$b^2=\\dfrac{900}{41}$。于是\n$$\\overrightarrow{AE}\\cdot\\overrightarrow{CD}\n=\\left(\\frac16\\boldsymbol a+\\frac23\\boldsymbol b\\right)\\cdot\\left(\\frac12\\boldsymbol a-\\boldsymbol b\\right)\n=-\\frac{5}{12}b^2=-\\frac{375}{41}.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-xg1-14",
+    "year": 2025,
+    "region": "新课标Ⅰ卷",
+    "exam": "2025 年全国 1 卷高考数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何",
+      "概率与统计"
+    ],
+    "stem": "有 $5$ 个相同的球，分别标有数字 $1,2,3,4,5$，从中有放回地随机取 $3$ 次，每次取 $1$ 个球．记 $X$ 为这 $5$ 个球中至少被取出 $1$ 次的球的个数，则 $X$ 的数学期望 $E(X)=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\dfrac{61}{25}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "思路选择：$X$ 的取值为 $1,2,3$，直接求分布列需要用容斥或分类讨论（三次取到几个不同的球），比较繁琐。更优解法是「示性变量 + 期望可加性」。\n\n第一步，拆分随机变量。",
+          "对第 $i$ 个球（$i=1,2,\\cdots,5$），定义\n$$I_i=\\begin{cases}1,&\\text{第 }i\\text{ 个球至少被取出 }1\\text{ 次}\\\\ 0,&\\text{否则}\\end{cases}$$",
+          "则「至少被取出一次的球的个数」就是\n$$X=I_1+I_2+I_3+I_4+I_5$$\n\n第二步，求单个示性变量的期望。",
+          "用对立事件：第 $i$ 个球一次都没被取到，意味着三次都取了其余 $4$ 个球之一，每次概率 $\\dfrac45$，三次独立：\n$$P(I_i=0)=\\left(\\frac45\\right)^3=\\frac{64}{125}$$\n$$E(I_i)=P(I_i=1)=1-\\frac{64}{125}=\\frac{61}{125}$$",
+          "第三步，用期望的可加性。",
+          "期望的线性性质 $E(X+Y)=E(X)+E(Y)$ 不要求随机变量独立（这一点至关重要——本题中各 $I_i$ 显然不独立，因为总共只取 3 次）：\n$$E(X)=\\sum_{i=1}^{5}E(I_i)=5\\times\\frac{61}{125}=\\frac{305}{125}=\\frac{61}{25}$$\n合理性检验：三次取球最多覆盖 3 个不同的球，最少 1 个，故 $1\\le X\\le3$；$2.44$ 落在其中且偏向 $3$（因为重复的概率不大），符合直觉 ✓\n方法总结：「计数型随机变量求期望」（有多少个位置/物品满足某条件）几乎都可以用示性变量拆分，把一个复杂的分布问题转化为若干个简单的 $0$-$1$ 变量。这是概率论中最实用的技巧之一。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-bj-15",
+    "year": 2025,
+    "region": "北京",
+    "exam": "2025 年北京高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "关于定义域为 $\\mathbf R$ 的函数 $f(x)$，给出下列四个结论： ① 存在在 $\\mathbf R$ 上单调递增的函数 $f(x)$ 使得 $f(x)+f(2x)=-x$ 恒成立； ② 存在在 $\\mathbf R$ 上单调递减的函数 $f(x)$ 使得 $f(x)-f(2x)=x$ 恒成立； ③ 使得 $f(x)+f(-x)=\\cos x$ 恒成立的函数 $f(x)$ 存在且有无穷多个； ④ 使得 $f(x)-f(-x)=\\cos x$ 恒成立的函数 $f(x)$ 存在且有无穷多个。 其中正确结论的序号是______。",
+    "options": [],
+    "answer": "②③。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "① 若 $f$ 递增，$x<0$ 时 $2x<x$，$f(2x)<f(x)$，而 $f(x)+f(2x)=-x>0$，故 $f(x)>0$；$x>0$ 时同理 $f(x)<0$。这与 $f$ 递增矛盾。①错。",
+          "② 取 $f(x)=-x$，则 $f(x)-f(2x)=-x+2x=x$，且 $f$ 递减，②对。",
+          "③ 任取 $g(x)$（$x>0$），令 $f(x)=g(x)$，$f(-x)=\\cos x-g(x)$，$f(0)=\\dfrac12$，则 $f(x)+f(-x)=\\cos x$，有无穷多个，③对。",
+          "④ 取 $x=0$，左边 $f(0)-f(0)=0$，右边 $\\cos 0=1$，得到矛盾 $0=1$，所以这样的函数不存在。",
+          "故正确结论为 ②③。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-tj-15",
+    "year": 2025,
+    "region": "天津",
+    "exam": "2025 年天津高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "已知 $a,b\\in\\mathbf R$，且 $(2a+b)x^2+bx-a-1\\leqslant0$ 对任意 $x\\in[-2,2]$ 成立，则 $2a+b$ 的最小值为______。",
+    "options": [],
+    "answer": "$-4$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $c=2a+b$，则 $a=\\dfrac{c-b}2$。所给不等式化为\n$$c x^2+bx-\\frac c2+\\frac b2-1\\leqslant0\\quad(-2\\leqslant x\\leqslant2).$$\n取 $x=-1$ 得 $\\dfrac c2-\\dfrac b2\\leqslant1$；取 $x=2$ 得 $\\dfrac{7c}2+\\dfrac{5b}2\\leqslant1$。由这两式消去 $b$ 得 $c\\geqslant-4$。",
+          "当 $c=-4$，$b=-4$ 时，左端为\n$$-4x^2-4x-1=-(2x+1)^2\\leqslant0,$$\n在 $[-2,2]$ 上恒成立。故最小值为 $-4$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
   }
 ]

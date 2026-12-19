@@ -1,0 +1,566 @@
+[
+  {
+    "id": "gk-2017-sh-10",
+    "year": 2017,
+    "region": "上海",
+    "exam": "2017 年普通高等学校招生考试（上海卷）数学解析正文（高考真题）",
+    "number": "10",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "已知数列 $\\{a_n\\}$ 和 $\\{b_n\\}$，其中 $a_n=n^2$，$n\\in\\mathbb N^*$；$\\{b_n\\}$ 的项是互不相等的正整数。若对于任意 $n\\in\\mathbb N^*$，$\\{b_n\\}$ 的第 $a_n$ 项都等于 $\\{a_n\\}$ 的第 $b_n$ 项，则 \\[ \\dfrac{\\lg(b_1b_4b_9b_{16})}{\\lg(b_1b_2b_3b_4)}=\\underline{\\qquad}\\text{。} \\]",
+    "options": [],
+    "answer": "$2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "题设给出 $b_{n^2}=a_{b_n}=b_n^2$。取 $n=1$ 得正整数 $b_1=b_1^2$，故 $b_1=1$；再取 $n=2,3,4$，得 $b_4=b_2^2$、$b_9=b_3^2$、$b_{16}=b_4^2=b_2^4$。于是分子为 $\\lg(b_2^6b_3^2)$，分母为 $\\lg(b_2^3b_3)$。因 $b_2$ 是与 $b_1=1$ 不同的正整数，分母非零，原比值为 $2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-sh-11",
+    "year": 2017,
+    "region": "上海",
+    "exam": "2017 年普通高等学校招生考试（上海卷）数学解析正文（高考真题）",
+    "number": "11",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "设 $\\alpha_1,\\alpha_2\\in\\mathbb R$，且 \\[ \\dfrac{1}{2+\\sin\\alpha_1}+\\dfrac{1}{2+\\sin(2\\alpha_2)}=2\\text{，} \\] 则 $|10\\pi-\\alpha_1-\\alpha_2|$ 的最小值等于 $\\underline{\\qquad}$。",
+    "options": [],
+    "answer": "$\\dfrac\\pi4$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "因为 $-1\\leqslant\\sin t\\leqslant1$，每个倒数项都不超过 $1$。两项之和为 $2$，只能两项都等于 $1$，所以 $\\sin\\alpha_1=-1$ 且 $\\sin(2\\alpha_2)=-1$。因此 $\\alpha_1=\\dfrac{3\\pi}{2}+2k\\pi$、$\\alpha_2=\\dfrac{3\\pi}{4}+l\\pi$，其中 $k,l\\in\\mathbb Z$。于是 $\\alpha_1+\\alpha_2=\\dfrac{9\\pi}{4}+m\\pi$，$m\\in\\mathbb Z$；它与 $10\\pi$ 的距离最小为 $\\dfrac\\pi4$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-bjl-12",
+    "year": 2017,
+    "region": "北京",
+    "exam": "2017 年高考数学真题·北京卷",
+    "number": "12",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 与角 $\\beta$ 均以 $Ox$ 为始边，它们的终边关于 $y$ 轴对称，若 $\\sin\\alpha=\\dfrac13$，则 $\\cos(\\alpha-\\beta)=$________。",
+    "options": [],
+    "answer": "$-7/9$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "终边关于 $y$ 轴对称，故 $\\beta\\equiv\\pi-\\alpha\\pmod{2\\pi}$，因此",
+          "$$\n\\cos(\\alpha-\\beta)=\\cos(2\\alpha-\\pi)\n=-\\cos2\\alpha=2\\sin^2\\alpha-1\n=\\boxed{-\\frac79}.\n$$",
+          "检查：只用 $\\sin^2\\alpha$，不必猜测 $\\alpha$ 在第一还是第二象限；结果属于 $[-1,1]$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-bjw-13",
+    "year": 2017,
+    "region": "北京",
+    "exam": "2017 年高考数学真题·北京卷",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "能够说明“设 $a,b,c$ 是任意实数。若 $a>b>c$，则 $a+b>c$”是假命题的一组整数 $a,b,c$ 的值依次为 ______。",
+    "options": [],
+    "answer": "一组可填答案为 $-1,-2,-3$（答案不唯一）。（D）",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "结论（D）一组可填答案为 $-1,-2,-3$（答案不唯一）。",
+          "取 $a=-1,b=-2,c=-3$。有 $-1>-2>-3$，满足前提，但 $a+b=-3=c$，不满足 $a+b>c$，足以证伪。",
+          "核验三者均为整数，严格满足两个大小关系；否定严格大于允许等于，不必强求 $a+b<c$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-js-13",
+    "year": 2017,
+    "region": "江苏",
+    "exam": "2017 年江苏卷高考数学真题",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在平面直角坐标系 \\(xOy\\) 中，\\(A(-12,0)\\)，\\(B(0,6)\\)，点 \\(P\\) 在圆 \\(O:x^{2}+y^{2}=50\\) 上。若 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\leqslant20\\)，则点 \\(P\\) 的横坐标的取值范围是______。",
+    "options": [],
+    "answer": "\\(\\left[-5\\sqrt{2},1\\right]\\)。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 \\(P(x,y)\\)，则 \\(x^{2}+y^{2}=50\\)，且\n\\[\n\\overrightarrow{PA}=(-12-x,-y),\\qquad \\overrightarrow{PB}=(-x,6-y).\n\\]\n于是\n\\[\n\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\n=x^{2}+12x+y^{2}-6y\n=50+12x-6y.\n\\]\n条件 \\(\\overrightarrow{PA}\\cdot\\overrightarrow{PB}\\leqslant20\\) 等价于\n\\[\n50+12x-6y\\leqslant20\\iff y\\geqslant2x+5.\n\\]",
+          "直线 \\(y=2x+5\\) 与圆 \\(x^{2}+y^{2}=50\\) 的交点满足\n\\[\nx^{2}+(2x+5)^{2}=50\\iff x^{2}+4x-5=0,\n\\]\n故交点为 \\((1,7)\\) 与 \\((-5,-5)\\)。不等式 \\(y\\geqslant2x+5\\) 对应圆上从 \\((1,7)\\) 出发、经过 \\((-5\\sqrt{2},0)\\)、到 \\((-5,-5)\\) 的那一段弧（例如 \\((0,5\\sqrt{2})\\) 满足条件）。该弧上点的横坐标最小为 \\(-5\\sqrt{2}\\)，最大为 \\(1\\)，故\n\\[\nx\\in[-5\\sqrt{2},1].\n\\]"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-tjw-13",
+    "year": 2017,
+    "region": "天津",
+    "exam": "2017 年高考数学真题·天津卷",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "若 $a,b\\in\\mathbb R$，$ab>0$，则 $\\dfrac{a^4+4b^4+1}{ab}$ 的最小值为 ______。",
+    "options": [],
+    "answer": "最小值 $4$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $(a^2-2b^2)^2\\geqslant0$ 得 $a^4+4b^4\\geqslant4a^2b^2$。令 $t=ab>0$，则",
+          "$$\\frac{a^4+4b^4+1}{ab}\\geqslant4t+\\frac1t\\geqslant4.$$",
+          "第二步可由 $(2\\sqrt t-1/\\sqrt t)^2\\geqslant0$ 得到。两步等号分别要求 $a^2=2b^2$、$t=1/2$。",
+          "取 $b=2^{-3/4},a=2^{-1/4}$，上述条件同时满足；也可同时取其相反数。",
+          "检查：$ab>0$ 保证除法和不等号方向合法；等号可取到，所以是最小值而非仅下确界。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-bjw-14",
+    "year": 2017,
+    "region": "北京",
+    "exam": "2017 年高考数学真题·北京卷",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "某学习小组由学生和教师组成，人员构成同时满足以下三个条件： ① 男学生人数多于女学生人数； ② 女学生人数多于教师人数； ③ 教师人数的两倍多于男学生人数。 (1) 若教师人数为 $4$，则女学生人数的最大值为 ______； (2) 该小组人数的最小值为 ______。",
+    "options": [],
+    "answer": "（1）$6$；（2）$12$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "结论（D）(1) $6$；(2) $12$。",
+          "设教师、女学生、男学生人数分别为整数 $t,g,b$，则\n$$\nt<g<b<2t.\n$$\n(1)",
+          "(1) 当 $t=4$ 时，$b\\leqslant7$，所以 $g\\leqslant6$。取 $(t,g,b)=(4,6,7)$ 可行，故女学生人数最大为 $6$。\n(2)",
+          "(2) 由整数性，$g\\geqslant t+1$、$b\\geqslant t+2$；结合 $b\\leqslant2t-1$ 得\n$$\nt+2\\leqslant2t-1,\\quad t\\geqslant3.\n$$\n总人数\n$$\nt+g+b\\geqslant3t+3\\geqslant12.\n$$\n取 $(t,g,b)=(3,4,5)$ 时，$3<4<5<6$，达到 $12$。",
+          "核验两问均给出满足全部严格不等式的整数配置；不能把人数当连续变量求下确界。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-js-14",
+    "year": 2017,
+    "region": "江苏",
+    "exam": "2017 年江苏卷高考数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 \\(f(x)\\) 是定义在 \\(\\mathbf{R}\\) 上且周期为 \\(1\\) 的函数，在区间 \\([0,1)\\) 上， \\[ f(x)=\\begin{cases} x^{2}, & x\\in D,\\\\ x, & x\\notin D, \\end{cases} \\] 其中集合 \\(D=\\left\\{x\\;\\middle|\\;x=\\dfrac{n-1}{n},\\ n\\in\\mathbf{N}\\right\\}\\)，则方程 \\(f(x)-\\lg x=0\\) 的解的个数是______。",
+    "options": [],
+    "answer": "\\(8\\)。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 \\(f(x)\\in[0,1)\\) 及 \\(f(x)=\\lg x\\) 知 \\(\\lg x\\in[0,1)\\)，故 \\(x\\in[1,10)\\)。写\n\\[\nx=k+t,\\qquad k=\\lfloor x\\rfloor\\in\\{1,2,\\cdots,9\\},\\quad t\\in[0,1).\n\\]\n由 \\(f\\) 的周期为 \\(1\\)，得 \\(f(x)=f(t)\\)，其中\n\\[\nf(t)=\\begin{cases}\nt^{2}, & t\\in D,\\\\\nt, & t\\notin D.\n\\end{cases}\n\\]",
+          "（i）\\(t\\notin D\\)。 方程化为\n\\[\nt=\\lg(k+t).\n\\]\n令 \\(h(t)=\\lg(k+t)-t\\)，则\n\\[\nh'(t)=\\frac{1}{(k+t)\\ln10}-1<0\\qquad(0\\leqslant t<1),\n\\]\n因为 \\(k+t\\geqslant1\\)，故 \\(h\\) 在 \\([0,1)\\) 上严格递减。\n\n当 \\(k=1\\) 时，\\(h(0)=0\\)，故 \\(t>0\\) 时 \\(h(t)<0\\)，无解。",
+          "当 \\(k=2,3,\\cdots,8\\) 时，\n\\[\nh(0)=\\lg k>0,\\qquad h(1)=\\lg(k+1)-1<0,\n\\]\n由零点存在定理及严格单调性，在 \\((0,1)\\) 内恰有一个解。\n\n当 \\(k=9\\) 时，\\(h(1)=\\lg10-1=0\\)，而 \\(h\\) 严格递减，故在 \\([0,1)\\) 内无解。\n\n因此本分支共有 \\(7\\) 个解。",
+          "（ii）\\(t\\in D\\)。 此时 \\(t=\\dfrac{n-1}{n}\\)（\\(n\\in\\mathbf{N}\\)，且 \\(n\\neq0\\)），方程化为\n\\[\nt^{2}=\\lg(k+t).\n\\]\n若 \\(n=1\\)，则 \\(t=0\\)，代入得 \\(0=\\lg k\\)，故 \\(k=1\\)，得 \\(x=1\\)。",
+          "若 \\(n\\geqslant2\\)，则 \\(t\\in(0,1)\\) 且 \\(t\\) 为有理数但非整数，从而 \\(t^{2}\\) 也是有理数但非整数。若有 \\(t^{2}=\\lg(k+t)\\)，则\n\\[\n10^{t^{2}}=k+t\n\\]\n为有理数。但有理数的非整数次幂必为无理数：若 \\(t^{2}=\\dfrac{p}{q}\\)（\\(p,q\\) 互素，\\(q>1\\)），且 \\(10^{p/q}=r\\in\\mathbf{Q}\\)，则 \\(10^{p}=r^{q}\\)，右边素因子 \\(2,5\\) 的指数均为 \\(q\\) 的倍数，而左边 \\(10^{p}=2^{p}5^{p}\\) 的指数为 \\(p\\)，与 \\(q\\nmid p\\) 矛盾。故本分支无解。",
+          "又（i）中得到的解 \\(t\\) 若属于 \\(D\\)，则由 \\(t=\\lg(k+t)\\) 得 \\(10^{t}=k+t\\) 为有理数；而有理数 \\(t\\) 满足 \\(10^{t}\\) 为有理数时 \\(t\\) 必为整数，结合 \\(t\\in[0,1)\\) 得 \\(t=0\\)。但 \\(0\\in D\\)，与（i）的前提 \\(t\\notin D\\) 矛盾。故（i）的 \\(7\\) 个解都不在 \\(D\\) 中。\n\n综上，方程共有\n\\[\n1+7=8\n\\]\n个解。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1l-14",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（理科）高考数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "设 $x$，$y$ 满足约束条件 $\\begin{cases}x+2y\\le1\\\\ 2x+y\\ge-1\\\\ x-y\\le0\\end{cases}$，则 $z=3x-2y$ 的最小值为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$-5$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "求可行域顶点（三条边界直线两两联立）：",
+          "$x+2y=1$ 与 $x-y=0$：代入 $x=y$ 得 $3y=1$，顶点 $\\left(\\dfrac13,\\dfrac13\\right)$；\n$2x+y=-1$ 与 $x-y=0$：代入 $x=y$ 得 $3y=-1$，顶点 $\\left(-\\dfrac13,-\\dfrac13\\right)$；\n$x+2y=1$ 与 $2x+y=-1$：解得 $x=-1$，$y=1$，顶点 $(-1,1)$。",
+          "（三点都满足全部约束，可行域是这个三角形。）",
+          "代入目标函数：",
+          "顶点 ｜ $z=3x-2y$\n$\\left(\\dfrac13,\\dfrac13\\right)$ ｜ $1-\\dfrac23=\\dfrac13$\n$\\left(-\\dfrac13,-\\dfrac13\\right)$ ｜ $-1+\\dfrac23=-\\dfrac13$\n$(-1,1)$ ｜ $-3-2=\\boxed{-5}$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-tjw-14",
+    "year": 2017,
+    "region": "天津",
+    "exam": "2017 年高考数学真题·天津卷",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在 $\\triangle ABC$ 中，$\\angle A=60^\\circ$，$AB=3$，$AC=2$。若 $\\overrightarrow{BD}=2\\overrightarrow{DC}$，$\\overrightarrow{AE}=\\lambda\\overrightarrow{AC}-\\overrightarrow{AB}$（$\\lambda\\in\\mathbb R$），且 $\\overrightarrow{AD}\\cdot\\overrightarrow{AE}=-4$，则 $\\lambda$ 的值为 ______。",
+    "options": [],
+    "answer": "$\\lambda=3/11$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "记 $\\boldsymbol u=\\overrightarrow{AB}$、$\\boldsymbol v=\\overrightarrow{AC}$。则 $u^2=9,v^2=4,\\boldsymbol u\\cdot\\boldsymbol v=3\\cdot2\\cos60^\\circ=3$。",
+          "由 $\\overrightarrow{BD}=2\\overrightarrow{DC}$ 得 $\\overrightarrow{AD}=(\\boldsymbol u+2\\boldsymbol v)/3$，而 $\\overrightarrow{AE}=\\lambda\\boldsymbol v-\\boldsymbol u$。于是",
+          "$$\\overrightarrow{AD}\\cdot\\overrightarrow{AE}=\\frac{3\\lambda-9+8\\lambda-6}{3}=\\frac{11\\lambda-15}{3}=-4.$$",
+          "检查：内分关系是 $BD:DC=2:1$，故 $C$ 的权重为 2；代入给出 $(3-15)/3=-4$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1l-15",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（理科）高考数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知双曲线 $C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1\\ (a>0,\\ b>0)$ 的右顶点为 $A$，以 $A$ 为圆心、$b$ 为半径作圆 $A$，圆 $A$ 与双曲线 $C$ 的一条渐近线交于 $M$，$N$ 两点。若 $\\angle MAN=60^\\circ$，则 $C$ 的离心率为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\dfrac{2\\sqrt3}3$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：由 $\\angle MAN=60^\\circ$ 算圆心到弦的距离。\n\n$AM=AN=b$（都是半径），夹角 $60^\\circ$，故 $\\triangle AMN$ 是等边三角形。等边三角形中，顶点到对边的距离（即高）为\n\n$$d=b\\cdot\\cos30^\\circ=\\frac{\\sqrt3}2b$$",
+          "这个 $d$ 就是圆心 $A$ 到渐近线的距离。\n\n第二步：直接算 $A$ 到渐近线的距离。\n\n右顶点 $A(a,0)$，渐近线取 $y=\\dfrac bax$，即 $bx-ay=0$：\n\n$$d=\\frac{|ba-a\\cdot0|}{\\sqrt{b^{2}+a^{2}}}=\\frac{ab}{c}$$",
+          "（用了 $a^{2}+b^{2}=c^{2}$。）\n\n第三步：联立。",
+          "$$\\frac{ab}c=\\frac{\\sqrt3}2b\\ \\Longrightarrow\\ \\frac ac=\\frac{\\sqrt3}2\\ \\Longrightarrow\\ e=\\frac ca=\\frac2{\\sqrt3}=\\frac{2\\sqrt3}3$$\n方法提示：$b$ 在两边约掉了，这是本题的设计巧思 —— 半径恰好取成 $b$，使得离心率与 $b$ 无关。另外\"顶点到渐近线的距离 $=\\dfrac{ab}c$\"和\"焦点到渐近线的距离 $=b$\"是一对常用结论，值得一起记。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1w-15",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（文科）高考数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "已知 $\\alpha\\in\\left(0,\\dfrac\\pi2\\right)$，$\\tan\\alpha=2$，则 $\\cos\\left(\\alpha-\\dfrac\\pi4\\right)=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\dfrac{3\\sqrt{10}}{10}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：求 $\\sin\\alpha$、$\\cos\\alpha$。 由 $\\tan\\alpha=2$ 且 $\\alpha$ 在第一象限（两者都为正），构造直角三角形：对边 $2$、邻边 $1$、斜边 $\\sqrt5$：",
+          "$$\\sin\\alpha=\\frac2{\\sqrt5},\\qquad \\cos\\alpha=\\frac1{\\sqrt5}$$",
+          "第二步：展开。",
+          "$$\\cos\\left(\\alpha-\\frac\\pi4\\right)=\\cos\\alpha\\cos\\frac\\pi4+\\sin\\alpha\\sin\\frac\\pi4=\\frac{\\sqrt2}2\\left(\\cos\\alpha+\\sin\\alpha\\right)$$",
+          "$$=\\frac{\\sqrt2}2\\times\\left(\\frac1{\\sqrt5}+\\frac2{\\sqrt5}\\right)=\\frac{\\sqrt2}2\\times\\frac3{\\sqrt5}=\\frac{3\\sqrt2}{2\\sqrt5}=\\frac{3\\sqrt{10}}{10}$$\n方法提示：$\\cos\\dfrac\\pi4=\\sin\\dfrac\\pi4=\\dfrac{\\sqrt2}2$ 可以提到括号外，把展开式变成 $\\dfrac{\\sqrt2}2(\\cos\\alpha+\\sin\\alpha)$ —— 凡是与 $\\dfrac\\pi4$ 有关的和差角公式都可以这样简化。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n2l-15",
+    "year": 2017,
+    "region": "全国Ⅱ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅱ",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "等差数列 \\(\\{a_n\\}\\) 的前 \\(n\\) 项和为 \\(S_n\\)，\\(a_3=3\\)，\\(S_4=10\\)，则 \\(\\displaystyle\\sum_{k=1}^{n}\\dfrac{1}{S_k}=\\)______。",
+    "options": [],
+    "answer": "\\(\\dfrac{2n}{n+1}\\)（D）",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 \\(a_1+2d=3\\)、\\(2a_1+3d=5\\) 得首项与公差均为 1，于是 \\(S_k=k(k+1)/2\\)。利用 \\(2/[k(k+1)]=2(1/k-1/(k+1))\\) 后作望远镜求和。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1w-16",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（文科）高考数学真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知三棱锥 $S\\text{-}ABC$ 的所有顶点都在球 $O$ 的球面上，$SC$ 是球 $O$ 的直径。若平面 $SCA\\perp$ 平面 $SCB$，$SA=AC$，$SB=BC$，三棱锥 $S\\text{-}ABC$ 的体积为 $9$，则球 $O$ 的表面积为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$36\\pi$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设球半径为 $R$，则 $SC=2R$。\n\n第一步：由\"直径\"得直角。 $SC$ 是球的直径，故对球面上任一点 $P$（异于 $S$、$C$）都有 $\\angle SPC=90^\\circ$。特别地：\n\n$$\\angle SAC=90^\\circ,\\qquad \\angle SBC=90^\\circ$$",
+          "第二步：由等腰得边长。 $\\triangle SAC$ 中 $\\angle SAC=90^\\circ$ 且 $SA=AC$，是等腰直角三角形：\n\n$$SA=AC=\\frac{SC}{\\sqrt2}=\\sqrt2R$$\n\n同理 $SB=BC=\\sqrt2R$。\n\n第三步：定位 $A$、$B$ 到 $SC$ 的垂足。 在等腰直角三角形 $SAC$ 中，斜边 $SC$ 上的高为",
+          "$$\\frac{SA\\cdot AC}{SC}=\\frac{2R^{2}}{2R}=R$$\n\n且垂足恰是斜边中点，即球心 $O$。所以\n\n$$OA\\perp SC,\\qquad OA=R$$\n\n同理 $OB\\perp SC$，$OB=R$。",
+          "第四步：用面面垂直得线面垂直。 平面 $SCA\\perp$ 平面 $SCB$，交线为 $SC$。而 $OA$ 在平面 $SCA$ 内且 $OA\\perp SC$（交线），由面面垂直的性质定理：\n\n$$OA\\perp\\text{平面 }SCB$$\n\n第五步：算体积。 换顶点算（把 $A$ 当顶点，$\\triangle SBC$ 当底面）：",
+          "$$S_{\\triangle SBC}=\\frac12\\cdot SB\\cdot BC=\\frac12\\times\\sqrt2R\\times\\sqrt2R=R^{2}$$\n\n$$V=\\frac13\\cdot S_{\\triangle SBC}\\cdot OA=\\frac13R^{2}\\cdot R=\\frac{R^{3}}3$$\n\n由 $V=9$：",
+          "$$R^{3}=27\\ \\Longrightarrow\\ R=3$$\n\n第六步：表面积。",
+          "$$S_{\\text{球}}=4\\pi R^{2}=4\\pi\\times9=36\\pi$$\n方法提示：球的问题里，\"直径所对的圆周角是直角\"（推广到球面：直径对球面上任一点张成直角）是最高频的入手点。\n本题的第二个关键是发现 $A$、$B$ 到 $SC$ 的垂足都是球心 $O$ —— 这来自等腰直角三角形\"斜边上的高、中线重合\"的性质，正是它让面面垂直可以直接转化成 $OA\\perp$ 平面 $SBC$，从而 $OA$ 成为现成的高。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n3l-16",
+    "year": 2017,
+    "region": "全国Ⅲ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅲ",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "不等式",
+      "立体几何"
+    ],
+    "stem": "\\(a,b\\) 为空间中两条互相垂直的直线，等腰直角三角形 \\(ABC\\) 的直角边 \\(AC\\) 所在直线与 \\(a,b\\) 都垂直，斜边 \\(AB\\) 以直线 \\(AC\\) 为旋转轴旋转，有下列结论： ① 当直线 \\(AB\\) 与 \\(a\\) 成 \\(60^\\circ\\) 角时，\\(AB\\) 与 \\(b\\) 成 \\(30^\\circ\\) 角； ② 当直线 \\(AB\\) 与 \\(a\\) 成 \\(60^\\circ\\) 角时，\\(AB\\) 与 \\(b\\) 成 \\(60^\\circ\\) 角； ③ 直线 \\(AB\\) 与 \\(a\\) 所成角的最小值为 \\(45^\\circ\\)； ④ 直线 \\(AB\\) 与 \\(a\\) 所成角的最大值为 \\(60^\\circ\\)。 其中正确的是______。（填写所有正确结论的编号）",
+    "options": [],
+    "answer": "②③（D）",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "斜边与旋转轴恒成 \\(45^\\circ\\)。在垂直于轴的平面内分解投影；若与 \\(a\\) 成 \\(60^\\circ\\)，则与 \\(b\\) 的分量也为对应的 \\(60^\\circ\\) 投影。最小角为 \\(45^\\circ\\)，而垂直情形可实现 \\(90^\\circ\\)，据此判别四条结论。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]
