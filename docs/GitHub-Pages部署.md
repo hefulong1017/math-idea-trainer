@@ -129,14 +129,14 @@ git subtree push --prefix site origin gh-pages
 ## 6. 已知限制（如实说明）
 
 1. **AI 依赖用户自己的 Key**：静态版不内置任何 Key；没有 Key 可刷题、看题、计时、本地纠错、错题本与统计，但不能 AI 判分。
-2. **CORS 依赖 AI 服务**：DeepSeek 官方接口实测支持浏览器直连；其它兼容服务若不允许跨域，会提示「无法连接 AI 服务：可能是网络异常，或该服务不允许浏览器跨域（CORS）」。本项目不提供静态版的中转代理。
+2. **CORS 依赖 AI 服务**：默认的火山方舟（豆包）接口 `ark.cn-beijing.volces.com` 实测对 GitHub Pages 来源返回 200 跨域预检并放行 `Authorization`；其它兼容服务若不允许跨域，会提示「无法连接 AI 服务：可能是网络异常，或该服务不允许浏览器跨域（CORS）」。本项目不提供静态版的中转代理。
 3. **无后端 ASR**：静态版只用浏览器自带 Web Speech（Chrome/Edge，HTTPS 或 localhost 下可用），不支持录音上传；不支持 Web Speech 的浏览器只能文字输入。
 4. **不能在网页导入题库**：题库是构建时打包的静态文件，新增题需在本地完整版导入/编辑后重新运行 `build_static_site.py` 并推送 `gh-pages`。
 5. **缓存与判分只在当前浏览器**：历史、错题本、设置都在用户本机 `localStorage`；判分缓存是内存级，刷新即失效。
 6. **答案数据可被查看**：静态 JSON 对任何访问者可见，只是界面在判分前不渲染；请勿把需要保密的题目放进公开仓库。
 7. **题库规模口径**：总量 10000 道 = 930 道可追溯公开真题（原 20 道 + 2016–2026 高考真题精选 910 道）+ 9070 道 AI 生成题（非真题：52 道手写示例 + 9018 道参数化原创题）。910 道高考真题为 CC BY 4.0 开源项目整理、解析为作者独立推导（非官方标准答案），页面逐题标注来源链接与许可，不冒充模拟卷。
 8. **静态包体积**：`site/` 约 31.5 MB（题库 JSON 约 29.5 MB，KaTeX 与字体约 1.4 MB），静态版浏览器会加载全部分片（40 片），首次打开请耐心等待加载提示。
-9. **未用真实 DeepSeek Key 做线上实测**：静态版完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」双 E2E 验证（原有流程 23/23 + 高考真题专项 19/19）；线上站点另用无头 Edge 跑线上验证（含静态资源直查与 2016 高考真题页面 KaTeX 渲染检查）；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
+9. **未用真实火山方舟 API Key 做线上实测**：默认 AI 已切换为火山方舟（豆包）API + DeepSeek V4.1 Flash（`deepseek-v4-1-flash-261214`）+ `reasoning_effort=max`。静态版完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」E2E 验证（26/26 + 高考专项 19/19，mock 记录到测试连接/纠错/判分请求体均带 `reasoning_effort=max` 与相应 `max_tokens`）；对真实方舟端点探活确认 GitHub Pages 来源跨域 200、无效 Key 返回 401；线上站点另用无头 Edge 跑线上验证；真实 Key 的线上人工复验需使用者在设置页填入自己在火山方舟控制台创建的 Key 完成。
 
 ---
 
@@ -156,3 +156,11 @@ A：在项目根目录运行 `python scripts\build_static_site.py` 重新生成 
 
 **Q：本地完整版还保留吗？**
 A：保留，且未被静态版替代。`start.bat` / `uvicorn backend.app:app` 启动的仍是带后端代理、网页导入、后端 ASR 的完整版；两套模式共用同一份前端代码，按打开方式自动切换。
+
+---
+
+## 8. 本轮发布记录（火山方舟 / DeepSeek V4.1 Flash 接入）
+
+- 发布：`main` 提交 `ba6fdd6`（完整工程，283 文件）与 `gh-pages` 提交 `4008033`（`site/`，120 文件，40 分片），GitHub Pages `status=built`。
+- 线上验证 `verify_online_ark.mjs`：**40/40 通过**（日志 `D:\math-idea-trainer-test\verify_online_ark.log`），覆盖：线上 `js/static_backend.js` 默认值、首页说明文案、设置页默认 Base URL/模型占位符与 `reasoning_effort=max` 下拉、测试连接请求体 `reasoning_effort=max / max_tokens=4096`、10000 题首页与筛选、2016 上海文科 21 题真题 KaTeX 0 错、结果页 1 种参考解析、无 4xx/5xx 与无 JS 异常。
+- 浏览器直连探活：火山方舟端点对 Origin `https://hefulong1017.github.io` 的 OPTIONS 返回 200 并放行 `Authorization`；无效 Key 返回 401。真实使用只需在「设置」填写用户自己的火山方舟 API Key（仅存本机 `localStorage`），无需改动站点代码。
