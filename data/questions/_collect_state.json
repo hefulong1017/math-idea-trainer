@@ -1,0 +1,32 @@
+{
+  "done_urls": {
+    "https://app.gaokaozhitongche.com/newsexam/h/Eg6y6Zvw": {
+      "slug": "shenzhen2",
+      "fetched_at": "2026-12-19T08:48:11+08:00"
+    },
+    "https://app.gaokaozhitongche.com/newsexam/h/dgX1a52D": {
+      "slug": "guangzhou1",
+      "fetched_at": "2026-12-19T08:48:13+08:00"
+    },
+    "https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD": {
+      "slug": "tianyu1",
+      "fetched_at": "2026-12-19T08:48:15+08:00"
+    },
+    "https://app.gaokaozhitongche.com/newsexam/h/2DZ3pJbM": {
+      "slug": "zhejiang5",
+      "fetched_at": "2026-12-19T08:48:17+08:00"
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-19T08:48:17+08:00",
+      "collected": 20,
+      "pages_ok": 4
+    },
+    {
+      "at": "2026-12-19T09:03:08+08:00",
+      "collected": 20,
+      "pages_ok": 4
+    }
+  ]
+}

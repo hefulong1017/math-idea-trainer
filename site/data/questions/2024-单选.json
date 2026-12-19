@@ -1,0 +1,78 @@
+[
+  {
+    "id": "gk-2024-zhejiang5-08",
+    "year": 2024,
+    "region": "浙江",
+    "exam": "2024年浙江省五校联盟高三3月联考",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "不等式"
+    ],
+    "stem": "在等边三角形 ABC 的三边上各取一点 D, E, F（D 在 AB 上，E 在 BC 上，F 在 CA 上），满足 DE=3，DF=2√3，∠DEF=90°，则三角形 ABC 的面积的最大值是（ ）",
+    "options": [
+      "A. 7√3",
+      "B. 13√3",
+      "C. (7/3)√3",
+      "D. (13/3)√3"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "角参数+正弦定理法",
+        "idea": "设 ∠DEB=α，在三个含 60° 角的小三角形中用正弦定理表示边长，相加得等边三角形边长 L 关于 α 的函数。",
+        "steps": [
+          "由 DE=3，DF=2√3，∠DEF=90° 得 EF=√(12-9)=√3，∠EDF=30°，∠DFE=60°。",
+          "设 ∠DEB=α，则 ∠FEC=90°-α（E 处平角），∠BDE=120°-α，∠ADF=30°+α，∠AFD=90°-α。",
+          "在 △BDE 中 DE=3 对 60°：BD=2√3 sinα，BE=2√3 sin(60°+α)；在 △CEF 中 EF=√3 对 60°：CE=2sin(30°+α)，CF=2cosα；在 △ADF 中 DF=2√3 对 60°：AD=4cosα，AF=4sin(30°+α)。",
+          "等边三角形边长 AB=AD+DB=4cosα+2√3 sinα；可验证 BC=BE+EC=CA=CF+FA=同一表达式（三角恒等变换）。",
+          "L(α)=4cosα+2√3 sinα=2√7 sin(α+φ)≤2√7，α 为锐角且取到 tanα=√3/2 时等号成立；面积 S=(√3/4)L²≤(√3/4)×28=7√3。"
+        ],
+        "pitfalls": [
+          "三个“角为 60°”的小三角形要分清哪条边对应哪个角。",
+          "L 的最大值取自辅助角公式，取等条件要确认 α 在 (0,π/2) 内且 D,E,F 确实落在边上。"
+        ],
+        "condition": "等边三角形内接三角形。",
+        "source": "AI 补充"
+      },
+      {
+        "name": "坐标/向量投影法",
+        "idea": "以 E 为原点、BC 为 x 轴建系，用 α 表示 D,F 坐标，由 D 在 AB、F 在 AC 上得到同一长度函数。",
+        "steps": [
+          "设 BC 在 x 轴上，E 为原点，EB 方向为 x 轴负向；∠DEB=α 时 D=(-3cosα, 3sinα)，F=(√3 sinα, √3 cosα)。",
+          "AB 与 BC 成 60°，过 D 的边 AB 方程确定 BD 或边长；同理 AC 的方程，联立得等边三角形边长 L=AD+DB=4cosα+2√3 sinα。",
+          "用柯西不等式/辅助角求 L 最大值 2√7，面积最大 7√3。"
+        ],
+        "pitfalls": [
+          "建系时 D、F 方向不要写反；要保证 D,F 在相应边内。"
+        ],
+        "condition": "坐标法。",
+        "source": "AI 补充"
+      },
+      {
+        "name": "柯西不等式/配方法",
+        "idea": "得到 L 的表达式后，用柯西不等式直接求上界。",
+        "steps": [
+          "L=4cosα+2√3 sinα。由柯西不等式 L²≤(4²+(2√3)²)(cos²α+sin²α)=28。",
+          "等号条件为 (cosα,sinα) 与 (4,2√3) 同向，即 tanα=(2√3)/4=√3/2，此时 α∈(0,π/2)，可取得。",
+          "所以 L≤2√7，面积 S=√3/4 L²≤7√3。"
+        ],
+        "pitfalls": [
+          "柯西不等式等号条件要与 α 的范围核对。"
+        ],
+        "condition": "三角最值。",
+        "source": "AI 补充"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://app.gaokaozhitongche.com/newsexam/h/2DZ3pJbM",
+    "methods_limited": false,
+    "methods_ai_supplemented": true,
+    "origin": "real_exam",
+    "curation_note": "题干、选项与答案（A）取自公开页面；页面未附完整解析，三种方法由 AI 生成补充并做数值验证，已标注为 AI 补充。"
+  }
+]
