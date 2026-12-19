@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-19T09:03:08+08:00",
+  "script": "scripts/collect_bank.py",
+  "source_site": "高考直通车 app.gaokaozhitongche.com（公开页面，无需登录）",
+  "target_total": 10000,
+  "known_bank_total_after_run": 72,
+  "real_exam_collected": 20,
+  "gap_to_target": 9980,
+  "gap_note": "本次真实采集并入库 20 道（4 份公开试卷 × 5 道，题干/答案经人工对照页面校正，方法 ≥3 种）。距离 10000 道还差 9980 道；不编造、不冒充，继续扩展需增加公开来源与采集批次。",
+  "pages": [
+    {
+      "slug": "shenzhen2",
+      "url": "https://app.gaokaozhitongche.com/newsexam/h/Eg6y6Zvw",
+      "title": "2026深圳二模数学试题及参考答案",
+      "status": "ok",
+      "raw_parsed": 5,
+      "curated_matched": 5,
+      "error": null,
+      "fetch_mode": "state-skip"
+    },
+    {
+      "slug": "guangzhou1",
+      "url": "https://app.gaokaozhitongche.com/newsexam/h/dgX1a52D",
+      "title": "2025广州一模数学试题及参考答案",
+      "status": "ok",
+      "raw_parsed": 5,
+      "curated_matched": 5,
+      "error": null,
+      "fetch_mode": "state-skip"
+    },
+    {
+      "slug": "tianyu1",
+      "url": "https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD",
+      "title": "2026天域全国名校协作体高三10月联考",
+      "status": "ok",
+      "raw_parsed": 5,
+      "curated_matched": 5,
+      "error": null,
+      "fetch_mode": "state-skip"
+    },
+    {
+      "slug": "zhejiang5",
+      "url": "https://app.gaokaozhitongche.com/newsexam/h/2DZ3pJbM",
+      "title": "2024浙江五校联盟高三3月联考",
+      "status": "ok",
+      "raw_parsed": 5,
+      "curated_matched": 5,
+      "error": null,
+      "fetch_mode": "state-skip"
+    }
+  ],
+  "pages_ok": 4,
+  "pages_failed": 0,
+  "raw_parsed_total": 20,
+  "by_exam": {
+    "2026年深圳市高三年级第二次调研考试（深圳二模）": 5,
+    "2025年广州市普通高中毕业班综合测试（一）（广州一模）": 5,
+    "2026天域全国名校协作体高三10月联考": 5,
+    "2024年浙江省五校联盟高三3月联考": 5
+  },
+  "by_year": {
+    "2024": 5,
+    "2025": 5,
+    "2026": 10
+  },
+  "by_type": {
+    "单选": 4,
+    "多选": 3,
+    "填空": 3,
+    "解答": 10
+  },
+  "by_region": {
+    "广东深圳": 5,
+    "广东广州": 5,
+    "全国名校协作体": 5,
+    "浙江": 5
+  },
+  "by_knowledge": {
+    "解析几何": 4,
+    "立体几何": 4,
+    "函数与导数": 6,
+    "概率与统计": 4,
+    "数列": 4,
+    "不等式": 2,
+    "集合与逻辑": 2,
+    "三角与解三角形": 3,
+    "复数": 1
+  },
+  "methods_count_distribution": {
+    "3": 20
+  },
+  "ai_supplemented_questions": 1,
+  "llm_added_methods": 0,
+  "invalid": [],
+  "duplicates": [],
+  "skipped": [],
+  "write": {
+    "total_rows": 20,
+    "valid": 20,
+    "invalid": 0,
+    "imported": 0,
+    "updated": 20,
+    "duplicates": 0
+  },
+  "honesty_note": "20 道为真实公开试卷题（source_url 可追溯）；data/sample_questions.json 中另有 52 道 AI 生成示例题，不计入真实采集数，页面会显示“AI 生成”标签。"
+}
