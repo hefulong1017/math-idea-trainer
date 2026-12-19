@@ -1,714 +1,714 @@
 [
-  {
-    "id": "gk-2022-xg1-06",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "6",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "三角与解三角形"
+ {
+  "id": "gk-2022-xg1-06",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "6",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "三角与解三角形"
+  ],
+  "stem": "记函数 $f(x)=\\sin\\left(\\omega x+\\dfrac\\pi4\\right)+b\\ (\\omega>0)$ 的最小正周期为 $T$。若 $\\dfrac{2\\pi}3<T<\\pi$，且 $y=f(x)$ 的图象关于点 $\\left(\\dfrac{3\\pi}2,2\\right)$ 中心对称，则 $f\\left(\\dfrac\\pi2\\right)=$（　　）",
+  "options": [
+   "A. $1$",
+   "B. $\\dfrac32$",
+   "C. $\\dfrac52$",
+   "D. $3$"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，由周期范围限定 $\\omega$。\n$$T=\\frac{2\\pi}\\omega,\\qquad \\frac{2\\pi}3<\\frac{2\\pi}\\omega<\\pi$$\n\n分别解两个不等式（$\\omega>0$）：\n$$\\frac{2\\pi}\\omega>\\frac{2\\pi}3\\Rightarrow\\omega<3,\\qquad \\frac{2\\pi}\\omega<\\pi\\Rightarrow\\omega>2$$",
+     "$$2<\\omega<3$$\n\n第二步，由中心对称确定 $b$ 与 $\\omega$。\n\n正弦型函数 $y=\\sin(\\cdot)+b$ 的所有对称中心都在其\"中轴线\" $y=b$ 上。已知对称中心为 $\\left(\\dfrac{3\\pi}2,2\\right)$，故\n$$b=2$$",
+     "且在对称中心处正弦值为零：\n$$\\sin\\left(\\omega\\cdot\\frac{3\\pi}2+\\frac\\pi4\\right)=0\\ \\Longrightarrow\\ \\frac{3\\pi\\omega}2+\\frac\\pi4=k\\pi\\ (k\\in\\mathbb Z)$$",
+     "两边除以 $\\pi$：\n$$\\frac{3\\omega}2+\\frac14=k\\ \\Longrightarrow\\ \\omega=\\frac{2}{3}\\left(k-\\frac14\\right)=\\frac{4k-1}6$$",
+     "第三步，筛选 $k$。\n$$2<\\frac{4k-1}6<3\\ \\Longrightarrow\\ 12<4k-1<18\\ \\Longrightarrow\\ 13<4k<19\\ \\Longrightarrow\\ 3.25<k<4.75$$\n\n整数 $k=4$，得\n$$\\omega=\\frac{4\\times4-1}6=\\frac{15}6=\\frac52$$",
+     "第四步，求函数值。\n$$f(x)=\\sin\\left(\\frac52x+\\frac\\pi4\\right)+2$$",
+     "$$f\\left(\\frac\\pi2\\right)=\\sin\\left(\\frac52\\times\\frac\\pi2+\\frac\\pi4\\right)+2=\\sin\\left(\\frac{5\\pi}4+\\frac\\pi4\\right)+2=\\sin\\frac{3\\pi}2+2=-1+2=1$$\n方法总结：三角函数\"由性质定参数\"的题，标准流程是——① 由周期条件圈定 $\\omega$ 的范围；② 由对称性（中心或轴）列出含 $k$ 的方程；③ 用①的范围筛出唯一的整数 $k$。三步缺一不可，其中第③步是把无穷多解收敛为唯一解的关键。"
     ],
-    "stem": "记函数 $f(x)=\\sin\\left(\\omega x+\\dfrac\\pi4\\right)+b\\ (\\omega>0)$ 的最小正周期为 $T$。若 $\\dfrac{2\\pi}3<T<\\pi$，且 $y=f(x)$ 的图象关于点 $\\left(\\dfrac{3\\pi}2,2\\right)$ 中心对称，则 $f\\left(\\dfrac\\pi2\\right)=$（　　）",
-    "options": [
-      "A. $1$",
-      "B. $\\dfrac32$",
-      "C. $\\dfrac52$",
-      "D. $3$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-07",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设 $a=0.1\\mathrm e^{0.1}$，$b=\\dfrac19$，$c=-\\ln0.9$，则（　　）",
+  "options": [
+   "A. $a<b<c$",
+   "B. $c<b<a$",
+   "C. $c<a<b$",
+   "D. $a<c<b$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "先用数值定位（考场上这一步可以快速锁定答案）：\n$$\\mathrm e^{0.1}\\approx1.10517\\ \\Longrightarrow\\ a\\approx0.110517$$\n$$b=\\frac19\\approx0.111111$$\n$$c=-\\ln0.9=\\ln\\frac{10}9\\approx0.105361$$\n\n三者非常接近，排序为\n$$c<a<b$$",
+     "下面给出严格证明（考场上若时间允许应补上，或至少心中有数）：\n\n(i) 证 $c<a$，即 $-\\ln(1-0.1)<0.1\\mathrm e^{0.1}$。\n\n构造\n$$\\varphi(x)=x\\mathrm e^{x}+\\ln(1-x),\\qquad x\\in(0,1)$$",
+     "$$\\varphi(0)=0,\\qquad \\varphi'(x)=(1+x)\\mathrm e^{x}-\\frac1{1-x},\\qquad \\varphi'(0)=1-1=0$$\n\n$$\\varphi''(x)=(2+x)\\mathrm e^{x}-\\frac1{(1-x)^{2}},\\qquad \\varphi''(0)=2-1=1>0$$",
+     "在 $x=0$ 附近 $\\varphi''>0$，故 $\\varphi'$ 递增、$\\varphi'(x)>0$，进而 $\\varphi$ 递增，$\\varphi(0.1)>\\varphi(0)=0$，即\n$$0.1\\mathrm e^{0.1}>-\\ln0.9\\ \\Longrightarrow\\ a>c$$",
+     "(ii) 证 $a<b$，即 $0.1\\mathrm e^{0.1}<\\dfrac19$。\n\n等价于\n$$\\mathrm e^{0.1}<\\frac{10}9\\iff 0.1<\\ln\\frac{10}9=\\ln\\left(1+\\frac19\\right)$$",
+     "利用不等式 $\\ln(1+x)>\\dfrac x{1+x}\\ (x>0)$，取 $x=\\dfrac19$：\n$$\\ln\\frac{10}9>\\frac{1/9}{10/9}=\\frac1{10}=0.1\\quad\\checkmark$$\n\n故 $a<b$。",
+     "综上：$c<a<b$。\n方法总结：这类\"三个数极接近\"的比较题，考场策略是先估值定序、再补证明。常用的两个对数不等式值得背下来：\n$$\\frac{x}{1+x}<\\ln(1+x)<x\\quad(x>0)$$\n本题的两次比较都能由它（或其变形）导出。"
     ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，由周期范围限定 $\\omega$。\n$$T=\\frac{2\\pi}\\omega,\\qquad \\frac{2\\pi}3<\\frac{2\\pi}\\omega<\\pi$$\n\n分别解两个不等式（$\\omega>0$）：\n$$\\frac{2\\pi}\\omega>\\frac{2\\pi}3\\Rightarrow\\omega<3,\\qquad \\frac{2\\pi}\\omega<\\pi\\Rightarrow\\omega>2$$",
-          "$$2<\\omega<3$$\n\n第二步，由中心对称确定 $b$ 与 $\\omega$。\n\n正弦型函数 $y=\\sin(\\cdot)+b$ 的所有对称中心都在其\"中轴线\" $y=b$ 上。已知对称中心为 $\\left(\\dfrac{3\\pi}2,2\\right)$，故\n$$b=2$$",
-          "且在对称中心处正弦值为零：\n$$\\sin\\left(\\omega\\cdot\\frac{3\\pi}2+\\frac\\pi4\\right)=0\\ \\Longrightarrow\\ \\frac{3\\pi\\omega}2+\\frac\\pi4=k\\pi\\ (k\\in\\mathbb Z)$$",
-          "两边除以 $\\pi$：\n$$\\frac{3\\omega}2+\\frac14=k\\ \\Longrightarrow\\ \\omega=\\frac{2}{3}\\left(k-\\frac14\\right)=\\frac{4k-1}6$$",
-          "第三步，筛选 $k$。\n$$2<\\frac{4k-1}6<3\\ \\Longrightarrow\\ 12<4k-1<18\\ \\Longrightarrow\\ 13<4k<19\\ \\Longrightarrow\\ 3.25<k<4.75$$\n\n整数 $k=4$，得\n$$\\omega=\\frac{4\\times4-1}6=\\frac{15}6=\\frac52$$",
-          "第四步，求函数值。\n$$f(x)=\\sin\\left(\\frac52x+\\frac\\pi4\\right)+2$$",
-          "$$f\\left(\\frac\\pi2\\right)=\\sin\\left(\\frac52\\times\\frac\\pi2+\\frac\\pi4\\right)+2=\\sin\\left(\\frac{5\\pi}4+\\frac\\pi4\\right)+2=\\sin\\frac{3\\pi}2+2=-1+2=1$$\n方法总结：三角函数\"由性质定参数\"的题，标准流程是——① 由周期条件圈定 $\\omega$ 的范围；② 由对称性（中心或轴）列出含 $k$ 的方程；③ 用①的范围筛出唯一的整数 $k$。三步缺一不可，其中第③步是把无穷多解收敛为唯一解的关键。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-07",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "已知正三棱台的高为 $1$，上、下底面的边长分别为 $3\\sqrt3$ 和 $4\\sqrt3$，其顶点都在同一球面上，则该球的表面积为（　　）",
+  "options": [
+   "A. $100\\pi$",
+   "B. $128\\pi$",
+   "C. $144\\pi$",
+   "D. $192\\pi$"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，求两个底面的外接圆半径。\n\n正三角形边长 $s$ 时，外接圆半径 $r=\\dfrac s{\\sqrt3}$（由正弦定理 $\\dfrac s{\\sin60^\\circ}=2r$ 得 $r=\\dfrac s{\\sqrt3}$）。",
+     "上底面：$s_1=3\\sqrt3\\Rightarrow r_1=\\dfrac{3\\sqrt3}{\\sqrt3}=3$\n下底面：$s_2=4\\sqrt3\\Rightarrow r_2=\\dfrac{4\\sqrt3}{\\sqrt3}=4$\n\n第二步，建立轴向坐标。",
+     "棱台的两个底面平行，六个顶点都在球面上 $\\Rightarrow$ 球心必在两底面中心的连线（棱台的轴）上。\n\n以下底面中心为原点，轴为 $z$ 轴，则下底面在 $z=0$、上底面在 $z=1$（高为 $1$）。设球心为 $(0,0,t)$，半径 $R$。\n\n第三步，对两个底面各写一次勾股关系。",
+     "球心到下底面顶点：\n$$R^{2}=r_2^{2}+t^{2}=16+t^{2}$$\n\n球心到上底面顶点：\n$$R^{2}=r_1^{2}+(t-1)^{2}=9+(t-1)^{2}$$\n\n第四步，解出 $t$ 与 $R$。\n$$16+t^{2}=9+t^{2}-2t+1$$\n$$16=10-2t\\ \\Longrightarrow\\ t=-3$$",
+     "$$R^{2}=16+(-3)^{2}=25\\ \\Longrightarrow\\ R=5$$",
+     "第五步，求表面积。\n$$S=4\\pi R^{2}=4\\pi\\times25=100\\pi$$\n结论的几何含义：$t=-3<0$ 说明球心并不在棱台内部，而在下底面之下 $3$ 个单位处。很多同学默认球心夹在两底面之间，于是设两段距离为 $d$ 与 $1-d$，解出 $d=-3$ 后以为算错而反复重算。\n规避办法：用带符号的坐标 $t$（而不是\"距离 $d$\"）建立方程，解出负值只表示方向，不表示矛盾。这是一切\"多面体外接球\"问题的通用设法。\n反向验算：$R=5$，球心 $(0,0,-3)$。下底面顶点到球心距离 $=\\sqrt{16+9}=5$ ✓；上底面顶点到球心距离 $=\\sqrt{9+16}=5$ ✓（$t-1=-4$）。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-07",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-08",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "已知正四棱锥的侧棱长为 $l$，其各顶点都在同一球面上。若该球的体积为 $36\\pi$，且 $3\\le l\\le3\\sqrt3$，则该正四棱锥体积的取值范围是（　　）",
+  "options": [
+   "A. $\\left[18,\\dfrac{81}4\\right]$",
+   "B. $\\left[\\dfrac{27}4,\\dfrac{81}4\\right]$",
+   "C. $\\left[\\dfrac{27}4,\\dfrac{64}3\\right]$",
+   "D. $[18,27]$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，求球半径。\n$$\\frac43\\pi R^{3}=36\\pi\\ \\Longrightarrow\\ R^{3}=27\\ \\Longrightarrow\\ R=3$$\n\n第二步，建立 $l$ 与锥高 $h$ 的关系（本题的核心）。\n\n设正四棱锥底面边长为 $a$，底面外接圆半径\n$$r=\\frac{\\sqrt2}2a$$\n\n球心必在锥的轴线上。设锥顶在轴上高度 $h$、球心高度 $d$（以底面为 $0$）：",
+     "球心到底面顶点：$\\sqrt{r^{2}+d^{2}}=R=3$，即 $r^{2}+d^{2}=9$\n球心到锥顶：$|h-d|=3$，取 $d=h-3$（球心在锥顶下方）\n\n代入第一式：\n$$r^{2}=9-(h-3)^{2}$$\n\n又侧棱满足 $l^{2}=r^{2}+h^{2}$：\n$$l^{2}=9-(h-3)^{2}+h^{2}=9-h^{2}+6h-9+h^{2}=6h$$\n\n得到关键关系：\n$$\\boxed{l^{2}=6h}$$",
+     "由 $3\\le l\\le3\\sqrt3$ 得 $9\\le l^{2}\\le27$，故\n$$\\frac32\\le h\\le\\frac92$$\n\n第三步，把体积表示成 $h$ 的函数。\n\n底面积（正方形，对角线为 $2r$）：\n$$S=a^{2}=2r^{2}=2\\left[9-(h-3)^{2}\\right]=2\\left(6h-h^{2}\\right)$$\n\n$$V=\\frac13Sh=\\frac13\\times2\\left(6h-h^{2}\\right)h=\\frac23h^{2}(6-h)$$",
+     "第四步，求 $V$ 在 $\\left[\\dfrac32,\\dfrac92\\right]$ 上的值域。\n$$V'(h)=\\frac23\\left(12h-3h^{2}\\right)=2h(4-h)$$\n\n在 $\\left[\\dfrac32,\\dfrac92\\right]$ 上：$h<4$ 时 $V'>0$（递增），$h>4$ 时 $V'<0$（递减），故 $h=4$ 是最大值点：\n$$V(4)=\\frac23\\times16\\times2=\\frac{64}3$$",
+     "两个端点：\n$$V\\left(\\frac32\\right)=\\frac23\\times\\frac94\\times\\frac92=\\frac{27}4,\\qquad V\\left(\\frac92\\right)=\\frac23\\times\\frac{81}4\\times\\frac32=\\frac{81}4$$\n\n比较 $\\dfrac{27}4=6.75$ 与 $\\dfrac{81}4=20.25$，最小值为 $\\dfrac{27}4$。",
+     "值域：\n$$\\left[\\frac{27}4,\\ \\frac{64}3\\right]$$\n\n（$\\dfrac{64}3\\approx21.33>\\dfrac{81}4=20.25$，且函数连续，故区间内所有值都能取到。）\n方法总结：外接球问题的通法是\"设球心在对称轴上，列两个等距方程\"。本题的漂亮之处在于消元后得到极简的 $l^2=6h$，把两个几何量的关系一次说清。最后一步要注意：最值可能在内部驻点取到（本题最大值在 $h=4$），不能只比较端点。"
     ],
-    "stem": "设 $a=0.1\\mathrm e^{0.1}$，$b=\\dfrac19$，$c=-\\ln0.9$，则（　　）",
-    "options": [
-      "A. $a<b<c$",
-      "B. $c<b<a$",
-      "C. $c<a<b$",
-      "D. $a<c<b$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-08",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$，且 $f(x+y)+f(x-y)=f(x)f(y)$，$f(1)=1$，则 $\\displaystyle\\sum_{k=1}^{22}f(k)=$（　　）",
+  "options": [
+   "A. $-3$",
+   "B. $-2$",
+   "C. $0$",
+   "D. $1$"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，先取特殊值求 $f(0)$。\n\n令 $x=1$，$y=0$：\n$$f(1)+f(1)=f(1)f(0)\\ \\Longrightarrow\\ 2=f(0)$$\n\n（这里用了 $f(1)=1\\ne0$，可以两边约去。）\n\n第二步，令 $y=1$ 得到递推。\n\n在原式中取 $y=1$：\n$$f(x+1)+f(x-1)=f(x)f(1)=f(x)$$\n\n即\n$$f(x+1)=f(x)-f(x-1)\\qquad(\\ast)$$\n\n第三步，用 $(\\ast)$ 逐个算出整数值。\n\n已知 $f(0)=2$，$f(1)=1$：",
+     "$k$ ｜ $0$ ｜ $1$ ｜ $2$ ｜ $3$ ｜ $4$ ｜ $5$ ｜ $6$ ｜ $7$\n$f(k)$ ｜ $2$ ｜ $1$ ｜ $-1$ ｜ $-2$ ｜ $-1$ ｜ $1$ ｜ $2$ ｜ $1$\n\n逐步：$f(2)=f(1)-f(0)=1-2=-1$；$f(3)=f(2)-f(1)=-1-1=-2$；$f(4)=f(3)-f(2)=-2+1=-1$；$f(5)=f(4)-f(3)=-1+2=1$；$f(6)=f(5)-f(4)=1+1=2$；$f(7)=f(6)-f(5)=2-1=1$。\n\n第四步，识别周期。",
+     "$f(6)=f(0)$ 且 $f(7)=f(1)$，而递推 $(\\ast)$ 只依赖前两项，故\n$$f(k+6)=f(k)$$\n\n周期为 $6$。（也可由 $(\\ast)$ 直接推：$f(x+3)=f(x+2)-f(x+1)=\\left[f(x+1)-f(x)\\right]-f(x+1)=-f(x)$，故 $f(x+6)=-f(x+3)=f(x)$。）\n\n第五步，分组求和。\n\n一个完整周期的和：\n$$f(1)+f(2)+\\cdots+f(6)=1-1-2-1+1+2=0$$",
+     "$22=3\\times6+4$，前 $18$ 项恰好三个完整周期，和为 $0$：\n$$\\sum_{k=1}^{22}f(k)=0+f(19)+f(20)+f(21)+f(22)=f(1)+f(2)+f(3)+f(4)=1-1-2-1=-3$$",
+     "独立验证（找出一个具体的 $f$）：取 $f(x)=2\\cos\\dfrac{\\pi x}3$。由和差化积\n$$f(x+y)+f(x-y)=2\\left[\\cos\\frac{\\pi(x+y)}3+\\cos\\frac{\\pi(x-y)}3\\right]=4\\cos\\frac{\\pi x}3\\cos\\frac{\\pi y}3=f(x)f(y)$$\n且 $f(1)=2\\cos\\dfrac\\pi3=1$ ✓ 满足全部条件。逐项验算可得 $\\displaystyle\\sum_{k=1}^{22}f(k)=-3$。\n方法总结：抽象函数题的标准三步是\"赋特殊值 → 造递推 → 找周期\"。本题的关键赋值有两个：$y=0$ 定出 $f(0)=2$（缺了它递推无法启动），$y=1$ 把二元函数方程降为一元递推。\n提速技巧：$f(x+3)=-f(x)$ 这个\"半周期反号\"的性质比周期 $6$ 更好用——它直接说明任意连续 $6$ 项之和为 $0$，于是 $22$ 项只需算余下的 $4$ 项。\n反例警戒：不要以为满足 $f(x+y)+f(x-y)=f(x)f(y)$ 的函数只有余弦型。该方程（达朗贝尔方程）在不加连续性假设时还有病态解，但本题只问整数点的值，由递推唯一确定，与是否连续无关。"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "先用数值定位（考场上这一步可以快速锁定答案）：\n$$\\mathrm e^{0.1}\\approx1.10517\\ \\Longrightarrow\\ a\\approx0.110517$$\n$$b=\\frac19\\approx0.111111$$\n$$c=-\\ln0.9=\\ln\\frac{10}9\\approx0.105361$$\n\n三者非常接近，排序为\n$$c<a<b$$",
-          "下面给出严格证明（考场上若时间允许应补上，或至少心中有数）：\n\n(i) 证 $c<a$，即 $-\\ln(1-0.1)<0.1\\mathrm e^{0.1}$。\n\n构造\n$$\\varphi(x)=x\\mathrm e^{x}+\\ln(1-x),\\qquad x\\in(0,1)$$",
-          "$$\\varphi(0)=0,\\qquad \\varphi'(x)=(1+x)\\mathrm e^{x}-\\frac1{1-x},\\qquad \\varphi'(0)=1-1=0$$\n\n$$\\varphi''(x)=(2+x)\\mathrm e^{x}-\\frac1{(1-x)^{2}},\\qquad \\varphi''(0)=2-1=1>0$$",
-          "在 $x=0$ 附近 $\\varphi''>0$，故 $\\varphi'$ 递增、$\\varphi'(x)>0$，进而 $\\varphi$ 递增，$\\varphi(0.1)>\\varphi(0)=0$，即\n$$0.1\\mathrm e^{0.1}>-\\ln0.9\\ \\Longrightarrow\\ a>c$$",
-          "(ii) 证 $a<b$，即 $0.1\\mathrm e^{0.1}<\\dfrac19$。\n\n等价于\n$$\\mathrm e^{0.1}<\\frac{10}9\\iff 0.1<\\ln\\frac{10}9=\\ln\\left(1+\\frac19\\right)$$",
-          "利用不等式 $\\ln(1+x)>\\dfrac x{1+x}\\ (x>0)$，取 $x=\\dfrac19$：\n$$\\ln\\frac{10}9>\\frac{1/9}{10/9}=\\frac1{10}=0.1\\quad\\checkmark$$\n\n故 $a<b$。",
-          "综上：$c<a<b$。\n方法总结：这类\"三个数极接近\"的比较题，考场策略是先估值定序、再补证明。常用的两个对数不等式值得背下来：\n$$\\frac{x}{1+x}<\\ln(1+x)<x\\quad(x>0)$$\n本题的两次比较都能由它（或其变形）导出。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yil-09",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷（理科）高考数学真题",
+  "number": "9",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "已知球 $O$ 的半径为 $1$，四棱锥的顶点为 $O$，底面的四个顶点均在球 $O$ 的球面上，则当该四棱锥的体积最大时，其高为（　　）",
+  "options": [
+   "A. $\\dfrac13$",
+   "B. $\\dfrac12$",
+   "C. $\\dfrac{\\sqrt3}{3}$",
+   "D. $\\dfrac{\\sqrt2}{2}$ 页码：PDF 第 1 页 / 纸面第 1165 页。"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设底面所在平面到球心的距离为 $h$，则底面四点所在截面圆半径为 $r=\\sqrt{1-h^2}$。圆内四边形面积至多为内接正方形面积 $2r^2$，故\n$$\nV\\le\\frac13h\\cdot2(1-h^2).\n$$\n函数 $h(1-h^2)$ 在 $0<h<1$ 的最大值于 $h=1/\\sqrt3$ 取得；正方形底面可达到面积上界，故所求高为 $\\sqrt3/3$，选 C。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-07",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jial-10",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷理科高考数学真题",
+  "number": "10",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的左顶点为 $A$，点 $P,Q$ 均在 $C$ 上，且关于 $y$ 轴对称。若直线 $AP,AQ$ 的斜率之积为 $\\dfrac14$，则 $C$ 的离心率为（　　）",
+  "options": [
+   "A. $\\dfrac{\\sqrt3}{2}$",
+   "B. $\\dfrac{\\sqrt2}{2}$",
+   "C. $\\dfrac12$",
+   "D. $\\dfrac13$ <!-- PDF第1页；纸面第1161页 -->"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "令 $P=(u,v)$，则由关于 $y$ 轴对称，$Q=(-u,v)$；椭圆左顶点 $A=(-a,0)$。两直线斜率乘积为\n\\[\n\\frac v{u+a}\\cdot\\frac v{a-u}=\\frac{v^2}{a^2-u^2}=\\frac{b^2}{a^2}=\\frac14.\n\\]\n故 $e^2=1-b^2/a^2=3/4$，椭圆离心率 $e=\\sqrt3/2$。"
     ],
-    "stem": "已知正三棱台的高为 $1$，上、下底面的边长分别为 $3\\sqrt3$ 和 $4\\sqrt3$，其顶点都在同一球面上，则该球的表面积为（　　）",
-    "options": [
-      "A. $100\\pi$",
-      "B. $128\\pi$",
-      "C. $144\\pi$",
-      "D. $192\\pi$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jiaw-10",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷文科高考数学真题",
+  "number": "10",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "甲、乙两个圆锥的母线长相等，侧面展开图的圆心角之和为 $2\\pi$，侧面积分别为 $S_{\\text{甲}}$ 和 $S_{\\text{乙}}$，体积分别为 $V_{\\text{甲}}$ 和 $V_{\\text{乙}}$。若 $\\dfrac{S_{\\text{甲}}}{S_{\\text{乙}}}=2$，则 $\\dfrac{V_{\\text{甲}}}{V_{\\text{乙}}}=$（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
+  "options": [
+   "A. $\\sqrt5$",
+   "B. $2\\sqrt2$",
+   "C. $\\sqrt{10}$",
+   "D. $\\dfrac{5\\sqrt{10}}4$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设共同母线长为 $l$，底面半径为 $r_{\\text{甲}},r_{\\text{乙}}$。侧面积比等于半径比，所以 $r_{\\text{甲}}=2r_{\\text{乙}}$。扇形圆心角和为 $2\\pi$，弧长和为 $2\\pi l$，因此 $r_{\\text{甲}}+r_{\\text{乙}}=l$，得两半径分别为 $2l/3,l/3$。对应圆锥高为 $\\sqrt5l/3,2\\sqrt2l/3$，从而\n$$\\frac{V_{\\text{甲}}}{V_{\\text{乙}}}\n=\\frac{r_{\\text{甲}}^2h_{\\text{甲}}}{r_{\\text{乙}}^2h_{\\text{乙}}}\n=4\\cdot\\frac{\\sqrt5}{2\\sqrt2}=\\sqrt{10}.$$\n选 C。",
+     "<!-- pdf_page: 1; printed_page: 1163 -->"
     ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，求两个底面的外接圆半径。\n\n正三角形边长 $s$ 时，外接圆半径 $r=\\dfrac s{\\sqrt3}$（由正弦定理 $\\dfrac s{\\sin60^\\circ}=2r$ 得 $r=\\dfrac s{\\sqrt3}$）。",
-          "上底面：$s_1=3\\sqrt3\\Rightarrow r_1=\\dfrac{3\\sqrt3}{\\sqrt3}=3$\n下底面：$s_2=4\\sqrt3\\Rightarrow r_2=\\dfrac{4\\sqrt3}{\\sqrt3}=4$\n\n第二步，建立轴向坐标。",
-          "棱台的两个底面平行，六个顶点都在球面上 $\\Rightarrow$ 球心必在两底面中心的连线（棱台的轴）上。\n\n以下底面中心为原点，轴为 $z$ 轴，则下底面在 $z=0$、上底面在 $z=1$（高为 $1$）。设球心为 $(0,0,t)$，半径 $R$。\n\n第三步，对两个底面各写一次勾股关系。",
-          "球心到下底面顶点：\n$$R^{2}=r_2^{2}+t^{2}=16+t^{2}$$\n\n球心到上底面顶点：\n$$R^{2}=r_1^{2}+(t-1)^{2}=9+(t-1)^{2}$$\n\n第四步，解出 $t$ 与 $R$。\n$$16+t^{2}=9+t^{2}-2t+1$$\n$$16=10-2t\\ \\Longrightarrow\\ t=-3$$",
-          "$$R^{2}=16+(-3)^{2}=25\\ \\Longrightarrow\\ R=5$$",
-          "第五步，求表面积。\n$$S=4\\pi R^{2}=4\\pi\\times25=100\\pi$$\n结论的几何含义：$t=-3<0$ 说明球心并不在棱台内部，而在下底面之下 $3$ 个单位处。很多同学默认球心夹在两底面之间，于是设两段距离为 $d$ 与 $1-d$，解出 $d=-3$ 后以为算错而反复重算。\n规避办法：用带符号的坐标 $t$（而不是\"距离 $d$\"）建立方程，解出负值只表示方向，不表示矛盾。这是一切\"多面体外接球\"问题的通用设法。\n反向验算：$R=5$，球心 $(0,0,-3)$。下底面顶点到球心距离 $=\\sqrt{16+9}=5$ ✓；上底面顶点到球心距离 $=\\sqrt{9+16}=5$ ✓（$t-1=-4$）。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yil-10",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷（理科）高考数学真题",
+  "number": "10",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "概率与统计"
+  ],
+  "stem": "某棋手与甲、乙、丙三位棋手各比赛一盘，各盘比赛结果相互独立。已知该棋手与甲、乙、丙比赛获胜的概率分别为 $p_1,p_2,p_3$，且 $p_3>p_2>p_1>0$。记该棋手连胜两盘的概率为 $p$，则（　　）",
+  "options": [
+   "A. $p$ 与该棋手和甲、乙、丙的比赛次序无关",
+   "B. 该棋手在第二盘与甲比赛，$p$ 最大",
+   "C. 该棋手在第二盘与乙比赛，$p$ 最大",
+   "D. 该棋手在第二盘与丙比赛，$p$ 最大 页码：PDF 第 1 页 / 纸面第 1165 页。"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "若第二盘对手的胜率为 $p_j$，其余两盘胜率为 $p_i,p_k$，则“两盘连胜”为第一、二盘连胜或第二、三盘连胜，扣除三盘全胜的重叠：\n$$\np=p_ip_j+p_jp_k-p_ip_jp_k=p_j(p_i+p_k-p_ip_k).\n$$\n将 $p_1,p_2,p_3$ 分别作为中间项比较。以 $p_3$ 为中间项比以 $p_2$ 为中间项多 $p_1(p_3-p_2)>0$；比以 $p_1$ 为中间项多 $p_2(p_3-p_1)>0$。故第二盘与丙比赛时概率最大，选 D。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-08",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yiw-10",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷文科高考数学真题",
+  "number": "10",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知等比数列 $\\{a_n\\}$ 的前 $3$ 项和为 $168$，$a_2-a_5=42$，则 $a_6=$（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
+  "options": [
+   "A. $14$",
+   "B. $12$",
+   "C. $6$",
+   "D. $3$"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设公比为 $q$，首项为 $a_1$。由\n$$\na_2-a_5=a_1q(1-q^3)=a_1(1+q+q^2)q(1-q)=168q(1-q)=42\n$$\n得 $q(1-q)=1/4$，即 $(2q-1)^2=0$，所以 $q=1/2$。又\n$$\na_1(1+q+q^2)=168\\Longrightarrow a_1=96,\n$$\n故 $a_6=96(1/2)^5=3$。"
     ],
-    "stem": "已知正四棱锥的侧棱长为 $l$，其各顶点都在同一球面上。若该球的体积为 $36\\pi$，且 $3\\le l\\le3\\sqrt3$，则该正四棱锥体积的取值范围是（　　）",
-    "options": [
-      "A. $\\left[18,\\dfrac{81}4\\right]$",
-      "B. $\\left[\\dfrac{27}4,\\dfrac{81}4\\right]$",
-      "C. $\\left[\\dfrac{27}4,\\dfrac{64}3\\right]$",
-      "D. $[18,27]$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jial-11",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷理科高考数学真题",
+  "number": "11",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $f(x)=\\sin\\left(\\omega x+\\dfrac\\pi3\\right)$ 在区间 $(0,\\pi)$ 恰有三个极值点、两个零点，则实数 $\\omega$ 的取值范围是（　　）",
+  "options": [
+   "A. $\\left[\\dfrac53,\\dfrac{13}6\\right)$",
+   "B. $\\left[\\dfrac53,\\dfrac{19}6\\right)$",
+   "C. $\\left(\\dfrac{13}6,\\dfrac83\\right]$",
+   "D. $\\left(\\dfrac{13}6,\\dfrac{19}6\\right]$ <!-- PDF第1页；纸面第1161页 -->"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "先取 $\\omega>0$。相位 $t=\\omega x+\\pi/3$ 在区间 $\\left(\\pi/3,(\\omega+1/3)\\pi\\right)$ 内递增。恰有两个零点要求恰含 $\\pi,2\\pi$ 而不含 $3\\pi$，即\n\\[\n2<\\omega+\\frac13\\le3\\quad\\Longleftrightarrow\\quad \\frac53<\\omega\\le\\frac83.\n\\]\n恰有三个极值点要求相位恰含 $\\pi/2,3\\pi/2,5\\pi/2$ 而不含 $7\\pi/2$，即\n\\[\n\\frac52<\\omega+\\frac13\\le\\frac72\\quad\\Longleftrightarrow\\quad \\frac{13}6<\\omega\\le\\frac{19}6.\n\\]\n两范围交集为 $\\left(13/6,8/3\\right]$。若 $\\omega<0$，零点数为 2 需 $-7/3\\le\\omega<-4/3$，极值点数为 3 需 $-23/6\\le\\omega<-17/6$，两者无交集；$\\omega=0$ 也不满足。因此答案为 C。"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，求球半径。\n$$\\frac43\\pi R^{3}=36\\pi\\ \\Longrightarrow\\ R^{3}=27\\ \\Longrightarrow\\ R=3$$\n\n第二步，建立 $l$ 与锥高 $h$ 的关系（本题的核心）。\n\n设正四棱锥底面边长为 $a$，底面外接圆半径\n$$r=\\frac{\\sqrt2}2a$$\n\n球心必在锥的轴线上。设锥顶在轴上高度 $h$、球心高度 $d$（以底面为 $0$）：",
-          "球心到底面顶点：$\\sqrt{r^{2}+d^{2}}=R=3$，即 $r^{2}+d^{2}=9$\n球心到锥顶：$|h-d|=3$，取 $d=h-3$（球心在锥顶下方）\n\n代入第一式：\n$$r^{2}=9-(h-3)^{2}$$\n\n又侧棱满足 $l^{2}=r^{2}+h^{2}$：\n$$l^{2}=9-(h-3)^{2}+h^{2}=9-h^{2}+6h-9+h^{2}=6h$$\n\n得到关键关系：\n$$\\boxed{l^{2}=6h}$$",
-          "由 $3\\le l\\le3\\sqrt3$ 得 $9\\le l^{2}\\le27$，故\n$$\\frac32\\le h\\le\\frac92$$\n\n第三步，把体积表示成 $h$ 的函数。\n\n底面积（正方形，对角线为 $2r$）：\n$$S=a^{2}=2r^{2}=2\\left[9-(h-3)^{2}\\right]=2\\left(6h-h^{2}\\right)$$\n\n$$V=\\frac13Sh=\\frac13\\times2\\left(6h-h^{2}\\right)h=\\frac23h^{2}(6-h)$$",
-          "第四步，求 $V$ 在 $\\left[\\dfrac32,\\dfrac92\\right]$ 上的值域。\n$$V'(h)=\\frac23\\left(12h-3h^{2}\\right)=2h(4-h)$$\n\n在 $\\left[\\dfrac32,\\dfrac92\\right]$ 上：$h<4$ 时 $V'>0$（递增），$h>4$ 时 $V'<0$（递减），故 $h=4$ 是最大值点：\n$$V(4)=\\frac23\\times16\\times2=\\frac{64}3$$",
-          "两个端点：\n$$V\\left(\\frac32\\right)=\\frac23\\times\\frac94\\times\\frac92=\\frac{27}4,\\qquad V\\left(\\frac92\\right)=\\frac23\\times\\frac{81}4\\times\\frac32=\\frac{81}4$$\n\n比较 $\\dfrac{27}4=6.75$ 与 $\\dfrac{81}4=20.25$，最小值为 $\\dfrac{27}4$。",
-          "值域：\n$$\\left[\\frac{27}4,\\ \\frac{64}3\\right]$$\n\n（$\\dfrac{64}3\\approx21.33>\\dfrac{81}4=20.25$，且函数连续，故区间内所有值都能取到。）\n方法总结：外接球问题的通法是\"设球心在对称轴上，列两个等距方程\"。本题的漂亮之处在于消元后得到极简的 $l^2=6h$，把两个几何量的关系一次说清。最后一步要注意：最值可能在内部驻点取到（本题最大值在 $h=4$），不能只比较端点。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jiaw-11",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷文科高考数学真题",
+  "number": "11",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何",
+   "平面向量"
+  ],
+  "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac13$，$A_1,A_2$ 分别为 $C$ 的左、右顶点，$B$ 为 $C$ 的上顶点。若 $\\overrightarrow{BA_1}\\cdot\\overrightarrow{BA_2}=-1$，则 $C$ 的方程为（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
+  "options": [
+   "A. $\\dfrac{x^2}{18}+\\dfrac{y^2}{16}=1$",
+   "B. $\\dfrac{x^2}{9}+\\dfrac{y^2}{8}=1$",
+   "C. $\\dfrac{x^2}{3}+\\dfrac{y^2}{2}=1$",
+   "D. $\\dfrac{x^2}{2}+y^2=1$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "离心率 $1/3$ 给出 $c=a/3$，所以 $b^2=a^2-c^2=8a^2/9$。令 $A_1=(-a,0),A_2=(a,0),B=(0,b)$，则\n$\\overrightarrow{BA_1}\\cdot\\overrightarrow{BA_2}=b^2-a^2=-a^2/9=-1$。\n故 $a^2=9,b^2=8$，选 B。",
+     "<!-- pdf_page: 1; printed_page: 1163 -->"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-08",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yiw-11",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷文科高考数学真题",
+  "number": "11",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "三角与解三角形"
+  ],
+  "stem": "函数 $f(x)=\\cos x+(x+1)\\sin x+1$ 在区间 $[0,2\\pi]$ 的最小值、最大值分别为（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
+  "options": [
+   "A. $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$",
+   "B. $\\left(-\\dfrac{3\\pi}2,\\dfrac\\pi2\\right)$",
+   "C. $\\left(-\\dfrac\\pi2,\\dfrac\\pi2+2\\right)$",
+   "D. $\\left(-\\dfrac{3\\pi}2,\\dfrac\\pi2+2\\right)$"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "求导得\n$$\nf'(x)=-\\sin x+\\sin x+(x+1)\\cos x=(x+1)\\cos x.\n$$\n在 $[0,2\\pi]$ 上，临界点为 $\\pi/2,3\\pi/2$。函数在前者取最大值 $\\pi/2+2$，在后者取最小值 $-3\\pi/2$；端点函数值均为 $2$。"
     ],
-    "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$，且 $f(x+y)+f(x-y)=f(x)f(y)$，$f(1)=1$，则 $\\displaystyle\\sum_{k=1}^{22}f(k)=$（　　）",
-    "options": [
-      "A. $-3$",
-      "B. $-2$",
-      "C. $0$",
-      "D. $1$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jial-12",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷理科高考数学真题",
+  "number": "12",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知 $a=\\dfrac{31}{32}$，$b=\\cos\\dfrac14$，$c=4\\sin\\dfrac14$，则（　　）",
+  "options": [
+   "A. $c>b>a$",
+   "B. $b>a>c$",
+   "C. $a>b>c$",
+   "D. $a>c>b$"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "令 $x=1/4$。由 $\\tan x>x$ 得 $4\\sin x>\\cos x$，故 $c>b$；又 $\\cos x>1-x^2/2=31/32=a$，故 $b>a$。因此 $c>b>a$，选 A。"
     ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，先取特殊值求 $f(0)$。\n\n令 $x=1$，$y=0$：\n$$f(1)+f(1)=f(1)f(0)\\ \\Longrightarrow\\ 2=f(0)$$\n\n（这里用了 $f(1)=1\\ne0$，可以两边约去。）\n\n第二步，令 $y=1$ 得到递推。\n\n在原式中取 $y=1$：\n$$f(x+1)+f(x-1)=f(x)f(1)=f(x)$$\n\n即\n$$f(x+1)=f(x)-f(x-1)\\qquad(\\ast)$$\n\n第三步，用 $(\\ast)$ 逐个算出整数值。\n\n已知 $f(0)=2$，$f(1)=1$：",
-          "$k$ ｜ $0$ ｜ $1$ ｜ $2$ ｜ $3$ ｜ $4$ ｜ $5$ ｜ $6$ ｜ $7$\n$f(k)$ ｜ $2$ ｜ $1$ ｜ $-1$ ｜ $-2$ ｜ $-1$ ｜ $1$ ｜ $2$ ｜ $1$\n\n逐步：$f(2)=f(1)-f(0)=1-2=-1$；$f(3)=f(2)-f(1)=-1-1=-2$；$f(4)=f(3)-f(2)=-2+1=-1$；$f(5)=f(4)-f(3)=-1+2=1$；$f(6)=f(5)-f(4)=1+1=2$；$f(7)=f(6)-f(5)=2-1=1$。\n\n第四步，识别周期。",
-          "$f(6)=f(0)$ 且 $f(7)=f(1)$，而递推 $(\\ast)$ 只依赖前两项，故\n$$f(k+6)=f(k)$$\n\n周期为 $6$。（也可由 $(\\ast)$ 直接推：$f(x+3)=f(x+2)-f(x+1)=\\left[f(x+1)-f(x)\\right]-f(x+1)=-f(x)$，故 $f(x+6)=-f(x+3)=f(x)$。）\n\n第五步，分组求和。\n\n一个完整周期的和：\n$$f(1)+f(2)+\\cdots+f(6)=1-1-2-1+1+2=0$$",
-          "$22=3\\times6+4$，前 $18$ 项恰好三个完整周期，和为 $0$：\n$$\\sum_{k=1}^{22}f(k)=0+f(19)+f(20)+f(21)+f(22)=f(1)+f(2)+f(3)+f(4)=1-1-2-1=-3$$",
-          "独立验证（找出一个具体的 $f$）：取 $f(x)=2\\cos\\dfrac{\\pi x}3$。由和差化积\n$$f(x+y)+f(x-y)=2\\left[\\cos\\frac{\\pi(x+y)}3+\\cos\\frac{\\pi(x-y)}3\\right]=4\\cos\\frac{\\pi x}3\\cos\\frac{\\pi y}3=f(x)f(y)$$\n且 $f(1)=2\\cos\\dfrac\\pi3=1$ ✓ 满足全部条件。逐项验算可得 $\\displaystyle\\sum_{k=1}^{22}f(k)=-3$。\n方法总结：抽象函数题的标准三步是\"赋特殊值 → 造递推 → 找周期\"。本题的关键赋值有两个：$y=0$ 定出 $f(0)=2$（缺了它递推无法启动），$y=1$ 把二元函数方程降为一元递推。\n提速技巧：$f(x+3)=-f(x)$ 这个\"半周期反号\"的性质比周期 $6$ 更好用——它直接说明任意连续 $6$ 项之和为 $0$，于是 $22$ 项只需算余下的 $4$ 项。\n反例警戒：不要以为满足 $f(x+y)+f(x-y)=f(x)f(y)$ 的函数只有余弦型。该方程（达朗贝尔方程）在不加连续性假设时还有病态解，但本题只问整数点的值，由递推唯一确定，与是否连续无关。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jiaw-12",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷文科高考数学真题",
+  "number": "12",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知 $9^m=10$，$a=10^m-11$，$b=8^m-9$，则（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
+  "options": [
+   "A. $a>0>b$",
+   "B. $a>b>0$",
+   "C. $b>a>0$",
+   "D. $b>0>a$"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$m=\\log_9 10\\approx1.04795$，从而 $10^m\\approx11.17>11$，$8^m\\approx8.84<9$。因此 $a>0>b$，选 A。",
+     "<!-- pdf_page: 1; printed_page: 1163 -->"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yil-09",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷（理科）高考数学真题",
-    "number": "9",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yil-12",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷（理科）高考数学真题",
+  "number": "12",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x),g(x)$ 的定义域均为 $\\mathbf R$，且 $f(x)+g(2-x)=5$，$g(x)-f(x-4)=7$。若 $y=g(x)$ 的图象关于直线 $x=2$ 对称，$g(2)=4$，则 $\\displaystyle\\sum_{k=1}^{22}f(k)=$（　　）",
+  "options": [
+   "A. $-21$",
+   "B. $-22$",
+   "C. $-23$",
+   "D. $-24$ 页码：PDF 第 1 页 / 纸面第 1165 页。"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$g$ 关于 $x=2$ 对称即 $g(4-x)=g(x)$。由 $f(x)+g(2-x)=5$ 得 $f(x)=5-g(2+x)$；代入第二个关系并用对称性可得\n$$\ng(x)+g(x-2)=12.\n$$\n再由 $g(2)=4$ 得偶整数点值按 $g(4j)=8,g(4j+2)=4$ 交替，奇整数点值为 $6$。因为 $f(k)=5-g(k+2)$，$k=1,\\ldots,22$ 对应 $g(3),\\ldots,g(24)$。其中 11 个奇数点合计 $66$；偶数点中 6 个值为 $8$、5 个值为 $4$，合计 $68$。因此 $\\sum f(k)=22\\cdot5-(66+68)=-24$，选 D。"
     ],
-    "stem": "已知球 $O$ 的半径为 $1$，四棱锥的顶点为 $O$，底面的四个顶点均在球 $O$ 的球面上，则当该四棱锥的体积最大时，其高为（　　）",
-    "options": [
-      "A. $\\dfrac13$",
-      "B. $\\dfrac12$",
-      "C. $\\dfrac{\\sqrt3}{3}$",
-      "D. $\\dfrac{\\sqrt2}{2}$ 页码：PDF 第 1 页 / 纸面第 1165 页。"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yiw-12",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷文科高考数学真题",
+  "number": "12",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "已知球 $O$ 的半径为 $1$，四棱锥的顶点为 $O$，底面的四个顶点均在球 $O$ 的球面上，则当该四棱锥的体积最大时，其高为（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
+  "options": [
+   "A. $\\dfrac13$",
+   "B. $\\dfrac12$",
+   "C. $\\dfrac{\\sqrt3}{3}$",
+   "D. $\\dfrac{\\sqrt2}{2}$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设底面所在平面到球心 $O$ 的距离为 $h$，截圆半径 $r=\\sqrt{1-h^2}$。平面内四个顶点组成的四边形面积不超过该圆的内接正方形面积 $2r^2$，等号可取到。因此体积\n$$\nV\\le\\frac13h\\cdot2(1-h^2)=\\frac23h(1-h^2).\n$$\n对 $0\\le h\\le1$ 求导，内部最大值在 $1-3h^2=0$ 时取得，即 $h=1/\\sqrt3=\\sqrt3/3$。"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设底面所在平面到球心的距离为 $h$，则底面四点所在截面圆半径为 $r=\\sqrt{1-h^2}$。圆内四边形面积至多为内接正方形面积 $2r^2$，故\n$$\nV\\le\\frac13h\\cdot2(1-h^2).\n$$\n函数 $h(1-h^2)$ 在 $0<h<1$ 的最大值于 $h=1/\\sqrt3$ 取得；正方形底面可达到面积上界，故所求高为 $\\sqrt3/3$，选 C。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jial-10",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷理科高考数学真题",
-    "number": "10",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的左顶点为 $A$，点 $P,Q$ 均在 $C$ 上，且关于 $y$ 轴对称。若直线 $AP,AQ$ 的斜率之积为 $\\dfrac14$，则 $C$ 的离心率为（　　）",
-    "options": [
-      "A. $\\dfrac{\\sqrt3}{2}$",
-      "B. $\\dfrac{\\sqrt2}{2}$",
-      "C. $\\dfrac12$",
-      "D. $\\dfrac13$ <!-- PDF第1页；纸面第1161页 -->"
-    ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "令 $P=(u,v)$，则由关于 $y$ 轴对称，$Q=(-u,v)$；椭圆左顶点 $A=(-a,0)$。两直线斜率乘积为\n\\[\n\\frac v{u+a}\\cdot\\frac v{a-u}=\\frac{v^2}{a^2-u^2}=\\frac{b^2}{a^2}=\\frac14.\n\\]\n故 $e^2=1-b^2/a^2=3/4$，椭圆离心率 $e=\\sqrt3/2$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jiaw-10",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷文科高考数学真题",
-    "number": "10",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
-    ],
-    "stem": "甲、乙两个圆锥的母线长相等，侧面展开图的圆心角之和为 $2\\pi$，侧面积分别为 $S_{\\text{甲}}$ 和 $S_{\\text{乙}}$，体积分别为 $V_{\\text{甲}}$ 和 $V_{\\text{乙}}$。若 $\\dfrac{S_{\\text{甲}}}{S_{\\text{乙}}}=2$，则 $\\dfrac{V_{\\text{甲}}}{V_{\\text{乙}}}=$（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
-    "options": [
-      "A. $\\sqrt5$",
-      "B. $2\\sqrt2$",
-      "C. $\\sqrt{10}$",
-      "D. $\\dfrac{5\\sqrt{10}}4$"
-    ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设共同母线长为 $l$，底面半径为 $r_{\\text{甲}},r_{\\text{乙}}$。侧面积比等于半径比，所以 $r_{\\text{甲}}=2r_{\\text{乙}}$。扇形圆心角和为 $2\\pi$，弧长和为 $2\\pi l$，因此 $r_{\\text{甲}}+r_{\\text{乙}}=l$，得两半径分别为 $2l/3,l/3$。对应圆锥高为 $\\sqrt5l/3,2\\sqrt2l/3$，从而\n$$\\frac{V_{\\text{甲}}}{V_{\\text{乙}}}\n=\\frac{r_{\\text{甲}}^2h_{\\text{甲}}}{r_{\\text{乙}}^2h_{\\text{乙}}}\n=4\\cdot\\frac{\\sqrt5}{2\\sqrt2}=\\sqrt{10}.$$\n选 C。",
-          "<!-- pdf_page: 1; printed_page: 1163 -->"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yil-10",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷（理科）高考数学真题",
-    "number": "10",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "概率与统计"
-    ],
-    "stem": "某棋手与甲、乙、丙三位棋手各比赛一盘，各盘比赛结果相互独立。已知该棋手与甲、乙、丙比赛获胜的概率分别为 $p_1,p_2,p_3$，且 $p_3>p_2>p_1>0$。记该棋手连胜两盘的概率为 $p$，则（　　）",
-    "options": [
-      "A. $p$ 与该棋手和甲、乙、丙的比赛次序无关",
-      "B. 该棋手在第二盘与甲比赛，$p$ 最大",
-      "C. 该棋手在第二盘与乙比赛，$p$ 最大",
-      "D. 该棋手在第二盘与丙比赛，$p$ 最大 页码：PDF 第 1 页 / 纸面第 1165 页。"
-    ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "若第二盘对手的胜率为 $p_j$，其余两盘胜率为 $p_i,p_k$，则“两盘连胜”为第一、二盘连胜或第二、三盘连胜，扣除三盘全胜的重叠：\n$$\np=p_ip_j+p_jp_k-p_ip_jp_k=p_j(p_i+p_k-p_ip_k).\n$$\n将 $p_1,p_2,p_3$ 分别作为中间项比较。以 $p_3$ 为中间项比以 $p_2$ 为中间项多 $p_1(p_3-p_2)>0$；比以 $p_1$ 为中间项多 $p_2(p_3-p_1)>0$。故第二盘与丙比赛时概率最大，选 D。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yiw-10",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷文科高考数学真题",
-    "number": "10",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "数列"
-    ],
-    "stem": "已知等比数列 $\\{a_n\\}$ 的前 $3$ 项和为 $168$，$a_2-a_5=42$，则 $a_6=$（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
-    "options": [
-      "A. $14$",
-      "B. $12$",
-      "C. $6$",
-      "D. $3$"
-    ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设公比为 $q$，首项为 $a_1$。由\n$$\na_2-a_5=a_1q(1-q^3)=a_1(1+q+q^2)q(1-q)=168q(1-q)=42\n$$\n得 $q(1-q)=1/4$，即 $(2q-1)^2=0$，所以 $q=1/2$。又\n$$\na_1(1+q+q^2)=168\\Longrightarrow a_1=96,\n$$\n故 $a_6=96(1/2)^5=3$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jial-11",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷理科高考数学真题",
-    "number": "11",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "设函数 $f(x)=\\sin\\left(\\omega x+\\dfrac\\pi3\\right)$ 在区间 $(0,\\pi)$ 恰有三个极值点、两个零点，则实数 $\\omega$ 的取值范围是（　　）",
-    "options": [
-      "A. $\\left[\\dfrac53,\\dfrac{13}6\\right)$",
-      "B. $\\left[\\dfrac53,\\dfrac{19}6\\right)$",
-      "C. $\\left(\\dfrac{13}6,\\dfrac83\\right]$",
-      "D. $\\left(\\dfrac{13}6,\\dfrac{19}6\\right]$ <!-- PDF第1页；纸面第1161页 -->"
-    ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "先取 $\\omega>0$。相位 $t=\\omega x+\\pi/3$ 在区间 $\\left(\\pi/3,(\\omega+1/3)\\pi\\right)$ 内递增。恰有两个零点要求恰含 $\\pi,2\\pi$ 而不含 $3\\pi$，即\n\\[\n2<\\omega+\\frac13\\le3\\quad\\Longleftrightarrow\\quad \\frac53<\\omega\\le\\frac83.\n\\]\n恰有三个极值点要求相位恰含 $\\pi/2,3\\pi/2,5\\pi/2$ 而不含 $7\\pi/2$，即\n\\[\n\\frac52<\\omega+\\frac13\\le\\frac72\\quad\\Longleftrightarrow\\quad \\frac{13}6<\\omega\\le\\frac{19}6.\n\\]\n两范围交集为 $\\left(13/6,8/3\\right]$。若 $\\omega<0$，零点数为 2 需 $-7/3\\le\\omega<-4/3$，极值点数为 3 需 $-23/6\\le\\omega<-17/6$，两者无交集；$\\omega=0$ 也不满足。因此答案为 C。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jiaw-11",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷文科高考数学真题",
-    "number": "11",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何",
-      "平面向量"
-    ],
-    "stem": "已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$ 的离心率为 $\\dfrac13$，$A_1,A_2$ 分别为 $C$ 的左、右顶点，$B$ 为 $C$ 的上顶点。若 $\\overrightarrow{BA_1}\\cdot\\overrightarrow{BA_2}=-1$，则 $C$ 的方程为（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
-    "options": [
-      "A. $\\dfrac{x^2}{18}+\\dfrac{y^2}{16}=1$",
-      "B. $\\dfrac{x^2}{9}+\\dfrac{y^2}{8}=1$",
-      "C. $\\dfrac{x^2}{3}+\\dfrac{y^2}{2}=1$",
-      "D. $\\dfrac{x^2}{2}+y^2=1$"
-    ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "离心率 $1/3$ 给出 $c=a/3$，所以 $b^2=a^2-c^2=8a^2/9$。令 $A_1=(-a,0),A_2=(a,0),B=(0,b)$，则\n$\\overrightarrow{BA_1}\\cdot\\overrightarrow{BA_2}=b^2-a^2=-a^2/9=-1$。\n故 $a^2=9,b^2=8$，选 B。",
-          "<!-- pdf_page: 1; printed_page: 1163 -->"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yiw-11",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷文科高考数学真题",
-    "number": "11",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "三角与解三角形"
-    ],
-    "stem": "函数 $f(x)=\\cos x+(x+1)\\sin x+1$ 在区间 $[0,2\\pi]$ 的最小值、最大值分别为（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
-    "options": [
-      "A. $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$",
-      "B. $\\left(-\\dfrac{3\\pi}2,\\dfrac\\pi2\\right)$",
-      "C. $\\left(-\\dfrac\\pi2,\\dfrac\\pi2+2\\right)$",
-      "D. $\\left(-\\dfrac{3\\pi}2,\\dfrac\\pi2+2\\right)$"
-    ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "求导得\n$$\nf'(x)=-\\sin x+\\sin x+(x+1)\\cos x=(x+1)\\cos x.\n$$\n在 $[0,2\\pi]$ 上，临界点为 $\\pi/2,3\\pi/2$。函数在前者取最大值 $\\pi/2+2$，在后者取最小值 $-3\\pi/2$；端点函数值均为 $2$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jial-12",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷理科高考数学真题",
-    "number": "12",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
-    ],
-    "stem": "已知 $a=\\dfrac{31}{32}$，$b=\\cos\\dfrac14$，$c=4\\sin\\dfrac14$，则（　　）",
-    "options": [
-      "A. $c>b>a$",
-      "B. $b>a>c$",
-      "C. $a>b>c$",
-      "D. $a>c>b$"
-    ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "令 $x=1/4$。由 $\\tan x>x$ 得 $4\\sin x>\\cos x$，故 $c>b$；又 $\\cos x>1-x^2/2=31/32=a$，故 $b>a$。因此 $c>b>a$，选 A。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jiaw-12",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷文科高考数学真题",
-    "number": "12",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知 $9^m=10$，$a=10^m-11$，$b=8^m-9$，则（　　）\n\n<!-- pdf_page: 1; printed_page: 1163 -->",
-    "options": [
-      "A. $a>0>b$",
-      "B. $a>b>0$",
-      "C. $b>a>0$",
-      "D. $b>0>a$"
-    ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$m=\\log_9 10\\approx1.04795$，从而 $10^m\\approx11.17>11$，$8^m\\approx8.84<9$。因此 $a>0>b$，选 A。",
-          "<!-- pdf_page: 1; printed_page: 1163 -->"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yil-12",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷（理科）高考数学真题",
-    "number": "12",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知函数 $f(x),g(x)$ 的定义域均为 $\\mathbf R$，且 $f(x)+g(2-x)=5$，$g(x)-f(x-4)=7$。若 $y=g(x)$ 的图象关于直线 $x=2$ 对称，$g(2)=4$，则 $\\displaystyle\\sum_{k=1}^{22}f(k)=$（　　）",
-    "options": [
-      "A. $-21$",
-      "B. $-22$",
-      "C. $-23$",
-      "D. $-24$ 页码：PDF 第 1 页 / 纸面第 1165 页。"
-    ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$g$ 关于 $x=2$ 对称即 $g(4-x)=g(x)$。由 $f(x)+g(2-x)=5$ 得 $f(x)=5-g(2+x)$；代入第二个关系并用对称性可得\n$$\ng(x)+g(x-2)=12.\n$$\n再由 $g(2)=4$ 得偶整数点值按 $g(4j)=8,g(4j+2)=4$ 交替，奇整数点值为 $6$。因为 $f(k)=5-g(k+2)$，$k=1,\\ldots,22$ 对应 $g(3),\\ldots,g(24)$。其中 11 个奇数点合计 $66$；偶数点中 6 个值为 $8$、5 个值为 $4$，合计 $68$。因此 $\\sum f(k)=22\\cdot5-(66+68)=-24$，选 D。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yiw-12",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷文科高考数学真题",
-    "number": "12",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
-    ],
-    "stem": "已知球 $O$ 的半径为 $1$，四棱锥的顶点为 $O$，底面的四个顶点均在球 $O$ 的球面上，则当该四棱锥的体积最大时，其高为（　　）\n\n<!-- PDF页 1；纸面页 1167 -->",
-    "options": [
-      "A. $\\dfrac13$",
-      "B. $\\dfrac12$",
-      "C. $\\dfrac{\\sqrt3}{3}$",
-      "D. $\\dfrac{\\sqrt2}{2}$"
-    ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设底面所在平面到球心 $O$ 的距离为 $h$，截圆半径 $r=\\sqrt{1-h^2}$。平面内四个顶点组成的四边形面积不超过该圆的内接正方形面积 $2r^2$，等号可取到。因此体积\n$$\nV\\le\\frac13h\\cdot2(1-h^2)=\\frac23h(1-h^2).\n$$\n对 $0\\le h\\le1$ 求导，内部最大值在 $1-3h^2=0$ 时取得，即 $h=1/\\sqrt3=\\sqrt3/3$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

@@ -1,275 +1,275 @@
 [
-  {
-    "id": "gk-2022-xg1-09",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "9",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量",
-      "立体几何"
+ {
+  "id": "gk-2022-xg1-09",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "9",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量",
+   "立体几何"
+  ],
+  "stem": "已知正方体 $ABCD\\text{-}A_1B_1C_1D_1$，则（　　）",
+  "options": [
+   "A. 直线 $BC_1$ 与 $DA_1$ 所成的角为 $90^\\circ$",
+   "B. 直线 $BC_1$ 与 $CA_1$ 所成的角为 $90^\\circ$",
+   "C. 直线 $BC_1$ 与平面 $BB_1D_1D$ 所成的角为 $45^\\circ$",
+   "D. 直线 $BC_1$ 与平面 $ABCD$ 所成的角为 $45^\\circ$"
+  ],
+  "answer": "ABD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "建系（设棱长为 $1$）：\n$$A(0,0,0),\\ B(1,0,0),\\ C(1,1,0),\\ D(0,1,0)$$\n$$A_1(0,0,1),\\ B_1(1,0,1),\\ C_1(1,1,1),\\ D_1(0,1,1)$$\n\n四个选项都涉及 $BC_1$：\n$$\\overrightarrow{BC_1}=C_1-B=(0,1,1),\\qquad \\left|\\overrightarrow{BC_1}\\right|=\\sqrt2$$",
+     "A 项：$\\overrightarrow{DA_1}=A_1-D=(0,-1,1)$\n$$\\overrightarrow{BC_1}\\cdot\\overrightarrow{DA_1}=0\\times0+1\\times(-1)+1\\times1=0$$\n垂直，所成角 $90^\\circ$ ✓ 正确。",
+     "B 项：$\\overrightarrow{CA_1}=A_1-C=(-1,-1,1)$\n$$\\overrightarrow{BC_1}\\cdot\\overrightarrow{CA_1}=0\\times(-1)+1\\times(-1)+1\\times1=0$$\n垂直 ✓ 正确。\n这其实是正方体的经典结论：体对角线垂直于不与它相交的面对角线。\n\nC 项：平面 $BB_1D_1D$ 是过 $BD$ 的对角面。",
+     "由 $\\overrightarrow{BD}=(-1,1,0)$、$\\overrightarrow{BB_1}=(0,0,1)$：\n$$\\boldsymbol n=\\overrightarrow{BD}\\times\\overrightarrow{BB_1}=(1\\times1-0\\times0,\\ 0\\times0-(-1)\\times1,\\ 0-0)=(1,1,0)$$",
+     "线面角公式（用 $\\sin$）：\n$$\\sin\\theta=\\frac{\\left|\\overrightarrow{BC_1}\\cdot\\boldsymbol n\\right|}{\\left|\\overrightarrow{BC_1}\\right|\\left|\\boldsymbol n\\right|}=\\frac{|0+1+0|}{\\sqrt2\\times\\sqrt2}=\\frac12$$\n\n故 $\\theta=30^\\circ\\ne45^\\circ$ ✗ 错误。",
+     "D 项：平面 $ABCD$ 即 $z=0$，法向量 $\\boldsymbol n=(0,0,1)$。\n$$\\sin\\theta=\\frac{|1|}{\\sqrt2\\times1}=\\frac{\\sqrt2}2\\ \\Longrightarrow\\ \\theta=45^\\circ$$\n✓ 正确（几何直观：$BC_1$ 在底面的投影是 $BC$，而 $CC_1=BC$，等腰直角）。\n方法总结：正方体的角度问题一律建系，四个选项共用一次坐标设定，效率最高。注意线面角用 $\\sin$、线线角用 $\\cos$ 且取绝对值——C 项若误用 $\\cos$ 会算出 $60^\\circ$，同样选错。"
     ],
-    "stem": "已知正方体 $ABCD\\text{-}A_1B_1C_1D_1$，则（　　）",
-    "options": [
-      "A. 直线 $BC_1$ 与 $DA_1$ 所成的角为 $90^\\circ$",
-      "B. 直线 $BC_1$ 与 $CA_1$ 所成的角为 $90^\\circ$",
-      "C. 直线 $BC_1$ 与平面 $BB_1D_1D$ 所成的角为 $45^\\circ$",
-      "D. 直线 $BC_1$ 与平面 $ABCD$ 所成的角为 $45^\\circ$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-09",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "9",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "三角与解三角形"
+  ],
+  "stem": "已知函数 $f(x)=\\sin(2x+\\varphi)\\ (0<\\varphi<\\pi)$ 的图象关于点 $\\left(\\dfrac{2\\pi}3,0\\right)$ 中心对称，则（　　）",
+  "options": [
+   "A. $f(x)$ 在区间 $\\left(0,\\dfrac{5\\pi}{12}\\right)$ 单调递减",
+   "B. $f(x)$ 在区间 $\\left(-\\dfrac\\pi{12},\\dfrac{11\\pi}{12}\\right)$ 有两个极值点",
+   "C. 直线 $x=\\dfrac{7\\pi}6$ 是曲线 $y=f(x)$ 的对称轴",
+   "D. 直线 $y=\\dfrac{\\sqrt3}2-x$ 是曲线 $y=f(x)$ 的切线"
+  ],
+  "answer": "AD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "预备：先定出 $\\varphi$。\n\n正弦曲线的对称中心就是它的零点，故\n$$\\sin\\left(2\\times\\frac{2\\pi}3+\\varphi\\right)=0\\ \\Longrightarrow\\ \\frac{4\\pi}3+\\varphi=k\\pi\\ (k\\in\\mathbf Z)$$\n\n$$\\varphi=k\\pi-\\frac{4\\pi}3$$\n\n代入 $0<\\varphi<\\pi$：$k=2$ 时 $\\varphi=2\\pi-\\dfrac{4\\pi}3=\\dfrac{2\\pi}3$（$k=1$ 给 $-\\dfrac\\pi3<0$，$k=3$ 给 $\\dfrac{5\\pi}3>\\pi$，都不合）。\n\n$$\\boxed{f(x)=\\sin\\left(2x+\\frac{2\\pi}3\\right)},\\qquad f'(x)=2\\cos\\left(2x+\\frac{2\\pi}3\\right)$$",
+     "以下把 $u=2x+\\dfrac{2\\pi}3$ 称为相位，四个选项都通过相位的取值范围判断。\n\nA 项：$x\\in\\left(0,\\dfrac{5\\pi}{12}\\right)$ 时\n$$u\\in\\left(\\frac{2\\pi}3,\\ \\frac{5\\pi}6+\\frac{2\\pi}3\\right)=\\left(\\frac{2\\pi}3,\\ \\frac{3\\pi}2\\right)$$\n\n$\\sin u$ 在 $\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$ 上单调递减，而 $\\dfrac{2\\pi}3>\\dfrac\\pi2$，所以区间 $\\left(\\dfrac{2\\pi}3,\\dfrac{3\\pi}2\\right)$ 完全落在递减段内 ✓ 正确。\n\n（该区间内 $f'(x)<0$ 恒成立）",
+     "B 项：$x\\in\\left(-\\dfrac\\pi{12},\\dfrac{11\\pi}{12}\\right)$ 时\n$$u\\in\\left(-\\frac\\pi6+\\frac{2\\pi}3,\\ \\frac{11\\pi}6+\\frac{2\\pi}3\\right)=\\left(\\frac\\pi2,\\ \\frac{5\\pi}2\\right)$$\n\n极值点对应 $\\cos u=0$，即 $u=\\dfrac\\pi2+k\\pi$。在开区间 $\\left(\\dfrac\\pi2,\\dfrac{5\\pi}2\\right)$ 内，$\\dfrac\\pi2$ 与 $\\dfrac{5\\pi}2$ 都是端点（取不到），只剩 $u=\\dfrac{3\\pi}2$ 一个。\n\n故只有 $1$ 个极值点 ✗ 错误。（$f'$ 的变号次数为 $1$ 次，与结论一致。）\n\nC 项：把 $x=\\dfrac{7\\pi}6$ 代入相位：\n$$u=\\frac{7\\pi}3+\\frac{2\\pi}3=3\\pi$$",
+     "对称轴要求 $\\sin u=\\pm1$，即 $u=\\dfrac\\pi2+k\\pi$；而 $u=3\\pi$ 给出 $f\\left(\\dfrac{7\\pi}6\\right)=\\sin3\\pi=0$。\n\n所以 $x=\\dfrac{7\\pi}6$ 处是零点，对应的是对称中心 $\\left(\\dfrac{7\\pi}6,0\\right)$，不是对称轴 ✗ 错误。\n\nD 项：直线 $y=\\dfrac{\\sqrt3}2-x$ 的斜率为 $-1$。切点处需\n$$f'(x)=2\\cos u=-1\\ \\Longrightarrow\\ \\cos u=-\\frac12\\ \\Longrightarrow\\ u=\\frac{2\\pi}3+2k\\pi\\ \\text{或}\\ u=\\frac{4\\pi}3+2k\\pi$$",
+     "第一支：$2x+\\dfrac{2\\pi}3=\\dfrac{2\\pi}3+2k\\pi\\Rightarrow x=k\\pi$。取 $k=0$：切点 $\\left(0,\\ \\sin\\dfrac{2\\pi}3\\right)=\\left(0,\\dfrac{\\sqrt3}2\\right)$，切线为\n $$y-\\frac{\\sqrt3}2=-(x-0)\\ \\Longrightarrow\\ y=\\frac{\\sqrt3}2-x$$\n 正是题目给的直线 ✓\n\n（第二支 $x=\\dfrac\\pi3+k\\pi$ 处切点纵坐标为 $-\\dfrac{\\sqrt3}2$，切线为 $y=-x+\\dfrac\\pi3+k\\pi-\\dfrac{\\sqrt3}2$，纵截距对任何整数 $k$ 都不等于 $\\dfrac{\\sqrt3}2$，与本题无关。）",
+     "✓ 正确。（$f(0)=\\dfrac{\\sqrt3}2$、$f'(0)=-1$，切点与斜率均吻合。）\n方法总结：$y=A\\sin(\\omega x+\\varphi)$ 的一切性质题，都可以统一化成\"相位 $u$ 落在哪个区间\"：\n单调递减 $\\Leftrightarrow u$ 落在 $\\left[\\dfrac\\pi2+2k\\pi,\\dfrac{3\\pi}2+2k\\pi\\right]$ 内；\n极值点 $\\Leftrightarrow u=\\dfrac\\pi2+k\\pi$；\n对称轴 $\\Leftrightarrow u=\\dfrac\\pi2+k\\pi$；对称中心 $\\Leftrightarrow u=k\\pi$。\nB 项的开闭之争是本题唯一的坑：区间端点是否算极值点，取决于区间是开是闭——题目给的是开区间，端点 $u=\\dfrac\\pi2$ 与 $u=\\dfrac{5\\pi}2$ 都不算，答案由\"两个\"变成\"一个\"。算相位区间时务必抄准开闭符号。"
     ],
-    "answer": "ABD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "建系（设棱长为 $1$）：\n$$A(0,0,0),\\ B(1,0,0),\\ C(1,1,0),\\ D(0,1,0)$$\n$$A_1(0,0,1),\\ B_1(1,0,1),\\ C_1(1,1,1),\\ D_1(0,1,1)$$\n\n四个选项都涉及 $BC_1$：\n$$\\overrightarrow{BC_1}=C_1-B=(0,1,1),\\qquad \\left|\\overrightarrow{BC_1}\\right|=\\sqrt2$$",
-          "A 项：$\\overrightarrow{DA_1}=A_1-D=(0,-1,1)$\n$$\\overrightarrow{BC_1}\\cdot\\overrightarrow{DA_1}=0\\times0+1\\times(-1)+1\\times1=0$$\n垂直，所成角 $90^\\circ$ ✓ 正确。",
-          "B 项：$\\overrightarrow{CA_1}=A_1-C=(-1,-1,1)$\n$$\\overrightarrow{BC_1}\\cdot\\overrightarrow{CA_1}=0\\times(-1)+1\\times(-1)+1\\times1=0$$\n垂直 ✓ 正确。\n这其实是正方体的经典结论：体对角线垂直于不与它相交的面对角线。\n\nC 项：平面 $BB_1D_1D$ 是过 $BD$ 的对角面。",
-          "由 $\\overrightarrow{BD}=(-1,1,0)$、$\\overrightarrow{BB_1}=(0,0,1)$：\n$$\\boldsymbol n=\\overrightarrow{BD}\\times\\overrightarrow{BB_1}=(1\\times1-0\\times0,\\ 0\\times0-(-1)\\times1,\\ 0-0)=(1,1,0)$$",
-          "线面角公式（用 $\\sin$）：\n$$\\sin\\theta=\\frac{\\left|\\overrightarrow{BC_1}\\cdot\\boldsymbol n\\right|}{\\left|\\overrightarrow{BC_1}\\right|\\left|\\boldsymbol n\\right|}=\\frac{|0+1+0|}{\\sqrt2\\times\\sqrt2}=\\frac12$$\n\n故 $\\theta=30^\\circ\\ne45^\\circ$ ✗ 错误。",
-          "D 项：平面 $ABCD$ 即 $z=0$，法向量 $\\boldsymbol n=(0,0,1)$。\n$$\\sin\\theta=\\frac{|1|}{\\sqrt2\\times1}=\\frac{\\sqrt2}2\\ \\Longrightarrow\\ \\theta=45^\\circ$$\n✓ 正确（几何直观：$BC_1$ 在底面的投影是 $BC$，而 $CC_1=BC$，等腰直角）。\n方法总结：正方体的角度问题一律建系，四个选项共用一次坐标设定，效率最高。注意线面角用 $\\sin$、线线角用 $\\cos$ 且取绝对值——C 项若误用 $\\cos$ 会算出 $60^\\circ$，同样选错。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-10",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "10",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知 $O$ 为坐标原点，过抛物线 $C:y^{2}=2px\\ (p>0)$ 焦点 $F$ 的直线与 $C$ 交于 $A$，$B$ 两点，其中 $A$ 在第一象限，点 $M(p,0)$。若 $|AF|=|AM|$，则（　　）",
+  "options": [
+   "A. 直线 $AB$ 的斜率为 $2\\sqrt6$",
+   "B. $|OB|=|OF|$",
+   "C. $|AB|>4|OF|$",
+   "D. $\\angle OAM+\\angle OBM<180^\\circ$"
+  ],
+  "answer": "ACD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "预备一：整个图形关于 $p$ 是相似的。\n\n作位似变换 $(x,y)\\mapsto\\left(\\dfrac xp,\\dfrac yp\\right)$，抛物线 $y^{2}=2px$ 变为 $y^{2}=2x$，$F$、$M$ 也随之变换。长度之比与角度都不变，因此四个选项的真假与 $p$ 无关。以下取 $p=1$ 计算：\n$$C:y^{2}=2x,\\qquad F\\left(\\frac12,0\\right),\\qquad M(1,0),\\qquad|OF|=\\frac12$$\n\n预备二：定出 $A$。\n\n$|AF|=|AM|$ 说明 $A$ 在线段 $FM$ 的垂直平分线上，故\n$$x_A=\\frac{\\frac12+1}2=\\frac34$$",
+     "代入抛物线（$A$ 在第一象限取正根）：\n$$y_A^{2}=2\\times\\frac34=\\frac32\\ \\Longrightarrow\\ y_A=\\frac{\\sqrt6}2$$\n\n$$A\\left(\\frac34,\\ \\frac{\\sqrt6}2\\right)$$\n\n预备三：定出 $B$。\n\n设直线 $AB$：$x=my+\\dfrac12$，代入 $y^{2}=2x$ 得 $y^{2}-2my-1=0$，由韦达定理\n$$y_Ay_B=-1\\ \\Longrightarrow\\ y_B=-\\frac1{y_A}=-\\frac2{\\sqrt6}=-\\frac{\\sqrt6}3$$\n\n$$x_B=\\frac{y_B^{2}}2=\\frac{\\frac69}2=\\frac13,\\qquad B\\left(\\frac13,\\ -\\frac{\\sqrt6}3\\right)$$",
+     "A 项：直线 $AB$ 过 $F$，斜率\n$$k=\\frac{y_A-0}{x_A-\\frac12}=\\frac{\\frac{\\sqrt6}2}{\\frac34-\\frac12}=\\frac{\\frac{\\sqrt6}2}{\\frac14}=2\\sqrt6$$\n\n✓ 正确。\n\nB 项：\n$$|OB|=\\sqrt{x_B^{2}+y_B^{2}}=\\sqrt{\\frac19+\\frac69}=\\frac{\\sqrt7}3\\approx0.882$$\n\n而 $|OF|=\\dfrac12=0.5$，两者不等 ✗ 错误。\n\nC 项：用焦点弦公式 $|AB|=x_A+x_B+p$（两条焦半径分别等于点到准线的距离）：\n$$|AB|=\\frac34+\\frac13+1=\\frac{9+4+12}{12}=\\frac{25}{12}$$\n\n$$4|OF|=4\\times\\frac12=2=\\frac{24}{12}$$",
+     "$$\\frac{25}{12}>\\frac{24}{12}$$\n\n✓ 正确（差距只有 $\\dfrac1{12}$，必须精确计算，估算会翻车）。\n\nD 项：只要证明两个角都是锐角，其和自然小于 $180^\\circ$。\n\n$\\angle OAM$ 在顶点 $A$：\n$$\\overrightarrow{AO}=\\left(-\\frac34,-\\frac{\\sqrt6}2\\right),\\qquad\\overrightarrow{AM}=\\left(\\frac14,-\\frac{\\sqrt6}2\\right)$$\n$$\\overrightarrow{AO}\\cdot\\overrightarrow{AM}=-\\frac3{16}+\\frac64=-\\frac3{16}+\\frac{24}{16}=\\frac{21}{16}>0$$",
+     "$\\angle OBM$ 在顶点 $B$：\n$$\\overrightarrow{BO}=\\left(-\\frac13,\\frac{\\sqrt6}3\\right),\\qquad\\overrightarrow{BM}=\\left(\\frac23,\\frac{\\sqrt6}3\\right)$$\n$$\\overrightarrow{BO}\\cdot\\overrightarrow{BM}=-\\frac29+\\frac69=\\frac49>0$$\n\n两个数量积都为正 $\\Rightarrow$ 两角都是锐角 $\\Rightarrow$\n$$\\angle OAM+\\angle OBM<90^\\circ+90^\\circ=180^\\circ$$",
+     "✓ 正确。（数值：$\\angle OAM\\approx43.02^\\circ$，$\\angle OBM\\approx61.44^\\circ$，和约 $104.46^\\circ$ ✓）\n方法总结：\n1. 位似降参——含参数 $p$ 的抛物线选择题，先令 $p=1$（或任何方便的值），因为选项都是比值/角度这类相似不变量。这一步能省下大量含 $p$ 的代数。\n2. $|AF|=|AM|$ 的正确用法是\"$A$ 在 $FM$ 的中垂线上\"，一步定出 $x_A$；若老老实实用抛物线定义写 $x_A+\\dfrac p2=\\sqrt{(x_A-p)^2+y_A^2}$ 再平方，会绕远路。\n3. D 项的证法值得记：要证两角之和小于 $180^\\circ$，最省力的路线是证明两角都是锐角，而判断锐角只需数量积的符号，连开方和反三角都不用。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-09",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "9",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "三角与解三角形"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-11",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "11",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知 $O$ 为坐标原点，点 $A(1,1)$ 在抛物线 $C:x^{2}=2py\\ (p>0)$ 上，过点 $B(0,-1)$ 的直线交 $C$ 于 $P$，$Q$ 两点，则（　　）",
+  "options": [
+   "A. $C$ 的准线为 $y=-1$",
+   "B. 直线 $AB$ 与 $C$ 相切",
+   "C. $|OP|\\cdot|OQ|>|OA|^{2}$",
+   "D. $|BP|\\cdot|BQ|>|BA|^{2}$"
+  ],
+  "answer": "BCD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "预备：确定抛物线。 把 $A(1,1)$ 代入：\n$$1^{2}=2p\\times1\\ \\Longrightarrow\\ p=\\frac12$$\n\n$$C:\\ x^{2}=y$$\n\nA 项 ✗\n\n$x^{2}=2py$ 的准线是 $y=-\\dfrac p2$。此处 $p=\\dfrac12$，准线为\n$$y=-\\frac14\\ne-1$$\n✗ 错误。\n\nB 项 ✓\n\n直线 $AB$ 过 $A(1,1)$ 与 $B(0,-1)$：\n$$k=\\frac{1-(-1)}{1-0}=2,\\qquad AB:\\ y=2x-1$$",
+     "与 $y=x^{2}$ 联立：\n$$x^{2}=2x-1\\ \\Longrightarrow\\ x^{2}-2x+1=0\\ \\Longrightarrow\\ (x-1)^{2}=0$$\n\n判别式为零、重根 $x=1$，故直线与抛物线相切 ✓ 正确。\n\n统一设定（C、D 项共用）\n\n设过 $B(0,-1)$ 的直线为 $y=kx-1$，与 $y=x^{2}$ 联立：\n$$x^{2}=kx-1\\ \\Longrightarrow\\ x^{2}-kx+1=0$$\n\n由韦达定理：\n$$x_1+x_2=k,\\qquad x_1x_2=1$$",
+     "有两个交点要求判别式为正：\n$$k^{2}-4>0\\ \\Longrightarrow\\ k^{2}>4$$\n\nC 项 ✓\n\n$P\\left(x_1,x_1^{2}\\right)$，$Q\\left(x_2,x_2^{2}\\right)$：\n$$|OP|^{2}=x_1^{2}+x_1^{4}=x_1^{2}\\left(1+x_1^{2}\\right)$$\n\n$$|OP|^{2}|OQ|^{2}=x_1^{2}x_2^{2}\\left(1+x_1^{2}\\right)\\left(1+x_2^{2}\\right)$$",
+     "由 $x_1x_2=1$ 得 $x_1^{2}x_2^{2}=1$，且\n$$\\left(1+x_1^{2}\\right)\\left(1+x_2^{2}\\right)=1+x_1^{2}+x_2^{2}+x_1^{2}x_2^{2}=2+\\left(x_1+x_2\\right)^{2}-2x_1x_2=2+k^{2}-2=k^{2}$$\n\n故\n$$|OP|^{2}|OQ|^{2}=k^{2}>4\\ \\Longrightarrow\\ |OP|\\cdot|OQ|>2$$",
+     "而 $|OA|^{2}=1^{2}+1^{2}=2$，所以 $|OP|\\cdot|OQ|>|OA|^{2}$ ✓ 正确。\n\nD 项 ✓\n\n$B(0,-1)$ 在直线 $y=kx-1$ 上，故 $P$、$Q$ 到 $B$ 的距离可用横坐标差表示：\n$$|BP|=\\left|x_1-0\\right|\\sqrt{1+k^{2}}=\\left|x_1\\right|\\sqrt{1+k^{2}}$$",
+     "$$|BP|\\cdot|BQ|=\\left|x_1x_2\\right|\\left(1+k^{2}\\right)=1\\times\\left(1+k^{2}\\right)=1+k^{2}>1+4=5$$\n\n而\n$$|BA|^{2}=(1-0)^{2}+(1+1)^{2}=1+4=5$$",
+     "故 $|BP|\\cdot|BQ|>|BA|^{2}$ ✓ 正确。\n方法总结：C、D 两项都用到\"过定点的弦，两点到该点的距离乘积可由韦达定理直接算出\"这一技巧：$|BP||BQ|=\\left|x_1x_2\\right|\\left(1+k^2\\right)$。记住它可以避免逐个求出交点坐标。另外，B 项的\"相切\"用判别式为零判定，比求导算切线更快。"
     ],
-    "stem": "已知函数 $f(x)=\\sin(2x+\\varphi)\\ (0<\\varphi<\\pi)$ 的图象关于点 $\\left(\\dfrac{2\\pi}3,0\\right)$ 中心对称，则（　　）",
-    "options": [
-      "A. $f(x)$ 在区间 $\\left(0,\\dfrac{5\\pi}{12}\\right)$ 单调递减",
-      "B. $f(x)$ 在区间 $\\left(-\\dfrac\\pi{12},\\dfrac{11\\pi}{12}\\right)$ 有两个极值点",
-      "C. 直线 $x=\\dfrac{7\\pi}6$ 是曲线 $y=f(x)$ 的对称轴",
-      "D. 直线 $y=\\dfrac{\\sqrt3}2-x$ 是曲线 $y=f(x)$ 的切线"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-12",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "12",
+  "type": "多选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)$ 及其导函数 $f'(x)$ 的定义域均为 $\\mathbf R$，记 $g(x)=f'(x)$。若 $f\\left(\\dfrac32-2x\\right)$，$g(2+x)$ 均为偶函数，则（　　）",
+  "options": [
+   "A. $f(0)=0$",
+   "B. $g\\left(-\\dfrac12\\right)=0$",
+   "C. $f(-1)=f(4)$",
+   "D. $g(-1)=g(2)$"
+  ],
+  "answer": "BC",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，把\"复合后为偶函数\"翻译成对称性。\n\n关于 $f$： $f\\left(\\dfrac32-2x\\right)$ 为偶函数意味着把 $x$ 换成 $-x$ 值不变：\n$$f\\left(\\frac32+2x\\right)=f\\left(\\frac32-2x\\right)$$\n\n令 $u=2x$（$u$ 取遍 $\\mathbf R$）：\n$$f\\left(\\frac32+u\\right)=f\\left(\\frac32-u\\right)$$\n\n即 $f$ 的图象关于直线 $x=\\dfrac32$ 轴对称，等价写法：\n$$f(3-x)=f(x)\\qquad(\\text{i})$$",
+     "关于 $g$： 同理，$g(2+x)$ 为偶函数意味着 $g$ 关于直线 $x=2$ 轴对称：\n$$g(4-x)=g(x)\\qquad(\\text{ii})$$\n\n第二步，对 (i) 求导，得到 $g$ 的第二个对称性。\n\n对 $f(3-x)=f(x)$ 两边关于 $x$ 求导（左边用链式法则，内层导数为 $-1$）：\n$$-f'(3-x)=f'(x)\\ \\Longrightarrow\\ g(3-x)=-g(x)\\qquad(\\text{iii})$$\n\n即 $g$ 关于点 $\\left(\\dfrac32,0\\right)$ 中心对称。\n\n第三步，两个对称性合成周期。",
+     "由 (ii)：$g(x)=g(4-x)$；把 (iii) 中的 $x$ 换成 $4-x$：\n$$g\\left(3-(4-x)\\right)=-g(4-x)\\ \\Longrightarrow\\ g(x-1)=-g(x)$$\n\n即\n$$g(x+1)=-g(x)\\ \\Longrightarrow\\ g(x+2)=-g(x+1)=g(x)$$\n\n$g$ 是周期为 $2$ 的函数，且满足\"平移 $1$ 变号\"。\n\n逐项判断\n\nA 项 ✗：题设的两个条件都只涉及 $f$ 的对称性与导数，给 $f$ 加上任意常数 $C$ 后条件依然成立，而 $f(0)$ 随之改变。故 $f(0)=0$ 不一定成立。",
+     "B 项 ✓：由 (iii) 取 $x=\\dfrac32$：\n$$g\\left(\\frac32\\right)=-g\\left(\\frac32\\right)\\ \\Longrightarrow\\ g\\left(\\frac32\\right)=0$$\n\n再由周期 $2$：\n$$g\\left(-\\frac12\\right)=g\\left(-\\frac12+2\\right)=g\\left(\\frac32\\right)=0\\quad\\checkmark$$\n\nC 项 ✓：由 (i) 取 $x=-1$：\n$$f(-1)=f\\left(3-(-1)\\right)=f(4)\\quad\\checkmark$$",
+     "D 项 ✗：由 $g(x+1)=-g(x)$ 与周期 $2$：\n$$g(-1)=g(1)=-g(0)=-g(2)$$\n\n若 D 成立需 $g(2)=-g(2)$，即 $g(2)=0$，但这并不是必然的。\n\n举反例：取 $g(x)=\\cos\\pi x$，验证：\n$g(4-x)=\\cos(4\\pi-\\pi x)=\\cos\\pi x=g(x)$ ✓ 满足 (ii)\n$g(3-x)=\\cos(3\\pi-\\pi x)=-\\cos\\pi x=-g(x)$ ✓ 满足 (iii)\n\n而\n$$g(-1)=\\cos(-\\pi)=-1,\\qquad g(2)=\\cos2\\pi=1$$",
+     "$-1\\ne1$ ✗ 错误。\n方法总结：抽象函数的对称性题，核心是三步——\n① 把\"某个复合函数是偶/奇函数\"翻译成 $f$ 或 $g$ 的对称等式；\n② 对含 $f$ 的等式求导，转移到 $g$ 上（注意链式法则带来的负号，轴对称求导后变成中心对称）；\n③ 两个对称性合成周期（轴 + 轴 → 周期 $=2\\times$轴距；轴 + 中心 → 周期 $=4\\times$距离）。\n本题中 $g$ 同时有轴对称（$x=2$）与中心对称（$\\left(\\dfrac32,0\\right)$），距离 $\\dfrac12$，故周期 $4\\times\\dfrac12=2$ ✓ 与推导一致。"
     ],
-    "answer": "AD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "预备：先定出 $\\varphi$。\n\n正弦曲线的对称中心就是它的零点，故\n$$\\sin\\left(2\\times\\frac{2\\pi}3+\\varphi\\right)=0\\ \\Longrightarrow\\ \\frac{4\\pi}3+\\varphi=k\\pi\\ (k\\in\\mathbf Z)$$\n\n$$\\varphi=k\\pi-\\frac{4\\pi}3$$\n\n代入 $0<\\varphi<\\pi$：$k=2$ 时 $\\varphi=2\\pi-\\dfrac{4\\pi}3=\\dfrac{2\\pi}3$（$k=1$ 给 $-\\dfrac\\pi3<0$，$k=3$ 给 $\\dfrac{5\\pi}3>\\pi$，都不合）。\n\n$$\\boxed{f(x)=\\sin\\left(2x+\\frac{2\\pi}3\\right)},\\qquad f'(x)=2\\cos\\left(2x+\\frac{2\\pi}3\\right)$$",
-          "以下把 $u=2x+\\dfrac{2\\pi}3$ 称为相位，四个选项都通过相位的取值范围判断。\n\nA 项：$x\\in\\left(0,\\dfrac{5\\pi}{12}\\right)$ 时\n$$u\\in\\left(\\frac{2\\pi}3,\\ \\frac{5\\pi}6+\\frac{2\\pi}3\\right)=\\left(\\frac{2\\pi}3,\\ \\frac{3\\pi}2\\right)$$\n\n$\\sin u$ 在 $\\left[\\dfrac\\pi2,\\dfrac{3\\pi}2\\right]$ 上单调递减，而 $\\dfrac{2\\pi}3>\\dfrac\\pi2$，所以区间 $\\left(\\dfrac{2\\pi}3,\\dfrac{3\\pi}2\\right)$ 完全落在递减段内 ✓ 正确。\n\n（该区间内 $f'(x)<0$ 恒成立）",
-          "B 项：$x\\in\\left(-\\dfrac\\pi{12},\\dfrac{11\\pi}{12}\\right)$ 时\n$$u\\in\\left(-\\frac\\pi6+\\frac{2\\pi}3,\\ \\frac{11\\pi}6+\\frac{2\\pi}3\\right)=\\left(\\frac\\pi2,\\ \\frac{5\\pi}2\\right)$$\n\n极值点对应 $\\cos u=0$，即 $u=\\dfrac\\pi2+k\\pi$。在开区间 $\\left(\\dfrac\\pi2,\\dfrac{5\\pi}2\\right)$ 内，$\\dfrac\\pi2$ 与 $\\dfrac{5\\pi}2$ 都是端点（取不到），只剩 $u=\\dfrac{3\\pi}2$ 一个。\n\n故只有 $1$ 个极值点 ✗ 错误。（$f'$ 的变号次数为 $1$ 次，与结论一致。）\n\nC 项：把 $x=\\dfrac{7\\pi}6$ 代入相位：\n$$u=\\frac{7\\pi}3+\\frac{2\\pi}3=3\\pi$$",
-          "对称轴要求 $\\sin u=\\pm1$，即 $u=\\dfrac\\pi2+k\\pi$；而 $u=3\\pi$ 给出 $f\\left(\\dfrac{7\\pi}6\\right)=\\sin3\\pi=0$。\n\n所以 $x=\\dfrac{7\\pi}6$ 处是零点，对应的是对称中心 $\\left(\\dfrac{7\\pi}6,0\\right)$，不是对称轴 ✗ 错误。\n\nD 项：直线 $y=\\dfrac{\\sqrt3}2-x$ 的斜率为 $-1$。切点处需\n$$f'(x)=2\\cos u=-1\\ \\Longrightarrow\\ \\cos u=-\\frac12\\ \\Longrightarrow\\ u=\\frac{2\\pi}3+2k\\pi\\ \\text{或}\\ u=\\frac{4\\pi}3+2k\\pi$$",
-          "第一支：$2x+\\dfrac{2\\pi}3=\\dfrac{2\\pi}3+2k\\pi\\Rightarrow x=k\\pi$。取 $k=0$：切点 $\\left(0,\\ \\sin\\dfrac{2\\pi}3\\right)=\\left(0,\\dfrac{\\sqrt3}2\\right)$，切线为\n $$y-\\frac{\\sqrt3}2=-(x-0)\\ \\Longrightarrow\\ y=\\frac{\\sqrt3}2-x$$\n 正是题目给的直线 ✓\n\n（第二支 $x=\\dfrac\\pi3+k\\pi$ 处切点纵坐标为 $-\\dfrac{\\sqrt3}2$，切线为 $y=-x+\\dfrac\\pi3+k\\pi-\\dfrac{\\sqrt3}2$，纵截距对任何整数 $k$ 都不等于 $\\dfrac{\\sqrt3}2$，与本题无关。）",
-          "✓ 正确。（$f(0)=\\dfrac{\\sqrt3}2$、$f'(0)=-1$，切点与斜率均吻合。）\n方法总结：$y=A\\sin(\\omega x+\\varphi)$ 的一切性质题，都可以统一化成\"相位 $u$ 落在哪个区间\"：\n单调递减 $\\Leftrightarrow u$ 落在 $\\left[\\dfrac\\pi2+2k\\pi,\\dfrac{3\\pi}2+2k\\pi\\right]$ 内；\n极值点 $\\Leftrightarrow u=\\dfrac\\pi2+k\\pi$；\n对称轴 $\\Leftrightarrow u=\\dfrac\\pi2+k\\pi$；对称中心 $\\Leftrightarrow u=k\\pi$。\nB 项的开闭之争是本题唯一的坑：区间端点是否算极值点，取决于区间是开是闭——题目给的是开区间，端点 $u=\\dfrac\\pi2$ 与 $u=\\dfrac{5\\pi}2$ 都不算，答案由\"两个\"变成\"一个\"。算相位区间时务必抄准开闭符号。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-12",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "12",
+  "type": "多选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "若 $x$，$y$ 满足 $x^{2}+y^{2}-xy=1$，则（　　）",
+  "options": [
+   "A. $x+y\\le1$",
+   "B. $x+y\\ge-2$",
+   "C. $x^{2}+y^{2}\\le2$",
+   "D. $x^{2}+y^{2}\\ge1$"
+  ],
+  "answer": "BC",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "核心技巧：换用和 $s=x+y$、积 $q=xy$ 这一对对称变量。\n\n$$x^{2}+y^{2}=(x+y)^{2}-2xy=s^{2}-2q$$\n\n代入条件：\n$$s^{2}-2q-q=1\\ \\Longrightarrow\\ s^{2}-3q=1\\ \\Longrightarrow\\ q=\\frac{s^{2}-1}3$$",
+     "关键约束：$x$、$y$ 是实数 $\\Leftrightarrow$ 它们是方程 $t^{2}-st+q=0$ 的两个实根 $\\Leftrightarrow$ 判别式非负：\n$$s^{2}-4q\\ge0\\ \\Longrightarrow\\ s^{2}-\\frac{4\\left(s^{2}-1\\right)}3\\ge0\\ \\Longrightarrow\\ 3s^{2}-4s^{2}+4\\ge0\\ \\Longrightarrow\\ s^{2}\\le4$$\n\n$$\\boxed{-2\\le x+y\\le2}$$",
+     "再把 $x^{2}+y^{2}$ 也用 $s$ 表示：\n$$x^{2}+y^{2}=1+q=1+\\frac{s^{2}-1}3=\\frac{s^{2}+2}3$$\n\n由 $s^{2}\\in[0,4]$：\n$$\\boxed{\\frac23\\le x^{2}+y^{2}\\le2}$$\n\n两个区间的端点都能取到：",
+     "$s=2$：$q=1$，$x=y=1$，此时 $x+y=2$、$x^{2}+y^{2}=2$；\n$s=-2$：$x=y=-1$，$x+y=-2$、$x^{2}+y^{2}=2$；\n$s=0$：$q=-\\dfrac13$，$x=\\dfrac1{\\sqrt3}$、$y=-\\dfrac1{\\sqrt3}$，此时 $x^{2}+y^{2}=\\dfrac23$。\n\n逐项判断：",
+     "A：$x+y\\le1$？取 $x=y=1$ 得 $x+y=2>1$ ✗ 错误\nB：$x+y\\ge-2$？由 $s\\ge-2$ ✓ 正确\nC：$x^{2}+y^{2}\\le2$？由上界 ✓ 正确\nD：$x^{2}+y^{2}\\ge1$？取 $x=\\dfrac1{\\sqrt3}$、$y=-\\dfrac1{\\sqrt3}$ 得 $\\dfrac23<1$ ✗ 错误",
+     "数值验证：把约束曲线参数化为 $r^{2}(1-\\sin\\theta\\cos\\theta)=1$，扫描 $2\\times10^{5}$ 个 $\\theta$，得 $x+y\\in[-2,2]$、$x^{2}+y^{2}\\in[0.6667,2]$ ✓ 与理论完全吻合。\n方法总结：$x^{2}+y^{2}-xy=1$ 是一个椭圆（长轴沿 $y=x$，短轴沿 $y=-x$）。三种主流解法：\n1. 对称变量法（上文）：一次换元同时解决两组选项，最推荐；\n2. 参数法：椭圆化标准形后设 $x=\\sqrt2\\cos t+\\ldots$，计算量大；\n3. 基本不等式法：由 $xy\\le\\dfrac{(x+y)^{2}}4$ 得\n $$1=(x+y)^{2}-3xy\\ge(x+y)^{2}-\\frac34(x+y)^{2}=\\frac14(x+y)^{2}$$\n 同样给出 $(x+y)^{2}\\le4$；至于 $x^{2}+y^{2}$ 的范围，则要分别用 $xy\\le\\dfrac{x^{2}+y^{2}}2$（得上界 $x^{2}+y^{2}\\le2$）与 $xy\\ge-\\dfrac{x^{2}+y^{2}}2$（得下界 $x^{2}+y^{2}\\ge\\dfrac23$）两次，方向相反、容易只做一边就下结论。\n本题最大的陷阱是 D：$x^{2}+y^{2}\\ge1$ 在直觉上很\"像\"对的（毕竟等式右边是 $1$），但 $-xy$ 这一项在 $x$、$y$ 异号时是正贡献，会把 $x^{2}+y^{2}$ 压到 $1$ 以下。看到 $\\pm xy$ 交叉项，一定要分别检验同号与异号两种情形。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-10",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "10",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知 $O$ 为坐标原点，过抛物线 $C:y^{2}=2px\\ (p>0)$ 焦点 $F$ 的直线与 $C$ 交于 $A$，$B$ 两点，其中 $A$ 在第一象限，点 $M(p,0)$。若 $|AF|=|AM|$，则（　　）",
-    "options": [
-      "A. 直线 $AB$ 的斜率为 $2\\sqrt6$",
-      "B. $|OB|=|OF|$",
-      "C. $|AB|>4|OF|$",
-      "D. $\\angle OAM+\\angle OBM<180^\\circ$"
-    ],
-    "answer": "ACD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "预备一：整个图形关于 $p$ 是相似的。\n\n作位似变换 $(x,y)\\mapsto\\left(\\dfrac xp,\\dfrac yp\\right)$，抛物线 $y^{2}=2px$ 变为 $y^{2}=2x$，$F$、$M$ 也随之变换。长度之比与角度都不变，因此四个选项的真假与 $p$ 无关。以下取 $p=1$ 计算：\n$$C:y^{2}=2x,\\qquad F\\left(\\frac12,0\\right),\\qquad M(1,0),\\qquad|OF|=\\frac12$$\n\n预备二：定出 $A$。\n\n$|AF|=|AM|$ 说明 $A$ 在线段 $FM$ 的垂直平分线上，故\n$$x_A=\\frac{\\frac12+1}2=\\frac34$$",
-          "代入抛物线（$A$ 在第一象限取正根）：\n$$y_A^{2}=2\\times\\frac34=\\frac32\\ \\Longrightarrow\\ y_A=\\frac{\\sqrt6}2$$\n\n$$A\\left(\\frac34,\\ \\frac{\\sqrt6}2\\right)$$\n\n预备三：定出 $B$。\n\n设直线 $AB$：$x=my+\\dfrac12$，代入 $y^{2}=2x$ 得 $y^{2}-2my-1=0$，由韦达定理\n$$y_Ay_B=-1\\ \\Longrightarrow\\ y_B=-\\frac1{y_A}=-\\frac2{\\sqrt6}=-\\frac{\\sqrt6}3$$\n\n$$x_B=\\frac{y_B^{2}}2=\\frac{\\frac69}2=\\frac13,\\qquad B\\left(\\frac13,\\ -\\frac{\\sqrt6}3\\right)$$",
-          "A 项：直线 $AB$ 过 $F$，斜率\n$$k=\\frac{y_A-0}{x_A-\\frac12}=\\frac{\\frac{\\sqrt6}2}{\\frac34-\\frac12}=\\frac{\\frac{\\sqrt6}2}{\\frac14}=2\\sqrt6$$\n\n✓ 正确。\n\nB 项：\n$$|OB|=\\sqrt{x_B^{2}+y_B^{2}}=\\sqrt{\\frac19+\\frac69}=\\frac{\\sqrt7}3\\approx0.882$$\n\n而 $|OF|=\\dfrac12=0.5$，两者不等 ✗ 错误。\n\nC 项：用焦点弦公式 $|AB|=x_A+x_B+p$（两条焦半径分别等于点到准线的距离）：\n$$|AB|=\\frac34+\\frac13+1=\\frac{9+4+12}{12}=\\frac{25}{12}$$\n\n$$4|OF|=4\\times\\frac12=2=\\frac{24}{12}$$",
-          "$$\\frac{25}{12}>\\frac{24}{12}$$\n\n✓ 正确（差距只有 $\\dfrac1{12}$，必须精确计算，估算会翻车）。\n\nD 项：只要证明两个角都是锐角，其和自然小于 $180^\\circ$。\n\n$\\angle OAM$ 在顶点 $A$：\n$$\\overrightarrow{AO}=\\left(-\\frac34,-\\frac{\\sqrt6}2\\right),\\qquad\\overrightarrow{AM}=\\left(\\frac14,-\\frac{\\sqrt6}2\\right)$$\n$$\\overrightarrow{AO}\\cdot\\overrightarrow{AM}=-\\frac3{16}+\\frac64=-\\frac3{16}+\\frac{24}{16}=\\frac{21}{16}>0$$",
-          "$\\angle OBM$ 在顶点 $B$：\n$$\\overrightarrow{BO}=\\left(-\\frac13,\\frac{\\sqrt6}3\\right),\\qquad\\overrightarrow{BM}=\\left(\\frac23,\\frac{\\sqrt6}3\\right)$$\n$$\\overrightarrow{BO}\\cdot\\overrightarrow{BM}=-\\frac29+\\frac69=\\frac49>0$$\n\n两个数量积都为正 $\\Rightarrow$ 两角都是锐角 $\\Rightarrow$\n$$\\angle OAM+\\angle OBM<90^\\circ+90^\\circ=180^\\circ$$",
-          "✓ 正确。（数值：$\\angle OAM\\approx43.02^\\circ$，$\\angle OBM\\approx61.44^\\circ$，和约 $104.46^\\circ$ ✓）\n方法总结：\n1. 位似降参——含参数 $p$ 的抛物线选择题，先令 $p=1$（或任何方便的值），因为选项都是比值/角度这类相似不变量。这一步能省下大量含 $p$ 的代数。\n2. $|AF|=|AM|$ 的正确用法是\"$A$ 在 $FM$ 的中垂线上\"，一步定出 $x_A$；若老老实实用抛物线定义写 $x_A+\\dfrac p2=\\sqrt{(x_A-p)^2+y_A^2}$ 再平方，会绕远路。\n3. D 项的证法值得记：要证两角之和小于 $180^\\circ$，最省力的路线是证明两角都是锐角，而判断锐角只需数量积的符号，连开方和反三角都不用。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-11",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "11",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知 $O$ 为坐标原点，点 $A(1,1)$ 在抛物线 $C:x^{2}=2py\\ (p>0)$ 上，过点 $B(0,-1)$ 的直线交 $C$ 于 $P$，$Q$ 两点，则（　　）",
-    "options": [
-      "A. $C$ 的准线为 $y=-1$",
-      "B. 直线 $AB$ 与 $C$ 相切",
-      "C. $|OP|\\cdot|OQ|>|OA|^{2}$",
-      "D. $|BP|\\cdot|BQ|>|BA|^{2}$"
-    ],
-    "answer": "BCD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "预备：确定抛物线。 把 $A(1,1)$ 代入：\n$$1^{2}=2p\\times1\\ \\Longrightarrow\\ p=\\frac12$$\n\n$$C:\\ x^{2}=y$$\n\nA 项 ✗\n\n$x^{2}=2py$ 的准线是 $y=-\\dfrac p2$。此处 $p=\\dfrac12$，准线为\n$$y=-\\frac14\\ne-1$$\n✗ 错误。\n\nB 项 ✓\n\n直线 $AB$ 过 $A(1,1)$ 与 $B(0,-1)$：\n$$k=\\frac{1-(-1)}{1-0}=2,\\qquad AB:\\ y=2x-1$$",
-          "与 $y=x^{2}$ 联立：\n$$x^{2}=2x-1\\ \\Longrightarrow\\ x^{2}-2x+1=0\\ \\Longrightarrow\\ (x-1)^{2}=0$$\n\n判别式为零、重根 $x=1$，故直线与抛物线相切 ✓ 正确。\n\n统一设定（C、D 项共用）\n\n设过 $B(0,-1)$ 的直线为 $y=kx-1$，与 $y=x^{2}$ 联立：\n$$x^{2}=kx-1\\ \\Longrightarrow\\ x^{2}-kx+1=0$$\n\n由韦达定理：\n$$x_1+x_2=k,\\qquad x_1x_2=1$$",
-          "有两个交点要求判别式为正：\n$$k^{2}-4>0\\ \\Longrightarrow\\ k^{2}>4$$\n\nC 项 ✓\n\n$P\\left(x_1,x_1^{2}\\right)$，$Q\\left(x_2,x_2^{2}\\right)$：\n$$|OP|^{2}=x_1^{2}+x_1^{4}=x_1^{2}\\left(1+x_1^{2}\\right)$$\n\n$$|OP|^{2}|OQ|^{2}=x_1^{2}x_2^{2}\\left(1+x_1^{2}\\right)\\left(1+x_2^{2}\\right)$$",
-          "由 $x_1x_2=1$ 得 $x_1^{2}x_2^{2}=1$，且\n$$\\left(1+x_1^{2}\\right)\\left(1+x_2^{2}\\right)=1+x_1^{2}+x_2^{2}+x_1^{2}x_2^{2}=2+\\left(x_1+x_2\\right)^{2}-2x_1x_2=2+k^{2}-2=k^{2}$$\n\n故\n$$|OP|^{2}|OQ|^{2}=k^{2}>4\\ \\Longrightarrow\\ |OP|\\cdot|OQ|>2$$",
-          "而 $|OA|^{2}=1^{2}+1^{2}=2$，所以 $|OP|\\cdot|OQ|>|OA|^{2}$ ✓ 正确。\n\nD 项 ✓\n\n$B(0,-1)$ 在直线 $y=kx-1$ 上，故 $P$、$Q$ 到 $B$ 的距离可用横坐标差表示：\n$$|BP|=\\left|x_1-0\\right|\\sqrt{1+k^{2}}=\\left|x_1\\right|\\sqrt{1+k^{2}}$$",
-          "$$|BP|\\cdot|BQ|=\\left|x_1x_2\\right|\\left(1+k^{2}\\right)=1\\times\\left(1+k^{2}\\right)=1+k^{2}>1+4=5$$\n\n而\n$$|BA|^{2}=(1-0)^{2}+(1+1)^{2}=1+4=5$$",
-          "故 $|BP|\\cdot|BQ|>|BA|^{2}$ ✓ 正确。\n方法总结：C、D 两项都用到\"过定点的弦，两点到该点的距离乘积可由韦达定理直接算出\"这一技巧：$|BP||BQ|=\\left|x_1x_2\\right|\\left(1+k^2\\right)$。记住它可以避免逐个求出交点坐标。另外，B 项的\"相切\"用判别式为零判定，比求导算切线更快。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-12",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "12",
-    "type": "多选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知函数 $f(x)$ 及其导函数 $f'(x)$ 的定义域均为 $\\mathbf R$，记 $g(x)=f'(x)$。若 $f\\left(\\dfrac32-2x\\right)$，$g(2+x)$ 均为偶函数，则（　　）",
-    "options": [
-      "A. $f(0)=0$",
-      "B. $g\\left(-\\dfrac12\\right)=0$",
-      "C. $f(-1)=f(4)$",
-      "D. $g(-1)=g(2)$"
-    ],
-    "answer": "BC",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，把\"复合后为偶函数\"翻译成对称性。\n\n关于 $f$： $f\\left(\\dfrac32-2x\\right)$ 为偶函数意味着把 $x$ 换成 $-x$ 值不变：\n$$f\\left(\\frac32+2x\\right)=f\\left(\\frac32-2x\\right)$$\n\n令 $u=2x$（$u$ 取遍 $\\mathbf R$）：\n$$f\\left(\\frac32+u\\right)=f\\left(\\frac32-u\\right)$$\n\n即 $f$ 的图象关于直线 $x=\\dfrac32$ 轴对称，等价写法：\n$$f(3-x)=f(x)\\qquad(\\text{i})$$",
-          "关于 $g$： 同理，$g(2+x)$ 为偶函数意味着 $g$ 关于直线 $x=2$ 轴对称：\n$$g(4-x)=g(x)\\qquad(\\text{ii})$$\n\n第二步，对 (i) 求导，得到 $g$ 的第二个对称性。\n\n对 $f(3-x)=f(x)$ 两边关于 $x$ 求导（左边用链式法则，内层导数为 $-1$）：\n$$-f'(3-x)=f'(x)\\ \\Longrightarrow\\ g(3-x)=-g(x)\\qquad(\\text{iii})$$\n\n即 $g$ 关于点 $\\left(\\dfrac32,0\\right)$ 中心对称。\n\n第三步，两个对称性合成周期。",
-          "由 (ii)：$g(x)=g(4-x)$；把 (iii) 中的 $x$ 换成 $4-x$：\n$$g\\left(3-(4-x)\\right)=-g(4-x)\\ \\Longrightarrow\\ g(x-1)=-g(x)$$\n\n即\n$$g(x+1)=-g(x)\\ \\Longrightarrow\\ g(x+2)=-g(x+1)=g(x)$$\n\n$g$ 是周期为 $2$ 的函数，且满足\"平移 $1$ 变号\"。\n\n逐项判断\n\nA 项 ✗：题设的两个条件都只涉及 $f$ 的对称性与导数，给 $f$ 加上任意常数 $C$ 后条件依然成立，而 $f(0)$ 随之改变。故 $f(0)=0$ 不一定成立。",
-          "B 项 ✓：由 (iii) 取 $x=\\dfrac32$：\n$$g\\left(\\frac32\\right)=-g\\left(\\frac32\\right)\\ \\Longrightarrow\\ g\\left(\\frac32\\right)=0$$\n\n再由周期 $2$：\n$$g\\left(-\\frac12\\right)=g\\left(-\\frac12+2\\right)=g\\left(\\frac32\\right)=0\\quad\\checkmark$$\n\nC 项 ✓：由 (i) 取 $x=-1$：\n$$f(-1)=f\\left(3-(-1)\\right)=f(4)\\quad\\checkmark$$",
-          "D 项 ✗：由 $g(x+1)=-g(x)$ 与周期 $2$：\n$$g(-1)=g(1)=-g(0)=-g(2)$$\n\n若 D 成立需 $g(2)=-g(2)$，即 $g(2)=0$，但这并不是必然的。\n\n举反例：取 $g(x)=\\cos\\pi x$，验证：\n$g(4-x)=\\cos(4\\pi-\\pi x)=\\cos\\pi x=g(x)$ ✓ 满足 (ii)\n$g(3-x)=\\cos(3\\pi-\\pi x)=-\\cos\\pi x=-g(x)$ ✓ 满足 (iii)\n\n而\n$$g(-1)=\\cos(-\\pi)=-1,\\qquad g(2)=\\cos2\\pi=1$$",
-          "$-1\\ne1$ ✗ 错误。\n方法总结：抽象函数的对称性题，核心是三步——\n① 把\"某个复合函数是偶/奇函数\"翻译成 $f$ 或 $g$ 的对称等式；\n② 对含 $f$ 的等式求导，转移到 $g$ 上（注意链式法则带来的负号，轴对称求导后变成中心对称）；\n③ 两个对称性合成周期（轴 + 轴 → 周期 $=2\\times$轴距；轴 + 中心 → 周期 $=4\\times$距离）。\n本题中 $g$ 同时有轴对称（$x=2$）与中心对称（$\\left(\\dfrac32,0\\right)$），距离 $\\dfrac12$，故周期 $4\\times\\dfrac12=2$ ✓ 与推导一致。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-12",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "12",
-    "type": "多选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "若 $x$，$y$ 满足 $x^{2}+y^{2}-xy=1$，则（　　）",
-    "options": [
-      "A. $x+y\\le1$",
-      "B. $x+y\\ge-2$",
-      "C. $x^{2}+y^{2}\\le2$",
-      "D. $x^{2}+y^{2}\\ge1$"
-    ],
-    "answer": "BC",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "核心技巧：换用和 $s=x+y$、积 $q=xy$ 这一对对称变量。\n\n$$x^{2}+y^{2}=(x+y)^{2}-2xy=s^{2}-2q$$\n\n代入条件：\n$$s^{2}-2q-q=1\\ \\Longrightarrow\\ s^{2}-3q=1\\ \\Longrightarrow\\ q=\\frac{s^{2}-1}3$$",
-          "关键约束：$x$、$y$ 是实数 $\\Leftrightarrow$ 它们是方程 $t^{2}-st+q=0$ 的两个实根 $\\Leftrightarrow$ 判别式非负：\n$$s^{2}-4q\\ge0\\ \\Longrightarrow\\ s^{2}-\\frac{4\\left(s^{2}-1\\right)}3\\ge0\\ \\Longrightarrow\\ 3s^{2}-4s^{2}+4\\ge0\\ \\Longrightarrow\\ s^{2}\\le4$$\n\n$$\\boxed{-2\\le x+y\\le2}$$",
-          "再把 $x^{2}+y^{2}$ 也用 $s$ 表示：\n$$x^{2}+y^{2}=1+q=1+\\frac{s^{2}-1}3=\\frac{s^{2}+2}3$$\n\n由 $s^{2}\\in[0,4]$：\n$$\\boxed{\\frac23\\le x^{2}+y^{2}\\le2}$$\n\n两个区间的端点都能取到：",
-          "$s=2$：$q=1$，$x=y=1$，此时 $x+y=2$、$x^{2}+y^{2}=2$；\n$s=-2$：$x=y=-1$，$x+y=-2$、$x^{2}+y^{2}=2$；\n$s=0$：$q=-\\dfrac13$，$x=\\dfrac1{\\sqrt3}$、$y=-\\dfrac1{\\sqrt3}$，此时 $x^{2}+y^{2}=\\dfrac23$。\n\n逐项判断：",
-          "A：$x+y\\le1$？取 $x=y=1$ 得 $x+y=2>1$ ✗ 错误\nB：$x+y\\ge-2$？由 $s\\ge-2$ ✓ 正确\nC：$x^{2}+y^{2}\\le2$？由上界 ✓ 正确\nD：$x^{2}+y^{2}\\ge1$？取 $x=\\dfrac1{\\sqrt3}$、$y=-\\dfrac1{\\sqrt3}$ 得 $\\dfrac23<1$ ✗ 错误",
-          "数值验证：把约束曲线参数化为 $r^{2}(1-\\sin\\theta\\cos\\theta)=1$，扫描 $2\\times10^{5}$ 个 $\\theta$，得 $x+y\\in[-2,2]$、$x^{2}+y^{2}\\in[0.6667,2]$ ✓ 与理论完全吻合。\n方法总结：$x^{2}+y^{2}-xy=1$ 是一个椭圆（长轴沿 $y=x$，短轴沿 $y=-x$）。三种主流解法：\n1. 对称变量法（上文）：一次换元同时解决两组选项，最推荐；\n2. 参数法：椭圆化标准形后设 $x=\\sqrt2\\cos t+\\ldots$，计算量大；\n3. 基本不等式法：由 $xy\\le\\dfrac{(x+y)^{2}}4$ 得\n $$1=(x+y)^{2}-3xy\\ge(x+y)^{2}-\\frac34(x+y)^{2}=\\frac14(x+y)^{2}$$\n 同样给出 $(x+y)^{2}\\le4$；至于 $x^{2}+y^{2}$ 的范围，则要分别用 $xy\\le\\dfrac{x^{2}+y^{2}}2$（得上界 $x^{2}+y^{2}\\le2$）与 $xy\\ge-\\dfrac{x^{2}+y^{2}}2$（得下界 $x^{2}+y^{2}\\ge\\dfrac23$）两次，方向相反、容易只做一边就下结论。\n本题最大的陷阱是 D：$x^{2}+y^{2}\\ge1$ 在直觉上很\"像\"对的（毕竟等式右边是 $1$），但 $-xy$ 这一项在 $x$、$y$ 异号时是正贡献，会把 $x^{2}+y^{2}$ 压到 $1$ 以下。看到 $\\pm xy$ 交叉项，一定要分别检验同号与异号两种情形。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

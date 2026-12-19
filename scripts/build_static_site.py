@@ -97,7 +97,7 @@ def build(out_dir: Path) -> dict:
         total_from_shards += len(data)
 
     # 可选：复制采集/导入报告，便于公开审计（不含敏感信息）
-    for report_name in ("collection_report.json", "gaokao_import_report.json"):
+    for report_name in ("collection_report.json", "gaokao_import_report.json", "mock_import_report.json"):
         report = QUESTIONS / report_name
         if report.exists():
             shutil.copy2(report, q_out / report_name)

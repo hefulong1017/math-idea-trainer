@@ -277,7 +277,8 @@ export function levelChipClass(level) {
 /** 来源标签：明确区分 真题 / AI 生成示例 / AI 生成 / 示例 / 导入 */
 export function originInfo(q) {
   const origin = q && q.origin ? q.origin : (q && q.ai_generated ? 'ai_example' : '');
-  if (origin === 'real_exam') return { text: '真题 · 公开来源', cls: 'badge-real', short: '真题' };
+  if (origin === 'real_exam') return { text: '高考真题 · 公开来源', cls: 'badge-real', short: '真题' };
+  if (origin === 'mock_exam') return { text: '模拟压轴题 · 公开来源', cls: 'badge-mock', short: '模拟' };
   if ((q && q.ai_generated) || origin === 'ai_example') {
     const isExample = q && q.is_sample;
     return { text: isExample ? 'AI 生成题（非真题）' : 'AI 生成（非真题）', cls: 'badge-ai', short: 'AI 生成' };

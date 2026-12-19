@@ -1,434 +1,434 @@
 [
-  {
-    "id": "gk-2024-xg1-06",
-    "year": 2024,
-    "region": "新课标Ⅰ卷",
-    "exam": "2024 年新高考 I 卷数学真题",
-    "number": "6",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+ {
+  "id": "gk-2024-xg1-06",
+  "year": 2024,
+  "region": "新课标Ⅰ卷",
+  "exam": "2024 年新高考 I 卷数学真题",
+  "number": "6",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=\\begin{cases}-x^{2}-2ax-a,&x<0\\\\ \\mathrm{e}^{x}+\\ln(x+1),&x\\ge0\\end{cases}$ 在 $\\mathbf R$ 上单调递增，则 $a$ 的取值范围是（　　）",
+  "options": [
+   "A. $(-\\infty,0]$",
+   "B. $[-1,0]$",
+   "C. $[-1,1]$",
+   "D. $[0,+\\infty)$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "分段函数在 $\\mathbf R$ 上单调递增，必须同时满足三个条件（第三条最易遗漏）：",
+     "条件一：$x\\ge0$ 段自身递增。\n$$\\left(\\mathrm e^{x}+\\ln(x+1)\\right)'=\\mathrm e^{x}+\\frac1{x+1}>0\\quad(x\\ge0)$$\n恒成立，不产生对 $a$ 的约束。\n\n条件二：$x<0$ 段自身递增。",
+     "$g(x)=-x^{2}-2ax-a$ 是开口向下的抛物线，对称轴 $x=-\\dfrac{-2a}{2\\times(-1)}=-a$。\n\n开口向下的抛物线在对称轴左侧递增，故需要区间 $(-\\infty,0)$ 落在对称轴左侧：\n$$-a\\ge0\\ \\Longrightarrow\\ a\\le0$$",
+     "条件三：分界点处不\"掉下来\"。\n\n需要左段的极限值不超过右段的起始值：\n$$\\lim_{x\\to0^{-}}g(x)\\le f(0)$$\n\n$$\\lim_{x\\to0^{-}}\\left(-x^{2}-2ax-a\\right)=-a,\\qquad f(0)=\\mathrm e^{0}+\\ln1=1$$",
+     "$$-a\\le1\\ \\Longrightarrow\\ a\\ge-1$$\n\n取三者交集：\n$$-1\\le a\\le0$$\n方法总结：分段函数单调性的「三查」——查左段、查右段、查衔接。选项 A（$a\\le0$）正是漏掉衔接条件的结果，D（$a\\ge0$）是把对称轴方向搞反的结果，命题人对每个错误都设了陷阱。"
     ],
-    "stem": "已知函数 $f(x)=\\begin{cases}-x^{2}-2ax-a,&x<0\\\\ \\mathrm{e}^{x}+\\ln(x+1),&x\\ge0\\end{cases}$ 在 $\\mathbf R$ 上单调递增，则 $a$ 的取值范围是（　　）",
-    "options": [
-      "A. $(-\\infty,0]$",
-      "B. $[-1,0]$",
-      "C. $[-1,1]$",
-      "D. $[0,+\\infty)$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-xg2-06",
+  "year": 2024,
+  "region": "新高考Ⅱ卷",
+  "exam": "2024 年新高考 Ⅱ 卷数学真题",
+  "number": "6",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "三角与解三角形"
+  ],
+  "stem": "设函数 $f(x)=a(x+1)^{2}-1$，$g(x)=\\cos x+2ax$。当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点。则 $a=$（　　）",
+  "options": [
+   "A. $-1$",
+   "B. $\\dfrac12$",
+   "C. $1$",
+   "D. $2$"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，作差，观察结构。 交点个数 $=$ 差函数的零点个数。令\n$$h(x)=f(x)-g(x)=a(x+1)^{2}-1-\\cos x-2ax$$",
+     "展开 $a(x+1)^{2}=ax^{2}+2ax+a$，含 $2ax$ 的项恰好抵消：\n$$h(x)=ax^{2}+2ax+a-1-\\cos x-2ax=ax^{2}+a-1-\\cos x$$\n\n$$\\boxed{h(x)=ax^{2}-\\cos x+a-1}$$\n\n第二步，发现对称性（本题的题眼）。",
+     "$x^{2}$ 与 $\\cos x$ 都是偶函数，故 $h(-x)=h(x)$，即 $h$ 是偶函数；而定义域 $(-1,1)$ 关于原点对称。\n\n于是：若 $x_0\\ne0$ 是零点，则 $-x_0$ 也是零点，零点必成对出现。要「恰有一个零点」，这个零点只能是 $x=0$。",
+     "第三步，由 $h(0)=0$ 定 $a$。\n$$h(0)=0-\\cos0+a-1=a-2=0\\ \\Longrightarrow\\ a=2$$\n\n第四步，验证充分性（必要条件求出的值必须回代检验）。\n\n当 $a=2$ 时\n$$h(x)=2x^{2}-\\cos x+1=2x^{2}+(1-\\cos x)$$",
+     "对 $x\\in(-1,1)$：$1-\\cos x\\ge0$ 恒成立；当 $x\\ne0$ 时 $2x^{2}>0$，故 $h(x)>0$。",
+     "因此 $h$ 在 $(-1,1)$ 上只有 $x=0$ 一个零点 ✓\n方法总结：「偶函数 + 对称区间 + 恰有一个零点」是一个成套的命题模板，结论永远是「零点必在 $x=0$」，一步就把参数解出来。识别它的关键在于先作差再展开——本题不展开就看不出 $2ax$ 会消掉，也就看不出 $h$ 是偶函数。另外三个选项 $a=-1,\\dfrac12,1$ 代入后 $h(0)=a-2\\ne0$，此时零点要么成对出现（如 $a=1$ 时有 $x\\approx\\pm0.824$ 两个）、要么一个也没有。"
     ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "分段函数在 $\\mathbf R$ 上单调递增，必须同时满足三个条件（第三条最易遗漏）：",
-          "条件一：$x\\ge0$ 段自身递增。\n$$\\left(\\mathrm e^{x}+\\ln(x+1)\\right)'=\\mathrm e^{x}+\\frac1{x+1}>0\\quad(x\\ge0)$$\n恒成立，不产生对 $a$ 的约束。\n\n条件二：$x<0$ 段自身递增。",
-          "$g(x)=-x^{2}-2ax-a$ 是开口向下的抛物线，对称轴 $x=-\\dfrac{-2a}{2\\times(-1)}=-a$。\n\n开口向下的抛物线在对称轴左侧递增，故需要区间 $(-\\infty,0)$ 落在对称轴左侧：\n$$-a\\ge0\\ \\Longrightarrow\\ a\\le0$$",
-          "条件三：分界点处不\"掉下来\"。\n\n需要左段的极限值不超过右段的起始值：\n$$\\lim_{x\\to0^{-}}g(x)\\le f(0)$$\n\n$$\\lim_{x\\to0^{-}}\\left(-x^{2}-2ax-a\\right)=-a,\\qquad f(0)=\\mathrm e^{0}+\\ln1=1$$",
-          "$$-a\\le1\\ \\Longrightarrow\\ a\\ge-1$$\n\n取三者交集：\n$$-1\\le a\\le0$$\n方法总结：分段函数单调性的「三查」——查左段、查右段、查衔接。选项 A（$a\\le0$）正是漏掉衔接条件的结果，D（$a\\ge0$）是把对称轴方向搞反的结果，命题人对每个错误都设了陷阱。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-xg1-07",
+  "year": 2024,
+  "region": "新课标Ⅰ卷",
+  "exam": "2024 年新高考 I 卷数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "当 $x\\in[0,2\\pi]$ 时，曲线 $y=\\sin x$ 与 $y=2\\sin\\left(3x-\\dfrac{\\pi}{6}\\right)$ 的交点个数为（　　）",
+  "options": [
+   "A. $3$",
+   "B. $4$",
+   "C. $6$",
+   "D. $8$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "思路：不解方程，用「振幅压制 + 数符号变化」。\n\n记\n$$g(x)=2\\sin\\left(3x-\\frac\\pi6\\right)-\\sin x$$\n\n交点个数 $=g$ 在 $[0,2\\pi]$ 上的零点个数。\n\n关键观察：$y_2=2\\sin\\left(3x-\\dfrac\\pi6\\right)$ 的振幅为 $2$，而 $|\\sin x|\\le1$。因此在 $y_2$ 取到 $\\pm2$ 的地方，$g$ 的符号完全由 $y_2$ 决定：",
+     "在 $y_2$ 的极大点处：$g\\ge2-1=1>0$\n在 $y_2$ 的极小点处：$g\\le-2+1=-1<0$\n\n求 $y_2$ 在 $[0,2\\pi]$ 内的极值点。 $y_2$ 的周期为 $\\dfrac{2\\pi}3$，在 $[0,2\\pi]$ 内恰好走完 3 个完整周期。",
+     "极大点：$3x-\\dfrac\\pi6=\\dfrac\\pi2+2k\\pi\\Rightarrow x=\\dfrac{2\\pi}9+\\dfrac{2k\\pi}3$，即\n$$x=\\frac{2\\pi}9\\approx0.70,\\quad \\frac{8\\pi}9\\approx2.79,\\quad \\frac{14\\pi}9\\approx4.89$$",
+     "极小点：$3x-\\dfrac\\pi6=-\\dfrac\\pi2+2k\\pi\\Rightarrow x=-\\dfrac\\pi9+\\dfrac{2k\\pi}3$，在区间内为\n$$x=\\frac{5\\pi}9\\approx1.75,\\quad \\frac{11\\pi}9\\approx3.84,\\quad \\frac{17\\pi}9\\approx5.93$$",
+     "再算两个端点：\n$$g(0)=2\\sin\\left(-\\frac\\pi6\\right)-0=-1<0,\\qquad g(2\\pi)=2\\sin\\left(6\\pi-\\frac\\pi6\\right)-0=-1<0$$\n\n列出符号序列（按 $x$ 从小到大）：",
+     "$x$ ｜ $0$ ｜ $\\frac{2\\pi}9$ ｜ $\\frac{5\\pi}9$ ｜ $\\frac{8\\pi}9$ ｜ $\\frac{11\\pi}9$ ｜ $\\frac{14\\pi}9$ ｜ $\\frac{17\\pi}9$ ｜ $2\\pi$\n$g$ 的符号 ｜ $-$ ｜ $+$ ｜ $-$ ｜ $+$ ｜ $-$ ｜ $+$ ｜ $-$ ｜ $-$\n\n相邻符号相反的区间共 6 个，由零点存在定理每个区间至少一个零点。",
+     "又因 $g$ 在每个这样的区间内单调（$y_2$ 从极值单调走到下一个极值，其变化率 $6\\cos(\\cdot)$ 的绝对值远超 $|\\cos x|\\le1$，故 $g'$ 不变号），每个区间恰好一个零点；最后一段 $\\left[\\dfrac{17\\pi}9,2\\pi\\right]$ 符号不变，无零点。\n\n交点共 6 个。\n方法总结：「大振幅高频 $\\pm$ 小振幅低频」的交点计数题，标准解法就是在高频函数的极值点处判号——因为那里大振幅完全压制小振幅，符号可以直接读出。切忌硬解三角方程。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-xg2-06",
-    "year": 2024,
-    "region": "新高考Ⅱ卷",
-    "exam": "2024 年新高考 Ⅱ 卷数学真题",
-    "number": "6",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "三角与解三角形"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-xg2-07",
+  "year": 2024,
+  "region": "新高考Ⅱ卷",
+  "exam": "2024 年新高考 Ⅱ 卷数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "已知正三棱台 $ABC\\text{-}A_1B_1C_1$ 的体积为 $\\dfrac{52}3$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（　　）",
+  "options": [
+   "A. $\\dfrac12$",
+   "B. $1$",
+   "C. $2$",
+   "D. $3$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，用棱台体积公式求高。\n\n上下底面都是正三角形：\n$$S_{\\text{下}}=\\frac{\\sqrt3}4\\times6^{2}=9\\sqrt3,\\qquad S_{\\text{上}}=\\frac{\\sqrt3}4\\times2^{2}=\\sqrt3$$\n\n$$\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{\\sqrt3\\times9\\sqrt3}=\\sqrt{27}=3\\sqrt3$$",
+     "棱台体积公式：\n$$V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)=\\frac h3\\left(\\sqrt3+9\\sqrt3+3\\sqrt3\\right)=\\frac{13\\sqrt3}3h$$",
+     "令其等于 $\\dfrac{52}3$：\n$$\\frac{13\\sqrt3}3h=\\frac{52}3\\ \\Longrightarrow\\ h=\\frac{52}{13\\sqrt3}=\\frac4{\\sqrt3}=\\frac{4\\sqrt3}3$$\n\n第二步，找出斜棱在底面上的投影长度。",
+     "正三棱台的两底面中心连线 $O_1O$ 垂直于两底面，$A_1$ 在底面上的射影 $A_1'$ 落在射线 $OA$ 上，且 $OA_1'=R_{\\text{上}}$（上底面外接圆半径）。",
+     "正三角形外接圆半径 $=\\dfrac{\\text{边长}}{\\sqrt3}$：\n$$R_{\\text{下}}=\\frac6{\\sqrt3}=2\\sqrt3,\\qquad R_{\\text{上}}=\\frac2{\\sqrt3}=\\frac{2\\sqrt3}3$$\n\n故投影长度\n$$AA_1'=R_{\\text{下}}-R_{\\text{上}}=2\\sqrt3-\\frac{2\\sqrt3}3=\\frac{4\\sqrt3}3$$",
+     "第三步，求正切。 线面角 $\\theta=\\angle A_1AA_1'$，在直角三角形 $A_1A_1'A$ 中\n$$\\tan\\theta=\\frac{A_1A_1'}{AA_1'}=\\frac{h}{AA_1'}=\\frac{\\dfrac{4\\sqrt3}3}{\\dfrac{4\\sqrt3}3}=1$$\n易错点：投影距离用的是外接圆半径之差（顶点到中心的距离），不是内切圆半径之差（$\\dfrac{\\text{边长}}{2\\sqrt3}$），也不是边长之差的一半。判断依据：$A_1A$ 连的是两个顶点，所以要用顶点到中心的距离。用内切圆半径会得到 $AA_1'=\\sqrt3-\\dfrac{\\sqrt3}3=\\dfrac{2\\sqrt3}3$，$\\tan\\theta=2$（恰好是干扰项 C）。"
     ],
-    "stem": "设函数 $f(x)=a(x+1)^{2}-1$，$g(x)=\\cos x+2ax$。当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点。则 $a=$（　　）",
-    "options": [
-      "A. $-1$",
-      "B. $\\dfrac12$",
-      "C. $1$",
-      "D. $2$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-xg1-08",
+  "year": 2024,
+  "region": "新课标Ⅰ卷",
+  "exam": "2024 年新高考 I 卷数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$，$f(x)>f(x-1)+f(x-2)$，且当 $x<3$ 时 $f(x)=x$，则下列结论中一定正确的是（　　）",
+  "options": [
+   "A. $f(10)>100$",
+   "B. $f(20)>1000$",
+   "C. $f(10)<1000$",
+   "D. $f(20)<10000$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，取得初始值。 由 $x<3$ 时 $f(x)=x$：\n$$f(1)=1,\\qquad f(2)=2$$\n\n第二步，逐步递推下界（斐波那契结构）。\n\n由 $f(x)>f(x-1)+f(x-2)$，取 $x=3,4,5,\\cdots$：",
+     "$$\\begin{aligned}\nf(3)&>f(2)+f(1)=2+1=3\\\\\nf(4)&>f(3)+f(2)>3+2=5\\\\\nf(5)&>f(4)+f(3)>5+3=8\\\\\nf(6)&>8+5=13,\\quad f(7)>13+8=21,\\quad f(8)>21+13=34\\\\\nf(9)&>34+21=55,\\quad f(10)>55+34=\\mathbf{89}\n\\end{aligned}$$",
+     "这些下界正是斐波那契数列 $1,2,3,5,8,13,21,34,55,89,\\cdots$",
+     "继续推：\n$$\\begin{aligned}\nf(11)&>144,& f(12)&>233,& f(13)&>377,& f(14)&>610,& f(15)&>987\\\\\nf(16)&>1597,& f(17)&>2584,& f(18)&>4181,& f(19)&>6765,& f(20)&>\\mathbf{10946}\n\\end{aligned}$$",
+     "第三步，逐项判断。\n\nA ✗：只能推出 $f(10)>89$。$89<100$，因此无法断定 $f(10)>100$（下界不够）。\n\nB ✓：$f(20)>10946>1000$，一定正确。",
+     "C ✗：条件只给了下界递推，对 $f$ 没有任何上界约束——$f$ 可以取任意大的值（例如令 $f(x)=1000^{x}$ 对 $x\\ge3$ 也满足递推），故 $f(10)<1000$ 不一定成立。",
+     "D ✗：由 $f(20)>10946>10000$，$f(20)<10000$ 恒不成立，是错误结论。\n方法总结：抽象函数不等式题，把递推式当作估计下界（或上界）的工具逐项算出来即可。本题的巧妙之处在于 $f(10)$ 的下界 $89$ 恰好卡在 $100$ 之下——命题人用 A 项测试学生是否真的动手算了，而不是凭「增长很快」的感觉蒙。"
     ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，作差，观察结构。 交点个数 $=$ 差函数的零点个数。令\n$$h(x)=f(x)-g(x)=a(x+1)^{2}-1-\\cos x-2ax$$",
-          "展开 $a(x+1)^{2}=ax^{2}+2ax+a$，含 $2ax$ 的项恰好抵消：\n$$h(x)=ax^{2}+2ax+a-1-\\cos x-2ax=ax^{2}+a-1-\\cos x$$\n\n$$\\boxed{h(x)=ax^{2}-\\cos x+a-1}$$\n\n第二步，发现对称性（本题的题眼）。",
-          "$x^{2}$ 与 $\\cos x$ 都是偶函数，故 $h(-x)=h(x)$，即 $h$ 是偶函数；而定义域 $(-1,1)$ 关于原点对称。\n\n于是：若 $x_0\\ne0$ 是零点，则 $-x_0$ 也是零点，零点必成对出现。要「恰有一个零点」，这个零点只能是 $x=0$。",
-          "第三步，由 $h(0)=0$ 定 $a$。\n$$h(0)=0-\\cos0+a-1=a-2=0\\ \\Longrightarrow\\ a=2$$\n\n第四步，验证充分性（必要条件求出的值必须回代检验）。\n\n当 $a=2$ 时\n$$h(x)=2x^{2}-\\cos x+1=2x^{2}+(1-\\cos x)$$",
-          "对 $x\\in(-1,1)$：$1-\\cos x\\ge0$ 恒成立；当 $x\\ne0$ 时 $2x^{2}>0$，故 $h(x)>0$。",
-          "因此 $h$ 在 $(-1,1)$ 上只有 $x=0$ 一个零点 ✓\n方法总结：「偶函数 + 对称区间 + 恰有一个零点」是一个成套的命题模板，结论永远是「零点必在 $x=0$」，一步就把参数解出来。识别它的关键在于先作差再展开——本题不展开就看不出 $2ax$ 会消掉，也就看不出 $h$ 是偶函数。另外三个选项 $a=-1,\\dfrac12,1$ 代入后 $h(0)=a-2\\ne0$，此时零点要么成对出现（如 $a=1$ 时有 $x\\approx\\pm0.824$ 两个）、要么一个也没有。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-xg2-08",
+  "year": 2024,
+  "region": "新高考Ⅱ卷",
+  "exam": "2024 年新高考 Ⅱ 卷数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $f(x)=(x+a)\\ln(x+b)$。若 $f(x)\\ge0$，则 $a^{2}+b^{2}$ 的最小值为（　　）",
+  "options": [
+   "A. $\\dfrac18$",
+   "B. $\\dfrac14$",
+   "C. $\\dfrac12$",
+   "D. $1$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，把「恒非负」翻译成「两个因子必须同时变号」。\n\n定义域为 $x+b>0$，即 $x\\in(-b,+\\infty)$。两个因子各自的符号：\n\n因子 ｜ 变号点 ｜ 变号点左侧 ｜ 变号点右侧\n$\\ln(x+b)$ ｜ $x=1-b$ ｜ 负 ｜ 正\n$x+a$ ｜ $x=-a$ ｜ 负 ｜ 正\n\n乘积在定义域上恒 $\\ge0$，等价于两个因子在同一点变号：",
+     "若 $-a<1-b$：取 $x\\in(-a,\\ 1-b)$，此时 $x+a>0$ 而 $\\ln(x+b)<0$，乘积为负，矛盾；\n若 $-a>1-b$：取 $x\\in(1-b,\\ -a)$，此时 $x+a<0$ 而 $\\ln(x+b)>0$，乘积为负，矛盾。\n\n故必须\n$$-a=1-b\\ \\Longrightarrow\\ \\boxed{b=a+1}$$",
+     "第二步，在这条直线上求 $a^{2}+b^{2}$ 的最小值。\n\n$$a^{2}+b^{2}=a^{2}+(a+1)^{2}=2a^{2}+2a+1=2\\left(a+\\frac12\\right)^{2}+\\frac12\\ \\ge\\ \\frac12$$\n\n等号在 $a=-\\dfrac12$ 时取到，此时 $b=\\dfrac12$。\n\n第三步，验证取等时确实满足 $f(x)\\ge0$。",
+     "$a=-\\dfrac12$，$b=\\dfrac12$ 时\n$$f(x)=\\left(x-\\frac12\\right)\\ln\\left(x+\\frac12\\right),\\qquad x>-\\frac12$$",
+     "$-\\dfrac12<x<\\dfrac12$：$x-\\dfrac12<0$，$\\ln\\left(x+\\dfrac12\\right)<0$，乘积 $>0$ ✓\n$x=\\dfrac12$：$f=0$ ✓\n$x>\\dfrac12$：两因子皆正，乘积 $>0$ ✓\n几何解释：约束 $b=a+1$ 是 $ab$ 平面上的一条直线，而 $a^{2}+b^{2}$ 是原点到点 $(a,b)$ 距离的平方。所求即原点到直线 $b=a+1$（即 $a-b+1=0$）距离的平方：\n$$d=\\frac{|0-0+1|}{\\sqrt{1^{2}+(-1)^{2}}}=\\frac1{\\sqrt2}\\ \\Longrightarrow\\ d^{2}=\\frac12$$\n一步到位，比配方更快。看到「线性约束下求平方和最小」，第一反应就该是点到直线距离。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-xg1-07",
-    "year": 2024,
-    "region": "新课标Ⅰ卷",
-    "exam": "2024 年新高考 I 卷数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-zhejiang5-08",
+  "year": 2024,
+  "region": "浙江",
+  "exam": "2024年浙江省五校联盟高三3月联考",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形",
+   "不等式"
+  ],
+  "stem": "在等边三角形 ABC 的三边上各取一点 D, E, F（D 在 AB 上，E 在 BC 上，F 在 CA 上），满足 DE=3，DF=2√3，∠DEF=90°，则三角形 ABC 的面积的最大值是（ ）",
+  "options": [
+   "A. 7√3",
+   "B. 13√3",
+   "C. (7/3)√3",
+   "D. (13/3)√3"
+  ],
+  "answer": "A",
+  "methods": [
+   {
+    "name": "角参数+正弦定理法",
+    "idea": "设 ∠DEB=α，在三个含 60° 角的小三角形中用正弦定理表示边长，相加得等边三角形边长 L 关于 α 的函数。",
+    "steps": [
+     "由 DE=3，DF=2√3，∠DEF=90° 得 EF=√(12-9)=√3，∠EDF=30°，∠DFE=60°。",
+     "设 ∠DEB=α，则 ∠FEC=90°-α（E 处平角），∠BDE=120°-α，∠ADF=30°+α，∠AFD=90°-α。",
+     "在 △BDE 中 DE=3 对 60°：BD=2√3 sinα，BE=2√3 sin(60°+α)；在 △CEF 中 EF=√3 对 60°：CE=2sin(30°+α)，CF=2cosα；在 △ADF 中 DF=2√3 对 60°：AD=4cosα，AF=4sin(30°+α)。",
+     "等边三角形边长 AB=AD+DB=4cosα+2√3 sinα；可验证 BC=BE+EC=CA=CF+FA=同一表达式（三角恒等变换）。",
+     "L(α)=4cosα+2√3 sinα=2√7 sin(α+φ)≤2√7，α 为锐角且取到 tanα=√3/2 时等号成立；面积 S=(√3/4)L²≤(√3/4)×28=7√3。"
     ],
-    "stem": "当 $x\\in[0,2\\pi]$ 时，曲线 $y=\\sin x$ 与 $y=2\\sin\\left(3x-\\dfrac{\\pi}{6}\\right)$ 的交点个数为（　　）",
-    "options": [
-      "A. $3$",
-      "B. $4$",
-      "C. $6$",
-      "D. $8$"
+    "pitfalls": [
+     "三个“角为 60°”的小三角形要分清哪条边对应哪个角。",
+     "L 的最大值取自辅助角公式，取等条件要确认 α 在 (0,π/2) 内且 D,E,F 确实落在边上。"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "思路：不解方程，用「振幅压制 + 数符号变化」。\n\n记\n$$g(x)=2\\sin\\left(3x-\\frac\\pi6\\right)-\\sin x$$\n\n交点个数 $=g$ 在 $[0,2\\pi]$ 上的零点个数。\n\n关键观察：$y_2=2\\sin\\left(3x-\\dfrac\\pi6\\right)$ 的振幅为 $2$，而 $|\\sin x|\\le1$。因此在 $y_2$ 取到 $\\pm2$ 的地方，$g$ 的符号完全由 $y_2$ 决定：",
-          "在 $y_2$ 的极大点处：$g\\ge2-1=1>0$\n在 $y_2$ 的极小点处：$g\\le-2+1=-1<0$\n\n求 $y_2$ 在 $[0,2\\pi]$ 内的极值点。 $y_2$ 的周期为 $\\dfrac{2\\pi}3$，在 $[0,2\\pi]$ 内恰好走完 3 个完整周期。",
-          "极大点：$3x-\\dfrac\\pi6=\\dfrac\\pi2+2k\\pi\\Rightarrow x=\\dfrac{2\\pi}9+\\dfrac{2k\\pi}3$，即\n$$x=\\frac{2\\pi}9\\approx0.70,\\quad \\frac{8\\pi}9\\approx2.79,\\quad \\frac{14\\pi}9\\approx4.89$$",
-          "极小点：$3x-\\dfrac\\pi6=-\\dfrac\\pi2+2k\\pi\\Rightarrow x=-\\dfrac\\pi9+\\dfrac{2k\\pi}3$，在区间内为\n$$x=\\frac{5\\pi}9\\approx1.75,\\quad \\frac{11\\pi}9\\approx3.84,\\quad \\frac{17\\pi}9\\approx5.93$$",
-          "再算两个端点：\n$$g(0)=2\\sin\\left(-\\frac\\pi6\\right)-0=-1<0,\\qquad g(2\\pi)=2\\sin\\left(6\\pi-\\frac\\pi6\\right)-0=-1<0$$\n\n列出符号序列（按 $x$ 从小到大）：",
-          "$x$ ｜ $0$ ｜ $\\frac{2\\pi}9$ ｜ $\\frac{5\\pi}9$ ｜ $\\frac{8\\pi}9$ ｜ $\\frac{11\\pi}9$ ｜ $\\frac{14\\pi}9$ ｜ $\\frac{17\\pi}9$ ｜ $2\\pi$\n$g$ 的符号 ｜ $-$ ｜ $+$ ｜ $-$ ｜ $+$ ｜ $-$ ｜ $+$ ｜ $-$ ｜ $-$\n\n相邻符号相反的区间共 6 个，由零点存在定理每个区间至少一个零点。",
-          "又因 $g$ 在每个这样的区间内单调（$y_2$ 从极值单调走到下一个极值，其变化率 $6\\cos(\\cdot)$ 的绝对值远超 $|\\cos x|\\le1$，故 $g'$ 不变号），每个区间恰好一个零点；最后一段 $\\left[\\dfrac{17\\pi}9,2\\pi\\right]$ 符号不变，无零点。\n\n交点共 6 个。\n方法总结：「大振幅高频 $\\pm$ 小振幅低频」的交点计数题，标准解法就是在高频函数的极值点处判号——因为那里大振幅完全压制小振幅，符号可以直接读出。切忌硬解三角方程。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "condition": "等边三角形内接三角形。",
+    "source": "AI 补充"
+   },
+   {
+    "name": "坐标/向量投影法",
+    "idea": "以 E 为原点、BC 为 x 轴建系，用 α 表示 D,F 坐标，由 D 在 AB、F 在 AC 上得到同一长度函数。",
+    "steps": [
+     "设 BC 在 x 轴上，E 为原点，EB 方向为 x 轴负向；∠DEB=α 时 D=(-3cosα, 3sinα)，F=(√3 sinα, √3 cosα)。",
+     "AB 与 BC 成 60°，过 D 的边 AB 方程确定 BD 或边长；同理 AC 的方程，联立得等边三角形边长 L=AD+DB=4cosα+2√3 sinα。",
+     "用柯西不等式/辅助角求 L 最大值 2√7，面积最大 7√3。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-xg2-07",
-    "year": 2024,
-    "region": "新高考Ⅱ卷",
-    "exam": "2024 年新高考 Ⅱ 卷数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "立体几何"
+    "pitfalls": [
+     "建系时 D、F 方向不要写反；要保证 D,F 在相应边内。"
     ],
-    "stem": "已知正三棱台 $ABC\\text{-}A_1B_1C_1$ 的体积为 $\\dfrac{52}3$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（　　）",
-    "options": [
-      "A. $\\dfrac12$",
-      "B. $1$",
-      "C. $2$",
-      "D. $3$"
+    "condition": "坐标法。",
+    "source": "AI 补充"
+   },
+   {
+    "name": "柯西不等式/配方法",
+    "idea": "得到 L 的表达式后，用柯西不等式直接求上界。",
+    "steps": [
+     "L=4cosα+2√3 sinα。由柯西不等式 L²≤(4²+(2√3)²)(cos²α+sin²α)=28。",
+     "等号条件为 (cosα,sinα) 与 (4,2√3) 同向，即 tanα=(2√3)/4=√3/2，此时 α∈(0,π/2)，可取得。",
+     "所以 L≤2√7，面积 S=√3/4 L²≤7√3。"
     ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，用棱台体积公式求高。\n\n上下底面都是正三角形：\n$$S_{\\text{下}}=\\frac{\\sqrt3}4\\times6^{2}=9\\sqrt3,\\qquad S_{\\text{上}}=\\frac{\\sqrt3}4\\times2^{2}=\\sqrt3$$\n\n$$\\sqrt{S_{\\text{上}}S_{\\text{下}}}=\\sqrt{\\sqrt3\\times9\\sqrt3}=\\sqrt{27}=3\\sqrt3$$",
-          "棱台体积公式：\n$$V=\\frac h3\\left(S_{\\text{上}}+S_{\\text{下}}+\\sqrt{S_{\\text{上}}S_{\\text{下}}}\\right)=\\frac h3\\left(\\sqrt3+9\\sqrt3+3\\sqrt3\\right)=\\frac{13\\sqrt3}3h$$",
-          "令其等于 $\\dfrac{52}3$：\n$$\\frac{13\\sqrt3}3h=\\frac{52}3\\ \\Longrightarrow\\ h=\\frac{52}{13\\sqrt3}=\\frac4{\\sqrt3}=\\frac{4\\sqrt3}3$$\n\n第二步，找出斜棱在底面上的投影长度。",
-          "正三棱台的两底面中心连线 $O_1O$ 垂直于两底面，$A_1$ 在底面上的射影 $A_1'$ 落在射线 $OA$ 上，且 $OA_1'=R_{\\text{上}}$（上底面外接圆半径）。",
-          "正三角形外接圆半径 $=\\dfrac{\\text{边长}}{\\sqrt3}$：\n$$R_{\\text{下}}=\\frac6{\\sqrt3}=2\\sqrt3,\\qquad R_{\\text{上}}=\\frac2{\\sqrt3}=\\frac{2\\sqrt3}3$$\n\n故投影长度\n$$AA_1'=R_{\\text{下}}-R_{\\text{上}}=2\\sqrt3-\\frac{2\\sqrt3}3=\\frac{4\\sqrt3}3$$",
-          "第三步，求正切。 线面角 $\\theta=\\angle A_1AA_1'$，在直角三角形 $A_1A_1'A$ 中\n$$\\tan\\theta=\\frac{A_1A_1'}{AA_1'}=\\frac{h}{AA_1'}=\\frac{\\dfrac{4\\sqrt3}3}{\\dfrac{4\\sqrt3}3}=1$$\n易错点：投影距离用的是外接圆半径之差（顶点到中心的距离），不是内切圆半径之差（$\\dfrac{\\text{边长}}{2\\sqrt3}$），也不是边长之差的一半。判断依据：$A_1A$ 连的是两个顶点，所以要用顶点到中心的距离。用内切圆半径会得到 $AA_1'=\\sqrt3-\\dfrac{\\sqrt3}3=\\dfrac{2\\sqrt3}3$，$\\tan\\theta=2$（恰好是干扰项 C）。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [
+     "柯西不等式等号条件要与 α 的范围核对。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-xg1-08",
-    "year": 2024,
-    "region": "新课标Ⅰ卷",
-    "exam": "2024 年新高考 I 卷数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+    "condition": "三角最值。",
+    "source": "AI 补充"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/2DZ3pJbM",
+  "methods_limited": false,
+  "methods_ai_supplemented": true,
+  "origin": "real_exam",
+  "curation_note": "题干、选项与答案（A）取自公开页面；页面未附完整解析，三种方法由 AI 生成补充并做数值验证，已标注为 AI 补充。"
+ },
+ {
+  "id": "gk-2024-jial-09",
+  "year": 2024,
+  "region": "全国甲卷",
+  "exam": "2024 年全国甲卷理科数学（高考真题）",
+  "number": "9",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量"
+  ],
+  "stem": "设向量 $\\boldsymbol a=(x+1,x)$，$\\boldsymbol b=(x,2)$，则（　　）",
+  "options": [
+   "A. $x=-3$ 是 $\\boldsymbol a\\perp\\boldsymbol b$ 的必要条件",
+   "B. $x=1+\\sqrt3$ 是 $\\boldsymbol a\\parallel\\boldsymbol b$ 的必要条件",
+   "C. $x=0$ 是 $\\boldsymbol a\\perp\\boldsymbol b$ 的充分条件",
+   "D. $x=-1+\\sqrt3$ 是 $\\boldsymbol a\\parallel\\boldsymbol b$ 的充分条件。"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$\\boldsymbol a\\perp\\boldsymbol b\\Longleftrightarrow x(x+1)+2x=x(x+3)=0\\Longleftrightarrow x=0$ 或 $-3$；$\\boldsymbol a\\parallel\\boldsymbol b\\Longleftrightarrow (x+1)\\cdot2-x^2=0\\Longleftrightarrow x=1\\pm\\sqrt3$。故 $x=0$ 是垂直的充分条件。选 C。"
     ],
-    "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$，$f(x)>f(x-1)+f(x-2)$，且当 $x<3$ 时 $f(x)=x$，则下列结论中一定正确的是（　　）",
-    "options": [
-      "A. $f(10)>100$",
-      "B. $f(20)>1000$",
-      "C. $f(10)<1000$",
-      "D. $f(20)<10000$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2024-sh-16",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024 年上海高考数学",
+  "number": "16",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知定义在 $\\mathbf R$ 上的函数 $y=f(x)$，$M=\\{x_0\\mid$ 对任意 $x\\in(-\\infty,x_0)$，$f(x)<f(x_0)\\}$。对于使得 $M=[-1,1]$ 的函数 $y=f(x)$，以下说法正确的是（　　）",
+  "options": [
+   "A. 存在 $y=f(x)$ 是偶函数",
+   "B. 存在 $y=f(x)$ 在 $x=2$ 处取得最大值",
+   "C. 存在 $y=f(x)$ 是严格增函数",
+   "D. 存在 $y=f(x)$ 在 $x=-1$ 处取得极小值。"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$M$ 是从左侧看的所有严格“峰值点”的集合，$M=[-1,1]$。",
+     "（A）若 $f$ 为偶函数，则 $f(-1)=f(1)$，与 $1\\in M$ 要求 $f(-1)<f(1)$ 矛盾，不存在。",
+     "（B）构造：$f(x)=0\\ (x<-1)$，$f(-1)=1$，在 $[-1,1]$ 上递增至 $f(1)=2$，在 $[1,2]$ 上保持 $2$，之后递减且不超过 $2$。则 $M=[-1,1]$，且 $f$ 在 $x=2$ 处取得最大值 $2$，存在。",
+     "（C）严格增函数会使 $M=\\mathbf R$，不存在。",
+     "（D）若在 $x=-1$ 处取极小值，则 $x<-1$ 且充分接近 $-1$ 时有 $f(x)\\geqslant f(-1)$，与 $-1\\in M$ 要求 $f(x)<f(-1)$ 矛盾，不存在。",
+     "选 B。"
     ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，取得初始值。 由 $x<3$ 时 $f(x)=x$：\n$$f(1)=1,\\qquad f(2)=2$$\n\n第二步，逐步递推下界（斐波那契结构）。\n\n由 $f(x)>f(x-1)+f(x-2)$，取 $x=3,4,5,\\cdots$：",
-          "$$\\begin{aligned}\nf(3)&>f(2)+f(1)=2+1=3\\\\\nf(4)&>f(3)+f(2)>3+2=5\\\\\nf(5)&>f(4)+f(3)>5+3=8\\\\\nf(6)&>8+5=13,\\quad f(7)>13+8=21,\\quad f(8)>21+13=34\\\\\nf(9)&>34+21=55,\\quad f(10)>55+34=\\mathbf{89}\n\\end{aligned}$$",
-          "这些下界正是斐波那契数列 $1,2,3,5,8,13,21,34,55,89,\\cdots$",
-          "继续推：\n$$\\begin{aligned}\nf(11)&>144,& f(12)&>233,& f(13)&>377,& f(14)&>610,& f(15)&>987\\\\\nf(16)&>1597,& f(17)&>2584,& f(18)&>4181,& f(19)&>6765,& f(20)&>\\mathbf{10946}\n\\end{aligned}$$",
-          "第三步，逐项判断。\n\nA ✗：只能推出 $f(10)>89$。$89<100$，因此无法断定 $f(10)>100$（下界不够）。\n\nB ✓：$f(20)>10946>1000$，一定正确。",
-          "C ✗：条件只给了下界递推，对 $f$ 没有任何上界约束——$f$ 可以取任意大的值（例如令 $f(x)=1000^{x}$ 对 $x\\ge3$ 也满足递推），故 $f(10)<1000$ 不一定成立。",
-          "D ✗：由 $f(20)>10946>10000$，$f(20)<10000$ 恒不成立，是错误结论。\n方法总结：抽象函数不等式题，把递推式当作估计下界（或上界）的工具逐项算出来即可。本题的巧妙之处在于 $f(10)$ 的下界 $89$ 恰好卡在 $100$ 之下——命题人用 A 项测试学生是否真的动手算了，而不是凭「增长很快」的感觉蒙。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-xg2-08",
-    "year": 2024,
-    "region": "新高考Ⅱ卷",
-    "exam": "2024 年新高考 Ⅱ 卷数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "设函数 $f(x)=(x+a)\\ln(x+b)$。若 $f(x)\\ge0$，则 $a^{2}+b^{2}$ 的最小值为（　　）",
-    "options": [
-      "A. $\\dfrac18$",
-      "B. $\\dfrac14$",
-      "C. $\\dfrac12$",
-      "D. $1$"
-    ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，把「恒非负」翻译成「两个因子必须同时变号」。\n\n定义域为 $x+b>0$，即 $x\\in(-b,+\\infty)$。两个因子各自的符号：\n\n因子 ｜ 变号点 ｜ 变号点左侧 ｜ 变号点右侧\n$\\ln(x+b)$ ｜ $x=1-b$ ｜ 负 ｜ 正\n$x+a$ ｜ $x=-a$ ｜ 负 ｜ 正\n\n乘积在定义域上恒 $\\ge0$，等价于两个因子在同一点变号：",
-          "若 $-a<1-b$：取 $x\\in(-a,\\ 1-b)$，此时 $x+a>0$ 而 $\\ln(x+b)<0$，乘积为负，矛盾；\n若 $-a>1-b$：取 $x\\in(1-b,\\ -a)$，此时 $x+a<0$ 而 $\\ln(x+b)>0$，乘积为负，矛盾。\n\n故必须\n$$-a=1-b\\ \\Longrightarrow\\ \\boxed{b=a+1}$$",
-          "第二步，在这条直线上求 $a^{2}+b^{2}$ 的最小值。\n\n$$a^{2}+b^{2}=a^{2}+(a+1)^{2}=2a^{2}+2a+1=2\\left(a+\\frac12\\right)^{2}+\\frac12\\ \\ge\\ \\frac12$$\n\n等号在 $a=-\\dfrac12$ 时取到，此时 $b=\\dfrac12$。\n\n第三步，验证取等时确实满足 $f(x)\\ge0$。",
-          "$a=-\\dfrac12$，$b=\\dfrac12$ 时\n$$f(x)=\\left(x-\\frac12\\right)\\ln\\left(x+\\frac12\\right),\\qquad x>-\\frac12$$",
-          "$-\\dfrac12<x<\\dfrac12$：$x-\\dfrac12<0$，$\\ln\\left(x+\\dfrac12\\right)<0$，乘积 $>0$ ✓\n$x=\\dfrac12$：$f=0$ ✓\n$x>\\dfrac12$：两因子皆正，乘积 $>0$ ✓\n几何解释：约束 $b=a+1$ 是 $ab$ 平面上的一条直线，而 $a^{2}+b^{2}$ 是原点到点 $(a,b)$ 距离的平方。所求即原点到直线 $b=a+1$（即 $a-b+1=0$）距离的平方：\n$$d=\\frac{|0-0+1|}{\\sqrt{1^{2}+(-1)^{2}}}=\\frac1{\\sqrt2}\\ \\Longrightarrow\\ d^{2}=\\frac12$$\n一步到位，比配方更快。看到「线性约束下求平方和最小」，第一反应就该是点到直线距离。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-zhejiang5-08",
-    "year": 2024,
-    "region": "浙江",
-    "exam": "2024年浙江省五校联盟高三3月联考",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形",
-      "不等式"
-    ],
-    "stem": "在等边三角形 ABC 的三边上各取一点 D, E, F（D 在 AB 上，E 在 BC 上，F 在 CA 上），满足 DE=3，DF=2√3，∠DEF=90°，则三角形 ABC 的面积的最大值是（ ）",
-    "options": [
-      "A. 7√3",
-      "B. 13√3",
-      "C. (7/3)√3",
-      "D. (13/3)√3"
-    ],
-    "answer": "A",
-    "methods": [
-      {
-        "name": "角参数+正弦定理法",
-        "idea": "设 ∠DEB=α，在三个含 60° 角的小三角形中用正弦定理表示边长，相加得等边三角形边长 L 关于 α 的函数。",
-        "steps": [
-          "由 DE=3，DF=2√3，∠DEF=90° 得 EF=√(12-9)=√3，∠EDF=30°，∠DFE=60°。",
-          "设 ∠DEB=α，则 ∠FEC=90°-α（E 处平角），∠BDE=120°-α，∠ADF=30°+α，∠AFD=90°-α。",
-          "在 △BDE 中 DE=3 对 60°：BD=2√3 sinα，BE=2√3 sin(60°+α)；在 △CEF 中 EF=√3 对 60°：CE=2sin(30°+α)，CF=2cosα；在 △ADF 中 DF=2√3 对 60°：AD=4cosα，AF=4sin(30°+α)。",
-          "等边三角形边长 AB=AD+DB=4cosα+2√3 sinα；可验证 BC=BE+EC=CA=CF+FA=同一表达式（三角恒等变换）。",
-          "L(α)=4cosα+2√3 sinα=2√7 sin(α+φ)≤2√7，α 为锐角且取到 tanα=√3/2 时等号成立；面积 S=(√3/4)L²≤(√3/4)×28=7√3。"
-        ],
-        "pitfalls": [
-          "三个“角为 60°”的小三角形要分清哪条边对应哪个角。",
-          "L 的最大值取自辅助角公式，取等条件要确认 α 在 (0,π/2) 内且 D,E,F 确实落在边上。"
-        ],
-        "condition": "等边三角形内接三角形。",
-        "source": "AI 补充"
-      },
-      {
-        "name": "坐标/向量投影法",
-        "idea": "以 E 为原点、BC 为 x 轴建系，用 α 表示 D,F 坐标，由 D 在 AB、F 在 AC 上得到同一长度函数。",
-        "steps": [
-          "设 BC 在 x 轴上，E 为原点，EB 方向为 x 轴负向；∠DEB=α 时 D=(-3cosα, 3sinα)，F=(√3 sinα, √3 cosα)。",
-          "AB 与 BC 成 60°，过 D 的边 AB 方程确定 BD 或边长；同理 AC 的方程，联立得等边三角形边长 L=AD+DB=4cosα+2√3 sinα。",
-          "用柯西不等式/辅助角求 L 最大值 2√7，面积最大 7√3。"
-        ],
-        "pitfalls": [
-          "建系时 D、F 方向不要写反；要保证 D,F 在相应边内。"
-        ],
-        "condition": "坐标法。",
-        "source": "AI 补充"
-      },
-      {
-        "name": "柯西不等式/配方法",
-        "idea": "得到 L 的表达式后，用柯西不等式直接求上界。",
-        "steps": [
-          "L=4cosα+2√3 sinα。由柯西不等式 L²≤(4²+(2√3)²)(cos²α+sin²α)=28。",
-          "等号条件为 (cosα,sinα) 与 (4,2√3) 同向，即 tanα=(2√3)/4=√3/2，此时 α∈(0,π/2)，可取得。",
-          "所以 L≤2√7，面积 S=√3/4 L²≤7√3。"
-        ],
-        "pitfalls": [
-          "柯西不等式等号条件要与 α 的范围核对。"
-        ],
-        "condition": "三角最值。",
-        "source": "AI 补充"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://app.gaokaozhitongche.com/newsexam/h/2DZ3pJbM",
-    "methods_limited": false,
-    "methods_ai_supplemented": true,
-    "origin": "real_exam",
-    "curation_note": "题干、选项与答案（A）取自公开页面；页面未附完整解析，三种方法由 AI 生成补充并做数值验证，已标注为 AI 补充。"
-  },
-  {
-    "id": "gk-2024-jial-09",
-    "year": 2024,
-    "region": "全国甲卷",
-    "exam": "2024 年全国甲卷理科数学（高考真题）",
-    "number": "9",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量"
-    ],
-    "stem": "设向量 $\\boldsymbol a=(x+1,x)$，$\\boldsymbol b=(x,2)$，则（　　）",
-    "options": [
-      "A. $x=-3$ 是 $\\boldsymbol a\\perp\\boldsymbol b$ 的必要条件",
-      "B. $x=1+\\sqrt3$ 是 $\\boldsymbol a\\parallel\\boldsymbol b$ 的必要条件",
-      "C. $x=0$ 是 $\\boldsymbol a\\perp\\boldsymbol b$ 的充分条件",
-      "D. $x=-1+\\sqrt3$ 是 $\\boldsymbol a\\parallel\\boldsymbol b$ 的充分条件。"
-    ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$\\boldsymbol a\\perp\\boldsymbol b\\Longleftrightarrow x(x+1)+2x=x(x+3)=0\\Longleftrightarrow x=0$ 或 $-3$；$\\boldsymbol a\\parallel\\boldsymbol b\\Longleftrightarrow (x+1)\\cdot2-x^2=0\\Longleftrightarrow x=1\\pm\\sqrt3$。故 $x=0$ 是垂直的充分条件。选 C。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2024-sh-16",
-    "year": 2024,
-    "region": "上海",
-    "exam": "2024 年上海高考数学",
-    "number": "16",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知定义在 $\\mathbf R$ 上的函数 $y=f(x)$，$M=\\{x_0\\mid$ 对任意 $x\\in(-\\infty,x_0)$，$f(x)<f(x_0)\\}$。对于使得 $M=[-1,1]$ 的函数 $y=f(x)$，以下说法正确的是（　　）",
-    "options": [
-      "A. 存在 $y=f(x)$ 是偶函数",
-      "B. 存在 $y=f(x)$ 在 $x=2$ 处取得最大值",
-      "C. 存在 $y=f(x)$ 是严格增函数",
-      "D. 存在 $y=f(x)$ 在 $x=-1$ 处取得极小值。"
-    ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$M$ 是从左侧看的所有严格“峰值点”的集合，$M=[-1,1]$。",
-          "（A）若 $f$ 为偶函数，则 $f(-1)=f(1)$，与 $1\\in M$ 要求 $f(-1)<f(1)$ 矛盾，不存在。",
-          "（B）构造：$f(x)=0\\ (x<-1)$，$f(-1)=1$，在 $[-1,1]$ 上递增至 $f(1)=2$，在 $[1,2]$ 上保持 $2$，之后递减且不超过 $2$。则 $M=[-1,1]$，且 $f$ 在 $x=2$ 处取得最大值 $2$，存在。",
-          "（C）严格增函数会使 $M=\\mathbf R$，不存在。",
-          "（D）若在 $x=-1$ 处取极小值，则 $x<-1$ 且充分接近 $-1$ 时有 $f(x)\\geqslant f(-1)$，与 $-1\\in M$ 要求 $f(x)<f(-1)$ 矛盾，不存在。",
-          "选 B。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2024/2024_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2024 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

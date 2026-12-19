@@ -1,322 +1,322 @@
 [
-  {
-    "id": "gk-2021-xg1-09",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 I 卷数学真题",
-    "number": "9",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "概率与统计"
+ {
+  "id": "gk-2021-xg1-09",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 I 卷数学真题",
+  "number": "9",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "概率与统计"
+  ],
+  "stem": "有一组样本数据 $x_1,x_2,\\cdots,x_n$，由这组数据得到新样本数据 $y_1,y_2,\\cdots,y_n$，其中 $y_i=x_i+c\\ (i=1,2,\\cdots,n)$，$c$ 为非零常数，则（　　）",
+  "options": [
+   "A. 两组样本数据的样本平均数相同",
+   "B. 两组样本数据的样本中位数相同",
+   "C. 两组样本数据的样本标准差相同",
+   "D. 两组样本数据的样本极差相同"
+  ],
+  "answer": "CD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "这是整体平移变换，把每个数据都加上同一个常数 $c$。",
+     "A（平均数）✗\n$$\\bar y=\\frac1n\\sum\\left(x_i+c\\right)=\\bar x+c\\ne\\bar x\\quad(c\\ne0)$$",
+     "B（中位数）✗",
+     "平移不改变数据的大小顺序，故中位数也整体平移 $c$，不相同。",
+     "C（标准差）✓",
+     "标准差衡量数据相对于自身平均数的偏离程度。因 $y_i-\\bar y=\\left(x_i+c\\right)-\\left(\\bar x+c\\right)=x_i-\\bar x$，每个偏差都不变，故\n$$s_y=\\sqrt{\\frac1n\\sum\\left(y_i-\\bar y\\right)^{2}}=\\sqrt{\\frac1n\\sum\\left(x_i-\\bar x\\right)^{2}}=s_x\\quad\\checkmark$$",
+     "D（极差）✓\n$$y_{\\max}-y_{\\min}=\\left(x_{\\max}+c\\right)-\\left(x_{\\min}+c\\right)=x_{\\max}-x_{\\min}\\quad\\checkmark$$\n通用规律（值得背下来）：对线性变换 $y=kx+c$，\n位置类统计量（平均数、中位数、众数、百分位数）：$\\to k\\cdot(\\text{原值})+c$\n离散类统计量（标准差、极差）：$\\to|k|\\cdot(\\text{原值})$，与 $c$ 无关\n方差：$\\to k^{2}\\cdot(\\text{原方差})$\n本题 $k=1$，故离散类全部不变、位置类全部平移。"
     ],
-    "stem": "有一组样本数据 $x_1,x_2,\\cdots,x_n$，由这组数据得到新样本数据 $y_1,y_2,\\cdots,y_n$，其中 $y_i=x_i+c\\ (i=1,2,\\cdots,n)$，$c$ 为非零常数，则（　　）",
-    "options": [
-      "A. 两组样本数据的样本平均数相同",
-      "B. 两组样本数据的样本中位数相同",
-      "C. 两组样本数据的样本标准差相同",
-      "D. 两组样本数据的样本极差相同"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg2-09",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 Ⅱ 卷数学真题",
+  "number": "9",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "概率与统计"
+  ],
+  "stem": "下列统计量中可用于度量样本 $x_1,x_2,\\cdots,x_n$ 离散程度的有（　　）",
+  "options": [
+   "A. $x_1,x_2,\\cdots,x_n$ 的标准差",
+   "B. $x_1,x_2,\\cdots,x_n$ 的中位数",
+   "C. $x_1,x_2,\\cdots,x_n$ 的极差",
+   "D. $x_1,x_2,\\cdots,x_n$ 的平均数"
+  ],
+  "answer": "AC",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "统计量按功能分两大类：",
+     "类别 ｜ 度量什么 ｜ 常见统计量\n集中趋势（位置） ｜ 数据聚集在哪里 ｜ 平均数、中位数、众数\n离散程度（分散） ｜ 数据散得有多开 ｜ 方差、标准差、极差、四分位距",
+     "逐项判断：",
+     "A ✓ 标准差：$s=\\sqrt{\\dfrac1n\\sum\\left(x_i-\\bar x\\right)^{2}}$，直接刻画各数据对平均数的偏离，是最典型的离散程度度量。\nB ✗ 中位数：把数据从小到大排列后处于中间位置的数，刻画的是位置。\nC ✓ 极差：$x_{\\max}-x_{\\min}$，刻画数据的跨度，是最粗糙但确实有效的离散程度度量。\nD ✗ 平均数：$\\bar x=\\dfrac1n\\sum x_i$，刻画的是集中趋势。\n一句话判据：把全体数据整体平移（每个数加同一常数 $c$），值会变的是位置类统计量，值不变的是离散类统计量。中位数、平均数都随之平移 $c$，标准差、极差纹丝不动。"
     ],
-    "answer": "CD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "这是整体平移变换，把每个数据都加上同一个常数 $c$。",
-          "A（平均数）✗\n$$\\bar y=\\frac1n\\sum\\left(x_i+c\\right)=\\bar x+c\\ne\\bar x\\quad(c\\ne0)$$",
-          "B（中位数）✗",
-          "平移不改变数据的大小顺序，故中位数也整体平移 $c$，不相同。",
-          "C（标准差）✓",
-          "标准差衡量数据相对于自身平均数的偏离程度。因 $y_i-\\bar y=\\left(x_i+c\\right)-\\left(\\bar x+c\\right)=x_i-\\bar x$，每个偏差都不变，故\n$$s_y=\\sqrt{\\frac1n\\sum\\left(y_i-\\bar y\\right)^{2}}=\\sqrt{\\frac1n\\sum\\left(x_i-\\bar x\\right)^{2}}=s_x\\quad\\checkmark$$",
-          "D（极差）✓\n$$y_{\\max}-y_{\\min}=\\left(x_{\\max}+c\\right)-\\left(x_{\\min}+c\\right)=x_{\\max}-x_{\\min}\\quad\\checkmark$$\n通用规律（值得背下来）：对线性变换 $y=kx+c$，\n位置类统计量（平均数、中位数、众数、百分位数）：$\\to k\\cdot(\\text{原值})+c$\n离散类统计量（标准差、极差）：$\\to|k|\\cdot(\\text{原值})$，与 $c$ 无关\n方差：$\\to k^{2}\\cdot(\\text{原方差})$\n本题 $k=1$，故离散类全部不变、位置类全部平移。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg1-10",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 I 卷数学真题",
+  "number": "10",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知 $O$ 为坐标原点，点 $P_1(\\cos\\alpha,\\sin\\alpha)$，$P_2(\\cos\\beta,-\\sin\\beta)$，$P_3(\\cos(\\alpha+\\beta),\\sin(\\alpha+\\beta))$，$A(1,0)$，则（　　）",
+  "options": [
+   "A. $\\left|\\overrightarrow{OP_1}\\right|=\\left|\\overrightarrow{OP_2}\\right|$",
+   "B. $\\left|\\overrightarrow{AP_1}\\right|=\\left|\\overrightarrow{AP_2}\\right|$",
+   "C. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}$",
+   "D. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}$"
+  ],
+  "answer": "AC",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "先观察：$P_1$、$P_2$、$P_3$、$A$ 都在单位圆上（每个点的坐标平方和为 $1$）。\n\nA 项 ✓\n$$\\left|\\overrightarrow{OP_1}\\right|=\\sqrt{\\cos^{2}\\alpha+\\sin^{2}\\alpha}=1,\\qquad \\left|\\overrightarrow{OP_2}\\right|=\\sqrt{\\cos^{2}\\beta+\\sin^{2}\\beta}=1$$\n\n两者都是单位圆半径，相等 ✓",
+     "B 项 ✗\n$$\\left|\\overrightarrow{AP_1}\\right|^{2}=(\\cos\\alpha-1)^{2}+\\sin^{2}\\alpha=\\cos^{2}\\alpha-2\\cos\\alpha+1+\\sin^{2}\\alpha=2-2\\cos\\alpha$$\n\n$$\\left|\\overrightarrow{AP_2}\\right|^{2}=(\\cos\\beta-1)^{2}+(-\\sin\\beta)^{2}=2-2\\cos\\beta$$",
+     "两者相等当且仅当 $\\cos\\alpha=\\cos\\beta$，不恒成立（例如 $\\alpha=0$、$\\beta=\\dfrac\\pi2$）✗\n\nC 项 ✓\n\n左边：\n$$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=1\\times\\cos(\\alpha+\\beta)+0\\times\\sin(\\alpha+\\beta)=\\cos(\\alpha+\\beta)$$",
+     "右边：\n$$\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\cdot(-\\sin\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$$",
+     "由两角和的余弦公式，右边 $=\\cos(\\alpha+\\beta)$，与左边相等 ✓\n这个等式的几何意义：$P_2$ 的纵坐标取了负号（相当于 $-\\beta$ 角），因此 $\\overrightarrow{OP_1}$ 与 $\\overrightarrow{OP_2}$ 的夹角恰为 $\\alpha-(-\\beta)=\\alpha+\\beta$，而两个单位向量的数量积就是夹角余弦。\n\nD 项 ✗\n\n左边：\n$$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\cos\\alpha$$",
+     "右边：\n$$\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}=\\cos\\beta\\cos(\\alpha+\\beta)+(-\\sin\\beta)\\sin(\\alpha+\\beta)$$\n$$=\\cos\\beta\\cos(\\alpha+\\beta)-\\sin\\beta\\sin(\\alpha+\\beta)=\\cos\\left[\\beta+(\\alpha+\\beta)\\right]=\\cos(\\alpha+2\\beta)$$",
+     "$\\cos(\\alpha+2\\beta)$ 与 $\\cos\\alpha$ 一般不等（如 $\\alpha=0$、$\\beta=\\dfrac\\pi2$ 时左 $=1$、右 $=\\cos\\pi=-1$）✗\n方法总结：单位圆上点的数量积题，核心是\"两个单位向量的数量积 = 夹角的余弦\"。做题时把每个点对应的角标清楚（注意 $P_2$ 的角是 $-\\beta$），大部分选项可以直接由夹角关系判断，不必展开计算。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg2-09",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 Ⅱ 卷数学真题",
-    "number": "9",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "概率与统计"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg1-11",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 I 卷数学真题",
+  "number": "11",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何",
+   "函数与导数"
+  ],
+  "stem": "已知点 $P$ 在圆 $(x-5)^{2}+(y-5)^{2}=16$ 上，点 $A(4,0)$，$B(0,2)$，则（　　）",
+  "options": [
+   "A. 点 $P$ 到直线 $AB$ 的距离小于 $10$",
+   "B. 点 $P$ 到直线 $AB$ 的距离大于 $2$",
+   "C. 当 $\\angle PBA$ 最小时，$|PB|=3\\sqrt2$",
+   "D. 当 $\\angle PBA$ 最大时，$|PB|=3\\sqrt2$"
+  ],
+  "answer": "ACD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "圆心 $C(5,5)$，半径 $r=4$。\n\nA、B 项（点到直线的距离范围）\n\n直线 $AB$ 的方程（用截距式）：\n$$\\frac x4+\\frac y2=1\\ \\Longrightarrow\\ x+2y-4=0$$\n\n圆心到 $AB$ 的距离：\n$$d=\\frac{|5+2\\times5-4|}{\\sqrt{1^{2}+2^{2}}}=\\frac{11}{\\sqrt5}=\\frac{11\\sqrt5}5\\approx4.92$$",
+     "因 $d\\approx4.92>r=4$，直线与圆相离，故圆上点到直线的距离范围为\n$$[d-r,\\ d+r]=[4.92-4,\\ 4.92+4]=[0.92,\\ 8.92]$$\n\nA ✓：最大值 $\\approx8.92<10$，故所有点的距离都小于 $10$ ✓\nB ✗：最小值 $\\approx0.92<2$，存在点的距离不大于 $2$ ✗\n\nC、D 项（视角的最值）\n\n从 $B$ 看圆的切线长：\n$$|BC|=\\sqrt{(5-0)^{2}+(5-2)^{2}}=\\sqrt{25+9}=\\sqrt{34}$$",
+     "$$\\text{切线长}=\\sqrt{|BC|^{2}-r^{2}}=\\sqrt{34-16}=\\sqrt{18}=3\\sqrt2$$\n\n关键分析：当 $P$ 在圆上移动时，射线 $BP$ 的方向在从 $B$ 出发的两条切线之间摆动。",
+     "从 $B$ 看圆的半张角 $\\varphi$ 满足 $\\sin\\varphi=\\dfrac r{|BC|}=\\dfrac4{\\sqrt{34}}\\approx0.686$，故 $\\varphi\\approx43.3^\\circ$\n射线 $BA$ 与 $BC$ 的夹角：$\\overrightarrow{BA}=(4,-2)$、$\\overrightarrow{BC}=(5,3)$，\n$$\\cos\\angle ABC=\\frac{20-6}{\\sqrt{20}\\times\\sqrt{34}}\\approx0.537\\ \\Longrightarrow\\ \\angle ABC\\approx57.5^\\circ$$",
+     "因 $\\angle ABC\\approx57.5^\\circ>\\varphi\\approx43.3^\\circ$，说明射线 $BA$ 落在圆的视角范围之外（$BA$ 不穿过圆）。\n\n因此 $\\angle PBA$ 的取值范围是\n$$\\left[\\angle ABC-\\varphi,\\ \\angle ABC+\\varphi\\right]\\approx\\left[14.2^\\circ,\\ 100.8^\\circ\\right]$$\n\n两个端点都在切线位置取到，而此时\n$$|PB|=\\text{切线长}=3\\sqrt2$$",
+     "C ✓：$\\angle PBA$ 最小时 $P$ 是靠近 $BA$ 一侧的切点，$|PB|=3\\sqrt2$ ✓\nD ✓：$\\angle PBA$ 最大时 $P$ 是另一侧的切点，$|PB|=3\\sqrt2$ ✓\n方法总结：\n① \"圆上点到定直线的距离范围\"永远是 $[d-r,\\ d+r]$（相离时），这是标准模型；\n② \"从圆外一点看圆上动点的视角最值\"永远在切点处取到，此时该点到动点的距离就是切线长 $\\sqrt{|BC|^{2}-r^{2}}$。\nC、D 同时正确并不矛盾——最大最小分别对应两个不同的切点，但它们到 $B$ 的距离相同（切线长唯一）。"
     ],
-    "stem": "下列统计量中可用于度量样本 $x_1,x_2,\\cdots,x_n$ 离散程度的有（　　）",
-    "options": [
-      "A. $x_1,x_2,\\cdots,x_n$ 的标准差",
-      "B. $x_1,x_2,\\cdots,x_n$ 的中位数",
-      "C. $x_1,x_2,\\cdots,x_n$ 的极差",
-      "D. $x_1,x_2,\\cdots,x_n$ 的平均数"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg2-11",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 Ⅱ 卷数学真题",
+  "number": "11",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知直线 $l:ax+by-r^{2}=0$ 与圆 $C:x^{2}+y^{2}=r^{2}$，点 $A(a,b)$，则下列说法正确的是（　　）",
+  "options": [
+   "A. 若点 $A$ 在圆 $C$ 上，则直线与圆 $C$ 相切",
+   "B. 若点 $A$ 在圆 $C$ 内，则直线 $l$ 与圆 $C$ 相离",
+   "C. 若点 $A$ 在圆 $C$ 外，则直线 $l$ 与圆 $C$ 相离",
+   "D. 若点 $A$ 在直线 $l$ 上，则直线 $l$ 与圆 $C$ 相切"
+  ],
+  "answer": "ABD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "核心量：圆心到直线的距离。 圆心为原点 $O(0,0)$，半径为 $|r|$（不妨设 $r>0$）。由点到直线距离公式：\n\n$$d=\\frac{\\left|a\\cdot0+b\\cdot0-r^{2}\\right|}{\\sqrt{a^{2}+b^{2}}}=\\frac{r^{2}}{\\sqrt{a^{2}+b^{2}}}$$\n\n关键观察：记 $|OA|=\\sqrt{a^{2}+b^{2}}$，则上式就是",
+     "$$\\boxed{\\ d=\\frac{r^{2}}{|OA|}\\quad\\Longleftrightarrow\\quad d\\cdot|OA|=r^{2}\\ }$$\n\n也就是说，$d$ 与 $|OA|$ 的乘积恒为 $r^{2}$——两者一个大另一个必小，以 $r$ 为分界。（这正是\"点关于圆的反演\"关系。）\n\n于是三种位置关系一一对应：",
+     "$A$ 的位置 ｜ $\\lvert OA\\rvert$ ｜ $d=\\dfrac{r^{2}}{\\lvert OA\\rvert}$ ｜ $l$ 与 $C$\n圆上 ｜ $=r$ ｜ $=r$ ｜ 相切\n圆内 ｜ $<r$ ｜ $>r$ ｜ 相离\n圆外 ｜ $>r$ ｜ $<r$ ｜ 相交",
+     "（$A$ 在圆内时还需 $a$、$b$ 不同时为零，否则 $ax+by-r^{2}=0$ 退化为 $-r^{2}=0$ 不表示直线；题设已给出 $l$ 是直线，故这一退化情形自动排除。）\n\n逐项判断\n\nA ✓：$A$ 在圆 $C$ 上 $\\Rightarrow|OA|=r\\Rightarrow d=r$，直线与圆相切 ✓",
+     "B ✓：$A$ 在圆 $C$ 内 $\\Rightarrow|OA|<r\\Rightarrow d=\\dfrac{r^{2}}{|OA|}>\\dfrac{r^{2}}r=r$，相离 ✓\n\nC ✗：$A$ 在圆 $C$ 外 $\\Rightarrow|OA|>r\\Rightarrow d<r$，是相交而非相离 ✗",
+     "D ✓：$A(a,b)$ 在直线 $l$ 上，代入得\n$$a\\cdot a+b\\cdot b-r^{2}=0\\ \\Longrightarrow\\ a^{2}+b^{2}=r^{2}$$",
+     "这恰好说明 $A$ 在圆 $C$ 上，回到 A 项的情形，故相切 ✓\n方法总结：直线 $ax+by=r^{2}$ 与圆 $x^{2}+y^{2}=r^{2}$ 是一对经典搭档——当 $A(a,b)$ 在圆上时，$l$ 就是圆在 $A$ 处的切线（切线方程 $x_0x+y_0y=r^{2}$）。记住这个模型，A、D 两项可以秒判。\n恒等式 $d\\cdot|OA|=r^{2}$ 是本题的钥匙：它把\"点的位置\"与\"直线的位置\"完全对应起来，四个选项一次性解决。C 项把\"相交\"写成\"相离\"，是唯一的错项。"
     ],
-    "answer": "AC",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "统计量按功能分两大类：",
-          "类别 ｜ 度量什么 ｜ 常见统计量\n集中趋势（位置） ｜ 数据聚集在哪里 ｜ 平均数、中位数、众数\n离散程度（分散） ｜ 数据散得有多开 ｜ 方差、标准差、极差、四分位距",
-          "逐项判断：",
-          "A ✓ 标准差：$s=\\sqrt{\\dfrac1n\\sum\\left(x_i-\\bar x\\right)^{2}}$，直接刻画各数据对平均数的偏离，是最典型的离散程度度量。\nB ✗ 中位数：把数据从小到大排列后处于中间位置的数，刻画的是位置。\nC ✓ 极差：$x_{\\max}-x_{\\min}$，刻画数据的跨度，是最粗糙但确实有效的离散程度度量。\nD ✗ 平均数：$\\bar x=\\dfrac1n\\sum x_i$，刻画的是集中趋势。\n一句话判据：把全体数据整体平移（每个数加同一常数 $c$），值会变的是位置类统计量，值不变的是离散类统计量。中位数、平均数都随之平移 $c$，标准差、极差纹丝不动。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg1-12",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 I 卷数学真题",
+  "number": "12",
+  "type": "多选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量",
+   "立体几何"
+  ],
+  "stem": "在正三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$AB=AA_1=1$，点 $P$ 满足 $\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\mu\\overrightarrow{BB_1}$，其中 $\\lambda\\in[0,1]$，$\\mu\\in[0,1]$，则（　　）",
+  "options": [
+   "A. 当 $\\lambda=1$ 时，$\\triangle AB_1P$ 的周长为定值",
+   "B. 当 $\\mu=1$ 时，三棱锥 $P\\text{-}A_1BC$ 的体积为定值",
+   "C. 当 $\\lambda=\\dfrac12$ 时，有且仅有一个点 $P$，使得 $A_1P\\perp BP$",
+   "D. 当 $\\mu=\\dfrac12$ 时，有且仅有一个点 $P$，使得 $A_1B\\perp$ 平面 $AB_1P$"
+  ],
+  "answer": "BD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "建系：底面是边长 $1$ 的正三角形，高为 $\\dfrac{\\sqrt3}2$。以 $B$ 为原点，$BC$ 为 $x$ 轴、竖直方向为 $z$ 轴：\n$$B(0,0,0),\\quad C(1,0,0),\\quad A\\left(\\frac12,\\frac{\\sqrt3}2,0\\right)$$\n$$B_1(0,0,1),\\quad C_1(1,0,1),\\quad A_1\\left(\\frac12,\\frac{\\sqrt3}2,1\\right)$$\n\n由 $\\overrightarrow{BP}=\\lambda(1,0,0)+\\mu(0,0,1)$：\n$$P(\\lambda,\\ 0,\\ \\mu)$$\n\n注意：$P$ 的 $y$ 坐标恒为 $0$，说明 $P$ 在侧面 $BCC_1B_1$（一个边长为 $1$ 的正方形）上移动。\n\nA 项 ✗\n\n$\\lambda=1$ 时 $P(1,0,\\mu)$，即 $P$ 在棱 $CC_1$ 上移动。",
+     "$\\triangle AB_1P$ 的周长 $=\\left|AB_1\\right|+\\left|B_1P\\right|+|PA|$。其中\n$$\\left|B_1P\\right|=\\sqrt{(1-0)^{2}+0+(\\mu-1)^{2}}=\\sqrt{1+(\\mu-1)^{2}}$$\n\n$\\mu=0$ 时为 $\\sqrt2$，$\\mu=1$ 时为 $1$——随 $\\mu$ 变化，故周长不是定值 ✗\n\nB 项 ✓\n\n$\\mu=1$ 时 $P(\\lambda,0,1)$，即 $P$ 在棱 $B_1C_1$ 上移动。\n\n三棱锥 $P\\text{-}A_1BC$ 以 $\\triangle A_1BC$ 为底面（固定），体积取决于 $P$ 到平面 $A_1BC$ 的距离。\n\n因 $B_1C_1\\parallel BC$（正三棱柱的对应棱平行），而 $BC\\subset$ 平面 $A_1BC$，故\n$$B_1C_1\\parallel\\text{平面 }A_1BC$$",
+     "平行线上任一点到该平面的距离相等，所以 $P$ 到平面 $A_1BC$ 的距离为定值，体积为定值 ✓\n\nC 项 ✗\n\n$\\lambda=\\dfrac12$ 时 $P\\left(\\dfrac12,0,\\mu\\right)$。\n$$\\overrightarrow{A_1P}=P-A_1=\\left(0,\\ -\\frac{\\sqrt3}2,\\ \\mu-1\\right),\\qquad \\overrightarrow{BP}=P-B=\\left(\\frac12,\\ 0,\\ \\mu\\right)$$\n\n由 $A_1P\\perp BP$：\n$$\\overrightarrow{A_1P}\\cdot\\overrightarrow{BP}=0\\times\\frac12+\\left(-\\frac{\\sqrt3}2\\right)\\times0+(\\mu-1)\\mu=\\mu^{2}-\\mu=0$$",
+     "$$\\mu(\\mu-1)=0\\ \\Longrightarrow\\ \\mu=0\\ \\text{或}\\ \\mu=1$$\n\n两个解（对应 $P=B$ 和 $P$ 在 $B_1C_1$ 的中点上方），并非\"有且仅有一个\" ✗\n\nD 项 ✓\n\n$\\mu=\\dfrac12$ 时 $P\\left(\\lambda,0,\\dfrac12\\right)$。\n$$\\overrightarrow{A_1B}=B-A_1=\\left(-\\frac12,\\ -\\frac{\\sqrt3}2,\\ -1\\right)$$\n\n要 $A_1B\\perp$ 平面 $AB_1P$，需 $\\overrightarrow{A_1B}$ 与平面内两条相交向量都垂直。",
+     "先验证 $\\overrightarrow{AB_1}$：\n$$\\overrightarrow{AB_1}=B_1-A=\\left(-\\frac12,\\ -\\frac{\\sqrt3}2,\\ 1\\right)$$\n$$\\overrightarrow{A_1B}\\cdot\\overrightarrow{AB_1}=\\frac14+\\frac34-1=0\\quad\\checkmark$$\n\n（这一条自动成立，与 $\\lambda$ 无关。）\n\n再看 $\\overrightarrow{AP}$：\n$$\\overrightarrow{AP}=P-A=\\left(\\lambda-\\frac12,\\ -\\frac{\\sqrt3}2,\\ \\frac12\\right)$$",
+     "$$\\overrightarrow{A_1B}\\cdot\\overrightarrow{AP}=-\\frac12\\left(\\lambda-\\frac12\\right)+\\frac34-\\frac12=-\\frac\\lambda2+\\frac14+\\frac14=\\frac12-\\frac\\lambda2$$\n\n令其为零：\n$$\\lambda=1$$\n\n唯一解（此时 $P=C_1$ 的中点位置，即 $P\\left(1,0,\\dfrac12\\right)$，在棱 $CC_1$ 的中点）✓\n方法总结：立体几何多选题中含参动点时，建系后把 $P$ 的坐标用参数表示是最稳妥的路线。本题四个选项分别考查\"周长是否定值\"\"体积是否定值\"\"垂直方程的解的个数\"三类问题，都可以在坐标系下机械地判断。\n特别注意 C、D 两项问的是\"有且仅有一个点\"——必须解出方程的全部根再计数，C 项的失分点正是漏掉 $\\mu=0$ 这个根。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg1-10",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 I 卷数学真题",
-    "number": "10",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
+    "pitfalls": [
+     "注意：$P$ 的 $y$ 坐标恒为 $0$，说明 $P$ 在侧面 $BCC_1B_1$（一个边长为 $1$ 的正方形）上移动。"
     ],
-    "stem": "已知 $O$ 为坐标原点，点 $P_1(\\cos\\alpha,\\sin\\alpha)$，$P_2(\\cos\\beta,-\\sin\\beta)$，$P_3(\\cos(\\alpha+\\beta),\\sin(\\alpha+\\beta))$，$A(1,0)$，则（　　）",
-    "options": [
-      "A. $\\left|\\overrightarrow{OP_1}\\right|=\\left|\\overrightarrow{OP_2}\\right|$",
-      "B. $\\left|\\overrightarrow{AP_1}\\right|=\\left|\\overrightarrow{AP_2}\\right|$",
-      "C. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}$",
-      "D. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}$"
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2021-xg2-12",
+  "year": 2021,
+  "region": "新高考Ⅱ卷",
+  "exam": "2021 年新高考 Ⅱ 卷数学真题",
+  "number": "12",
+  "type": "多选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "设正整数 $n=a_0\\cdot2^{0}+a_1\\cdot2^{1}+\\cdots+a_{k-1}\\cdot2^{k-1}+a_k\\cdot2^{k}$，其中 $a_i\\in\\{0,1\\}$，记 $\\omega(n)=a_0+a_1+\\cdots+a_k$。则（　　）",
+  "options": [
+   "A. $\\omega(2n)=\\omega(n)$",
+   "B. $\\omega(2n+3)=\\omega(n)+1$",
+   "C. $\\omega(8n+5)=\\omega(4n+3)$",
+   "D. $\\omega\\left(2^{n}-1\\right)=n$"
+  ],
+  "answer": "ACD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "读懂定义：题目给的就是 $n$ 的二进制表示，$\\omega(n)$ 就是 $n$ 的二进制表示中 $1$ 的个数（数字之和）。\n\n约定用 $\\overline{\\cdots}_2$ 表示二进制串，例如 $13=\\overline{1101}_2$，$\\omega(13)=3$。\n\nA ✓\n\n$$2n=n\\times2$$\n\n二进制乘 $2$ 就是整体左移一位、末尾补 $0$：若 $n=\\overline{a_k\\cdots a_1a_0}_2$，则 $2n=\\overline{a_k\\cdots a_1a_00}_2$。",
+     "新添的是 $0$，不改变 $1$ 的个数：\n$$\\omega(2n)=\\omega(n)\\quad\\checkmark$$\n\nB ✗\n\n$2n+3=2n+2+1=2(n+1)+1$，这里出现了 $n+1$，而 $n\\to n+1$ 会引发进位连锁，$\\omega$ 的变化毫无规律。\n\n举反例：取 $n=2$。\n$$2n+3=7=\\overline{111}_2,\\qquad \\omega(7)=3$$\n$$\\omega(n)+1=\\omega(2)+1=1+1=2$$\n\n$3\\ne2$，B 错误 ✗",
+     "（再取 $n=1$：$2n+3=5=\\overline{101}_2$，$\\omega=2$；$\\omega(1)+1=2$，此时恰好相等——这正是命题人设的陷阱：只验一个小数会误判为真。）\n\nC ✓\n\n左边：$8n+5=8n+4+1$。因 $8n=n\\times2^{3}$ 是把 $n$ 左移三位，而 $4+1=\\overline{101}_2$ 恰好占据最低三位且不与 $8n$ 冲突，故\n$$8n+5=\\overline{(n)101}_2\\ \\Longrightarrow\\ \\omega(8n+5)=\\omega(n)+2$$",
+     "右边：$4n+3=4n+2+1$。同理 $4n$ 是把 $n$ 左移两位，$2+1=\\overline{11}_2$ 占据最低两位，故\n$$4n+3=\\overline{(n)11}_2\\ \\Longrightarrow\\ \\omega(4n+3)=\\omega(n)+2$$\n\n两者相等 ✓\n\n验证：$n=3$ 时 $8n+5=29=\\overline{11101}_2$（$\\omega=4$），$4n+3=15=\\overline{1111}_2$（$\\omega=4$）✓\n\nD ✓",
+     "$$2^{n}-1=\\underbrace{\\overline{11\\cdots1}}_{n\\ \\text{个}\\ 1}{}_2$$\n\n（因为 $2^{n}-1=2^{0}+2^{1}+\\cdots+2^{n-1}$，即 $a_0=a_1=\\cdots=a_{n-1}=1$。）\n\n共 $n$ 个 $1$，故\n$$\\omega\\left(2^{n}-1\\right)=n\\quad\\checkmark$$",
+     "验证：$n=4$ 时 $2^{4}-1=15=\\overline{1111}_2$，$\\omega=4$ ✓\n方法总结：本题看似\"新定义\"，实为二进制常识题。抓住两条规律即可全部解决——\n① 乘 $2^{k}$ = 左移 $k$ 位，$\\omega$ 不变；\n② 若在左移腾出的低位上填入一个小于 $2^{k}$ 的数 $m$，则 $\\omega\\left(2^{k}n+m\\right)=\\omega(n)+\\omega(m)$（低位与高位互不干扰，不发生进位）。\nC 项正是 ② 的两次应用（$\\omega(5)=\\omega(\\overline{101}_2)=2$，$\\omega(3)=\\omega(\\overline{11}_2)=2$，相等）。\nB 项的教训：加法一旦跨过 $2^{k}$ 的界就会进位，规律立刻失效。判断这类命题时必须多取几个 $n$ 试——本题 $n=1$ 恰好成立、$n=2$ 就崩，只试一个数会栽跟头。"
     ],
-    "answer": "AC",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "先观察：$P_1$、$P_2$、$P_3$、$A$ 都在单位圆上（每个点的坐标平方和为 $1$）。\n\nA 项 ✓\n$$\\left|\\overrightarrow{OP_1}\\right|=\\sqrt{\\cos^{2}\\alpha+\\sin^{2}\\alpha}=1,\\qquad \\left|\\overrightarrow{OP_2}\\right|=\\sqrt{\\cos^{2}\\beta+\\sin^{2}\\beta}=1$$\n\n两者都是单位圆半径，相等 ✓",
-          "B 项 ✗\n$$\\left|\\overrightarrow{AP_1}\\right|^{2}=(\\cos\\alpha-1)^{2}+\\sin^{2}\\alpha=\\cos^{2}\\alpha-2\\cos\\alpha+1+\\sin^{2}\\alpha=2-2\\cos\\alpha$$\n\n$$\\left|\\overrightarrow{AP_2}\\right|^{2}=(\\cos\\beta-1)^{2}+(-\\sin\\beta)^{2}=2-2\\cos\\beta$$",
-          "两者相等当且仅当 $\\cos\\alpha=\\cos\\beta$，不恒成立（例如 $\\alpha=0$、$\\beta=\\dfrac\\pi2$）✗\n\nC 项 ✓\n\n左边：\n$$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=1\\times\\cos(\\alpha+\\beta)+0\\times\\sin(\\alpha+\\beta)=\\cos(\\alpha+\\beta)$$",
-          "右边：\n$$\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\cdot(-\\sin\\beta)=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta$$",
-          "由两角和的余弦公式，右边 $=\\cos(\\alpha+\\beta)$，与左边相等 ✓\n这个等式的几何意义：$P_2$ 的纵坐标取了负号（相当于 $-\\beta$ 角），因此 $\\overrightarrow{OP_1}$ 与 $\\overrightarrow{OP_2}$ 的夹角恰为 $\\alpha-(-\\beta)=\\alpha+\\beta$，而两个单位向量的数量积就是夹角余弦。\n\nD 项 ✗\n\n左边：\n$$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\cos\\alpha$$",
-          "右边：\n$$\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}=\\cos\\beta\\cos(\\alpha+\\beta)+(-\\sin\\beta)\\sin(\\alpha+\\beta)$$\n$$=\\cos\\beta\\cos(\\alpha+\\beta)-\\sin\\beta\\sin(\\alpha+\\beta)=\\cos\\left[\\beta+(\\alpha+\\beta)\\right]=\\cos(\\alpha+2\\beta)$$",
-          "$\\cos(\\alpha+2\\beta)$ 与 $\\cos\\alpha$ 一般不等（如 $\\alpha=0$、$\\beta=\\dfrac\\pi2$ 时左 $=1$、右 $=\\cos\\pi=-1$）✗\n方法总结：单位圆上点的数量积题，核心是\"两个单位向量的数量积 = 夹角的余弦\"。做题时把每个点对应的角标清楚（注意 $P_2$ 的角是 $-\\beta$），大部分选项可以直接由夹角关系判断，不必展开计算。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg1-11",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 I 卷数学真题",
-    "number": "11",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何",
-      "函数与导数"
-    ],
-    "stem": "已知点 $P$ 在圆 $(x-5)^{2}+(y-5)^{2}=16$ 上，点 $A(4,0)$，$B(0,2)$，则（　　）",
-    "options": [
-      "A. 点 $P$ 到直线 $AB$ 的距离小于 $10$",
-      "B. 点 $P$ 到直线 $AB$ 的距离大于 $2$",
-      "C. 当 $\\angle PBA$ 最小时，$|PB|=3\\sqrt2$",
-      "D. 当 $\\angle PBA$ 最大时，$|PB|=3\\sqrt2$"
-    ],
-    "answer": "ACD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "圆心 $C(5,5)$，半径 $r=4$。\n\nA、B 项（点到直线的距离范围）\n\n直线 $AB$ 的方程（用截距式）：\n$$\\frac x4+\\frac y2=1\\ \\Longrightarrow\\ x+2y-4=0$$\n\n圆心到 $AB$ 的距离：\n$$d=\\frac{|5+2\\times5-4|}{\\sqrt{1^{2}+2^{2}}}=\\frac{11}{\\sqrt5}=\\frac{11\\sqrt5}5\\approx4.92$$",
-          "因 $d\\approx4.92>r=4$，直线与圆相离，故圆上点到直线的距离范围为\n$$[d-r,\\ d+r]=[4.92-4,\\ 4.92+4]=[0.92,\\ 8.92]$$\n\nA ✓：最大值 $\\approx8.92<10$，故所有点的距离都小于 $10$ ✓\nB ✗：最小值 $\\approx0.92<2$，存在点的距离不大于 $2$ ✗\n\nC、D 项（视角的最值）\n\n从 $B$ 看圆的切线长：\n$$|BC|=\\sqrt{(5-0)^{2}+(5-2)^{2}}=\\sqrt{25+9}=\\sqrt{34}$$",
-          "$$\\text{切线长}=\\sqrt{|BC|^{2}-r^{2}}=\\sqrt{34-16}=\\sqrt{18}=3\\sqrt2$$\n\n关键分析：当 $P$ 在圆上移动时，射线 $BP$ 的方向在从 $B$ 出发的两条切线之间摆动。",
-          "从 $B$ 看圆的半张角 $\\varphi$ 满足 $\\sin\\varphi=\\dfrac r{|BC|}=\\dfrac4{\\sqrt{34}}\\approx0.686$，故 $\\varphi\\approx43.3^\\circ$\n射线 $BA$ 与 $BC$ 的夹角：$\\overrightarrow{BA}=(4,-2)$、$\\overrightarrow{BC}=(5,3)$，\n$$\\cos\\angle ABC=\\frac{20-6}{\\sqrt{20}\\times\\sqrt{34}}\\approx0.537\\ \\Longrightarrow\\ \\angle ABC\\approx57.5^\\circ$$",
-          "因 $\\angle ABC\\approx57.5^\\circ>\\varphi\\approx43.3^\\circ$，说明射线 $BA$ 落在圆的视角范围之外（$BA$ 不穿过圆）。\n\n因此 $\\angle PBA$ 的取值范围是\n$$\\left[\\angle ABC-\\varphi,\\ \\angle ABC+\\varphi\\right]\\approx\\left[14.2^\\circ,\\ 100.8^\\circ\\right]$$\n\n两个端点都在切线位置取到，而此时\n$$|PB|=\\text{切线长}=3\\sqrt2$$",
-          "C ✓：$\\angle PBA$ 最小时 $P$ 是靠近 $BA$ 一侧的切点，$|PB|=3\\sqrt2$ ✓\nD ✓：$\\angle PBA$ 最大时 $P$ 是另一侧的切点，$|PB|=3\\sqrt2$ ✓\n方法总结：\n① \"圆上点到定直线的距离范围\"永远是 $[d-r,\\ d+r]$（相离时），这是标准模型；\n② \"从圆外一点看圆上动点的视角最值\"永远在切点处取到，此时该点到动点的距离就是切线长 $\\sqrt{|BC|^{2}-r^{2}}$。\nC、D 同时正确并不矛盾——最大最小分别对应两个不同的切点，但它们到 $B$ 的距离相同（切线长唯一）。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg2-11",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 Ⅱ 卷数学真题",
-    "number": "11",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知直线 $l:ax+by-r^{2}=0$ 与圆 $C:x^{2}+y^{2}=r^{2}$，点 $A(a,b)$，则下列说法正确的是（　　）",
-    "options": [
-      "A. 若点 $A$ 在圆 $C$ 上，则直线与圆 $C$ 相切",
-      "B. 若点 $A$ 在圆 $C$ 内，则直线 $l$ 与圆 $C$ 相离",
-      "C. 若点 $A$ 在圆 $C$ 外，则直线 $l$ 与圆 $C$ 相离",
-      "D. 若点 $A$ 在直线 $l$ 上，则直线 $l$ 与圆 $C$ 相切"
-    ],
-    "answer": "ABD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "核心量：圆心到直线的距离。 圆心为原点 $O(0,0)$，半径为 $|r|$（不妨设 $r>0$）。由点到直线距离公式：\n\n$$d=\\frac{\\left|a\\cdot0+b\\cdot0-r^{2}\\right|}{\\sqrt{a^{2}+b^{2}}}=\\frac{r^{2}}{\\sqrt{a^{2}+b^{2}}}$$\n\n关键观察：记 $|OA|=\\sqrt{a^{2}+b^{2}}$，则上式就是",
-          "$$\\boxed{\\ d=\\frac{r^{2}}{|OA|}\\quad\\Longleftrightarrow\\quad d\\cdot|OA|=r^{2}\\ }$$\n\n也就是说，$d$ 与 $|OA|$ 的乘积恒为 $r^{2}$——两者一个大另一个必小，以 $r$ 为分界。（这正是\"点关于圆的反演\"关系。）\n\n于是三种位置关系一一对应：",
-          "$A$ 的位置 ｜ $\\lvert OA\\rvert$ ｜ $d=\\dfrac{r^{2}}{\\lvert OA\\rvert}$ ｜ $l$ 与 $C$\n圆上 ｜ $=r$ ｜ $=r$ ｜ 相切\n圆内 ｜ $<r$ ｜ $>r$ ｜ 相离\n圆外 ｜ $>r$ ｜ $<r$ ｜ 相交",
-          "（$A$ 在圆内时还需 $a$、$b$ 不同时为零，否则 $ax+by-r^{2}=0$ 退化为 $-r^{2}=0$ 不表示直线；题设已给出 $l$ 是直线，故这一退化情形自动排除。）\n\n逐项判断\n\nA ✓：$A$ 在圆 $C$ 上 $\\Rightarrow|OA|=r\\Rightarrow d=r$，直线与圆相切 ✓",
-          "B ✓：$A$ 在圆 $C$ 内 $\\Rightarrow|OA|<r\\Rightarrow d=\\dfrac{r^{2}}{|OA|}>\\dfrac{r^{2}}r=r$，相离 ✓\n\nC ✗：$A$ 在圆 $C$ 外 $\\Rightarrow|OA|>r\\Rightarrow d<r$，是相交而非相离 ✗",
-          "D ✓：$A(a,b)$ 在直线 $l$ 上，代入得\n$$a\\cdot a+b\\cdot b-r^{2}=0\\ \\Longrightarrow\\ a^{2}+b^{2}=r^{2}$$",
-          "这恰好说明 $A$ 在圆 $C$ 上，回到 A 项的情形，故相切 ✓\n方法总结：直线 $ax+by=r^{2}$ 与圆 $x^{2}+y^{2}=r^{2}$ 是一对经典搭档——当 $A(a,b)$ 在圆上时，$l$ 就是圆在 $A$ 处的切线（切线方程 $x_0x+y_0y=r^{2}$）。记住这个模型，A、D 两项可以秒判。\n恒等式 $d\\cdot|OA|=r^{2}$ 是本题的钥匙：它把\"点的位置\"与\"直线的位置\"完全对应起来，四个选项一次性解决。C 项把\"相交\"写成\"相离\"，是唯一的错项。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg1-12",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 I 卷数学真题",
-    "number": "12",
-    "type": "多选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量",
-      "立体几何"
-    ],
-    "stem": "在正三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$AB=AA_1=1$，点 $P$ 满足 $\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\mu\\overrightarrow{BB_1}$，其中 $\\lambda\\in[0,1]$，$\\mu\\in[0,1]$，则（　　）",
-    "options": [
-      "A. 当 $\\lambda=1$ 时，$\\triangle AB_1P$ 的周长为定值",
-      "B. 当 $\\mu=1$ 时，三棱锥 $P\\text{-}A_1BC$ 的体积为定值",
-      "C. 当 $\\lambda=\\dfrac12$ 时，有且仅有一个点 $P$，使得 $A_1P\\perp BP$",
-      "D. 当 $\\mu=\\dfrac12$ 时，有且仅有一个点 $P$，使得 $A_1B\\perp$ 平面 $AB_1P$"
-    ],
-    "answer": "BD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "建系：底面是边长 $1$ 的正三角形，高为 $\\dfrac{\\sqrt3}2$。以 $B$ 为原点，$BC$ 为 $x$ 轴、竖直方向为 $z$ 轴：\n$$B(0,0,0),\\quad C(1,0,0),\\quad A\\left(\\frac12,\\frac{\\sqrt3}2,0\\right)$$\n$$B_1(0,0,1),\\quad C_1(1,0,1),\\quad A_1\\left(\\frac12,\\frac{\\sqrt3}2,1\\right)$$\n\n由 $\\overrightarrow{BP}=\\lambda(1,0,0)+\\mu(0,0,1)$：\n$$P(\\lambda,\\ 0,\\ \\mu)$$\n\n注意：$P$ 的 $y$ 坐标恒为 $0$，说明 $P$ 在侧面 $BCC_1B_1$（一个边长为 $1$ 的正方形）上移动。\n\nA 项 ✗\n\n$\\lambda=1$ 时 $P(1,0,\\mu)$，即 $P$ 在棱 $CC_1$ 上移动。",
-          "$\\triangle AB_1P$ 的周长 $=\\left|AB_1\\right|+\\left|B_1P\\right|+|PA|$。其中\n$$\\left|B_1P\\right|=\\sqrt{(1-0)^{2}+0+(\\mu-1)^{2}}=\\sqrt{1+(\\mu-1)^{2}}$$\n\n$\\mu=0$ 时为 $\\sqrt2$，$\\mu=1$ 时为 $1$——随 $\\mu$ 变化，故周长不是定值 ✗\n\nB 项 ✓\n\n$\\mu=1$ 时 $P(\\lambda,0,1)$，即 $P$ 在棱 $B_1C_1$ 上移动。\n\n三棱锥 $P\\text{-}A_1BC$ 以 $\\triangle A_1BC$ 为底面（固定），体积取决于 $P$ 到平面 $A_1BC$ 的距离。\n\n因 $B_1C_1\\parallel BC$（正三棱柱的对应棱平行），而 $BC\\subset$ 平面 $A_1BC$，故\n$$B_1C_1\\parallel\\text{平面 }A_1BC$$",
-          "平行线上任一点到该平面的距离相等，所以 $P$ 到平面 $A_1BC$ 的距离为定值，体积为定值 ✓\n\nC 项 ✗\n\n$\\lambda=\\dfrac12$ 时 $P\\left(\\dfrac12,0,\\mu\\right)$。\n$$\\overrightarrow{A_1P}=P-A_1=\\left(0,\\ -\\frac{\\sqrt3}2,\\ \\mu-1\\right),\\qquad \\overrightarrow{BP}=P-B=\\left(\\frac12,\\ 0,\\ \\mu\\right)$$\n\n由 $A_1P\\perp BP$：\n$$\\overrightarrow{A_1P}\\cdot\\overrightarrow{BP}=0\\times\\frac12+\\left(-\\frac{\\sqrt3}2\\right)\\times0+(\\mu-1)\\mu=\\mu^{2}-\\mu=0$$",
-          "$$\\mu(\\mu-1)=0\\ \\Longrightarrow\\ \\mu=0\\ \\text{或}\\ \\mu=1$$\n\n两个解（对应 $P=B$ 和 $P$ 在 $B_1C_1$ 的中点上方），并非\"有且仅有一个\" ✗\n\nD 项 ✓\n\n$\\mu=\\dfrac12$ 时 $P\\left(\\lambda,0,\\dfrac12\\right)$。\n$$\\overrightarrow{A_1B}=B-A_1=\\left(-\\frac12,\\ -\\frac{\\sqrt3}2,\\ -1\\right)$$\n\n要 $A_1B\\perp$ 平面 $AB_1P$，需 $\\overrightarrow{A_1B}$ 与平面内两条相交向量都垂直。",
-          "先验证 $\\overrightarrow{AB_1}$：\n$$\\overrightarrow{AB_1}=B_1-A=\\left(-\\frac12,\\ -\\frac{\\sqrt3}2,\\ 1\\right)$$\n$$\\overrightarrow{A_1B}\\cdot\\overrightarrow{AB_1}=\\frac14+\\frac34-1=0\\quad\\checkmark$$\n\n（这一条自动成立，与 $\\lambda$ 无关。）\n\n再看 $\\overrightarrow{AP}$：\n$$\\overrightarrow{AP}=P-A=\\left(\\lambda-\\frac12,\\ -\\frac{\\sqrt3}2,\\ \\frac12\\right)$$",
-          "$$\\overrightarrow{A_1B}\\cdot\\overrightarrow{AP}=-\\frac12\\left(\\lambda-\\frac12\\right)+\\frac34-\\frac12=-\\frac\\lambda2+\\frac14+\\frac14=\\frac12-\\frac\\lambda2$$\n\n令其为零：\n$$\\lambda=1$$\n\n唯一解（此时 $P=C_1$ 的中点位置，即 $P\\left(1,0,\\dfrac12\\right)$，在棱 $CC_1$ 的中点）✓\n方法总结：立体几何多选题中含参动点时，建系后把 $P$ 的坐标用参数表示是最稳妥的路线。本题四个选项分别考查\"周长是否定值\"\"体积是否定值\"\"垂直方程的解的个数\"三类问题，都可以在坐标系下机械地判断。\n特别注意 C、D 两项问的是\"有且仅有一个点\"——必须解出方程的全部根再计数，C 项的失分点正是漏掉 $\\mu=0$ 这个根。"
-        ],
-        "pitfalls": [
-          "注意：$P$ 的 $y$ 坐标恒为 $0$，说明 $P$ 在侧面 $BCC_1B_1$（一个边长为 $1$ 的正方形）上移动。"
-        ],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2021-xg2-12",
-    "year": 2021,
-    "region": "新高考Ⅱ卷",
-    "exam": "2021 年新高考 Ⅱ 卷数学真题",
-    "number": "12",
-    "type": "多选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "数列"
-    ],
-    "stem": "设正整数 $n=a_0\\cdot2^{0}+a_1\\cdot2^{1}+\\cdots+a_{k-1}\\cdot2^{k-1}+a_k\\cdot2^{k}$，其中 $a_i\\in\\{0,1\\}$，记 $\\omega(n)=a_0+a_1+\\cdots+a_k$。则（　　）",
-    "options": [
-      "A. $\\omega(2n)=\\omega(n)$",
-      "B. $\\omega(2n+3)=\\omega(n)+1$",
-      "C. $\\omega(8n+5)=\\omega(4n+3)$",
-      "D. $\\omega\\left(2^{n}-1\\right)=n$"
-    ],
-    "answer": "ACD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "读懂定义：题目给的就是 $n$ 的二进制表示，$\\omega(n)$ 就是 $n$ 的二进制表示中 $1$ 的个数（数字之和）。\n\n约定用 $\\overline{\\cdots}_2$ 表示二进制串，例如 $13=\\overline{1101}_2$，$\\omega(13)=3$。\n\nA ✓\n\n$$2n=n\\times2$$\n\n二进制乘 $2$ 就是整体左移一位、末尾补 $0$：若 $n=\\overline{a_k\\cdots a_1a_0}_2$，则 $2n=\\overline{a_k\\cdots a_1a_00}_2$。",
-          "新添的是 $0$，不改变 $1$ 的个数：\n$$\\omega(2n)=\\omega(n)\\quad\\checkmark$$\n\nB ✗\n\n$2n+3=2n+2+1=2(n+1)+1$，这里出现了 $n+1$，而 $n\\to n+1$ 会引发进位连锁，$\\omega$ 的变化毫无规律。\n\n举反例：取 $n=2$。\n$$2n+3=7=\\overline{111}_2,\\qquad \\omega(7)=3$$\n$$\\omega(n)+1=\\omega(2)+1=1+1=2$$\n\n$3\\ne2$，B 错误 ✗",
-          "（再取 $n=1$：$2n+3=5=\\overline{101}_2$，$\\omega=2$；$\\omega(1)+1=2$，此时恰好相等——这正是命题人设的陷阱：只验一个小数会误判为真。）\n\nC ✓\n\n左边：$8n+5=8n+4+1$。因 $8n=n\\times2^{3}$ 是把 $n$ 左移三位，而 $4+1=\\overline{101}_2$ 恰好占据最低三位且不与 $8n$ 冲突，故\n$$8n+5=\\overline{(n)101}_2\\ \\Longrightarrow\\ \\omega(8n+5)=\\omega(n)+2$$",
-          "右边：$4n+3=4n+2+1$。同理 $4n$ 是把 $n$ 左移两位，$2+1=\\overline{11}_2$ 占据最低两位，故\n$$4n+3=\\overline{(n)11}_2\\ \\Longrightarrow\\ \\omega(4n+3)=\\omega(n)+2$$\n\n两者相等 ✓\n\n验证：$n=3$ 时 $8n+5=29=\\overline{11101}_2$（$\\omega=4$），$4n+3=15=\\overline{1111}_2$（$\\omega=4$）✓\n\nD ✓",
-          "$$2^{n}-1=\\underbrace{\\overline{11\\cdots1}}_{n\\ \\text{个}\\ 1}{}_2$$\n\n（因为 $2^{n}-1=2^{0}+2^{1}+\\cdots+2^{n-1}$，即 $a_0=a_1=\\cdots=a_{n-1}=1$。）\n\n共 $n$ 个 $1$，故\n$$\\omega\\left(2^{n}-1\\right)=n\\quad\\checkmark$$",
-          "验证：$n=4$ 时 $2^{4}-1=15=\\overline{1111}_2$，$\\omega=4$ ✓\n方法总结：本题看似\"新定义\"，实为二进制常识题。抓住两条规律即可全部解决——\n① 乘 $2^{k}$ = 左移 $k$ 位，$\\omega$ 不变；\n② 若在左移腾出的低位上填入一个小于 $2^{k}$ 的数 $m$，则 $\\omega\\left(2^{k}n+m\\right)=\\omega(n)+\\omega(m)$（低位与高位互不干扰，不发生进位）。\nC 项正是 ② 的两次应用（$\\omega(5)=\\omega(\\overline{101}_2)=2$，$\\omega(3)=\\omega(\\overline{11}_2)=2$，相等）。\nB 项的教训：加法一旦跨过 $2^{k}$ 的界就会进位，规律立刻失效。判断这类命题时必须多取几个 $n$ 试——本题 $n=1$ 恰好成立、$n=2$ 就崩，只试一个数会栽跟头。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

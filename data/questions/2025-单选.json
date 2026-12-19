@@ -1,305 +1,305 @@
 [
-  {
-    "id": "gk-2025-n2-06",
-    "year": 2025,
-    "region": "新高考Ⅱ卷",
-    "exam": "2025 年全国 2 卷高考数学真题",
-    "number": "6",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
+ {
+  "id": "gk-2025-n2-06",
+  "year": 2025,
+  "region": "新高考Ⅱ卷",
+  "exam": "2025 年全国 2 卷高考数学真题",
+  "number": "6",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "设抛物线 $C:y^2=2px\\ (p>0)$ 的焦点为 $F$，点 $A$ 在 $C$ 上，过 $A$ 作 $C$ 的准线的垂线，垂足为 $B$．若直线 $BF$ 的方程为 $y=-2x+2$，则 $|AF|=$（　　）",
+  "options": [
+   "A. $3$",
+   "B. $4$",
+   "C. $5$",
+   "D. $6$"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，用「$F$ 在直线 $BF$ 上」定出 $p$。",
+     "抛物线 $y^2=2px$ 的焦点 $F\\left(\\dfrac p2,0\\right)$，准线 $x=-\\dfrac p2$。把 $F$ 代入 $y=-2x+2$：\n$$0=-2\\cdot\\frac p2+2=-p+2\\ \\Longrightarrow\\ p=2$$",
+     "于是\n$$C:y^2=4x,\\qquad F(1,0),\\qquad \\text{准线 }x=-1$$",
+     "第二步，求 $B$。 $B$ 在准线上，故 $x_B=-1$，代入直线：\n$$y_B=-2\\times(-1)+2=4\\ \\Longrightarrow\\ B(-1,4)$$",
+     "第三步，求 $A$。 $AB\\perp$ 准线，而准线是竖直线，故 $AB$ 水平，$A$ 与 $B$ 纵坐标相同：\n$$y_A=4\\ \\Longrightarrow\\ 16=4x_A\\ \\Longrightarrow\\ x_A=4,\\qquad A(4,4)$$",
+     "第四步，用定义求 $|AF|$（抛物线上的点到焦点距离 $=$ 到准线距离）：\n$$|AF|=|AB|=x_A+\\frac p2=4+1=5$$\n核对：直接算距离 $|AF|=\\sqrt{(4-1)^2+(4-0)^2}=\\sqrt{9+16}=5$ ✓ 与定义法一致。\n方法提醒：凡出现「过抛物线上一点作准线的垂线」，第一反应就是抛物线定义 $|AF|=|AB|$，可以绕开两点间距离公式。"
     ],
-    "stem": "设抛物线 $C:y^2=2px\\ (p>0)$ 的焦点为 $F$，点 $A$ 在 $C$ 上，过 $A$ 作 $C$ 的准线的垂线，垂足为 $B$．若直线 $BF$ 的方程为 $y=-2x+2$，则 $|AF|=$（　　）",
-    "options": [
-      "A. $3$",
-      "B. $4$",
-      "C. $5$",
-      "D. $6$"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2025-n2-07",
+  "year": 2025,
+  "region": "新高考Ⅱ卷",
+  "exam": "2025 年全国 2 卷高考数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和．若 $S_3=6$，$S_5=-5$，则 $S_6=$（　　）",
+  "options": [
+   "A. $-20$",
+   "B. $-15$",
+   "C. $-10$",
+   "D. $-5$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "最快的路：奇数项和 $=$ 项数 $\\times$ 中间项。",
+     "$$S_3=3a_2=6\\ \\Longrightarrow\\ a_2=2,\\qquad S_5=5a_3=-5\\ \\Longrightarrow\\ a_3=-1$$",
+     "公差\n$$d=a_3-a_2=-1-2=-3$$",
+     "于是 $a_1=a_2-d=2+3=5$，$a_4=a_3+d=-4$。",
+     "$$S_6=\\frac{6\\left(a_1+a_6\\right)}{2}=3\\left(a_3+a_4\\right)=3\\times(-1-4)=-15$$",
+     "（用了 $a_1+a_6=a_3+a_4$，等差数列中下标和相等则项和相等。）\n常规解法对照（列方程组）：\n$$S_3=3a_1+3d=6,\\qquad S_5=5a_1+10d=-5$$\n即 $a_1+d=2$、$a_1+2d=-1$，相减得 $d=-3$，$a_1=5$；\n$$S_6=6a_1+15d=30-45=-15\\ ✓$$"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，用「$F$ 在直线 $BF$ 上」定出 $p$。",
-          "抛物线 $y^2=2px$ 的焦点 $F\\left(\\dfrac p2,0\\right)$，准线 $x=-\\dfrac p2$。把 $F$ 代入 $y=-2x+2$：\n$$0=-2\\cdot\\frac p2+2=-p+2\\ \\Longrightarrow\\ p=2$$",
-          "于是\n$$C:y^2=4x,\\qquad F(1,0),\\qquad \\text{准线 }x=-1$$",
-          "第二步，求 $B$。 $B$ 在准线上，故 $x_B=-1$，代入直线：\n$$y_B=-2\\times(-1)+2=4\\ \\Longrightarrow\\ B(-1,4)$$",
-          "第三步，求 $A$。 $AB\\perp$ 准线，而准线是竖直线，故 $AB$ 水平，$A$ 与 $B$ 纵坐标相同：\n$$y_A=4\\ \\Longrightarrow\\ 16=4x_A\\ \\Longrightarrow\\ x_A=4,\\qquad A(4,4)$$",
-          "第四步，用定义求 $|AF|$（抛物线上的点到焦点距离 $=$ 到准线距离）：\n$$|AF|=|AB|=x_A+\\frac p2=4+1=5$$\n核对：直接算距离 $|AF|=\\sqrt{(4-1)^2+(4-0)^2}=\\sqrt{9+16}=5$ ✓ 与定义法一致。\n方法提醒：凡出现「过抛物线上一点作准线的垂线」，第一反应就是抛物线定义 $|AF|=|AB|$，可以绕开两点间距离公式。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2025-xg1-07",
+  "year": 2025,
+  "region": "新课标Ⅰ卷",
+  "exam": "2025 年全国 1 卷高考数学真题",
+  "number": "7",
+  "type": "单选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知圆 $x^2+(y+2)^2=r^2\\ (r>0)$ 上到直线 $y=\\sqrt3x+2$ 的距离为 $1$ 的点有且仅有两个，则 $r$ 的取值范围是（　　）",
+  "options": [
+   "A. $(0,1)$",
+   "B. $(1,3)$",
+   "C. $(3,+\\infty)$",
+   "D. $(0,+\\infty)$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，求圆心到直线的距离。",
+     "圆心 $C(0,-2)$，半径 $r$。直线化为一般式：$\\sqrt3x-y+2=0$。\n$$d=\\frac{\\left|\\sqrt3\\cdot0-(-2)+2\\right|}{\\sqrt{(\\sqrt3)^2+(-1)^2}}=\\frac{|4|}{\\sqrt{4}}=\\frac42=2$$",
+     "第二步，建立几何模型（本题的核心）。\n\n平面上「到已知直线距离为 $1$」的点构成两条与该直线平行的直线 $l_1$、$l_2$（分列两侧）。\n\n因此「圆上到直线距离为 $1$ 的点」＝「圆与 $l_1$、$l_2$ 的交点」。",
+     "圆心到这两条平行线的距离分别是：\n$$d_1=|d-1|=|2-1|=1\\ (\\text{近侧}),\\qquad d_2=d+1=2+1=3\\ (\\text{远侧})$$\n\n第三步，按 $r$ 分类计数。",
+     "圆与一条直线的交点个数：$r>$ 距离时 $2$ 个，$r=$ 距离时 $1$ 个，$r<$ 距离时 $0$ 个。",
+     "$r$ 的范围 ｜ 与 $l_1$（距 $1$） ｜ 与 $l_2$（距 $3$） ｜ 总计\n$0<r<1$ ｜ $0$ ｜ $0$ ｜ $0$\n$r=1$ ｜ $1$ ｜ $0$ ｜ $1$\n$1<r<3$ ｜ $2$ ｜ $0$ ｜ $\\mathbf 2$ ✓\n$r=3$ ｜ $2$ ｜ $1$ ｜ $3$\n$r>3$ ｜ $2$ ｜ $2$ ｜ $4$",
+     "恰好两个当且仅当 $1<r<3$。\n方法总结：「圆上到定直线距离为 $k$ 的点有 $n$ 个」是一个固定模型——把它转化为圆与两条平行线的交点计数，再用 $r$ 与 $|d-k|$、$d+k$ 的大小关系分类。同类问题（如「距离为 $k$ 的点有 $3$ 个」）只需在上表中读另一行。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2025-n2-07",
-    "year": 2025,
-    "region": "新高考Ⅱ卷",
-    "exam": "2025 年全国 2 卷高考数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "数列"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2025-guangzhou1-08",
+  "year": 2025,
+  "region": "广东广州",
+  "exam": "2025年广州市普通高中毕业班综合测试（一）（广州一模）",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "不等式"
+  ],
+  "stem": "定义域为 R 的偶函数 f(x) 在 (-∞,0] 上单调递减，且 f(3)=0。若关于 x 的不等式 (mx-2)f(x-2) ≥ (nx+3)f(2-x) 的解集为 [-1,+∞)，则 e^(m-2n)+e^(n+1) 的最小值为（ ）",
+  "options": [
+   "A. 2e^3",
+   "B. 2e^2",
+   "C. 2e",
+   "D. 2√e"
+  ],
+  "answer": "C",
+  "methods": [
+   {
+    "name": "奇偶性+符号分析+基本不等式法",
+    "idea": "利用 f 的偶性合并同类项，分析 f(x-2) 的变号点确定 m-n，再对指数和用基本不等式。",
+    "steps": [
+     "f 是偶函数且在 (-∞,0] 递减 ⇒ f 在 [0,+∞) 递增，f(±3)=0；故 f(x-2)>0 当 x<-1 或 x>5，f(x-2)<0 当 -1<x<5，f(x-2)=0 当 x=-1 或 5。",
+     "又 f(2-x)=f(x-2)，原不等式化为 [(m-n)x-5]f(x-2)≥0。",
+     "解集恰为 [-1,+∞)：在 (-1,5) 上 f<0 需 L(x)=(m-n)x-5≤0，在 (5,+∞) 上 f>0 需 L(x)≥0，所以 L 在 x=5 变号且斜率 m-n>0；L(5)=5(m-n)-5=0 ⇒ m-n=1。",
+     "于是 n=m-1，e^(m-2n)+e^(n+1)=e^(2-m)+e^m≥2√(e^2)=2e，当且仅当 2-m=m 即 m=1,n=0 时取等，最小值为 2e。"
     ],
-    "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和．若 $S_3=6$，$S_5=-5$，则 $S_6=$（　　）",
-    "options": [
-      "A. $-20$",
-      "B. $-15$",
-      "C. $-10$",
-      "D. $-5$"
+    "pitfalls": [
+     "f(x-2) 的正负区间以 -1、5 为分界，要画数轴检验。",
+     "线性因子必须在 x=5 处变号，否则区间端点不匹配。"
     ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "最快的路：奇数项和 $=$ 项数 $\\times$ 中间项。",
-          "$$S_3=3a_2=6\\ \\Longrightarrow\\ a_2=2,\\qquad S_5=5a_3=-5\\ \\Longrightarrow\\ a_3=-1$$",
-          "公差\n$$d=a_3-a_2=-1-2=-3$$",
-          "于是 $a_1=a_2-d=2+3=5$，$a_4=a_3+d=-4$。",
-          "$$S_6=\\frac{6\\left(a_1+a_6\\right)}{2}=3\\left(a_3+a_4\\right)=3\\times(-1-4)=-15$$",
-          "（用了 $a_1+a_6=a_3+a_4$，等差数列中下标和相等则项和相等。）\n常规解法对照（列方程组）：\n$$S_3=3a_1+3d=6,\\qquad S_5=5a_1+10d=-5$$\n即 $a_1+d=2$、$a_1+2d=-1$，相减得 $d=-3$，$a_1=5$；\n$$S_6=6a_1+15d=30-45=-15\\ ✓$$"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "condition": "抽象函数不等式与基本不等式。",
+    "source": "页面解析整理"
+   },
+   {
+    "name": "特殊函数代表法",
+    "idea": "题设条件对满足性质的具体二次函数也成立，用代表元快速求出 m-n，再做一般性验证。",
+    "steps": [
+     "取 f(x)=x^2-9，它满足偶函数、在 (-∞,0] 递减且 f(3)=0。",
+     "原不等式变为 (mx-2)f(x-2)≥(nx+3)f(x-2)，即 [(m-n)x-5](x^2-4x-5)≥0，而 x^2-4x-5=(x-5)(x+1)。",
+     "解集为 [-1,+∞) 要求二次因子在 (-1,5) 为负、x>5 为正，故一次因子必须与 (x-5) 同号且零点为 5：m-n=1。",
+     "之后同法一，得最小值为 2e。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2025-xg1-07",
-    "year": 2025,
-    "region": "新课标Ⅰ卷",
-    "exam": "2025 年全国 1 卷高考数学真题",
-    "number": "7",
-    "type": "单选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
+    "pitfalls": [
+     "特殊函数法适合选择/填空，解答题需说明对一般 f 仍成立或直接用法一。"
     ],
-    "stem": "已知圆 $x^2+(y+2)^2=r^2\\ (r>0)$ 上到直线 $y=\\sqrt3x+2$ 的距离为 $1$ 的点有且仅有两个，则 $r$ 的取值范围是（　　）",
-    "options": [
-      "A. $(0,1)$",
-      "B. $(1,3)$",
-      "C. $(3,+\\infty)$",
-      "D. $(0,+\\infty)$"
+    "condition": "选择题快速突破。",
+    "source": "页面解析整理"
+   },
+   {
+    "name": "函数对称性与指数换元法",
+    "idea": "由偶函数与单调性得到 f(x-2) 的符号，再令 t=e^m 用均值不等式。",
+    "steps": [
+     "同法一得 f(x-2) 的符号分布，确定 m-n=1。",
+     "令 t=e^m>0，则 e^(m-2n)=e^(2-m)=e^2/t，e^(n+1)=e^m=t。",
+     "和 t+e^2/t≥2e，等号 t=e（m=1）时取到。"
     ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，求圆心到直线的距离。",
-          "圆心 $C(0,-2)$，半径 $r$。直线化为一般式：$\\sqrt3x-y+2=0$。\n$$d=\\frac{\\left|\\sqrt3\\cdot0-(-2)+2\\right|}{\\sqrt{(\\sqrt3)^2+(-1)^2}}=\\frac{|4|}{\\sqrt{4}}=\\frac42=2$$",
-          "第二步，建立几何模型（本题的核心）。\n\n平面上「到已知直线距离为 $1$」的点构成两条与该直线平行的直线 $l_1$、$l_2$（分列两侧）。\n\n因此「圆上到直线距离为 $1$ 的点」＝「圆与 $l_1$、$l_2$ 的交点」。",
-          "圆心到这两条平行线的距离分别是：\n$$d_1=|d-1|=|2-1|=1\\ (\\text{近侧}),\\qquad d_2=d+1=2+1=3\\ (\\text{远侧})$$\n\n第三步，按 $r$ 分类计数。",
-          "圆与一条直线的交点个数：$r>$ 距离时 $2$ 个，$r=$ 距离时 $1$ 个，$r<$ 距离时 $0$ 个。",
-          "$r$ 的范围 ｜ 与 $l_1$（距 $1$） ｜ 与 $l_2$（距 $3$） ｜ 总计\n$0<r<1$ ｜ $0$ ｜ $0$ ｜ $0$\n$r=1$ ｜ $1$ ｜ $0$ ｜ $1$\n$1<r<3$ ｜ $2$ ｜ $0$ ｜ $\\mathbf 2$ ✓\n$r=3$ ｜ $2$ ｜ $1$ ｜ $3$\n$r>3$ ｜ $2$ ｜ $2$ ｜ $4$",
-          "恰好两个当且仅当 $1<r<3$。\n方法总结：「圆上到定直线距离为 $k$ 的点有 $n$ 个」是一个固定模型——把它转化为圆与两条平行线的交点计数，再用 $r$ 与 $|d-k|$、$d+k$ 的大小关系分类。同类问题（如「距离为 $k$ 的点有 $3$ 个」）只需在上表中读另一行。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [
+     "换元后注意 t>0。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2025-guangzhou1-08",
-    "year": 2025,
-    "region": "广东广州",
-    "exam": "2025年广州市普通高中毕业班综合测试（一）（广州一模）",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "不等式"
+    "condition": "基本不等式。",
+    "source": "页面解析整理"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dgX1a52D",
+  "methods_limited": false,
+  "methods_ai_supplemented": false,
+  "origin": "real_exam",
+  "curation_note": "题干、答案与选项由人工对照公开试卷页面校正；方法按页面解析整理，AI 补充的方法已单独标注。",
+  "answer_source": "公开页面参考答案，经人工对照校正"
+ },
+ {
+  "id": "gk-2025-n2-08",
+  "year": 2025,
+  "region": "新高考Ⅱ卷",
+  "exam": "2025 年全国 2 卷高考数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知 $0<\\alpha<\\pi$，$\\cos\\dfrac{\\alpha}{2}=\\dfrac{\\sqrt5}{5}$，则 $\\sin\\left(\\alpha-\\dfrac{\\pi}{4}\\right)=$（　　）",
+  "options": [
+   "A. $\\dfrac{\\sqrt2}{10}$",
+   "B. $\\dfrac{\\sqrt2}{5}$",
+   "C. $\\dfrac{3\\sqrt2}{10}$",
+   "D. $\\dfrac{7\\sqrt2}{10}$"
+  ],
+  "answer": "D",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，定半角的象限（必做，否则符号会错）。",
+     "由 $0<\\alpha<\\pi$ 得 $0<\\dfrac\\alpha2<\\dfrac\\pi2$，故 $\\sin\\dfrac\\alpha2>0$：\n$$\\sin\\frac\\alpha2=\\sqrt{1-\\cos^2\\frac\\alpha2}=\\sqrt{1-\\frac15}=\\sqrt{\\frac45}=\\frac{2\\sqrt5}{5}$$",
+     "第二步，二倍角求 $\\sin\\alpha$、$\\cos\\alpha$。\n$$\\sin\\alpha=2\\sin\\frac\\alpha2\\cos\\frac\\alpha2=2\\times\\frac{2\\sqrt5}{5}\\times\\frac{\\sqrt5}{5}=2\\times\\frac{2\\times5}{25}=\\frac45$$\n$$\\cos\\alpha=2\\cos^2\\frac\\alpha2-1=2\\times\\frac15-1=-\\frac35$$",
+     "第三步，展开目标式。\n$$\\sin\\left(\\alpha-\\frac\\pi4\\right)=\\sin\\alpha\\cos\\frac\\pi4-\\cos\\alpha\\sin\\frac\\pi4=\\frac{\\sqrt2}{2}\\left(\\sin\\alpha-\\cos\\alpha\\right)$$",
+     "$$=\\frac{\\sqrt2}{2}\\left(\\frac45+\\frac35\\right)=\\frac{\\sqrt2}{2}\\times\\frac75=\\frac{7\\sqrt2}{10}$$\n自检：$\\cos\\alpha=-\\dfrac35<0$ 说明 $\\alpha$ 是钝角，与 $\\cos\\dfrac\\alpha2=\\dfrac{\\sqrt5}{5}\\approx0.447\\Rightarrow\\dfrac\\alpha2\\approx63.4^\\circ\\Rightarrow\\alpha\\approx126.9^\\circ$ 一致 ✓\n数值核对：$\\sin\\left(126.9^\\circ-45^\\circ\\right)=\\sin81.9^\\circ\\approx0.990$，而 $\\dfrac{7\\sqrt2}{10}\\approx0.990$ ✓\n易错：漏掉「$\\dfrac\\alpha2$ 在第一象限」的判断而给 $\\sin\\dfrac\\alpha2$ 加负号；或把 $\\cos\\alpha$ 算成 $+\\dfrac35$（选项 A 正是 $\\dfrac{\\sqrt2}{2}\\times\\dfrac15$，即 $\\sin\\alpha-\\cos\\alpha$ 算成 $\\dfrac45-\\dfrac35$ 的结果）。"
     ],
-    "stem": "定义域为 R 的偶函数 f(x) 在 (-∞,0] 上单调递减，且 f(3)=0。若关于 x 的不等式 (mx-2)f(x-2) ≥ (nx+3)f(2-x) 的解集为 [-1,+∞)，则 e^(m-2n)+e^(n+1) 的最小值为（ ）",
-    "options": [
-      "A. 2e^3",
-      "B. 2e^2",
-      "C. 2e",
-      "D. 2√e"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2025-xg1-08",
+  "year": 2025,
+  "region": "新课标Ⅰ卷",
+  "exam": "2025 年全国 1 卷高考数学真题",
+  "number": "8",
+  "type": "单选",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知 $2+\\log_2 x=3+\\log_3 y=5+\\log_5 z$，则 $x,y,z$ 的大小关系不可能为（　　）",
+  "options": [
+   "A. $x>y>z$",
+   "B. $x>z>y$",
+   "C. $y>x>z$",
+   "D. $y>z>x$"
+  ],
+  "answer": "B",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，引入参数统一表示。\n\n设三个相等的式子的公共值为 $k$：\n$$\\log_2x=k-2,\\quad \\log_3y=k-3,\\quad \\log_5z=k-5$$\n\n即\n$$x=2^{\\,k-2},\\qquad y=3^{\\,k-3},\\qquad z=5^{\\,k-5}$$\n\n第二步，把每个「两两比较」转化为 $k$ 的范围。",
+     "选项 B 断言 $x>z>y$，需要 $x>z$ 与 $z>y$ 同时成立。分别求解：",
+     "（a）$z>y$：\n$$5^{k-5}>3^{k-3}\\ \\Longleftrightarrow\\ (k-5)\\ln5>(k-3)\\ln3$$\n$$k(\\ln5-\\ln3)>5\\ln5-3\\ln3$$\n$$k>\\frac{5\\ln5-3\\ln3}{\\ln5-\\ln3}\\approx9.301320$$",
+     "（b）$x>z$：\n$$2^{k-2}>5^{k-5}\\ \\Longleftrightarrow\\ (k-2)\\ln2>(k-5)\\ln5$$\n$$k(\\ln2-\\ln5)>2\\ln2-5\\ln5$$\n\n因 $\\ln2-\\ln5<0$，两边除以它要变号：\n$$k<\\frac{2\\ln2-5\\ln5}{\\ln2-\\ln5}\\approx7.269412$$\n\n第三步，判断矛盾。",
+     "B 项要求 $k>9.301320$ 且 $k<7.269412$，无解，故 $x>z>y$ 不可能出现。\n\n第四步，验证其余选项均可实现（举例即可）。",
+     "$k$ ｜ $x=2^{k-2}$ ｜ $y=3^{k-3}$ ｜ $z=5^{k-5}$ ｜ 大小关系 ｜ 对应选项\n$0$ ｜ $0.25$ ｜ $\\approx0.037$ ｜ $\\approx0.00032$ ｜ $x>y>z$ ｜ A ✓\n$5$ ｜ $8$ ｜ $9$ ｜ $1$ ｜ $y>x>z$ ｜ C ✓\n$8$ ｜ $64$ ｜ $243$ ｜ $125$ ｜ $y>z>x$ ｜ D ✓",
+     "方法总结：多个指数式比较大小，标准做法是「设公共参数 → 统一为同一变量的指数函数 → 取对数化为线性不等式」。本题的巧妙之处在于：$x$ 的底数最小（衰减/增长最慢），$z$ 的底数最大（变化最快），因此 $k$ 从小变大时，$z$ 会从最小逐步变到最大，而 $x$ 相反；这决定了 $x$ 与 $z$ 的大小关系只能「一次性翻转」，无法与 $y$ 形成 B 项所需的夹心格局。"
     ],
-    "answer": "C",
-    "methods": [
-      {
-        "name": "奇偶性+符号分析+基本不等式法",
-        "idea": "利用 f 的偶性合并同类项，分析 f(x-2) 的变号点确定 m-n，再对指数和用基本不等式。",
-        "steps": [
-          "f 是偶函数且在 (-∞,0] 递减 ⇒ f 在 [0,+∞) 递增，f(±3)=0；故 f(x-2)>0 当 x<-1 或 x>5，f(x-2)<0 当 -1<x<5，f(x-2)=0 当 x=-1 或 5。",
-          "又 f(2-x)=f(x-2)，原不等式化为 [(m-n)x-5]f(x-2)≥0。",
-          "解集恰为 [-1,+∞)：在 (-1,5) 上 f<0 需 L(x)=(m-n)x-5≤0，在 (5,+∞) 上 f>0 需 L(x)≥0，所以 L 在 x=5 变号且斜率 m-n>0；L(5)=5(m-n)-5=0 ⇒ m-n=1。",
-          "于是 n=m-1，e^(m-2n)+e^(n+1)=e^(2-m)+e^m≥2√(e^2)=2e，当且仅当 2-m=m 即 m=1,n=0 时取等，最小值为 2e。"
-        ],
-        "pitfalls": [
-          "f(x-2) 的正负区间以 -1、5 为分界，要画数轴检验。",
-          "线性因子必须在 x=5 处变号，否则区间端点不匹配。"
-        ],
-        "condition": "抽象函数不等式与基本不等式。",
-        "source": "页面解析整理"
-      },
-      {
-        "name": "特殊函数代表法",
-        "idea": "题设条件对满足性质的具体二次函数也成立，用代表元快速求出 m-n，再做一般性验证。",
-        "steps": [
-          "取 f(x)=x^2-9，它满足偶函数、在 (-∞,0] 递减且 f(3)=0。",
-          "原不等式变为 (mx-2)f(x-2)≥(nx+3)f(x-2)，即 [(m-n)x-5](x^2-4x-5)≥0，而 x^2-4x-5=(x-5)(x+1)。",
-          "解集为 [-1,+∞) 要求二次因子在 (-1,5) 为负、x>5 为正，故一次因子必须与 (x-5) 同号且零点为 5：m-n=1。",
-          "之后同法一，得最小值为 2e。"
-        ],
-        "pitfalls": [
-          "特殊函数法适合选择/填空，解答题需说明对一般 f 仍成立或直接用法一。"
-        ],
-        "condition": "选择题快速突破。",
-        "source": "页面解析整理"
-      },
-      {
-        "name": "函数对称性与指数换元法",
-        "idea": "由偶函数与单调性得到 f(x-2) 的符号，再令 t=e^m 用均值不等式。",
-        "steps": [
-          "同法一得 f(x-2) 的符号分布，确定 m-n=1。",
-          "令 t=e^m>0，则 e^(m-2n)=e^(2-m)=e^2/t，e^(n+1)=e^m=t。",
-          "和 t+e^2/t≥2e，等号 t=e（m=1）时取到。"
-        ],
-        "pitfalls": [
-          "换元后注意 t>0。"
-        ],
-        "condition": "基本不等式。",
-        "source": "页面解析整理"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dgX1a52D",
-    "methods_limited": false,
-    "methods_ai_supplemented": false,
-    "origin": "real_exam",
-    "curation_note": "题干、答案与选项由人工对照公开试卷页面校正；方法按页面解析整理，AI 补充的方法已单独标注。",
-    "answer_source": "公开页面参考答案，经人工对照校正"
-  },
-  {
-    "id": "gk-2025-n2-08",
-    "year": 2025,
-    "region": "新高考Ⅱ卷",
-    "exam": "2025 年全国 2 卷高考数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
-    ],
-    "stem": "已知 $0<\\alpha<\\pi$，$\\cos\\dfrac{\\alpha}{2}=\\dfrac{\\sqrt5}{5}$，则 $\\sin\\left(\\alpha-\\dfrac{\\pi}{4}\\right)=$（　　）",
-    "options": [
-      "A. $\\dfrac{\\sqrt2}{10}$",
-      "B. $\\dfrac{\\sqrt2}{5}$",
-      "C. $\\dfrac{3\\sqrt2}{10}$",
-      "D. $\\dfrac{7\\sqrt2}{10}$"
-    ],
-    "answer": "D",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，定半角的象限（必做，否则符号会错）。",
-          "由 $0<\\alpha<\\pi$ 得 $0<\\dfrac\\alpha2<\\dfrac\\pi2$，故 $\\sin\\dfrac\\alpha2>0$：\n$$\\sin\\frac\\alpha2=\\sqrt{1-\\cos^2\\frac\\alpha2}=\\sqrt{1-\\frac15}=\\sqrt{\\frac45}=\\frac{2\\sqrt5}{5}$$",
-          "第二步，二倍角求 $\\sin\\alpha$、$\\cos\\alpha$。\n$$\\sin\\alpha=2\\sin\\frac\\alpha2\\cos\\frac\\alpha2=2\\times\\frac{2\\sqrt5}{5}\\times\\frac{\\sqrt5}{5}=2\\times\\frac{2\\times5}{25}=\\frac45$$\n$$\\cos\\alpha=2\\cos^2\\frac\\alpha2-1=2\\times\\frac15-1=-\\frac35$$",
-          "第三步，展开目标式。\n$$\\sin\\left(\\alpha-\\frac\\pi4\\right)=\\sin\\alpha\\cos\\frac\\pi4-\\cos\\alpha\\sin\\frac\\pi4=\\frac{\\sqrt2}{2}\\left(\\sin\\alpha-\\cos\\alpha\\right)$$",
-          "$$=\\frac{\\sqrt2}{2}\\left(\\frac45+\\frac35\\right)=\\frac{\\sqrt2}{2}\\times\\frac75=\\frac{7\\sqrt2}{10}$$\n自检：$\\cos\\alpha=-\\dfrac35<0$ 说明 $\\alpha$ 是钝角，与 $\\cos\\dfrac\\alpha2=\\dfrac{\\sqrt5}{5}\\approx0.447\\Rightarrow\\dfrac\\alpha2\\approx63.4^\\circ\\Rightarrow\\alpha\\approx126.9^\\circ$ 一致 ✓\n数值核对：$\\sin\\left(126.9^\\circ-45^\\circ\\right)=\\sin81.9^\\circ\\approx0.990$，而 $\\dfrac{7\\sqrt2}{10}\\approx0.990$ ✓\n易错：漏掉「$\\dfrac\\alpha2$ 在第一象限」的判断而给 $\\sin\\dfrac\\alpha2$ 加负号；或把 $\\cos\\alpha$ 算成 $+\\dfrac35$（选项 A 正是 $\\dfrac{\\sqrt2}{2}\\times\\dfrac15$，即 $\\sin\\alpha-\\cos\\alpha$ 算成 $\\dfrac45-\\dfrac35$ 的结果）。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2025-xg1-08",
-    "year": 2025,
-    "region": "新课标Ⅰ卷",
-    "exam": "2025 年全国 1 卷高考数学真题",
-    "number": "8",
-    "type": "单选",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知 $2+\\log_2 x=3+\\log_3 y=5+\\log_5 z$，则 $x,y,z$ 的大小关系不可能为（　　）",
-    "options": [
-      "A. $x>y>z$",
-      "B. $x>z>y$",
-      "C. $y>x>z$",
-      "D. $y>z>x$"
-    ],
-    "answer": "B",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，引入参数统一表示。\n\n设三个相等的式子的公共值为 $k$：\n$$\\log_2x=k-2,\\quad \\log_3y=k-3,\\quad \\log_5z=k-5$$\n\n即\n$$x=2^{\\,k-2},\\qquad y=3^{\\,k-3},\\qquad z=5^{\\,k-5}$$\n\n第二步，把每个「两两比较」转化为 $k$ 的范围。",
-          "选项 B 断言 $x>z>y$，需要 $x>z$ 与 $z>y$ 同时成立。分别求解：",
-          "（a）$z>y$：\n$$5^{k-5}>3^{k-3}\\ \\Longleftrightarrow\\ (k-5)\\ln5>(k-3)\\ln3$$\n$$k(\\ln5-\\ln3)>5\\ln5-3\\ln3$$\n$$k>\\frac{5\\ln5-3\\ln3}{\\ln5-\\ln3}\\approx9.301320$$",
-          "（b）$x>z$：\n$$2^{k-2}>5^{k-5}\\ \\Longleftrightarrow\\ (k-2)\\ln2>(k-5)\\ln5$$\n$$k(\\ln2-\\ln5)>2\\ln2-5\\ln5$$\n\n因 $\\ln2-\\ln5<0$，两边除以它要变号：\n$$k<\\frac{2\\ln2-5\\ln5}{\\ln2-\\ln5}\\approx7.269412$$\n\n第三步，判断矛盾。",
-          "B 项要求 $k>9.301320$ 且 $k<7.269412$，无解，故 $x>z>y$ 不可能出现。\n\n第四步，验证其余选项均可实现（举例即可）。",
-          "$k$ ｜ $x=2^{k-2}$ ｜ $y=3^{k-3}$ ｜ $z=5^{k-5}$ ｜ 大小关系 ｜ 对应选项\n$0$ ｜ $0.25$ ｜ $\\approx0.037$ ｜ $\\approx0.00032$ ｜ $x>y>z$ ｜ A ✓\n$5$ ｜ $8$ ｜ $9$ ｜ $1$ ｜ $y>x>z$ ｜ C ✓\n$8$ ｜ $64$ ｜ $243$ ｜ $125$ ｜ $y>z>x$ ｜ D ✓",
-          "方法总结：多个指数式比较大小，标准做法是「设公共参数 → 统一为同一变量的指数函数 → 取对数化为线性不等式」。本题的巧妙之处在于：$x$ 的底数最小（衰减/增长最慢），$z$ 的底数最大（变化最快），因此 $k$ 从小变大时，$z$ 会从最小逐步变到最大，而 $x$ 相反；这决定了 $x$ 与 $z$ 的大小关系只能「一次性翻转」，无法与 $y$ 形成 B 项所需的夹心格局。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

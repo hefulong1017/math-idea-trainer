@@ -1,47 +1,47 @@
 [
-  {
-    "id": "gk-2020-xg2-10",
-    "year": 2020,
-    "region": "新高考Ⅱ卷",
-    "exam": "2020 年新高考 Ⅱ 卷数学真题",
-    "number": "10",
-    "type": "多选",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
+ {
+  "id": "gk-2020-xg2-10",
+  "year": 2020,
+  "region": "新高考Ⅱ卷",
+  "exam": "2020 年新高考 Ⅱ 卷数学真题",
+  "number": "10",
+  "type": "多选",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知曲线 $C:mx^{2}+ny^{2}=1$（　　）",
+  "options": [
+   "A. 若 $m>n>0$，则 $C$ 是椭圆，其焦点在 $y$ 轴上",
+   "B. 若 $m=n>0$，则 $C$ 是圆，其半径为 $\\sqrt n$",
+   "C. 若 $mn<0$，则 $C$ 是双曲线，其渐近线方程为 $y=\\pm\\sqrt{-\\dfrac mn}\\,x$",
+   "D. 若 $m=0$，$n>0$，则 $C$ 是两条直线"
+  ],
+  "answer": "ACD",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "把方程化成标准形式（当 $m,n$ 均不为 $0$ 时）：\n\n$$\\frac{x^{2}}{\\dfrac1m}+\\frac{y^{2}}{\\dfrac1n}=1$$\n\nA ✓（$m>n>0$ 时是焦点在 $y$ 轴上的椭圆）\n\n$m,n>0$ 时两个分母 $\\dfrac1m,\\dfrac1n$ 均为正，曲线是椭圆。\n\n由 $m>n>0$ 得\n\n$$\\frac1m<\\frac1n$$",
+     "即 $y^{2}$ 下面的分母更大，长轴沿 $y$ 轴，焦点在 $y$ 轴上 ✓\n\nB ✗（$m=n>0$ 时半径不是 $\\sqrt n$）\n\n$m=n>0$ 时方程为 $n\\left(x^{2}+y^{2}\\right)=1$，即\n\n$$x^{2}+y^{2}=\\frac1n$$\n\n这是圆，但半径为\n\n$$r=\\sqrt{\\frac1n}=\\frac{\\sqrt n}n\\ne\\sqrt n\\qquad(n\\ne1)$$",
+     "例如 $n=4$ 时真实半径是 $\\dfrac12$，而选项声称 $2$。B 错。\n\nC ✓（$mn<0$ 时是双曲线，渐近线 $y=\\pm\\sqrt{-\\dfrac mn}\\,x$）\n\n$mn<0$ 说明 $\\dfrac1m$ 与 $\\dfrac1n$ 异号，方程为双曲线 ✓\n\n渐近线由方程的\"$1$ 换成 $0$\"得到：",
+     "$$mx^{2}+ny^{2}=0\\ \\Longrightarrow\\ y^{2}=-\\frac mn x^{2}$$\n\n因 $mn<0$ 有 $-\\dfrac mn>0$，可以开方：\n\n$$y=\\pm\\sqrt{-\\frac mn}\\,x\\quad\\checkmark$$\n\nD ✓（$m=0$，$n>0$ 时是两条直线）\n\n$m=0$ 时方程退化为",
+     "$$ny^{2}=1\\ \\Longrightarrow\\ y^{2}=\\frac1n\\ \\Longrightarrow\\ y=\\pm\\frac1{\\sqrt n}$$",
+     "这是两条平行于 $x$ 轴的直线 ✓\n方法总结：这类\"含参二次曲线判型\"题的标准动作是先化标准形（把 $1$ 挪到右边、系数变成分母），再按分母的正负与大小判断类型和焦点位置。\nB 项的陷阱极其典型：$x^{2}+y^{2}=\\dfrac1n$ 的半径是 $\\sqrt{\\dfrac1n}$ 而不是 $\\sqrt n$。看到\"半径为 $\\sqrt{\\text{系数}}$\"这种说法，一定要回头核对是系数本身还是系数的倒数。\n渐近线的求法（值得背）：双曲线 $\\dfrac{x^{2}}{A}-\\dfrac{y^{2}}{B}=1$ 的渐近线就是把右边的 $1$ 换成 $0$ 后分解出来的两条直线。这个方法对本题这种\"没化成标准形\"的方程同样直接可用。"
     ],
-    "stem": "已知曲线 $C:mx^{2}+ny^{2}=1$（　　）",
-    "options": [
-      "A. 若 $m>n>0$，则 $C$ 是椭圆，其焦点在 $y$ 轴上",
-      "B. 若 $m=n>0$，则 $C$ 是圆，其半径为 $\\sqrt n$",
-      "C. 若 $mn<0$，则 $C$ 是双曲线，其渐近线方程为 $y=\\pm\\sqrt{-\\dfrac mn}\\,x$",
-      "D. 若 $m=0$，$n>0$，则 $C$ 是两条直线"
-    ],
-    "answer": "ACD",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "把方程化成标准形式（当 $m,n$ 均不为 $0$ 时）：\n\n$$\\frac{x^{2}}{\\dfrac1m}+\\frac{y^{2}}{\\dfrac1n}=1$$\n\nA ✓（$m>n>0$ 时是焦点在 $y$ 轴上的椭圆）\n\n$m,n>0$ 时两个分母 $\\dfrac1m,\\dfrac1n$ 均为正，曲线是椭圆。\n\n由 $m>n>0$ 得\n\n$$\\frac1m<\\frac1n$$",
-          "即 $y^{2}$ 下面的分母更大，长轴沿 $y$ 轴，焦点在 $y$ 轴上 ✓\n\nB ✗（$m=n>0$ 时半径不是 $\\sqrt n$）\n\n$m=n>0$ 时方程为 $n\\left(x^{2}+y^{2}\\right)=1$，即\n\n$$x^{2}+y^{2}=\\frac1n$$\n\n这是圆，但半径为\n\n$$r=\\sqrt{\\frac1n}=\\frac{\\sqrt n}n\\ne\\sqrt n\\qquad(n\\ne1)$$",
-          "例如 $n=4$ 时真实半径是 $\\dfrac12$，而选项声称 $2$。B 错。\n\nC ✓（$mn<0$ 时是双曲线，渐近线 $y=\\pm\\sqrt{-\\dfrac mn}\\,x$）\n\n$mn<0$ 说明 $\\dfrac1m$ 与 $\\dfrac1n$ 异号，方程为双曲线 ✓\n\n渐近线由方程的\"$1$ 换成 $0$\"得到：",
-          "$$mx^{2}+ny^{2}=0\\ \\Longrightarrow\\ y^{2}=-\\frac mn x^{2}$$\n\n因 $mn<0$ 有 $-\\dfrac mn>0$，可以开方：\n\n$$y=\\pm\\sqrt{-\\frac mn}\\,x\\quad\\checkmark$$\n\nD ✓（$m=0$，$n>0$ 时是两条直线）\n\n$m=0$ 时方程退化为",
-          "$$ny^{2}=1\\ \\Longrightarrow\\ y^{2}=\\frac1n\\ \\Longrightarrow\\ y=\\pm\\frac1{\\sqrt n}$$",
-          "这是两条平行于 $x$ 轴的直线 ✓\n方法总结：这类\"含参二次曲线判型\"题的标准动作是先化标准形（把 $1$ 挪到右边、系数变成分母），再按分母的正负与大小判断类型和焦点位置。\nB 项的陷阱极其典型：$x^{2}+y^{2}=\\dfrac1n$ 的半径是 $\\sqrt{\\dfrac1n}$ 而不是 $\\sqrt n$。看到\"半径为 $\\sqrt{\\text{系数}}$\"这种说法，一定要回头核对是系数本身还是系数的倒数。\n渐近线的求法（值得背）：双曲线 $\\dfrac{x^{2}}{A}-\\dfrac{y^{2}}{B}=1$ 的渐近线就是把右边的 $1$ 换成 $0$ 后分解出来的两条直线。这个方法对本题这种\"没化成标准形\"的方程同样直接可用。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]

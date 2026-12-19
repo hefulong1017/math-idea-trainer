@@ -339,8 +339,7 @@ async function renderHome() {
   const total = Number(idx.total) || 0;
   const originMap = idx.by_origin || {};
   const realCount = Number(originMap.real_exam || 0) + Number(originMap.real || 0);
-  const aiCount = Number(originMap.ai_example || 0);
-  const gap = Math.max(0, BANNER_QUESTION_TOTAL_TARGET - total);
+  const mockCount = Number(originMap.mock_exam || 0);
   const f = app.filters;
   const years = Array.isArray(idx.years) ? idx.years : [];
   const regions = Array.isArray(idx.regions) ? idx.regions : [];
@@ -360,24 +359,19 @@ async function renderHome() {
     .join('');
   const originOptions = [
     ['', '全部来源'],
-    ['real_exam', '真题（公开来源）'],
-    ['ai_example', 'AI 生成题（非真题）'],
+    ['real_exam', '高考真题（公开来源）'],
+    ['mock_exam', '模拟压轴题（公开来源）'],
     ['real', '用户导入题'],
   ].map(([v, label]) => `<option value="${escAttr(v)}" ${f.origin === v ? 'selected' : ''}>${esc(label)}</option>`).join('');
 
-  const gapCallout = gap > 0 ? `
-    <div class="callout warn mt-16">
-      <span class="c-ico">${icon('alert')}</span>
-      <div>
-        <strong>题库规模提示：</strong>当前题库共 <strong>${total}</strong> 道，距 ${BANNER_QUESTION_TOTAL_TARGET} 道目标还差 <strong>${gap}</strong> 道。
-        其中可追溯公开真题 <strong>${realCount}</strong> 道、AI 生成题 <strong>${aiCount}</strong> 道（AI 题均已标注“AI 生成 / 非真题”，不计入真题数）。
-        可在下方“导入题库”导入自有题源，或参考 README 运行采集脚本继续扩充。
-      </div>
-    </div>` : `
+  const sourceCallout = `
     <div class="callout success mt-16">
       <span class="c-ico">${icon('check')}</span>
-      <div>当前题库共 <strong>${total}</strong> 道，已达到 ${BANNER_QUESTION_TOTAL_TARGET} 道规模目标。
-        其中可追溯公开真题 <strong>${realCount}</strong> 道（含 2016–2026 年高考真题精选，来源为开源项目 LightYourJourney/gaokao-math-latex，CC BY 4.0，均附来源链接与署名）、AI 参数化原创题（非真题）<strong>${aiCount}</strong> 道；AI 题均已标注“AI 生成 / 非真题”，不计入真题数。
+      <div>
+        当前题库共 <strong>${total}</strong> 道，全部为公开来源可追溯试题：高考真题 <strong>${realCount}</strong> 道
+        （2016–2026 年，来源为开源项目 LightYourJourney/gaokao-math-latex，CC BY 4.0）、
+        各地新高考模拟卷压轴题 <strong>${mockCount}</strong> 道（近十年各地一模/二模/联考/调研/质检末两题，据高考直通车公开文章与公开整理仓库整理）。
+        已移除全部 AI 生成题，不再用 AI 凑数；每道题均附公开来源链接与整理说明。
       </div>
     </div>`;
 
@@ -395,7 +389,7 @@ async function renderHome() {
     <section class="hero">
       <div class="hero-kicker">${icon('zap')} 高考压轴 · 限时思路训练</div>
       <h1>看到压轴题，30 秒内说出你的思路</h1>
-      <p>随机抽取压轴题 → 按题目难度自适应倒计时 → 语音说出解题思路 → AI 按阅卷标准打分并指出命中点与缺失点 → 判分后才展示参考答案与详细解析（AI 题附 3 种思路，高考真题附开源作者完整解析）。</p>
+      <p>随机抽取压轴题 → 按题目难度自适应倒计时 → 语音说出解题思路 → AI 按阅卷标准打分并指出命中点与缺失点 → 判分后才展示参考答案与详细解析（全部为公开来源试题：高考真题附开源作者完整解析，各地模拟压轴题附公开参考答案与解析）。</p>
       <div class="hero-actions">
         <button type="button" class="btn btn-white btn-lg" id="startPracticeBtn">${icon('play')} 开始练习</button>
         <button type="button" class="btn btn-ghost-light" id="importBankBtn">${icon('upload')} 导入题库</button>
@@ -404,12 +398,12 @@ async function renderHome() {
     </section>
 
     <section class="stat-grid">
-      <div class="stat-card accent"><div class="s-label">${icon('book')} 题库总量</div><div class="s-value">${total}</div><div class="s-sub">四类压轴题 · 10 个知识点</div></div>
-      <div class="stat-card"><div class="s-label">${icon('flag')} 可追溯真题</div><div class="s-value">${realCount}</div><div class="s-sub">含近十年高考真题 · 附来源链接</div></div>
-      <div class="stat-card"><div class="s-label">${icon('sparkles')} AI 生成题（非真题）</div><div class="s-value">${aiCount}</div><div class="s-sub">参数化原创 · 已标“非真题”</div></div>
+      <div class="stat-card accent"><div class="s-label">${icon('book')} 题库总量</div><div class="s-value">${total}</div><div class="s-sub">高考真题 + 模拟压轴题 · 10 个知识点</div></div>
+      <div class="stat-card"><div class="s-label">${icon('flag')} 高考真题</div><div class="s-value">${realCount}</div><div class="s-sub">2016–2026 · 附来源链接</div></div>
+      <div class="stat-card"><div class="s-label">${icon('zap')} 模拟压轴题</div><div class="s-value">${mockCount}</div><div class="s-sub">各地新高考模拟卷 · 附公开解析</div></div>
       <div class="stat-card"><div class="s-label">${icon('target')} 已做 / 平均分</div><div class="s-value">${seen.length}</div><div class="s-sub">${stats.count ? `有效判分 ${stats.count} 次 · 平均 ${stats.avgScore} 分` : '还没有练习记录'}</div></div>
     </section>
-    ${gapCallout}
+    ${sourceCallout}
     ${staticCallout}
 
     <div class="home-layout mt-16">
@@ -1053,7 +1047,9 @@ function questionCardHtml(q) {
   if (q.origin === 'ai_example' || q.ai_generated) {
     originNote = `<div class="callout warn q-note"><span class="c-ico">${icon('sparkles')}</span><div><strong>AI 生成题（非真题）：</strong>${esc(q.generation_note || '本题由 AI 原创生成，仅用于思路训练，不是各地模考/联考真题，请勿当作真题引用。')}</div></div>`;
   } else if (q.origin === 'real_exam') {
-    originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实公开试题：</strong>题干、答案与解析整理自公开可追溯来源${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。来源署名、整理说明与存疑之处见下方折叠说明。</div></div>`;
+    originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实高考真题：</strong>题干、答案与解析整理自公开可追溯来源${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。来源署名、整理说明与存疑之处见下方折叠说明。</div></div>`;
+  } else if (q.origin === 'mock_exam') {
+    originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实模拟压轴题（非 AI 生成）：</strong>取自各地新高考模拟卷（一模 / 二模 / 联考 / 调研 / 质检等）压轴题，据公开来源整理为 Markdown + LaTeX${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。来源与整理说明见下方折叠说明。</div></div>`;
   }
   const curation = q.curation_note ? `<details class="mt-12"><summary class="small muted" style="cursor:pointer">整理 / 来源说明（含人工校正与存疑标注）</summary><div class="small muted mt-8" style="line-height:1.75">${esc(q.curation_note)}</div></details>` : '';
   const metaCount = Number(q.methods_count) || 0;
@@ -1069,7 +1065,7 @@ function questionCardHtml(q) {
       <span>${esc(safeText(q.exam))}</span>
       <span>第 ${esc(safeText(q.number))} 题</span>
       ${srcUrl ? `<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>` : ''}
-      ${metaCount ? `<span class="muted">· 判分后展示 ${metaCount} 种${(q.origin === 'real_exam' || q.methods_limited) ? '参考解析' : '思路'}</span>` : ''}
+      ${metaCount ? `<span class="muted">· 判分后展示 ${metaCount} 种${(q.origin === 'real_exam' || q.origin === 'mock_exam' || q.methods_limited) ? '参考解析' : '思路'}</span>` : ''}
     </div>
     <div class="q-stem">${fmtMath(q.stem || '')}</div>
     ${opts}
@@ -2472,7 +2468,11 @@ function solutionHtml(sol, loading, error, retryBtnId) {
   }
   if (methods.length < 3) {
     if (limitedReal) {
-      html += `<div class="callout info mt-12"><span class="c-ico">${icon('info')}</span><div>本题为 2016–2026 高考真题精选：题库仅收录 ${methods.length} 种来自公开来源的完整解析（由开源作者独立推导，非官方标准答案），不自动用 AI 补写“多种思路”，以免混淆来源；如需更多解法，可结合解析进一步思考。</div></div>`;
+      const isMock = sol.origin === 'mock_exam';
+      const limitNote = isMock
+        ? `本题为各地新高考模拟卷压轴题（公开来源）：题库仅收录 ${methods.length} 种公开参考答案与解析，不自动用 AI 补写“多种思路”，以免混淆来源；如需更多解法，可结合解析进一步思考。`
+        : `本题为 2016–2026 高考真题精选：题库仅收录 ${methods.length} 种来自公开来源的完整解析（由开源作者独立推导，非官方标准答案），不自动用 AI 补写“多种思路”，以免混淆来源；如需更多解法，可结合解析进一步思考。`;
+      html += `<div class="callout info mt-12"><span class="c-ico">${icon('info')}</span><div>${limitNote}</div></div>`;
     } else {
       html += `<div class="callout warn mt-12"><span class="c-ico">${icon('info')}</span><div>本题目前只有 ${methods.length} 种方法。${hasAI ? '' : '可点击上方“重试加载 / 补充方法”尝试让 AI 补充（补充的方法会标“AI 补充”）。'}</div></div>`;
     }

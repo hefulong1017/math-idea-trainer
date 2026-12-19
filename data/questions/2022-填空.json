@@ -1,723 +1,723 @@
 [
-  {
-    "id": "gk-2022-sh-11",
-    "year": 2022,
-    "region": "上海",
-    "exam": "2022 年上海高考数学",
-    "number": "11",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量"
+ {
+  "id": "gk-2022-sh-11",
+  "year": 2022,
+  "region": "上海",
+  "exam": "2022 年上海高考数学",
+  "number": "11",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量"
+  ],
+  "stem": "已知平面非零向量 $\\boldsymbol a$、$\\boldsymbol b$、$\\boldsymbol c$ 的模均为 $\\lambda$，若 $\\boldsymbol a\\cdot\\boldsymbol b=0$，$\\boldsymbol a\\cdot\\boldsymbol c=2$，$\\boldsymbol b\\cdot\\boldsymbol c=1$，则 $\\lambda=$______。",
+  "options": [],
+  "answer": "$\\sqrt[4]5$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设 $\\boldsymbol a,\\boldsymbol b,\\boldsymbol c$ 的 Gram 矩阵\n$$G=\\begin{bmatrix}\\lambda^2&0&2\\\\0&\\lambda^2&1\\\\2&1&\\lambda^2\\end{bmatrix}.$$\n由 $G$ 半正定，$\\det G\\geqslant0$：\n$$\\det G=\\lambda^2(\\lambda^4-1)-4\\lambda^2=\\lambda^2(\\lambda^4-5)\\geqslant0\\Longrightarrow\\lambda^4\\geqslant5 .$$\n故 $\\lambda$ 的最小值为 $\\sqrt[4]5$，即 $\\lambda=\\sqrt[4]5$。"
     ],
-    "stem": "已知平面非零向量 $\\boldsymbol a$、$\\boldsymbol b$、$\\boldsymbol c$ 的模均为 $\\lambda$，若 $\\boldsymbol a\\cdot\\boldsymbol b=0$，$\\boldsymbol a\\cdot\\boldsymbol c=2$，$\\boldsymbol b\\cdot\\boldsymbol c=1$，则 $\\lambda=$______。",
-    "options": [],
-    "answer": "$\\sqrt[4]5$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设 $\\boldsymbol a,\\boldsymbol b,\\boldsymbol c$ 的 Gram 矩阵\n$$G=\\begin{bmatrix}\\lambda^2&0&2\\\\0&\\lambda^2&1\\\\2&1&\\lambda^2\\end{bmatrix}.$$\n由 $G$ 半正定，$\\det G\\geqslant0$：\n$$\\det G=\\lambda^2(\\lambda^4-1)-4\\lambda^2=\\lambda^2(\\lambda^4-5)\\geqslant0\\Longrightarrow\\lambda^4\\geqslant5 .$$\n故 $\\lambda$ 的最小值为 $\\sqrt[4]5$，即 $\\lambda=\\sqrt[4]5$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-sh-12",
+  "year": 2022,
+  "region": "上海",
+  "exam": "2022 年上海高考数学",
+  "number": "12",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $y=f(x)$ 定义域为 $[0,+\\infty)$，值域为 $A$，且对定义域中任意实数 $x$ 均成立 $f(x)=f\\left(\\dfrac1{x+1}\\right)$。若 $\\{y\\mid y=f(x),\\ x\\in[0,a]\\}=A$，则实数 $a$ 的取值范围是______。",
+  "options": [],
+  "answer": "$\\left[\\dfrac{\\sqrt5-1}2,+\\infty\\right)$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设 $T(x)=\\dfrac1{x+1}$，条件为 $f(x)=f(T(x))$ 对 $x\\geqslant0$ 成立，且 $T(x)\\in(0,1]$。",
+     "记 $\\alpha=\\dfrac{\\sqrt5-1}2$，它是 $T(x)=x$ 的正根。若 $a\\geqslant\\alpha$，则对任意 $x>a$，$T(x)<T(a)\\leqslant a$，故 $x$ 的函数值可由 $[0,a]$ 中点代表；又 $[0,a]$ 本身在定义域内，故值域等于 $A$。",
+     "若 $0<a<\\alpha$，取 $x=a+\\varepsilon$ 充分小，则 $T(x)>a$，且迭代 $T^k(x)$ 仍大于 $a$（因 $T$ 在 $(a,\\alpha)$ 上大于 $a$），这些点的函数值不能由 $[0,a]$ 代表，故值域不等于 $A$。",
+     "所以\n$$a\\in\\left[\\frac{\\sqrt5-1}2,+\\infty\\right).$$"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-sh-12",
-    "year": 2022,
-    "region": "上海",
-    "exam": "2022 年上海高考数学",
-    "number": "12",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-bj-14",
+  "year": 2022,
+  "region": "北京",
+  "exam": "2022 年北京高考数学",
+  "number": "14",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "不等式"
+  ],
+  "stem": "设函数 $f(x)=\\begin{cases}-ax+1,&x<a,\\\\ (x-2)^2,&x\\geqslant a.\\end{cases}$ 若 $f(x)$ 存在最小值，则 $a$ 的一个取值为______；$a$ 的最大值为______。",
+  "options": [],
+  "answer": "$a$ 的一个取值为 $0$（任意 $a\\in[0,1]$ 均可）；$a$ 的最大值为 $1$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$x<a$ 时 $f=-ax+1$；$x\\geqslant a$ 时 $f=(x-2)^2$。",
+     "若 $a<0$，$x\\to-\\infty$ 时 $-ax\\to-\\infty$，无最小值。故 $a\\geqslant0$。",
+     "当 $0\\leqslant a\\leqslant1$ 时，右段最小值 $0$（在 $x=2$ 处），左段取值 $>1-a^2\\geqslant0$，故最小值为 $0$。当 $a>1$ 时，左段趋于 $1-a^2<0$ 且不取到，右段最小值 $(a-2)^2$（$a>2$）或不小于0（$1<a\\leqslant2$），均大于 $1-a^2$，无最小值。",
+     "故 $a\\in[0,1]$，一个取值为 $0$，最大值为 $1$。"
     ],
-    "stem": "设函数 $y=f(x)$ 定义域为 $[0,+\\infty)$，值域为 $A$，且对定义域中任意实数 $x$ 均成立 $f(x)=f\\left(\\dfrac1{x+1}\\right)$。若 $\\{y\\mid y=f(x),\\ x\\in[0,a]\\}=A$，则实数 $a$ 的取值范围是______。",
-    "options": [],
-    "answer": "$\\left[\\dfrac{\\sqrt5-1}2,+\\infty\\right)$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设 $T(x)=\\dfrac1{x+1}$，条件为 $f(x)=f(T(x))$ 对 $x\\geqslant0$ 成立，且 $T(x)\\in(0,1]$。",
-          "记 $\\alpha=\\dfrac{\\sqrt5-1}2$，它是 $T(x)=x$ 的正根。若 $a\\geqslant\\alpha$，则对任意 $x>a$，$T(x)<T(a)\\leqslant a$，故 $x$ 的函数值可由 $[0,a]$ 中点代表；又 $[0,a]$ 本身在定义域内，故值域等于 $A$。",
-          "若 $0<a<\\alpha$，取 $x=a+\\varepsilon$ 充分小，则 $T(x)>a$，且迭代 $T^k(x)$ 仍大于 $a$（因 $T$ 在 $(a,\\alpha)$ 上大于 $a$），这些点的函数值不能由 $[0,a]$ 代表，故值域不等于 $A$。",
-          "所以\n$$a\\in\\left[\\frac{\\sqrt5-1}2,+\\infty\\right).$$"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-tj-14",
+  "year": 2022,
+  "region": "天津",
+  "exam": "2022 年天津高考数学",
+  "number": "14",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量"
+  ],
+  "stem": "在 $\\triangle ABC$ 中，点 $D$ 为 $AC$ 的中点，点 $E$ 满足 $\\overrightarrow{CB}=2\\overrightarrow{BE}$。记 $\\overrightarrow{CA}=\\boldsymbol a$，$\\overrightarrow{CB}=\\boldsymbol b$，用 $\\boldsymbol a$、$\\boldsymbol b$ 表示 $\\overrightarrow{DE}=$______；若 $AB\\perp DE$，则 $\\angle ACB$ 的最大值为______。",
+  "options": [],
+  "answer": "$\\overrightarrow{DE}=\\dfrac{3\\boldsymbol b-\\boldsymbol a}2$；$\\angle ACB$ 的最大值为 $\\dfrac\\pi6$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "取 $C$ 为原点，$\\overrightarrow{CA}=\\boldsymbol a$，$\\overrightarrow{CB}=\\boldsymbol b$。$D$ 为 $AC$ 中点，故 $\\overrightarrow{CD}=\\dfrac{\\boldsymbol a}2$。",
+     "由 $\\overrightarrow{CB}=2\\overrightarrow{BE}$ 得 $\\overrightarrow{BE}=\\dfrac{\\boldsymbol b}2$，故\n$$\\overrightarrow{CE}=\\overrightarrow{CB}+\\overrightarrow{BE}=\\frac{3\\boldsymbol b}2 .$$\n于是\n$$\\overrightarrow{DE}=\\overrightarrow{CE}-\\overrightarrow{CD}=\\frac{3\\boldsymbol b-\\boldsymbol a}2 .$$",
+     "$AB\\perp DE$：\n$$(\\boldsymbol b-\\boldsymbol a)\\cdot(3\\boldsymbol b-\\boldsymbol a)=0\n\\Longrightarrow3|\\boldsymbol b|^2-4\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol a|^2=0 .$$\n记 $|\\boldsymbol a|=a_0$，$|\\boldsymbol b|=b_0$，夹角 $\\theta$：\n$$4a_0b_0\\cos\\theta=3b_0^2+a_0^2\\geqslant2\\sqrt3a_0b_0,$$\n故 $\\cos\\theta\\geqslant\\dfrac{\\sqrt3}2$，$\\theta\\leqslant\\dfrac\\pi6$。最大值为 $\\dfrac\\pi6$。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-bj-14",
-    "year": 2022,
-    "region": "北京",
-    "exam": "2022 年北京高考数学",
-    "number": "14",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "不等式"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-bj-15",
+  "year": 2022,
+  "region": "北京",
+  "exam": "2022 年北京高考数学",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，其前 $n$ 项和 $S_n$ 满足 $a_n\\cdot S_n=9\\ (n=1,2,\\cdots)$。给出下列四个结论： ① $\\{a_n\\}$ 的第 $2$ 项小于 $3$；② $\\{a_n\\}$ 为等比数列；③ $\\{a_n\\}$ 为递减数列；④ $\\{a_n\\}$ 中存在小于 $\\dfrac1{100}$ 的项。 其中所有正确结论的序号是______。",
+  "options": [],
+  "answer": "①③④。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$n=1$：$a_1^2=9\\Rightarrow a_1=3$。",
+     "$n=2$：$a_2(3+a_2)=9\\Rightarrow a_2=\\dfrac{3(\\sqrt5-1)}2\\approx1.854<3$，①正确。",
+     "若等比，公比 $q=\\dfrac{a_2}{a_1}=\\dfrac{\\sqrt5-1}2$。检验 $n=3$：设 $a_3=3q^2$，则 $S_3=3(1+q+q^2)$，$a_3S_3=9q^2(1+q+q^2)\\ne9$（$q^2(1+q+q^2)\\approx0.382\\times1.618\\approx0.618\\ne1$），故②错误。",
+     "由 $a_nS_n=9$ 与 $S_n>S_{n-1}$ 可得 $a_n=\\dfrac9{S_n}<\\dfrac9{S_{n-1}}=a_{n-1}$，故递减，③正确。",
+     "因 $S_n$ 递增且 $a_n=\\dfrac9{S_n}$，若 $S_n\\to L<+\\infty$，则 $a_n\\to9/L>0$，与 $S_n$ 收敛时 $a_n\\to0$ 矛盾，故 $S_n\\to+\\infty$，$a_n\\to0$，存在 $a_n<\\dfrac1{100}$，④正确。",
+     "故正确结论为 ①③④。"
     ],
-    "stem": "设函数 $f(x)=\\begin{cases}-ax+1,&x<a,\\\\ (x-2)^2,&x\\geqslant a.\\end{cases}$ 若 $f(x)$ 存在最小值，则 $a$ 的一个取值为______；$a$ 的最大值为______。",
-    "options": [],
-    "answer": "$a$ 的一个取值为 $0$（任意 $a\\in[0,1]$ 均可）；$a$ 的最大值为 $1$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$x<a$ 时 $f=-ax+1$；$x\\geqslant a$ 时 $f=(x-2)^2$。",
-          "若 $a<0$，$x\\to-\\infty$ 时 $-ax\\to-\\infty$，无最小值。故 $a\\geqslant0$。",
-          "当 $0\\leqslant a\\leqslant1$ 时，右段最小值 $0$（在 $x=2$ 处），左段取值 $>1-a^2\\geqslant0$，故最小值为 $0$。当 $a>1$ 时，左段趋于 $1-a^2<0$ 且不取到，右段最小值 $(a-2)^2$（$a>2$）或不小于0（$1<a\\leqslant2$），均大于 $1-a^2$，无最小值。",
-          "故 $a\\in[0,1]$，一个取值为 $0$，最大值为 $1$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jial-15",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷理科高考数学真题",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "概率与统计"
+  ],
+  "stem": "从正方体的 8 个顶点中任选 4 个，则这 4 个点在同一个平面的概率为________。 <!-- PDF第1页；纸面第1161页 -->",
+  "options": [],
+  "answer": "$\\dfrac6{35}$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "从 8 个顶点中取 4 个共有 $\\binom84=70$ 种。共面四点形成的平面有两类：正方体的 6 个面各含 4 个顶点；另有 6 个过相对棱的对角平面各含 4 个顶点。故有利情形为 $12$ 种，概率\n\\[\n\\frac{12}{70}=\\frac6{35}.\n\\]"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-tj-14",
-    "year": 2022,
-    "region": "天津",
-    "exam": "2022 年天津高考数学",
-    "number": "14",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jiaw-15",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷文科高考数学真题",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "记双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,b>0)$ 的离心率为 $e$，写出满足条件“直线 $y=2x$ 与 $C$ 无公共点”的 $e$ 的一个值________。 <!-- pdf_page: 1; printed_page: 1163 -->",
+  "options": [],
+  "answer": "例如 $e=2$；可取范围为 $1<e\\leq\\sqrt5$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "令 $y=2x$ 代入双曲线得 $x^2(1/a^2-4/b^2)=1$。无实数解要求 $1/a^2-4/b^2\\leq0$，即 $b^2\\leq4a^2$。由于 $e^2=1+b^2/a^2$，可取 $1<e\\leq\\sqrt5$ 中任意值，例如 $e=2$。",
+     "<!-- pdf_page: 1; printed_page: 1163 -->"
     ],
-    "stem": "在 $\\triangle ABC$ 中，点 $D$ 为 $AC$ 的中点，点 $E$ 满足 $\\overrightarrow{CB}=2\\overrightarrow{BE}$。记 $\\overrightarrow{CA}=\\boldsymbol a$，$\\overrightarrow{CB}=\\boldsymbol b$，用 $\\boldsymbol a$、$\\boldsymbol b$ 表示 $\\overrightarrow{DE}=$______；若 $AB\\perp DE$，则 $\\angle ACB$ 的最大值为______。",
-    "options": [],
-    "answer": "$\\overrightarrow{DE}=\\dfrac{3\\boldsymbol b-\\boldsymbol a}2$；$\\angle ACB$ 的最大值为 $\\dfrac\\pi6$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "取 $C$ 为原点，$\\overrightarrow{CA}=\\boldsymbol a$，$\\overrightarrow{CB}=\\boldsymbol b$。$D$ 为 $AC$ 中点，故 $\\overrightarrow{CD}=\\dfrac{\\boldsymbol a}2$。",
-          "由 $\\overrightarrow{CB}=2\\overrightarrow{BE}$ 得 $\\overrightarrow{BE}=\\dfrac{\\boldsymbol b}2$，故\n$$\\overrightarrow{CE}=\\overrightarrow{CB}+\\overrightarrow{BE}=\\frac{3\\boldsymbol b}2 .$$\n于是\n$$\\overrightarrow{DE}=\\overrightarrow{CE}-\\overrightarrow{CD}=\\frac{3\\boldsymbol b-\\boldsymbol a}2 .$$",
-          "$AB\\perp DE$：\n$$(\\boldsymbol b-\\boldsymbol a)\\cdot(3\\boldsymbol b-\\boldsymbol a)=0\n\\Longrightarrow3|\\boldsymbol b|^2-4\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol a|^2=0 .$$\n记 $|\\boldsymbol a|=a_0$，$|\\boldsymbol b|=b_0$，夹角 $\\theta$：\n$$4a_0b_0\\cos\\theta=3b_0^2+a_0^2\\geqslant2\\sqrt3a_0b_0,$$\n故 $\\cos\\theta\\geqslant\\dfrac{\\sqrt3}2$，$\\theta\\leqslant\\dfrac\\pi6$。最大值为 $\\dfrac\\pi6$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-tj-15",
+  "year": 2022,
+  "region": "天津",
+  "exam": "2022 年天津高考数学",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设 $a\\in\\mathbf R$。对任意实数 $x$，用 $f(x)$ 表示 $|x|-2$，$x^2-ax+3a-5$ 中的较小者。若函数 $f(x)$ 至少有 $3$ 个零点，则 $a$ 的取值范围为______。",
+  "options": [],
+  "answer": "$[10,+\\infty)$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$f(x)=\\min\\{|x|-2,\\ h(x)\\}$，其中 $h(x)=x^2-ax+3a-5$。$x_0$ 是 $f$ 的零点当且仅当 $x_0$ 是 $|x|-2$ 或 $h(x)$ 的零点，且另一函数在 $x_0$ 处非负。",
+     "先看 $|x|-2$ 的零点 $\\pm2$。$\\pm2$ 同时成为 $f$ 的零点需\n$$h(2)=a-1\\geqslant0,\\qquad h(-2)=5a-1\\geqslant0,$$\n即 $a\\geqslant1$。",
+     "再看 $h$ 的零点。判别式\n$$\\Delta=a^2-12a+20=(a-2)(a-10).$$",
+     "（i）$a>10$ 时 $\\Delta>0$，两根为\n$$r_{1,2}=\\frac{a\\pm\\sqrt{(a-2)(a-10)}}2 .$$\n因 $(a-2)(a-10)=(a-6)^2-16<(a-6)^2$（$a>10$），故 $\\sqrt\\Delta<a-6$，于是\n$$r_1>\\frac{a-(a-6)}2=3,\\qquad r_2>r_1>3 .$$\n两根均满足 $|x|\\geqslant2$，都是 $f$ 的零点；又 $a>10>1$，$\\pm2$ 也是零点，故零点数至少 $4$。",
+     "（ii）$a=10$ 时 $h=(x-5)^2$，零点 $x=5$，且 $|5|-2=3>0$，故 $5$ 是 $f$ 的零点；又 $h(\\pm2)=9\\geqslant0$，$\\pm2$ 也是零点，零点数为 $3$。",
+     "（iii）$a<10$ 时，若 $2<a<10$，则 $\\Delta<0$，$h$ 无零点，$f$ 只有 $\\pm2$ 两个零点。若 $a\\leqslant2$，则 $h$ 的根为 $r_{1,2}$。当 $1<a\\leqslant2$ 时 $r_2=\\dfrac{a+\\sqrt\\Delta}2<2$（因 $\\Delta<(4-a)^2$），$r_1<r_2<2$，两根均不在 $|x|\\geqslant2$ 内；当 $a\\leqslant1$ 时，$r_2\\geqslant2$ 或 $r_1\\leqslant-2$ 至多给出两个零点，且此时 $x=2$ 或 $x=-2$ 中至少一个不再是零点，总数仍不超过 $2$。故 $a<10$ 时零点数不超过 $2$。",
+     "综上，$f(x)$ 至少有 $3$ 个零点当且仅当 $a\\geqslant10$，即\n$$a\\in[10,+\\infty).$$"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-bj-15",
-    "year": 2022,
-    "region": "北京",
-    "exam": "2022 年北京高考数学",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "数列"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-15",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "解析几何"
+  ],
+  "stem": "若曲线 $y=(x+a)\\mathrm e^{x}$ 有两条过坐标原点的切线，则 $a$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
+  "options": [],
+  "answer": "$(-\\infty,-4)\\cup(0,+\\infty)$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，写出切线过原点的条件。\n\n设切点为 $\\left(t,\\ (t+a)\\mathrm e^{t}\\right)$。\n\n求导：\n$$y'=\\mathrm e^{x}+(x+a)\\mathrm e^{x}=(x+a+1)\\mathrm e^{x}$$\n\n切线斜率 $=(t+a+1)\\mathrm e^{t}$。\n\n另一方面，切线过原点，斜率也等于\"切点与原点连线的斜率\"：\n$$\\frac{(t+a)\\mathrm e^{t}-0}{t-0}=(t+a+1)\\mathrm e^{t}$$",
+     "约去 $\\mathrm e^{t}>0$，两边乘 $t$：\n$$t+a=t(t+a+1)=t^{2}+at+t$$\n\n整理：\n$$a-at=t^{2}\\ \\Longrightarrow\\ a(1-t)=t^{2}$$\n\n\"有两条切线\"等价于该方程关于 $t$ 有两个不同的实数解。\n\n第二步，分离参数并研究函数。\n\n当 $t\\ne1$ 时：\n$$a=\\frac{t^{2}}{1-t}\\ \\overset{\\text{记}}{=}\\ h(t)$$\n\n（$t=1$ 时原方程为 $0=1$，无解，故可放心分离。）",
+     "$$h'(t)=\\frac{2t(1-t)+t^{2}}{(1-t)^{2}}=\\frac{2t-t^{2}}{(1-t)^{2}}=\\frac{t(2-t)}{(1-t)^{2}}$$\n\n分母恒正，符号由 $t(2-t)$ 决定：",
+     "$t$ ｜ $(-\\infty,0)$ ｜ $0$ ｜ $(0,1)$ ｜ $1$ ｜ $(1,2)$ ｜ $2$ ｜ $(2,+\\infty)$\n$h'$ ｜ $-$ ｜ $0$ ｜ $+$ ｜ 无定义 ｜ $+$ ｜ $0$ ｜ $-$\n$h$ ｜ 减 ｜ 极小 $0$ ｜ 增 ｜ 断点 ｜ 增 ｜ 极大 $-4$ ｜ 减\n\n关键值：$h(0)=0$，$h(2)=\\dfrac4{1-2}=-4$。",
+     "极限行为：\n$t\\to-\\infty$：$h(t)\\approx\\dfrac{t^{2}}{-t}=-t\\to+\\infty$\n$t\\to1^{-}$：分母 $\\to0^{+}$，$h\\to+\\infty$\n$t\\to1^{+}$：分母 $\\to0^{-}$，$h\\to-\\infty$\n$t\\to+\\infty$：$h\\approx-t\\to-\\infty$\n\n第三步，数解的个数。",
+     "左分支（$t<1$）：从 $+\\infty$ 减到 $h(0)=0$，再增回 $+\\infty$，值域为 $[0,+\\infty)$。\n$a>0$：两个解\n$a=0$：一个解（$t=0$）\n$a<0$：无解\n\n右分支（$t>1$）：从 $-\\infty$ 增到 $h(2)=-4$，再减回 $-\\infty$，值域为 $(-\\infty,-4]$。\n$a<-4$：两个解\n$a=-4$：一个解（$t=2$）\n$a>-4$：无解",
+     "恰好两条切线（两个不同的 $t$）：\n$$a>0\\quad\\text{或}\\quad a<-4$$\n方法总结：\"过某点的切线条数\"问题的标准流程是——① 设切点参数 $t$，用\"两种方式表示斜率\"列出关于 $t$ 的方程；② 分离参数 $a=h(t)$；③ 画出 $h$ 的完整图象（含极值、断点、极限），数水平线 $y=a$ 与曲线的交点个数。第③步中断点两侧要分开讨论，这是本题的关键。"
     ],
-    "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，其前 $n$ 项和 $S_n$ 满足 $a_n\\cdot S_n=9\\ (n=1,2,\\cdots)$。给出下列四个结论： ① $\\{a_n\\}$ 的第 $2$ 项小于 $3$；② $\\{a_n\\}$ 为等比数列；③ $\\{a_n\\}$ 为递减数列；④ $\\{a_n\\}$ 中存在小于 $\\dfrac1{100}$ 的项。 其中所有正确结论的序号是______。",
-    "options": [],
-    "answer": "①③④。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$n=1$：$a_1^2=9\\Rightarrow a_1=3$。",
-          "$n=2$：$a_2(3+a_2)=9\\Rightarrow a_2=\\dfrac{3(\\sqrt5-1)}2\\approx1.854<3$，①正确。",
-          "若等比，公比 $q=\\dfrac{a_2}{a_1}=\\dfrac{\\sqrt5-1}2$。检验 $n=3$：设 $a_3=3q^2$，则 $S_3=3(1+q+q^2)$，$a_3S_3=9q^2(1+q+q^2)\\ne9$（$q^2(1+q+q^2)\\approx0.382\\times1.618\\approx0.618\\ne1$），故②错误。",
-          "由 $a_nS_n=9$ 与 $S_n>S_{n-1}$ 可得 $a_n=\\dfrac9{S_n}<\\dfrac9{S_{n-1}}=a_{n-1}$，故递减，③正确。",
-          "因 $S_n$ 递增且 $a_n=\\dfrac9{S_n}$，若 $S_n\\to L<+\\infty$，则 $a_n\\to9/L>0$，与 $S_n$ 收敛时 $a_n\\to0$ 矛盾，故 $S_n\\to+\\infty$，$a_n\\to0$，存在 $a_n<\\dfrac1{100}$，④正确。",
-          "故正确结论为 ①③④。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-15",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "设点 $A(-2,3)$，$B(0,a)$，若直线 $AB$ 关于 $y=a$ 对称的直线与圆 $(x+3)^{2}+(y+2)^{2}=1$ 有公共点，则 $a$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
+  "options": [],
+  "answer": "$\\left[\\dfrac13,\\dfrac32\\right]$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，求出对称后的直线。\n\n对称轴是水平线 $y=a$。\n\n$B(0,a)$ 在对称轴上，对称后不动，仍是 $B(0,a)$；\n$A(-2,3)$ 的对称点：横坐标不变，纵坐标满足\"到 $y=a$ 距离相等且异侧\"，即 $y_{A'}=2a-3$，故\n $$A'(-2,\\ 2a-3)$$\n\n对称后的直线就是过 $A'$ 与 $B$ 的直线。\n\n第二步，写出该直线的方程。",
+     "斜率：\n$$k=\\frac{a-(2a-3)}{0-(-2)}=\\frac{3-a}2$$\n\n（分母恒为 $2\\ne0$，所以这条直线永远不是竖直线，无需讨论。）\n\n由点斜式（过 $B(0,a)$）：\n$$y=\\frac{3-a}2x+a$$\n\n整理成一般式（两边乘 $2$ 后移项）：\n$$(3-a)x-2y+2a=0$$\n\n第三步，\"有公共点\"化为圆心到直线的距离条件。",
+     "圆心 $(-3,-2)$，半径 $r=1$。直线与圆有公共点（相交或相切）等价于\n$$d=\\frac{|(3-a)(-3)-2\\times(-2)+2a|}{\\sqrt{(3-a)^{2}+(-2)^{2}}}\\le1$$\n\n先化简分子：\n$$(3-a)(-3)+4+2a=-9+3a+4+2a=5a-5=5(a-1)$$\n\n$$d=\\frac{5|a-1|}{\\sqrt{(a-3)^{2}+4}}\\le1$$\n\n第四步，去分母求解。",
+     "两边非负，可平方：\n$$25(a-1)^{2}\\le(a-3)^{2}+4$$\n\n$$25a^{2}-50a+25\\le a^{2}-6a+9+4$$\n\n$$24a^{2}-44a+12\\le0$$\n\n同除 $4$：\n$$6a^{2}-11a+3\\le0$$\n\n因式分解（$6\\times3=18$，凑 $-9$ 与 $-2$）：\n$$(3a-1)(2a-3)\\le0$$\n\n$$\\frac13\\le a\\le\\frac32$$",
+     "数值验证：在 $[-3,4]$ 上以步长 $10^{-5}$ 扫描 $a$，满足 $d\\le1$ 的 $a$ 恰好落在 $[0.33334,\\ 1.5]$ 内 ✓（下端 $0.33334$ 即 $\\dfrac13$ 的离散化）\n本题的三个易错处：\n1. 只反射一个点就够了——$B$ 在对称轴上是不动点，很多人把两个点都反射，结果 $B$ 被错误地搬到 $(0,a)$ 的\"对称位置\"$(0,a)$……虽然结果相同，但若把 $B$ 误认为要变，容易顺手写错。先判断哪些点在轴上。\n2. \"有公共点\"是 $d\\le r$，不是 $d<r$——相切也算有公共点，端点 $\\dfrac13$ 与 $\\dfrac32$ 必须闭。\n3. 分子的绝对值不能提前去掉——$5(a-1)$ 在 $a<1$ 时为负，平方后才安全。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jial-15",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷理科高考数学真题",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "概率与统计"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yil-15",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷（理科）高考数学真题",
+  "number": "15",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "三角与解三角形"
+  ],
+  "stem": "记函数 $f(x)=\\cos(\\omega x+\\varphi)$（$\\omega>0,0<\\varphi<\\pi$）的最小正周期为 $T$。若 $f(T)=\\dfrac{\\sqrt3}{2}$，$x=\\dfrac\\pi9$ 为 $f(x)$ 的零点，则 $\\omega$ 的最小值为 ______。 页码：PDF 第 1 页 / 纸面第 1165 页。",
+  "options": [],
+  "answer": "$3$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "$f(T)=\\cos(\\omega T+\\varphi)=\\cos\\varphi=\\sqrt3/2$，由 $0<\\varphi<\\pi$ 得 $\\varphi=\\pi/6$。零点条件要求\n$$\n\\omega\\frac\\pi9+\\frac\\pi6=\\frac\\pi2+k\\pi,\n$$\n即 $\\omega=3+9k$。最小正值取 $k=0$，为 $3$。"
     ],
-    "stem": "从正方体的 8 个顶点中任选 4 个，则这 4 个点在同一个平面的概率为________。 <!-- PDF第1页；纸面第1161页 -->",
-    "options": [],
-    "answer": "$\\dfrac6{35}$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "从 8 个顶点中取 4 个共有 $\\binom84=70$ 种。共面四点形成的平面有两类：正方体的 6 个面各含 4 个顶点；另有 6 个过相对棱的对角平面各含 4 个顶点。故有利情形为 $12$ 种，概率\n\\[\n\\frac{12}{70}=\\frac6{35}.\n\\]"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jial-16",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷理科高考数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知 $\\triangle ABC$ 中，点 $D$ 在边 $BC$ 上，$\\angle ADB=120^\\circ$，$AD=2$，$CD=2BD$。当 $\\dfrac{AC}{AB}$ 取得最小值时，$BD=$________。",
+  "options": [],
+  "answer": "$\\sqrt3-1$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "令 $BD=x>0$，则 $CD=2x$、$BC=3x$。由余弦定理\n\\[\nAB^2=AD^2+BD^2-2AD\\cdot BD\\cos120^\\circ=x^2+2x+4,\n\\]\n\\[\nAC^2=AD^2+CD^2-2AD\\cdot CD\\cos60^\\circ=4x^2-4x+4.\n\\]\n因此\n\\[\n\\left(\\frac{AC}{AB}\\right)^2=\\frac{4x^2-4x+4}{x^2+2x+4},\\qquad\n\\frac{d}{dx}\\left(\\frac{AC}{AB}\\right)^2=\\frac{12(x^2+2x-2)}{(x^2+2x+4)^2}.\n\\]\n在 $x>0$ 上唯一驻点为 $x=\\sqrt3-1$；函数先减后增，故该点取最小值，$BD=\\sqrt3-1$。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jiaw-15",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷文科高考数学真题",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-jiaw-16",
+  "year": 2022,
+  "region": "全国甲卷",
+  "exam": "2022 年全国甲卷文科高考数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知 $\\triangle ABC$ 中，点 $D$ 在边 $BC$ 上，$\\angle ADB=120^\\circ$，$AD=2$，$CD=2BD$。当 $\\dfrac{AC}{AB}$ 取得最小值时，$BD=$________。 <!-- pdf_page: 1; printed_page: 1163 -->",
+  "options": [],
+  "answer": "$BD=\\sqrt3-1$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "令 $BD=x>0$，则 $CD=2x$。由余弦定理，\n$$AB^2=x^2+4+2x,\\qquad AC^2=4x^2-4x+4.$$\n所以\n$$\\left(\\frac{AC}{AB}\\right)^2\n=\\frac{4(x^2-x+1)}{x^2+2x+4}.$$\n求导后导数符号由 $x^2+2x-2$ 决定；正根为 $x=\\sqrt3-1$，函数先减后增，最小值在此取得，故 $BD=\\sqrt3-1$。",
+     "<!-- pdf_page: 1; printed_page: 1163 -->"
     ],
-    "stem": "记双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,b>0)$ 的离心率为 $e$，写出满足条件“直线 $y=2x$ 与 $C$ 无公共点”的 $e$ 的一个值________。 <!-- pdf_page: 1; printed_page: 1163 -->",
-    "options": [],
-    "answer": "例如 $e=2$；可取范围为 $1<e\\leq\\sqrt5$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "令 $y=2x$ 代入双曲线得 $x^2(1/a^2-4/b^2)=1$。无实数解要求 $1/a^2-4/b^2\\leq0$，即 $b^2\\leq4a^2$。由于 $e^2=1+b^2/a^2$，可取 $1<e\\leq\\sqrt5$ 中任意值，例如 $e=2$。",
-          "<!-- pdf_page: 1; printed_page: 1163 -->"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg1-16",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考 I 卷数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C:\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1\\ (a>b>0)$，$C$ 的上顶点为 $A$，两个焦点为 $F_1$，$F_2$，离心率为 $\\dfrac12$。过 $F_1$ 且垂直于 $AF_2$ 的直线与 $C$ 交于 $D$，$E$ 两点，$|DE|=6$，则 $\\triangle ADE$ 的周长是 \\_\\_\\_\\_\\_\\_．",
+  "options": [],
+  "answer": "$13$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，挖掘 $e=\\dfrac12$ 隐含的几何关系（本题的题眼）。\n\n由 $e=\\dfrac ca=\\dfrac12$ 得\n$$a=2c$$\n\n上顶点到焦点的距离恒为 $a$（因为 $\\sqrt{b^{2}+c^{2}}=\\sqrt{a^{2}-c^{2}+c^{2}}=a$）：\n$$\\left|AF_1\\right|=\\left|AF_2\\right|=a$$\n\n而两焦点间距：\n$$\\left|F_1F_2\\right|=2c=a$$\n\n于是\n$$\\left|F_1A\\right|=\\left|F_1F_2\\right|=a$$\n\n即 $\\triangle AF_1F_2$ 是以 $F_1$ 为顶点的等腰三角形！",
+     "第二步，识别出 $DE$ 是垂直平分线。\n\n等腰三角形中，过顶点 $F_1$ 且垂直于底边 $AF_2$ 的直线，正是底边 $AF_2$ 的垂直平分线。\n\n题目所给的直线正是\"过 $F_1$ 且垂直于 $AF_2$\"，所以直线 $DE$ 就是 $AF_2$ 的垂直平分线。\n\n关键推论：$DE$ 上的任意一点到 $A$ 和 $F_2$ 的距离相等，故\n$$|DA|=\\left|DF_2\\right|,\\qquad |EA|=\\left|EF_2\\right|$$\n\n第三步，用椭圆定义算周长。\n\n注意 $D$、$E$ 都在直线 $DE$ 上，且该直线过 $F_1$，故\n$$|DE|=\\left|DF_1\\right|+\\left|EF_1\\right|$$",
+     "（$F_1$ 在弦 $DE$ 内部。）\n\n于是\n$$\\begin{aligned}\n\\text{周长}&=|DA|+|EA|+|DE|\\\\\n&=\\left|DF_2\\right|+\\left|EF_2\\right|+\\left|DF_1\\right|+\\left|EF_1\\right|\\\\\n&=\\underbrace{\\left(\\left|DF_1\\right|+\\left|DF_2\\right|\\right)}_{=2a}+\\underbrace{\\left(\\left|EF_1\\right|+\\left|EF_2\\right|\\right)}_{=2a}\\\\\n&=4a\n\\end{aligned}$$",
+     "周长恒等于 $4a$，与 $|DE|$ 的具体数值无关！\n\n第四步，由 $|DE|=6$ 求 $a$。\n\n取 $a=2$（则 $c=1$、$b=\\sqrt3$）算出此时的弦长作为\"标尺\"：\n\n$A\\left(0,\\sqrt3\\right)$，$F_2(1,0)$，$k_{AF_2}=-\\sqrt3$，故 $DE$ 的斜率为 $\\dfrac1{\\sqrt3}$，过 $F_1(-1,0)$：\n$$y=\\frac1{\\sqrt3}(x+1)$$",
+     "代入 $\\dfrac{x^{2}}4+\\dfrac{y^{2}}3=1$，整理得\n$$13x^{2}+8x-32=0,\\qquad \\left|x_1-x_2\\right|=\\frac{\\sqrt{64+4\\times13\\times32}}{13}=\\frac{24\\sqrt3}{13}$$\n\n$$|DE|=\\sqrt{1+\\frac13}\\times\\frac{24\\sqrt3}{13}=\\frac2{\\sqrt3}\\times\\frac{24\\sqrt3}{13}=\\frac{48}{13}$$",
+     "由于椭圆的一切长度都与 $a$ 成正比：\n$$\\frac6{\\dfrac{48}{13}}=\\frac{13}8\\ \\Longrightarrow\\ a=2\\times\\frac{13}8=\\frac{13}4$$",
+     "第五步，得出答案。\n$$\\text{周长}=4a=4\\times\\frac{13}4=13$$\n方法总结：本题的精妙之处在于 $e=\\dfrac12$ 使得 $\\left|F_1A\\right|=\\left|F_1F_2\\right|$，从而\"垂线\"升格为\"垂直平分线\"，进而把 $|DA|$ 换成 $\\left|DF_2\\right|$，最终整个周长塌缩成 $4a$。遇到\"过焦点的垂线\"，先检查是否构成等腰三角形——这是解析几何中常见的隐藏结构。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-tj-15",
-    "year": 2022,
-    "region": "天津",
-    "exam": "2022 年天津高考数学",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
+    "pitfalls": [
+     "注意 $D$、$E$ 都在直线 $DE$ 上，且该直线过 $F_1$，故 $$|DE|=\\left|DF_1\\right|+\\left|EF_1\\right|$$"
     ],
-    "stem": "设 $a\\in\\mathbf R$。对任意实数 $x$，用 $f(x)$ 表示 $|x|-2$，$x^2-ax+3a-5$ 中的较小者。若函数 $f(x)$ 至少有 $3$ 个零点，则 $a$ 的取值范围为______。",
-    "options": [],
-    "answer": "$[10,+\\infty)$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$f(x)=\\min\\{|x|-2,\\ h(x)\\}$，其中 $h(x)=x^2-ax+3a-5$。$x_0$ 是 $f$ 的零点当且仅当 $x_0$ 是 $|x|-2$ 或 $h(x)$ 的零点，且另一函数在 $x_0$ 处非负。",
-          "先看 $|x|-2$ 的零点 $\\pm2$。$\\pm2$ 同时成为 $f$ 的零点需\n$$h(2)=a-1\\geqslant0,\\qquad h(-2)=5a-1\\geqslant0,$$\n即 $a\\geqslant1$。",
-          "再看 $h$ 的零点。判别式\n$$\\Delta=a^2-12a+20=(a-2)(a-10).$$",
-          "（i）$a>10$ 时 $\\Delta>0$，两根为\n$$r_{1,2}=\\frac{a\\pm\\sqrt{(a-2)(a-10)}}2 .$$\n因 $(a-2)(a-10)=(a-6)^2-16<(a-6)^2$（$a>10$），故 $\\sqrt\\Delta<a-6$，于是\n$$r_1>\\frac{a-(a-6)}2=3,\\qquad r_2>r_1>3 .$$\n两根均满足 $|x|\\geqslant2$，都是 $f$ 的零点；又 $a>10>1$，$\\pm2$ 也是零点，故零点数至少 $4$。",
-          "（ii）$a=10$ 时 $h=(x-5)^2$，零点 $x=5$，且 $|5|-2=3>0$，故 $5$ 是 $f$ 的零点；又 $h(\\pm2)=9\\geqslant0$，$\\pm2$ 也是零点，零点数为 $3$。",
-          "（iii）$a<10$ 时，若 $2<a<10$，则 $\\Delta<0$，$h$ 无零点，$f$ 只有 $\\pm2$ 两个零点。若 $a\\leqslant2$，则 $h$ 的根为 $r_{1,2}$。当 $1<a\\leqslant2$ 时 $r_2=\\dfrac{a+\\sqrt\\Delta}2<2$（因 $\\Delta<(4-a)^2$），$r_1<r_2<2$，两根均不在 $|x|\\geqslant2$ 内；当 $a\\leqslant1$ 时，$r_2\\geqslant2$ 或 $r_1\\leqslant-2$ 至多给出两个零点，且此时 $x=2$ 或 $x=-2$ 中至少一个不再是零点，总数仍不超过 $2$。故 $a<10$ 时零点数不超过 $2$。",
-          "综上，$f(x)$ 至少有 $3$ 个零点当且仅当 $a\\geqslant10$，即\n$$a\\in[10,+\\infty).$$"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-xg2-16",
+  "year": 2022,
+  "region": "新高考Ⅱ卷",
+  "exam": "2022 年新高考Ⅱ卷数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知直线 $l$ 与椭圆 $\\dfrac{x^{2}}6+\\dfrac{y^{2}}3=1$ 在第一象限交于 $A$，$B$ 两点，$l$ 与 $x$ 轴、$y$ 轴分别交于 $M$，$N$ 两点，且 $|MA|=|NB|$，$|MN|=2\\sqrt3$，则 $l$ 的方程为 \\_\\_\\_\\_\\_\\_．",
+  "options": [],
+  "answer": "$y=-\\dfrac{\\sqrt2}2x+2$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "第一步，把 $|MA|=|NB|$ 翻译成\"中点重合\"。\n\n$M$、$N$、$A$、$B$ 四点都在直线 $l$ 上。因 $A$、$B$ 在第一象限而 $M$ 在 $x$ 轴、$N$ 在 $y$ 轴，$l$ 的斜率必为负，四点沿 $l$ 的排列顺序是 $N,\\ B,\\ A,\\ M$。\n\n两端的线段等长 $|NB|=|AM|$，故线段 $AB$ 与线段 $MN$ 有相同的中点（把 $N$、$M$ 各向内移动同样的距离得到 $B$、$A$）。\n\n第二步，设直线并写两个中点。\n\n设 $l:y=kx+m$（$k<0$，$m>0$）。",
+     "$M$（令 $y=0$）：$\\left(-\\dfrac mk,\\ 0\\right)$；$N$（令 $x=0$）：$(0,\\ m)$。\n $$\\text{中点}_{MN}=\\left(-\\frac m{2k},\\ \\frac m2\\right)$$\n\n联立椭圆：把 $y=kx+m$ 代入 $\\dfrac{x^{2}}6+\\dfrac{y^{2}}3=1$，两边乘 $6$：\n $$x^{2}+2(kx+m)^{2}=6\\ \\Longrightarrow\\ \\left(1+2k^{2}\\right)x^{2}+4kmx+2m^{2}-6=0$$\n\n由韦达定理 $x_A+x_B=-\\dfrac{4km}{1+2k^{2}}$：\n $$\\text{中点}_{AB}\\text{ 的横坐标}=-\\frac{2km}{1+2k^{2}}$$",
+     "第三步，令两个中点的横坐标相等。\n$$-\\frac{2km}{1+2k^{2}}=-\\frac m{2k}$$\n\n$m\\ne0$（否则直线过原点，$M=N=O$，$|MN|=0$），约去 $m$ 并交叉相乘：\n$$4k^{2}=1+2k^{2}\\ \\Longrightarrow\\ k^{2}=\\frac12$$\n\n由 $k<0$：\n$$k=-\\frac{\\sqrt2}2$$\n\n第四步，用 $|MN|=2\\sqrt3$ 定 $m$。\n$$|MN|^{2}=\\left(\\frac mk\\right)^{2}+m^{2}=m^{2}\\left(\\frac1{k^{2}}+1\\right)=m^{2}(2+1)=3m^{2}$$",
+     "$$3m^{2}=\\left(2\\sqrt3\\right)^{2}=12\\ \\Longrightarrow\\ m^{2}=4\\ \\Longrightarrow\\ m=\\pm2$$\n\n$m=-2$ 时直线 $y=-\\dfrac{\\sqrt2}2x-2$ 与第一象限无交点（$x>0$ 时 $y<-2<0$），舍去。故 $m=2$：\n$$l:\\ y=-\\frac{\\sqrt2}2x+2$$\n\n第五步，回代验证（必做）。\n\n代入判别式方程：$\\left(1+2\\times\\dfrac12\\right)x^{2}+4\\times\\left(-\\dfrac{\\sqrt2}2\\right)\\times2\\cdot x+2\\times4-6=0$，即\n$$2x^{2}-4\\sqrt2x+2=0\\ \\Longrightarrow\\ x^{2}-2\\sqrt2x+1=0$$",
+     "$$x=\\frac{2\\sqrt2\\pm\\sqrt{8-4}}2=\\sqrt2\\pm1$$\n\n两根都为正；对应\n$$y=-\\frac{\\sqrt2}2\\left(\\sqrt2+1\\right)+2=1-\\frac{\\sqrt2}2\\approx0.293>0$$\n$$y=-\\frac{\\sqrt2}2\\left(\\sqrt2-1\\right)+2=1+\\frac{\\sqrt2}2\\approx1.707>0$$\n\n两交点确实都在第一象限 ✓",
+     "再核对：$M=\\left(2\\sqrt2,0\\right)$、$N=(0,2)$，$|MN|=\\sqrt{8+4}=2\\sqrt3$ ✓\n核心一步是\"$|MA|=|NB|\\Leftrightarrow$ 中点重合\"。这个转化把一个含根号的长度等式变成了一个只用韦达定理的坐标等式，是圆锥曲线中\"等长弦\"类问题的通法：\n$$|MA|=|NB|\\iff\\overrightarrow{MA}=\\overrightarrow{NB}\\iff A-M=B-N\\iff\\frac{A+B}2=\\frac{M+N}2$$\n注意：这一步用到了两条线段同向（由四点顺序保证），若 $A$、$B$ 不都在第一象限，顺序可能变化，等价性就要重新论证。\n另一个观察：本题的 $k^{2}=\\dfrac12$ 恰好等于 $\\dfrac{b^{2}}{a^{2}}=\\dfrac36=\\dfrac12$。这不是巧合——\"椭圆的弦中点与坐标轴截距中点重合\"这一条件化简后必然给出 $k^{2}=\\dfrac{b^{2}}{a^{2}}$，换个椭圆做同类题时可以直接套。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-15",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "解析几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yil-16",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷（理科）高考数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知 $x=x_1$ 和 $x=x_2$ 分别是函数 $f(x)=2a^x-e\\cdot x^2$（$a>0$ 且 $a\\ne1$）的极小值点和极大值点。若 $x_1<x_2$，则 $a$ 的取值范围是 ______。 页码：PDF 第 1 页 / 纸面第 1165 页。",
+  "options": [],
+  "answer": "$\\left(\\frac1e,1\\right)\\cup(1,e)$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "按固定源，函数为\n\n$$\nf(x)=2a^x-e\\cdot x^2,\\qquad a>0,\\ a\\ne1,\n$$\n\n其中 $e$ 是常数，指数 $2$ 只作用在 $x$ 上。求导得\n\n$$\nf'(x)=2\\left(a^x\\ln a-ex\\right).\n$$",
+     "记 $g(x)=a^x\\ln a-ex$。$f$ 有两个极值点当且仅当 $g$ 有两个零点。\n\n当 $a>1$：令 $c=\\ln a>0$。$g'(x)=c^2a^x-e$ 单调递增，故 $g$ 有唯一极小点",
+     "$$\nx_0=\\frac{\\ln(e/c^2)}{c},\\qquad g(x_0)=\\frac ec-ex_0.\n$$\n\n$x\\to\\pm\\infty$ 时 $g\\to+\\infty$（$a^x$ 指数增长压过线性项），故 $g$ 有两个零点当且仅当 $g(x_0)<0$：",
+     "$$\n\\frac ec<ex_0\\iff 1<cx_0=\\ln\\frac{e}{c^2}\\iff c^2<1\\iff a<e.\n$$",
+     "当 $0<a<1$：令 $c=-\\ln a>0$，则 $g(x)=-ce^{-cx}-ex$，$g''=c^3e^{-cx}>0$，$g$ 为凸函数，$x\\to\\pm\\infty$ 时 $g\\to-\\infty$，故有两个零点当且仅当最大值 $g(x_0)>0$，其中 $x_0=-\\frac{\\ln(e/c^2)}{c}$：",
+     "$$\n-\\frac ec-ex_0>0\\iff x_0<-\\frac1c\\iff -\\ln\\frac{e}{c^2}<-1\\iff c^2<1\\iff a>\\frac1e.\n$$\n\n综上，两个极值点的充要条件是\n\n$$\na\\in\\left(\\frac1e,1\\right)\\cup(1,e).\n$$",
+     "此时 $g$ 的两个零点中较小者为极大值点、较大者为极小值点，题设 $x_1<x_2$ 只是给这两点排序，不额外限制 $a$。"
     ],
-    "stem": "若曲线 $y=(x+a)\\mathrm e^{x}$ 有两条过坐标原点的切线，则 $a$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
-    "options": [],
-    "answer": "$(-\\infty,-4)\\cup(0,+\\infty)$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，写出切线过原点的条件。\n\n设切点为 $\\left(t,\\ (t+a)\\mathrm e^{t}\\right)$。\n\n求导：\n$$y'=\\mathrm e^{x}+(x+a)\\mathrm e^{x}=(x+a+1)\\mathrm e^{x}$$\n\n切线斜率 $=(t+a+1)\\mathrm e^{t}$。\n\n另一方面，切线过原点，斜率也等于\"切点与原点连线的斜率\"：\n$$\\frac{(t+a)\\mathrm e^{t}-0}{t-0}=(t+a+1)\\mathrm e^{t}$$",
-          "约去 $\\mathrm e^{t}>0$，两边乘 $t$：\n$$t+a=t(t+a+1)=t^{2}+at+t$$\n\n整理：\n$$a-at=t^{2}\\ \\Longrightarrow\\ a(1-t)=t^{2}$$\n\n\"有两条切线\"等价于该方程关于 $t$ 有两个不同的实数解。\n\n第二步，分离参数并研究函数。\n\n当 $t\\ne1$ 时：\n$$a=\\frac{t^{2}}{1-t}\\ \\overset{\\text{记}}{=}\\ h(t)$$\n\n（$t=1$ 时原方程为 $0=1$，无解，故可放心分离。）",
-          "$$h'(t)=\\frac{2t(1-t)+t^{2}}{(1-t)^{2}}=\\frac{2t-t^{2}}{(1-t)^{2}}=\\frac{t(2-t)}{(1-t)^{2}}$$\n\n分母恒正，符号由 $t(2-t)$ 决定：",
-          "$t$ ｜ $(-\\infty,0)$ ｜ $0$ ｜ $(0,1)$ ｜ $1$ ｜ $(1,2)$ ｜ $2$ ｜ $(2,+\\infty)$\n$h'$ ｜ $-$ ｜ $0$ ｜ $+$ ｜ 无定义 ｜ $+$ ｜ $0$ ｜ $-$\n$h$ ｜ 减 ｜ 极小 $0$ ｜ 增 ｜ 断点 ｜ 增 ｜ 极大 $-4$ ｜ 减\n\n关键值：$h(0)=0$，$h(2)=\\dfrac4{1-2}=-4$。",
-          "极限行为：\n$t\\to-\\infty$：$h(t)\\approx\\dfrac{t^{2}}{-t}=-t\\to+\\infty$\n$t\\to1^{-}$：分母 $\\to0^{+}$，$h\\to+\\infty$\n$t\\to1^{+}$：分母 $\\to0^{-}$，$h\\to-\\infty$\n$t\\to+\\infty$：$h\\approx-t\\to-\\infty$\n\n第三步，数解的个数。",
-          "左分支（$t<1$）：从 $+\\infty$ 减到 $h(0)=0$，再增回 $+\\infty$，值域为 $[0,+\\infty)$。\n$a>0$：两个解\n$a=0$：一个解（$t=0$）\n$a<0$：无解\n\n右分支（$t>1$）：从 $-\\infty$ 增到 $h(2)=-4$，再减回 $-\\infty$，值域为 $(-\\infty,-4]$。\n$a<-4$：两个解\n$a=-4$：一个解（$t=2$）\n$a>-4$：无解",
-          "恰好两条切线（两个不同的 $t$）：\n$$a>0\\quad\\text{或}\\quad a<-4$$\n方法总结：\"过某点的切线条数\"问题的标准流程是——① 设切点参数 $t$，用\"两种方式表示斜率\"列出关于 $t$ 的方程；② 分离参数 $a=h(t)$；③ 画出 $h$ 的完整图象（含极值、断点、极限），数水平线 $y=a$ 与曲线的交点个数。第③步中断点两侧要分开讨论，这是本题的关键。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-yiw-16",
+  "year": 2022,
+  "region": "全国乙卷",
+  "exam": "2022 年全国乙卷文科高考数学真题",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "若函数 $$ f(x)=\\ln\\left|a+\\frac{1}{1-x}\\right|+b $$ 是奇函数，则 $a=$ ______，$b=$ ______。 <!-- PDF页 1；纸面页 1167 -->",
+  "options": [],
+  "answer": "$a=-\\dfrac12,\\ b=\\ln2$",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "奇函数须满足 $f(x)+f(-x)=0$。两项对数的乘积为\n$$\n\\left(a+\\frac1{1-x}\\right)\\left(a+\\frac1{1+x}\\right)\n=\\frac{(a+1)^2-a^2x^2}{1-x^2}.\n$$\n要使其对定义域内的 $x$ 为常数，分子须与 $1-x^2$ 成比例，比较系数得 $(a+1)^2=a^2$，故 $a=-1/2$。此时乘积为 $1/4$，所以\n$$\n0=f(x)+f(-x)=\\ln\\frac14+2b,\n$$\n从而 $b=\\ln2$。此时定义域为 $\\mathbb R\\setminus\\{-1,1\\}$，关于原点对称。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-15",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-zj-16",
+  "year": 2022,
+  "region": "浙江",
+  "exam": "2022 年浙江高考数学",
+  "number": "16",
+  "type": "填空",
+  "difficulty": "较难",
+  "difficulty_stars": 4,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$（$a>0,b>0$）的左焦点为 $F$，过 $F$ 且斜率为 $\\dfrac b{4a}$ 的直线交双曲线于点 $A(x_1,y_1)$，交双曲线的渐近线于点 $B(x_2,y_2)$，且 $x_1<0<x_2$。若 $|FB|=3|FA|$，则双曲线的离心率是______。",
+  "options": [],
+  "answer": "$\\dfrac{3\\sqrt6}4$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "左焦点 $F(-c,0)$，直线 $y=\\dfrac b{4a}(x+c)$。与渐近线 $y=\\dfrac bax$ 联立：\n$$\\frac b{4a}(x+c)=\\frac bax\\Longrightarrow x+c=4x\\Longrightarrow x=\\frac c3,$$\n故 $B\\left(\\dfrac c3,\\dfrac b3\\right)$，\n$$|FB|=\\sqrt{\\left(\\frac{4c}3\\right)^2+\\left(\\frac b3\\right)^2}\n=\\frac13\\sqrt{16c^2+b^2}.$$",
+     "又 $|FB|=3|FA|$，故 $|FA|=\\dfrac19\\sqrt{16c^2+b^2}$。设 $A(x_1,y_1)$，则\n$$|FA|=|x_1+c|\\sqrt{1+\\frac{b^2}{16a^2}}\n=|x_1+c|\\frac{\\sqrt{16a^2+b^2}}{4a},$$\n而 $|FB|=\\dfrac{4c}3\\cdot\\dfrac{\\sqrt{16a^2+b^2}}{4a}$，故 $|x_1+c|=\\dfrac{4c}9$。由 $x_1<0$ 且 $A$ 在左支附近，取 $x_1=-c+\\dfrac{4c}9=-\\dfrac{5c}9$（另一解 $x_1=-\\dfrac{13c}9$ 使 $a^2>c^2$，舍去）。",
+     "将 $A$ 代入双曲线。由 $y_1=\\dfrac b{4a}(x_1+c)=\\dfrac b{4a}\\cdot\\dfrac{4c}9=\\dfrac{bc}{9a}$，\n$$\\frac{x_1^2}{a^2}-\\frac{y_1^2}{b^2}=1\n\\Longrightarrow\\frac{25c^2}{81a^2}-\\frac{c^2}{81a^2}=1\n\\Longrightarrow\\frac{24c^2}{81a^2}=1,$$\n故 $\\dfrac{c^2}{a^2}=\\dfrac{81}{24}=\\dfrac{27}8$，离心率\n$$e=\\frac ca=\\sqrt{\\frac{27}8}=\\frac{3\\sqrt6}4 .$$"
     ],
-    "stem": "设点 $A(-2,3)$，$B(0,a)$，若直线 $AB$ 关于 $y=a$ 对称的直线与圆 $(x+3)^{2}+(y+2)^{2}=1$ 有公共点，则 $a$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
-    "options": [],
-    "answer": "$\\left[\\dfrac13,\\dfrac32\\right]$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，求出对称后的直线。\n\n对称轴是水平线 $y=a$。\n\n$B(0,a)$ 在对称轴上，对称后不动，仍是 $B(0,a)$；\n$A(-2,3)$ 的对称点：横坐标不变，纵坐标满足\"到 $y=a$ 距离相等且异侧\"，即 $y_{A'}=2a-3$，故\n $$A'(-2,\\ 2a-3)$$\n\n对称后的直线就是过 $A'$ 与 $B$ 的直线。\n\n第二步，写出该直线的方程。",
-          "斜率：\n$$k=\\frac{a-(2a-3)}{0-(-2)}=\\frac{3-a}2$$\n\n（分母恒为 $2\\ne0$，所以这条直线永远不是竖直线，无需讨论。）\n\n由点斜式（过 $B(0,a)$）：\n$$y=\\frac{3-a}2x+a$$\n\n整理成一般式（两边乘 $2$ 后移项）：\n$$(3-a)x-2y+2a=0$$\n\n第三步，\"有公共点\"化为圆心到直线的距离条件。",
-          "圆心 $(-3,-2)$，半径 $r=1$。直线与圆有公共点（相交或相切）等价于\n$$d=\\frac{|(3-a)(-3)-2\\times(-2)+2a|}{\\sqrt{(3-a)^{2}+(-2)^{2}}}\\le1$$\n\n先化简分子：\n$$(3-a)(-3)+4+2a=-9+3a+4+2a=5a-5=5(a-1)$$\n\n$$d=\\frac{5|a-1|}{\\sqrt{(a-3)^{2}+4}}\\le1$$\n\n第四步，去分母求解。",
-          "两边非负，可平方：\n$$25(a-1)^{2}\\le(a-3)^{2}+4$$\n\n$$25a^{2}-50a+25\\le a^{2}-6a+9+4$$\n\n$$24a^{2}-44a+12\\le0$$\n\n同除 $4$：\n$$6a^{2}-11a+3\\le0$$\n\n因式分解（$6\\times3=18$，凑 $-9$ 与 $-2$）：\n$$(3a-1)(2a-3)\\le0$$\n\n$$\\frac13\\le a\\le\\frac32$$",
-          "数值验证：在 $[-3,4]$ 上以步长 $10^{-5}$ 扫描 $a$，满足 $d\\le1$ 的 $a$ 恰好落在 $[0.33334,\\ 1.5]$ 内 ✓（下端 $0.33334$ 即 $\\dfrac13$ 的离散化）\n本题的三个易错处：\n1. 只反射一个点就够了——$B$ 在对称轴上是不动点，很多人把两个点都反射，结果 $B$ 被错误地搬到 $(0,a)$ 的\"对称位置\"$(0,a)$……虽然结果相同，但若把 $B$ 误认为要变，容易顺手写错。先判断哪些点在轴上。\n2. \"有公共点\"是 $d\\le r$，不是 $d<r$——相切也算有公共点，端点 $\\dfrac13$ 与 $\\dfrac32$ 必须闭。\n3. 分子的绝对值不能提前去掉——$5(a-1)$ 在 $a<1$ 时为负，平方后才安全。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ },
+ {
+  "id": "gk-2022-zj-17",
+  "year": 2022,
+  "region": "浙江",
+  "exam": "2022 年浙江高考数学",
+  "number": "17",
+  "type": "填空",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "平面向量"
+  ],
+  "stem": "设点 $P$ 在单位圆的内接正八边形 $A_1A_2\\cdots A_8$ 的边 $A_1A_2$ 上，则 $\\overrightarrow{PA_1}^2+\\overrightarrow{PA_2}^2+\\cdots+\\overrightarrow{PA_8}^2$ 的取值范围是______。",
+  "options": [],
+  "answer": "$[12+2\\sqrt2,16]$。",
+  "methods": [
+   {
+    "name": "完整解析（开源作者独立推导）",
+    "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+    "steps": [
+     "设 $O$ 为单位圆圆心，半径为 $1$。对任意点 $P$，\n$$\\sum_{i=1}^8\\overrightarrow{PA_i}^2\n=\\sum_{i=1}^8\\left(|\\overrightarrow{PO}|^2+|\\overrightarrow{OA_i}|^2\n-2\\overrightarrow{PO}\\cdot\\overrightarrow{OA_i}\\right)\n=8|OP|^2+8-2\\overrightarrow{PO}\\cdot\\sum_{i=1}^8\\overrightarrow{OA_i}.$$\n正八边形顶点关于 $O$ 对称，$\\sum\\overrightarrow{OA_i}=\\boldsymbol 0$，故\n$$\\sum_{i=1}^8\\overrightarrow{PA_i}^2=8(|OP|^2+1).$$",
+     "$P$ 在边 $A_1A_2$ 上，$|OP|$ 的最小值为正八边形的边心距 $\\cos\\dfrac\\pi8$，最大值为 $1$。于是\n$$\\cos^2\\frac\\pi8=\\frac{1+\\cos\\frac\\pi4}2=\\frac{2+\\sqrt2}4,$$\n最小值为\n$$8\\left(1+\\frac{2+\\sqrt2}4\\right)=2(6+\\sqrt2)=12+2\\sqrt2,$$\n最大值为 $8(1+1)=16$。故取值范围为 $[12+2\\sqrt2,16]$。"
     ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yil-15",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷（理科）高考数学真题",
-    "number": "15",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数",
-      "三角与解三角形"
-    ],
-    "stem": "记函数 $f(x)=\\cos(\\omega x+\\varphi)$（$\\omega>0,0<\\varphi<\\pi$）的最小正周期为 $T$。若 $f(T)=\\dfrac{\\sqrt3}{2}$，$x=\\dfrac\\pi9$ 为 $f(x)$ 的零点，则 $\\omega$ 的最小值为 ______。 页码：PDF 第 1 页 / 纸面第 1165 页。",
-    "options": [],
-    "answer": "$3$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "$f(T)=\\cos(\\omega T+\\varphi)=\\cos\\varphi=\\sqrt3/2$，由 $0<\\varphi<\\pi$ 得 $\\varphi=\\pi/6$。零点条件要求\n$$\n\\omega\\frac\\pi9+\\frac\\pi6=\\frac\\pi2+k\\pi,\n$$\n即 $\\omega=3+9k$。最小正值取 $k=0$，为 $3$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jial-16",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷理科高考数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
-    ],
-    "stem": "已知 $\\triangle ABC$ 中，点 $D$ 在边 $BC$ 上，$\\angle ADB=120^\\circ$，$AD=2$，$CD=2BD$。当 $\\dfrac{AC}{AB}$ 取得最小值时，$BD=$________。",
-    "options": [],
-    "answer": "$\\sqrt3-1$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "令 $BD=x>0$，则 $CD=2x$、$BC=3x$。由余弦定理\n\\[\nAB^2=AD^2+BD^2-2AD\\cdot BD\\cos120^\\circ=x^2+2x+4,\n\\]\n\\[\nAC^2=AD^2+CD^2-2AD\\cdot CD\\cos60^\\circ=4x^2-4x+4.\n\\]\n因此\n\\[\n\\left(\\frac{AC}{AB}\\right)^2=\\frac{4x^2-4x+4}{x^2+2x+4},\\qquad\n\\frac{d}{dx}\\left(\\frac{AC}{AB}\\right)^2=\\frac{12(x^2+2x-2)}{(x^2+2x+4)^2}.\n\\]\n在 $x>0$ 上唯一驻点为 $x=\\sqrt3-1$；函数先减后增，故该点取最小值，$BD=\\sqrt3-1$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-jiaw-16",
-    "year": 2022,
-    "region": "全国甲卷",
-    "exam": "2022 年全国甲卷文科高考数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "三角与解三角形"
-    ],
-    "stem": "已知 $\\triangle ABC$ 中，点 $D$ 在边 $BC$ 上，$\\angle ADB=120^\\circ$，$AD=2$，$CD=2BD$。当 $\\dfrac{AC}{AB}$ 取得最小值时，$BD=$________。 <!-- pdf_page: 1; printed_page: 1163 -->",
-    "options": [],
-    "answer": "$BD=\\sqrt3-1$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "令 $BD=x>0$，则 $CD=2x$。由余弦定理，\n$$AB^2=x^2+4+2x,\\qquad AC^2=4x^2-4x+4.$$\n所以\n$$\\left(\\frac{AC}{AB}\\right)^2\n=\\frac{4(x^2-x+1)}{x^2+2x+4}.$$\n求导后导数符号由 $x^2+2x-2$ 决定；正根为 $x=\\sqrt3-1$，函数先减后增，最小值在此取得，故 $BD=\\sqrt3-1$。",
-          "<!-- pdf_page: 1; printed_page: 1163 -->"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg1-16",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考 I 卷数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知椭圆 $C:\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1\\ (a>b>0)$，$C$ 的上顶点为 $A$，两个焦点为 $F_1$，$F_2$，离心率为 $\\dfrac12$。过 $F_1$ 且垂直于 $AF_2$ 的直线与 $C$ 交于 $D$，$E$ 两点，$|DE|=6$，则 $\\triangle ADE$ 的周长是 \\_\\_\\_\\_\\_\\_．",
-    "options": [],
-    "answer": "$13$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，挖掘 $e=\\dfrac12$ 隐含的几何关系（本题的题眼）。\n\n由 $e=\\dfrac ca=\\dfrac12$ 得\n$$a=2c$$\n\n上顶点到焦点的距离恒为 $a$（因为 $\\sqrt{b^{2}+c^{2}}=\\sqrt{a^{2}-c^{2}+c^{2}}=a$）：\n$$\\left|AF_1\\right|=\\left|AF_2\\right|=a$$\n\n而两焦点间距：\n$$\\left|F_1F_2\\right|=2c=a$$\n\n于是\n$$\\left|F_1A\\right|=\\left|F_1F_2\\right|=a$$\n\n即 $\\triangle AF_1F_2$ 是以 $F_1$ 为顶点的等腰三角形！",
-          "第二步，识别出 $DE$ 是垂直平分线。\n\n等腰三角形中，过顶点 $F_1$ 且垂直于底边 $AF_2$ 的直线，正是底边 $AF_2$ 的垂直平分线。\n\n题目所给的直线正是\"过 $F_1$ 且垂直于 $AF_2$\"，所以直线 $DE$ 就是 $AF_2$ 的垂直平分线。\n\n关键推论：$DE$ 上的任意一点到 $A$ 和 $F_2$ 的距离相等，故\n$$|DA|=\\left|DF_2\\right|,\\qquad |EA|=\\left|EF_2\\right|$$\n\n第三步，用椭圆定义算周长。\n\n注意 $D$、$E$ 都在直线 $DE$ 上，且该直线过 $F_1$，故\n$$|DE|=\\left|DF_1\\right|+\\left|EF_1\\right|$$",
-          "（$F_1$ 在弦 $DE$ 内部。）\n\n于是\n$$\\begin{aligned}\n\\text{周长}&=|DA|+|EA|+|DE|\\\\\n&=\\left|DF_2\\right|+\\left|EF_2\\right|+\\left|DF_1\\right|+\\left|EF_1\\right|\\\\\n&=\\underbrace{\\left(\\left|DF_1\\right|+\\left|DF_2\\right|\\right)}_{=2a}+\\underbrace{\\left(\\left|EF_1\\right|+\\left|EF_2\\right|\\right)}_{=2a}\\\\\n&=4a\n\\end{aligned}$$",
-          "周长恒等于 $4a$，与 $|DE|$ 的具体数值无关！\n\n第四步，由 $|DE|=6$ 求 $a$。\n\n取 $a=2$（则 $c=1$、$b=\\sqrt3$）算出此时的弦长作为\"标尺\"：\n\n$A\\left(0,\\sqrt3\\right)$，$F_2(1,0)$，$k_{AF_2}=-\\sqrt3$，故 $DE$ 的斜率为 $\\dfrac1{\\sqrt3}$，过 $F_1(-1,0)$：\n$$y=\\frac1{\\sqrt3}(x+1)$$",
-          "代入 $\\dfrac{x^{2}}4+\\dfrac{y^{2}}3=1$，整理得\n$$13x^{2}+8x-32=0,\\qquad \\left|x_1-x_2\\right|=\\frac{\\sqrt{64+4\\times13\\times32}}{13}=\\frac{24\\sqrt3}{13}$$\n\n$$|DE|=\\sqrt{1+\\frac13}\\times\\frac{24\\sqrt3}{13}=\\frac2{\\sqrt3}\\times\\frac{24\\sqrt3}{13}=\\frac{48}{13}$$",
-          "由于椭圆的一切长度都与 $a$ 成正比：\n$$\\frac6{\\dfrac{48}{13}}=\\frac{13}8\\ \\Longrightarrow\\ a=2\\times\\frac{13}8=\\frac{13}4$$",
-          "第五步，得出答案。\n$$\\text{周长}=4a=4\\times\\frac{13}4=13$$\n方法总结：本题的精妙之处在于 $e=\\dfrac12$ 使得 $\\left|F_1A\\right|=\\left|F_1F_2\\right|$，从而\"垂线\"升格为\"垂直平分线\"，进而把 $|DA|$ 换成 $\\left|DF_2\\right|$，最终整个周长塌缩成 $4a$。遇到\"过焦点的垂线\"，先检查是否构成等腰三角形——这是解析几何中常见的隐藏结构。"
-        ],
-        "pitfalls": [
-          "注意 $D$、$E$ 都在直线 $DE$ 上，且该直线过 $F_1$，故 $$|DE|=\\left|DF_1\\right|+\\left|EF_1\\right|$$"
-        ],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-xg2-16",
-    "year": 2022,
-    "region": "新高考Ⅱ卷",
-    "exam": "2022 年新高考Ⅱ卷数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知直线 $l$ 与椭圆 $\\dfrac{x^{2}}6+\\dfrac{y^{2}}3=1$ 在第一象限交于 $A$，$B$ 两点，$l$ 与 $x$ 轴、$y$ 轴分别交于 $M$，$N$ 两点，且 $|MA|=|NB|$，$|MN|=2\\sqrt3$，则 $l$ 的方程为 \\_\\_\\_\\_\\_\\_．",
-    "options": [],
-    "answer": "$y=-\\dfrac{\\sqrt2}2x+2$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "第一步，把 $|MA|=|NB|$ 翻译成\"中点重合\"。\n\n$M$、$N$、$A$、$B$ 四点都在直线 $l$ 上。因 $A$、$B$ 在第一象限而 $M$ 在 $x$ 轴、$N$ 在 $y$ 轴，$l$ 的斜率必为负，四点沿 $l$ 的排列顺序是 $N,\\ B,\\ A,\\ M$。\n\n两端的线段等长 $|NB|=|AM|$，故线段 $AB$ 与线段 $MN$ 有相同的中点（把 $N$、$M$ 各向内移动同样的距离得到 $B$、$A$）。\n\n第二步，设直线并写两个中点。\n\n设 $l:y=kx+m$（$k<0$，$m>0$）。",
-          "$M$（令 $y=0$）：$\\left(-\\dfrac mk,\\ 0\\right)$；$N$（令 $x=0$）：$(0,\\ m)$。\n $$\\text{中点}_{MN}=\\left(-\\frac m{2k},\\ \\frac m2\\right)$$\n\n联立椭圆：把 $y=kx+m$ 代入 $\\dfrac{x^{2}}6+\\dfrac{y^{2}}3=1$，两边乘 $6$：\n $$x^{2}+2(kx+m)^{2}=6\\ \\Longrightarrow\\ \\left(1+2k^{2}\\right)x^{2}+4kmx+2m^{2}-6=0$$\n\n由韦达定理 $x_A+x_B=-\\dfrac{4km}{1+2k^{2}}$：\n $$\\text{中点}_{AB}\\text{ 的横坐标}=-\\frac{2km}{1+2k^{2}}$$",
-          "第三步，令两个中点的横坐标相等。\n$$-\\frac{2km}{1+2k^{2}}=-\\frac m{2k}$$\n\n$m\\ne0$（否则直线过原点，$M=N=O$，$|MN|=0$），约去 $m$ 并交叉相乘：\n$$4k^{2}=1+2k^{2}\\ \\Longrightarrow\\ k^{2}=\\frac12$$\n\n由 $k<0$：\n$$k=-\\frac{\\sqrt2}2$$\n\n第四步，用 $|MN|=2\\sqrt3$ 定 $m$。\n$$|MN|^{2}=\\left(\\frac mk\\right)^{2}+m^{2}=m^{2}\\left(\\frac1{k^{2}}+1\\right)=m^{2}(2+1)=3m^{2}$$",
-          "$$3m^{2}=\\left(2\\sqrt3\\right)^{2}=12\\ \\Longrightarrow\\ m^{2}=4\\ \\Longrightarrow\\ m=\\pm2$$\n\n$m=-2$ 时直线 $y=-\\dfrac{\\sqrt2}2x-2$ 与第一象限无交点（$x>0$ 时 $y<-2<0$），舍去。故 $m=2$：\n$$l:\\ y=-\\frac{\\sqrt2}2x+2$$\n\n第五步，回代验证（必做）。\n\n代入判别式方程：$\\left(1+2\\times\\dfrac12\\right)x^{2}+4\\times\\left(-\\dfrac{\\sqrt2}2\\right)\\times2\\cdot x+2\\times4-6=0$，即\n$$2x^{2}-4\\sqrt2x+2=0\\ \\Longrightarrow\\ x^{2}-2\\sqrt2x+1=0$$",
-          "$$x=\\frac{2\\sqrt2\\pm\\sqrt{8-4}}2=\\sqrt2\\pm1$$\n\n两根都为正；对应\n$$y=-\\frac{\\sqrt2}2\\left(\\sqrt2+1\\right)+2=1-\\frac{\\sqrt2}2\\approx0.293>0$$\n$$y=-\\frac{\\sqrt2}2\\left(\\sqrt2-1\\right)+2=1+\\frac{\\sqrt2}2\\approx1.707>0$$\n\n两交点确实都在第一象限 ✓",
-          "再核对：$M=\\left(2\\sqrt2,0\\right)$、$N=(0,2)$，$|MN|=\\sqrt{8+4}=2\\sqrt3$ ✓\n核心一步是\"$|MA|=|NB|\\Leftrightarrow$ 中点重合\"。这个转化把一个含根号的长度等式变成了一个只用韦达定理的坐标等式，是圆锥曲线中\"等长弦\"类问题的通法：\n$$|MA|=|NB|\\iff\\overrightarrow{MA}=\\overrightarrow{NB}\\iff A-M=B-N\\iff\\frac{A+B}2=\\frac{M+N}2$$\n注意：这一步用到了两条线段同向（由四点顺序保证），若 $A$、$B$ 不都在第一象限，顺序可能变化，等价性就要重新论证。\n另一个观察：本题的 $k^{2}=\\dfrac12$ 恰好等于 $\\dfrac{b^{2}}{a^{2}}=\\dfrac36=\\dfrac12$。这不是巧合——\"椭圆的弦中点与坐标轴截距中点重合\"这一条件化简后必然给出 $k^{2}=\\dfrac{b^{2}}{a^{2}}$，换个椭圆做同类题时可以直接套。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yil-16",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷（理科）高考数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "已知 $x=x_1$ 和 $x=x_2$ 分别是函数 $f(x)=2a^x-e\\cdot x^2$（$a>0$ 且 $a\\ne1$）的极小值点和极大值点。若 $x_1<x_2$，则 $a$ 的取值范围是 ______。 页码：PDF 第 1 页 / 纸面第 1165 页。",
-    "options": [],
-    "answer": "$\\left(\\frac1e,1\\right)\\cup(1,e)$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "按固定源，函数为\n\n$$\nf(x)=2a^x-e\\cdot x^2,\\qquad a>0,\\ a\\ne1,\n$$\n\n其中 $e$ 是常数，指数 $2$ 只作用在 $x$ 上。求导得\n\n$$\nf'(x)=2\\left(a^x\\ln a-ex\\right).\n$$",
-          "记 $g(x)=a^x\\ln a-ex$。$f$ 有两个极值点当且仅当 $g$ 有两个零点。\n\n当 $a>1$：令 $c=\\ln a>0$。$g'(x)=c^2a^x-e$ 单调递增，故 $g$ 有唯一极小点",
-          "$$\nx_0=\\frac{\\ln(e/c^2)}{c},\\qquad g(x_0)=\\frac ec-ex_0.\n$$\n\n$x\\to\\pm\\infty$ 时 $g\\to+\\infty$（$a^x$ 指数增长压过线性项），故 $g$ 有两个零点当且仅当 $g(x_0)<0$：",
-          "$$\n\\frac ec<ex_0\\iff 1<cx_0=\\ln\\frac{e}{c^2}\\iff c^2<1\\iff a<e.\n$$",
-          "当 $0<a<1$：令 $c=-\\ln a>0$，则 $g(x)=-ce^{-cx}-ex$，$g''=c^3e^{-cx}>0$，$g$ 为凸函数，$x\\to\\pm\\infty$ 时 $g\\to-\\infty$，故有两个零点当且仅当最大值 $g(x_0)>0$，其中 $x_0=-\\frac{\\ln(e/c^2)}{c}$：",
-          "$$\n-\\frac ec-ex_0>0\\iff x_0<-\\frac1c\\iff -\\ln\\frac{e}{c^2}<-1\\iff c^2<1\\iff a>\\frac1e.\n$$\n\n综上，两个极值点的充要条件是\n\n$$\na\\in\\left(\\frac1e,1\\right)\\cup(1,e).\n$$",
-          "此时 $g$ 的两个零点中较小者为极大值点、较大者为极小值点，题设 $x_1<x_2$ 只是给这两点排序，不额外限制 $a$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-yiw-16",
-    "year": 2022,
-    "region": "全国乙卷",
-    "exam": "2022 年全国乙卷文科高考数学真题",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "函数与导数"
-    ],
-    "stem": "若函数 $$ f(x)=\\ln\\left|a+\\frac{1}{1-x}\\right|+b $$ 是奇函数，则 $a=$ ______，$b=$ ______。 <!-- PDF页 1；纸面页 1167 -->",
-    "options": [],
-    "answer": "$a=-\\dfrac12,\\ b=\\ln2$",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "奇函数须满足 $f(x)+f(-x)=0$。两项对数的乘积为\n$$\n\\left(a+\\frac1{1-x}\\right)\\left(a+\\frac1{1+x}\\right)\n=\\frac{(a+1)^2-a^2x^2}{1-x^2}.\n$$\n要使其对定义域内的 $x$ 为常数，分子须与 $1-x^2$ 成比例，比较系数得 $(a+1)^2=a^2$，故 $a=-1/2$。此时乘积为 $1/4$，所以\n$$\n0=f(x)+f(-x)=\\ln\\frac14+2b,\n$$\n从而 $b=\\ln2$。此时定义域为 $\\mathbb R\\setminus\\{-1,1\\}$，关于原点对称。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-zj-16",
-    "year": 2022,
-    "region": "浙江",
-    "exam": "2022 年浙江高考数学",
-    "number": "16",
-    "type": "填空",
-    "difficulty": "较难",
-    "difficulty_stars": 4,
-    "time_limit": null,
-    "knowledge": [
-      "解析几何"
-    ],
-    "stem": "已知双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$（$a>0,b>0$）的左焦点为 $F$，过 $F$ 且斜率为 $\\dfrac b{4a}$ 的直线交双曲线于点 $A(x_1,y_1)$，交双曲线的渐近线于点 $B(x_2,y_2)$，且 $x_1<0<x_2$。若 $|FB|=3|FA|$，则双曲线的离心率是______。",
-    "options": [],
-    "answer": "$\\dfrac{3\\sqrt6}4$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "左焦点 $F(-c,0)$，直线 $y=\\dfrac b{4a}(x+c)$。与渐近线 $y=\\dfrac bax$ 联立：\n$$\\frac b{4a}(x+c)=\\frac bax\\Longrightarrow x+c=4x\\Longrightarrow x=\\frac c3,$$\n故 $B\\left(\\dfrac c3,\\dfrac b3\\right)$，\n$$|FB|=\\sqrt{\\left(\\frac{4c}3\\right)^2+\\left(\\frac b3\\right)^2}\n=\\frac13\\sqrt{16c^2+b^2}.$$",
-          "又 $|FB|=3|FA|$，故 $|FA|=\\dfrac19\\sqrt{16c^2+b^2}$。设 $A(x_1,y_1)$，则\n$$|FA|=|x_1+c|\\sqrt{1+\\frac{b^2}{16a^2}}\n=|x_1+c|\\frac{\\sqrt{16a^2+b^2}}{4a},$$\n而 $|FB|=\\dfrac{4c}3\\cdot\\dfrac{\\sqrt{16a^2+b^2}}{4a}$，故 $|x_1+c|=\\dfrac{4c}9$。由 $x_1<0$ 且 $A$ 在左支附近，取 $x_1=-c+\\dfrac{4c}9=-\\dfrac{5c}9$（另一解 $x_1=-\\dfrac{13c}9$ 使 $a^2>c^2$，舍去）。",
-          "将 $A$ 代入双曲线。由 $y_1=\\dfrac b{4a}(x_1+c)=\\dfrac b{4a}\\cdot\\dfrac{4c}9=\\dfrac{bc}{9a}$，\n$$\\frac{x_1^2}{a^2}-\\frac{y_1^2}{b^2}=1\n\\Longrightarrow\\frac{25c^2}{81a^2}-\\frac{c^2}{81a^2}=1\n\\Longrightarrow\\frac{24c^2}{81a^2}=1,$$\n故 $\\dfrac{c^2}{a^2}=\\dfrac{81}{24}=\\dfrac{27}8$，离心率\n$$e=\\frac ca=\\sqrt{\\frac{27}8}=\\frac{3\\sqrt6}4 .$$"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  },
-  {
-    "id": "gk-2022-zj-17",
-    "year": 2022,
-    "region": "浙江",
-    "exam": "2022 年浙江高考数学",
-    "number": "17",
-    "type": "填空",
-    "difficulty": "压轴",
-    "difficulty_stars": 5,
-    "time_limit": null,
-    "knowledge": [
-      "平面向量"
-    ],
-    "stem": "设点 $P$ 在单位圆的内接正八边形 $A_1A_2\\cdots A_8$ 的边 $A_1A_2$ 上，则 $\\overrightarrow{PA_1}^2+\\overrightarrow{PA_2}^2+\\cdots+\\overrightarrow{PA_8}^2$ 的取值范围是______。",
-    "options": [],
-    "answer": "$[12+2\\sqrt2,16]$。",
-    "methods": [
-      {
-        "name": "完整解析（开源作者独立推导）",
-        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
-        "steps": [
-          "设 $O$ 为单位圆圆心，半径为 $1$。对任意点 $P$，\n$$\\sum_{i=1}^8\\overrightarrow{PA_i}^2\n=\\sum_{i=1}^8\\left(|\\overrightarrow{PO}|^2+|\\overrightarrow{OA_i}|^2\n-2\\overrightarrow{PO}\\cdot\\overrightarrow{OA_i}\\right)\n=8|OP|^2+8-2\\overrightarrow{PO}\\cdot\\sum_{i=1}^8\\overrightarrow{OA_i}.$$\n正八边形顶点关于 $O$ 对称，$\\sum\\overrightarrow{OA_i}=\\boldsymbol 0$，故\n$$\\sum_{i=1}^8\\overrightarrow{PA_i}^2=8(|OP|^2+1).$$",
-          "$P$ 在边 $A_1A_2$ 上，$|OP|$ 的最小值为正八边形的边心距 $\\cos\\dfrac\\pi8$，最大值为 $1$。于是\n$$\\cos^2\\frac\\pi8=\\frac{1+\\cos\\frac\\pi4}2=\\frac{2+\\sqrt2}4,$$\n最小值为\n$$8\\left(1+\\frac{2+\\sqrt2}4\\right)=2(6+\\sqrt2)=12+2\\sqrt2,$$\n最大值为 $8(1+1)=16$。故取值范围为 $[12+2\\sqrt2,16]$。"
-        ],
-        "pitfalls": [],
-        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
-        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
-      }
-    ],
-    "ai_generated": false,
-    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
-    "methods_limited": true,
-    "origin": "real_exam",
-    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
-    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
-  }
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2022/2022_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+  "methods_limited": true,
+  "origin": "real_exam",
+  "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2022 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+  "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+ }
 ]
