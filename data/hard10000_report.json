@@ -1,0 +1,712 @@
+{
+  "generated_at": "2026-12-19T11:02:27+08:00",
+  "total": 10000,
+  "existing_kept": 72,
+  "new_ai_parametric": 9928,
+  "by_type": {
+    "单选": 3200,
+    "多选": 1600,
+    "填空": 2400,
+    "解答": 2800
+  },
+  "by_knowledge": {
+    "函数与导数": 1916,
+    "数列": 1160,
+    "三角与解三角形": 1109,
+    "平面向量": 602,
+    "立体几何": 1162,
+    "解析几何": 1362,
+    "概率与统计": 1112,
+    "不等式": 604,
+    "复数": 503,
+    "集合与逻辑": 480
+  },
+  "by_origin": {
+    "real_exam": 20,
+    "ai_example": 9980
+  },
+  "by_year": {
+    "2024": 5,
+    "2025": 5,
+    "2026": 9990
+  },
+  "shards": {
+    "2024-单选.json": 1,
+    "2024-填空.json": 1,
+    "2024-多选.json": 1,
+    "2024-解答.json": 2,
+    "2025-单选.json": 1,
+    "2025-填空.json": 1,
+    "2025-解答.json": 3,
+    "2026-单选.json": 3198,
+    "2026-填空.json": 2398,
+    "2026-多选.json": 1599,
+    "2026-解答.json": 2795
+  },
+  "new_by_knowledge_target": {
+    "函数与导数": 1900,
+    "数列": 1150,
+    "三角与解三角形": 1100,
+    "平面向量": 600,
+    "立体几何": 1150,
+    "解析几何": 1350,
+    "概率与统计": 1100,
+    "不等式": 600,
+    "复数": 500,
+    "集合与逻辑": 478
+  },
+  "new_by_knowledge_actual": {
+    "函数与导数": 1900,
+    "数列": 1150,
+    "三角与解三角形": 1100,
+    "平面向量": 600,
+    "立体几何": 1150,
+    "解析几何": 1350,
+    "概率与统计": 1100,
+    "不等式": 600,
+    "复数": 500,
+    "集合与逻辑": 478
+  },
+  "families": [
+    {
+      "family": "f1_cubic_extrema",
+      "qtype": "单选",
+      "knowledge": "函数与导数",
+      "raw_total": 900,
+      "pool_available": 900,
+      "need": 300,
+      "selected": 300
+    },
+    {
+      "family": "f2_odd_monotone",
+      "qtype": "单选",
+      "knowledge": "函数与导数",
+      "raw_total": 500,
+      "pool_available": 500,
+      "need": 300,
+      "selected": 300
+    },
+    {
+      "family": "f3_cubic_props_multi",
+      "qtype": "多选",
+      "knowledge": "函数与导数",
+      "raw_total": 170,
+      "pool_available": 169,
+      "need": 150,
+      "selected": 150
+    },
+    {
+      "family": "f4_cubic_multi2",
+      "qtype": "多选",
+      "knowledge": "函数与导数",
+      "raw_total": 374,
+      "pool_available": 326,
+      "need": 130,
+      "selected": 130
+    },
+    {
+      "family": "f5_cubic_tangent_fill",
+      "qtype": "填空",
+      "knowledge": "函数与导数",
+      "raw_total": 288,
+      "pool_available": 288,
+      "need": 180,
+      "selected": 180
+    },
+    {
+      "family": "f6_cubic_zeros_fill",
+      "qtype": "填空",
+      "knowledge": "函数与导数",
+      "raw_total": 189,
+      "pool_available": 189,
+      "need": 180,
+      "selected": 180
+    },
+    {
+      "family": "f7_cubic_param_solve",
+      "qtype": "解答",
+      "knowledge": "函数与导数",
+      "raw_total": 462,
+      "pool_available": 462,
+      "need": 220,
+      "selected": 220
+    },
+    {
+      "family": "f8_separation_solve",
+      "qtype": "解答",
+      "knowledge": "函数与导数",
+      "raw_total": 264,
+      "pool_available": 264,
+      "need": 220,
+      "selected": 220
+    },
+    {
+      "family": "f9_log_min_solve",
+      "qtype": "解答",
+      "knowledge": "函数与导数",
+      "raw_total": 261,
+      "pool_available": 261,
+      "need": 220,
+      "selected": 220
+    },
+    {
+      "family": "n1_basic_single",
+      "qtype": "单选",
+      "knowledge": "数列",
+      "raw_total": 7593,
+      "pool_available": 7560,
+      "need": 180,
+      "selected": 180
+    },
+    {
+      "family": "n2_sum_single",
+      "qtype": "单选",
+      "knowledge": "数列",
+      "raw_total": 450,
+      "pool_available": 450,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "n3_seq_multi",
+      "qtype": "多选",
+      "knowledge": "数列",
+      "raw_total": 230,
+      "pool_available": 230,
+      "need": 190,
+      "selected": 190
+    },
+    {
+      "family": "n4a_telescope_fill",
+      "qtype": "填空",
+      "knowledge": "数列",
+      "raw_total": 1440,
+      "pool_available": 1440,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "n4b_arithmetic_geometric_fill",
+      "qtype": "填空",
+      "knowledge": "数列",
+      "raw_total": 112,
+      "pool_available": 112,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "n4c_recurrence_fill",
+      "qtype": "填空",
+      "knowledge": "数列",
+      "raw_total": 284,
+      "pool_available": 284,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "n5_recurrence_solve",
+      "qtype": "解答",
+      "knowledge": "数列",
+      "raw_total": 242,
+      "pool_available": 242,
+      "need": 180,
+      "selected": 180
+    },
+    {
+      "family": "n6_biased_sum_solve",
+      "qtype": "解答",
+      "knowledge": "数列",
+      "raw_total": 189,
+      "pool_available": 189,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "t1_trig_identity_single",
+      "qtype": "单选",
+      "knowledge": "三角与解三角形",
+      "raw_total": 512,
+      "pool_available": 512,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "t2_trig_mono_single",
+      "qtype": "单选",
+      "knowledge": "三角与解三角形",
+      "raw_total": 191,
+      "pool_available": 191,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "t3_trig_props_multi",
+      "qtype": "多选",
+      "knowledge": "三角与解三角形",
+      "raw_total": 216,
+      "pool_available": 215,
+      "need": 190,
+      "selected": 190
+    },
+    {
+      "family": "t4_triangle_extreme_fill",
+      "qtype": "填空",
+      "knowledge": "三角与解三角形",
+      "raw_total": 246,
+      "pool_available": 246,
+      "need": 240,
+      "selected": 240
+    },
+    {
+      "family": "t5_triangle_solve",
+      "qtype": "解答",
+      "knowledge": "三角与解三角形",
+      "raw_total": 190,
+      "pool_available": 190,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "t6_trig_parse_solve",
+      "qtype": "解答",
+      "knowledge": "三角与解三角形",
+      "raw_total": 180,
+      "pool_available": 180,
+      "need": 160,
+      "selected": 160
+    },
+    {
+      "family": "v1_vector_ops_single",
+      "qtype": "单选",
+      "knowledge": "平面向量",
+      "raw_total": 520,
+      "pool_available": 520,
+      "need": 120,
+      "selected": 120
+    },
+    {
+      "family": "v1b_vector_projection_single",
+      "qtype": "单选",
+      "knowledge": "平面向量",
+      "raw_total": 260,
+      "pool_available": 260,
+      "need": 120,
+      "selected": 120
+    },
+    {
+      "family": "v2_vector_multi",
+      "qtype": "多选",
+      "knowledge": "平面向量",
+      "raw_total": 240,
+      "pool_available": 240,
+      "need": 120,
+      "selected": 120
+    },
+    {
+      "family": "v3_vector_fill",
+      "qtype": "填空",
+      "knowledge": "平面向量",
+      "raw_total": 190,
+      "pool_available": 190,
+      "need": 150,
+      "selected": 150
+    },
+    {
+      "family": "v4_vector_triangle_solve",
+      "qtype": "解答",
+      "knowledge": "平面向量",
+      "raw_total": 120,
+      "pool_available": 120,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "g1a_cuboid_sphere_single",
+      "qtype": "单选",
+      "knowledge": "立体几何",
+      "raw_total": 200,
+      "pool_available": 192,
+      "need": 150,
+      "selected": 150
+    },
+    {
+      "family": "g1b_tetra_sphere_single",
+      "qtype": "单选",
+      "knowledge": "立体几何",
+      "raw_total": 90,
+      "pool_available": 90,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "g1c_cone_metric_single",
+      "qtype": "单选",
+      "knowledge": "立体几何",
+      "raw_total": 180,
+      "pool_available": 180,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "g2_cuboid_props_multi",
+      "qtype": "多选",
+      "knowledge": "立体几何",
+      "raw_total": 216,
+      "pool_available": 216,
+      "need": 210,
+      "selected": 210
+    },
+    {
+      "family": "g3a_tetra_fill",
+      "qtype": "填空",
+      "knowledge": "立体几何",
+      "raw_total": 72,
+      "pool_available": 72,
+      "need": 60,
+      "selected": 60
+    },
+    {
+      "family": "g3b_cuboid_fill",
+      "qtype": "填空",
+      "knowledge": "立体几何",
+      "raw_total": 160,
+      "pool_available": 160,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "g3c_cone_fill",
+      "qtype": "填空",
+      "knowledge": "立体几何",
+      "raw_total": 104,
+      "pool_available": 104,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "g4_pyramid_solve",
+      "qtype": "解答",
+      "knowledge": "立体几何",
+      "raw_total": 360,
+      "pool_available": 360,
+      "need": 340,
+      "selected": 340
+    },
+    {
+      "family": "h1a_circle_chord_single",
+      "qtype": "单选",
+      "knowledge": "解析几何",
+      "raw_total": 260,
+      "pool_available": 260,
+      "need": 120,
+      "selected": 120
+    },
+    {
+      "family": "h1b_circle_tangent_single",
+      "qtype": "单选",
+      "knowledge": "解析几何",
+      "raw_total": 240,
+      "pool_available": 240,
+      "need": 110,
+      "selected": 110
+    },
+    {
+      "family": "h2a_ellipse_single",
+      "qtype": "单选",
+      "knowledge": "解析几何",
+      "raw_total": 114,
+      "pool_available": 114,
+      "need": 105,
+      "selected": 105
+    },
+    {
+      "family": "h2b_hyperbola_single",
+      "qtype": "单选",
+      "knowledge": "解析几何",
+      "raw_total": 90,
+      "pool_available": 90,
+      "need": 85,
+      "selected": 85
+    },
+    {
+      "family": "h3_conic_props_multi",
+      "qtype": "多选",
+      "knowledge": "解析几何",
+      "raw_total": 270,
+      "pool_available": 270,
+      "need": 220,
+      "selected": 220
+    },
+    {
+      "family": "h4a_ellipse_latus_fill",
+      "qtype": "填空",
+      "knowledge": "解析几何",
+      "raw_total": 46,
+      "pool_available": 46,
+      "need": 46,
+      "selected": 46
+    },
+    {
+      "family": "h4b_parabola_focus_chord_fill",
+      "qtype": "填空",
+      "knowledge": "解析几何",
+      "raw_total": 80,
+      "pool_available": 80,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "h4c_parabola_area_fill",
+      "qtype": "填空",
+      "knowledge": "解析几何",
+      "raw_total": 90,
+      "pool_available": 90,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "h4d_ellipse_triangle_fill",
+      "qtype": "填空",
+      "knowledge": "解析几何",
+      "raw_total": 114,
+      "pool_available": 114,
+      "need": 104,
+      "selected": 104
+    },
+    {
+      "family": "h5_ellipse_focus_triangle_solve",
+      "qtype": "解答",
+      "knowledge": "解析几何",
+      "raw_total": 260,
+      "pool_available": 260,
+      "need": 200,
+      "selected": 200
+    },
+    {
+      "family": "h6_parabola_focus_solve",
+      "qtype": "解答",
+      "knowledge": "解析几何",
+      "raw_total": 200,
+      "pool_available": 200,
+      "need": 190,
+      "selected": 190
+    },
+    {
+      "family": "p1a_binom_single",
+      "qtype": "单选",
+      "knowledge": "概率与统计",
+      "raw_total": 128,
+      "pool_available": 128,
+      "need": 90,
+      "selected": 90
+    },
+    {
+      "family": "p1b_arrange_single",
+      "qtype": "单选",
+      "knowledge": "概率与统计",
+      "raw_total": 120,
+      "pool_available": 120,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "p2a_cond_prob_single",
+      "qtype": "单选",
+      "knowledge": "概率与统计",
+      "raw_total": 120,
+      "pool_available": 120,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "p2b_stat_transform_single",
+      "qtype": "单选",
+      "knowledge": "概率与统计",
+      "raw_total": 160,
+      "pool_available": 160,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "p3_stat_multi",
+      "qtype": "多选",
+      "knowledge": "概率与统计",
+      "raw_total": 190,
+      "pool_available": 190,
+      "need": 170,
+      "selected": 170
+    },
+    {
+      "family": "p4a_binom_fill",
+      "qtype": "填空",
+      "knowledge": "概率与统计",
+      "raw_total": 120,
+      "pool_available": 120,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "p4b_classical_fill",
+      "qtype": "填空",
+      "knowledge": "概率与统计",
+      "raw_total": 153,
+      "pool_available": 153,
+      "need": 80,
+      "selected": 80
+    },
+    {
+      "family": "p4c_cond_fill",
+      "qtype": "填空",
+      "knowledge": "概率与统计",
+      "raw_total": 100,
+      "pool_available": 100,
+      "need": 70,
+      "selected": 70
+    },
+    {
+      "family": "p5a_binom_dist_solve",
+      "qtype": "解答",
+      "knowledge": "概率与统计",
+      "raw_total": 54,
+      "pool_available": 54,
+      "need": 50,
+      "selected": 50
+    },
+    {
+      "family": "p5b_hypergeom_solve",
+      "qtype": "解答",
+      "knowledge": "概率与统计",
+      "raw_total": 170,
+      "pool_available": 170,
+      "need": 150,
+      "selected": 150
+    },
+    {
+      "family": "p6a_linear_reg_solve",
+      "qtype": "解答",
+      "knowledge": "概率与统计",
+      "raw_total": 110,
+      "pool_available": 110,
+      "need": 75,
+      "selected": 75
+    },
+    {
+      "family": "p6b_independence_solve",
+      "qtype": "解答",
+      "knowledge": "概率与统计",
+      "raw_total": 90,
+      "pool_available": 90,
+      "need": 75,
+      "selected": 75
+    },
+    {
+      "family": "u1_basic_ineq_single",
+      "qtype": "单选",
+      "knowledge": "不等式",
+      "raw_total": 280,
+      "pool_available": 280,
+      "need": 200,
+      "selected": 200
+    },
+    {
+      "family": "u2_quadratic_ineq_multi",
+      "qtype": "多选",
+      "knowledge": "不等式",
+      "raw_total": 108,
+      "pool_available": 108,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "u3a_basic_ineq_fill",
+      "qtype": "填空",
+      "knowledge": "不等式",
+      "raw_total": 130,
+      "pool_available": 130,
+      "need": 100,
+      "selected": 100
+    },
+    {
+      "family": "u3b_hold_fill",
+      "qtype": "填空",
+      "knowledge": "不等式",
+      "raw_total": 90,
+      "pool_available": 90,
+      "need": 60,
+      "selected": 60
+    },
+    {
+      "family": "u4_ineq_solve",
+      "qtype": "解答",
+      "knowledge": "不等式",
+      "raw_total": 152,
+      "pool_available": 152,
+      "need": 140,
+      "selected": 140
+    },
+    {
+      "family": "c1_complex_ops_single",
+      "qtype": "单选",
+      "knowledge": "复数",
+      "raw_total": 260,
+      "pool_available": 260,
+      "need": 230,
+      "selected": 230
+    },
+    {
+      "family": "c2_quadratic_complex_multi",
+      "qtype": "多选",
+      "knowledge": "复数",
+      "raw_total": 110,
+      "pool_available": 110,
+      "need": 70,
+      "selected": 70
+    },
+    {
+      "family": "c3_complex_modulus_fill",
+      "qtype": "填空",
+      "knowledge": "复数",
+      "raw_total": 240,
+      "pool_available": 240,
+      "need": 200,
+      "selected": 200
+    },
+    {
+      "family": "l1_set_subset_single",
+      "qtype": "单选",
+      "knowledge": "集合与逻辑",
+      "raw_total": 160,
+      "pool_available": 160,
+      "need": 130,
+      "selected": 130
+    },
+    {
+      "family": "l2_set_multi",
+      "qtype": "多选",
+      "knowledge": "集合与逻辑",
+      "raw_total": 60,
+      "pool_available": 60,
+      "need": 39,
+      "selected": 39
+    },
+    {
+      "family": "l3_set_count_fill",
+      "qtype": "填空",
+      "knowledge": "集合与逻辑",
+      "raw_total": 210,
+      "pool_available": 210,
+      "need": 185,
+      "selected": 185
+    },
+    {
+      "family": "l4_sufficient_condition_solve",
+      "qtype": "解答",
+      "knowledge": "集合与逻辑",
+      "raw_total": 150,
+      "pool_available": 150,
+      "need": 124,
+      "selected": 124
+    }
+  ],
+  "truth_note": "新题全部为离线参数化原创题（AI 生成，非真题）；原题库保留真实题 20 道、AI 示例 52 道。真实题仍为 20 道，距 10000 道真实题目标差 9980 道。"
+}

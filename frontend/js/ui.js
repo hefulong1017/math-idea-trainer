@@ -1,4 +1,5 @@
 // ui.js —— 通用 UI 工具：HTML 转义、轻量数学公式渲染、图标、Toast、Modal、格式化
+import { renderMathText } from './mathfmt.js';
 
 // ---------------------------------------------------------------------------
 // 转义（防 XSS）：所有动态文本进入 innerHTML 前必须经过 esc / fmtMath
@@ -157,24 +158,9 @@ function plainToHtml(text) {
   return s;
 }
 
-/** 渲染含 $...$ / $$...$$ / \(...\) / \[...\] 的题目或解析文本，返回安全 HTML */
+/** 渲染含 $...$ / $$...$$ / \(...\) / \[...\] 或纯文本数学式的题目/解析文本，返回安全 HTML */
 export function fmtMath(text) {
-  const raw = String(text ?? '');
-  const re = /(\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$[^$\n]+?\$)/g;
-  let out = '';
-  let last = 0;
-  let m;
-  while ((m = re.exec(raw)) !== null) {
-    out += plainToHtml(raw.slice(last, m.index));
-    let seg = m[0];
-    if (seg.startsWith('$$')) seg = seg.slice(2, -2);
-    else if (seg.startsWith('$')) seg = seg.slice(1, -1);
-    else if (seg.startsWith('\\[') || seg.startsWith('\\(')) seg = seg.slice(2, -2);
-    out += `<span class="math">${latexToHtml(seg)}</span>`;
-    last = re.lastIndex;
-  }
-  out += plainToHtml(raw.slice(last));
-  return out;
+  return renderMathText(text);
 }
 
 /** 去掉公式定界符的纯文本预览（用于列表摘要） */
@@ -293,7 +279,7 @@ export function originInfo(q) {
   if (origin === 'real_exam') return { text: '真题 · 公开来源', cls: 'badge-real', short: '真题' };
   if ((q && q.ai_generated) || origin === 'ai_example') {
     const isExample = q && q.is_sample;
-    return { text: isExample ? 'AI 生成示例（非真题）' : 'AI 生成（非真题）', cls: 'badge-ai', short: 'AI 生成' };
+    return { text: isExample ? 'AI 生成题（非真题）' : 'AI 生成（非真题）', cls: 'badge-ai', short: 'AI 生成' };
   }
   if (origin === 'real') return { text: '导入题（请核对来源）', cls: 'badge-sample', short: '导入' };
   if (q && q.is_sample) return { text: '示例（非真题）', cls: 'badge-sample', short: '示例' };

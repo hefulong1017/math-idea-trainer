@@ -59,7 +59,7 @@ python -m http.server 8765 --directory site
 ```
 
 - 构建脚本会校验：题库索引 `shards` 中列出的分片必须全部存在且是题目数组；分片合计与 `index.total` 不一致会打印警告。
-- 当前产物：27 个文件、约 519 KB，题库 72 道（20 道可追溯真题 + 52 道 AI 原创示例，页面均有标注），11 个分片。
+- 当前产物：90 个文件、约 24.7 MB，题库 10000 道（20 道可追溯真题 + 9980 道 AI 生成题（非真题），页面均有标注；其中 9928 道为参数化原创题），11 个分片；内置 `vendor/katex/`（KaTeX 0.16.11 脚本、样式与 60 个字体文件）和 `js/mathfmt.js`，全站题目/选项/答案/方法以 TeX 排版。
 - 只改前端或题库后，需重新执行构建再发布；不要手工改 `site/`。
 
 无真实 Key 时如何本地验证 AI 链路：准备一个 OpenAI 兼容的本地 mock（`POST /chat/completions`，返回 `choices[0].message.content` 为判分/纠错 JSON，并带 `Access-Control-Allow-Origin: *` 与 `Access-Control-Allow-Headers: authorization, content-type`、响应 `OPTIONS`），然后：
@@ -81,7 +81,7 @@ python -m http.server 8765 --directory site
 3. **推送 `main` 分支（完整源码）**：用 Git Data API 依次 `POST /git/blobs`（逐个文件 base64）、`POST /git/trees`（按路径建树，遵守 `.gitignore`：不含 `.env`、`logs/*.log`、`data/method_cache.json`、`__pycache__` 等）、`POST /git/commits`、`POST /git/refs`（或更新已有 ref）。
 4. **推送 `gh-pages` 分支（`site/` 内容，位于分支根目录）**：同样用 blobs → tree → commit → ref，把 `site/` 内的所有文件（含 `.nojekyll`、`404.html`、`data/`、`js/`、`css/`、`assets/`）直接放在树根。
 5. **开启 Pages**：`POST /repos/{owner}/{repo}/pages`，`{"source":{"branch":"gh-pages","path":"/"}}`（或 `PUT` 更新）；随后 `GET /repos/{owner}/{repo}/pages` 查看 `status`、`html_url`。
-6. **验证**：等待 Pages 构建完成（首次约 1–3 分钟），访问 `https://<owner>.github.io/math-idea-trainer/`，确认首页能加载 72 道题、无 404、静态版提示条出现。
+6. **验证**：等待 Pages 构建完成（首次约 1–3 分钟），访问 `https://<owner>.github.io/math-idea-trainer/`，确认首页能加载 10000 道题、无 404（含 `vendor/katex/*`、`js/mathfmt.js`）、静态版提示条出现。
 
 `gh-pages` 分支只放 `site/` 产物，`main` 分支放完整工程与文档，两者互不影响；更新站点时只需重新构建 `site/` 并重新推 `gh-pages`。
 
@@ -116,8 +116,8 @@ git subtree push --prefix site origin gh-pages
 
 > 2026-12-19 已按本清单实测：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源均 200；无头 Edge 打开线上地址 13/13 通过（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
 
-- `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 72 / 可追溯真题 20 / AI 生成示例 52 / 缺口 9928）正确。
-- `GET .../data/questions/index.json`、任一分片、`js/static_backend.js` 均返回 200。
+- `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 10000 / 可追溯真题 20 / AI 生成题（非真题）9980 / 真题缺口 9980）正确。
+- `GET .../data/questions/index.json`、任一分片、`js/static_backend.js`、`js/mathfmt.js`、`vendor/katex/katex.min.js`、`vendor/katex/katex.min.css` 均返回 200；页面出现 `.katex` 渲染节点。
 - 首页出现「GitHub Pages 公共静态版」说明条；设置页显示「自带 API Key、浏览器直连」说明，后端 ASR 勾选框禁用。
 - 不填 Key 进入任意题目提交：出现中文「AI 服务未配置…」且不记 0 分，可返回修改。
 - 用真实 DeepSeek Key 保存后：「测试 AI 连接」成功；提交一道题可完成纠错弹窗 → 判分 → 结果页 ≥3 种方法；刷新后历史仍在本机。
@@ -134,8 +134,9 @@ git subtree push --prefix site origin gh-pages
 4. **不能在网页导入题库**：题库是构建时打包的静态文件，新增题需在本地完整版导入/编辑后重新运行 `build_static_site.py` 并推送 `gh-pages`。
 5. **缓存与判分只在当前浏览器**：历史、错题本、设置都在用户本机 `localStorage`；判分缓存是内存级，刷新即失效。
 6. **答案数据可被查看**：静态 JSON 对任何访问者可见，只是界面在判分前不渲染；请勿把需要保密的题目放进公开仓库。
-7. **题库规模未变**：仍是 72 道（20 真题 + 52 AI 示例），距 10000 道目标还差 9928 道，这一点不因上线而改变。
-8. **未用真实 DeepSeek Key 做线上实测**：静态版的完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」23/23 项 E2E 验证；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
+7. **题库规模口径**：总量 10000 道已达成，但其中真实公开题仍为 20 道、AI 生成题（非真题）9980 道（52 道手写示例 + 9928 道参数化原创题）；若以 10000 道可追溯真题为目标仍差 9980 道。首页与文档均分开显示，不因上线而改变。
+8. **静态包体积**：`site/` 约 24.7 MB（其中题库 JSON 约 23.6 MB，KaTeX 与字体约 1.4 MB），静态版浏览器会加载全部分片，首次打开比旧 72 题版慢，网络较慢时请耐心等待加载提示。
+9. **未用真实 DeepSeek Key 做线上实测**：静态版的完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」23/23 项 E2E 验证；线上站点另用无头 Edge 跑 13/13 项验证；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
 
 ---
 

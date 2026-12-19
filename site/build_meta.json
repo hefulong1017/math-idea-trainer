@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-19T09:45:41+08:00",
+  "built_at": "2026-12-19T11:14:05+08:00",
   "mode": "static-github-pages",
-  "total": 72,
+  "total": 10000,
   "shards": [
     {
       "file": "2024-单选.json",
@@ -33,20 +33,20 @@
     },
     {
       "file": "2026-单选.json",
-      "count": 18
+      "count": 3198
     },
     {
       "file": "2026-填空.json",
-      "count": 13
+      "count": 2398
     },
     {
       "file": "2026-多选.json",
-      "count": 10
+      "count": 1599
     },
     {
       "file": "2026-解答.json",
-      "count": 21
+      "count": 2795
     }
   ],
-  "total_from_shards": 72
+  "total_from_shards": 10000
 }

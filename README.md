@@ -11,7 +11,7 @@
 - 默认 AI：DeepSeek（OpenAI 兼容 Chat Completions，`https://api.deepseek.com` / `deepseek-chat`）
 - 数据：JSON 分片题库（按「年份-题型」拆分），首页只读索引，按需加载分片
 
-> 真实性声明：当前题库共 **72 道**，由 **20 道真实公开试卷题（来源可逐条追溯）** 与 **52 道 AI 原创示例题（`ai_generated: true`，页面带「AI 生成」标签）** 组成。距离 10000 道目标还差 **9928 道**，不编造、不冒充真题。详见 [docs/题库现状报告.md](docs/题库现状报告.md)。
+> 真实性声明：当前题库共 **10000 道**，由 **20 道真实公开试卷题（来源可逐条追溯）** 与 **9980 道 AI 生成题（非真题：52 道早期手写示例 + 9928 道参数化原创题，`ai_generated: true`，页面统一带「AI 生成题（非真题）」标签）** 组成。总量已达到 10000 道规模目标；但若以「10000 道可追溯真题」为目标，仍差 **9980 道**，不编造、不冒充真题。全部题干、选项、答案与方法由内置 KaTeX 以 TeX 排版。详见 [docs/题库现状报告.md](docs/题库现状报告.md)。
 
 ---
 
@@ -75,7 +75,9 @@ math-idea-trainer/
 │     ├─ static_backend.js       # GitHub Pages 静态模式适配层（静态题库、本地筛选/随机、浏览器直连 AI）
 │     ├─ speech.js               # Web Speech API 封装 + 后端录音上传 ASR
 │     ├─ corrector.js            # 本地离线数学识别纠错引擎
+│     ├─ mathfmt.js              # 题库纯文本 → LaTeX 自动转换 + KaTeX 渲染（题目/选项/答案/方法）
 │     └─ ui.js                   # 转义、图标、toast、弹窗、格式化、下载等 UI 工具
+│  ├─ vendor/katex/              # 内置 KaTeX 0.16.11（katex.min.js/css + fonts/，离线渲染 TeX）
 ├─ backend/
 │  ├─ __init__.py
 │  ├─ app.py                     # FastAPI：静态托管 + 题库接口 + AI 代理（判分/纠错/演示/补充方法/ASR）
@@ -85,25 +87,29 @@ math-idea-trainer/
 ├─ data/
 │  ├─ math_lexicon.json          # 数学词表：术语、易混词、口语符号、语气词
 │  ├─ question_enrichment.json   # 20 道真实公开题的整理稿（人工对照页面校正）
-│  ├─ sample_questions.json      # 52 道 AI 原创示例题（ai_generated=true, is_sample=true）
+│  ├─ sample_questions.json      # 52 道早期手写 AI 示例题（ai_generated=true, is_sample=true）
+│  ├─ hard10000_report.json      # 10000 题扩库报告（题族配额/校验/分布）
 │  ├─ raw_pages/*.txt            # 采集到的公开页面快照（审计溯源）
 │  └─ questions/
-│     ├─ index.json              # 首页唯一读取的索引：total / by_year / by_type / by_knowledge / ...
-│     ├─ 2024-单选.json … 2026-解答.json  # 按年份+题型分片（共 11 片）
+│     ├─ index.json              # 首页唯一读取的索引：total / by_year / by_type / by_knowledge / by_origin / ...
+│     ├─ 2024-单选.json … 2026-解答.json  # 按年份+题型分片（共 11 片，共 10000 题）
 │     ├─ _idmap.json / _collect_state.json
-│     └─ collection_report.json  # 最近一次采集报告
+│     └─ collection_report.json  # 最近一次采集报告（非题目分片）
 ├─ scripts/
 │  ├─ collect_bank.py            # 联网采集公开试卷页 → 解析 → 去重 → 分片入库 → 报告
 │  ├─ curate_real_questions.py   # 20 道真实题人工对照校正的整理脚本（可审计来源）
-│  ├─ build_sample_bank.py       # 生成 52 道 AI 原创示例（含答案/3 种方法）
+│  ├─ build_sample_bank.py       # 生成 52 道早期手写 AI 示例（含答案/3 种方法）
+│  ├─ build_ai_hard_bank.py      # 生成 9928 道参数化原创题（非真题）并与原 72 道合并为 10000 题
+│  ├─ bank10000/                 # 71 个题族生成模块（common + 5 个主题模块）
 │  ├─ import_bank.py             # 批量导入 JSON/CSV/Excel，逐条校验，--dry-run / --split
-│  ├─ build_static_site.py       # 构建 GitHub Pages 纯静态站点到 site/（注入静态模式开关、打包题库分片）
+│  ├─ build_static_site.py       # 构建 GitHub Pages 纯静态站点到 site/（注入静态模式开关、打包题库分片与 KaTeX）
 │  └─ generate_bank.py           # 无公开来源时的兜底：调用 LLM 生成题（标 AI 生成）
 ├─ site/                         # GitHub Pages 静态站点产物（由 build_static_site.py 生成，可整体推 gh-pages）
 │  ├─ index.html                 # 注入 window.__MATH_STATIC_MODE__ = true（404.html 同内容，SPA 兜底）
 │  ├─ .nojekyll / build_meta.json
-│  ├─ css/ js/ assets/           # 前端副本（含 static_backend.js）
-│  └─ data/                      # math_lexicon.json + questions/index.json + 全部分片
+│  ├─ css/ js/ assets/           # 前端副本（含 static_backend.js、mathfmt.js）
+│  ├─ vendor/katex/              # KaTeX 脚本、样式与 60 个字体文件
+│  └─ data/                      # math_lexicon.json + questions/index.json + 全部分片（10000 题）
 ├─ docs/
 │  ├─ 架构与接口设计.md
 │  ├─ 题库现状报告.md
@@ -168,16 +174,17 @@ math-idea-trainer/
 规则：
 
 - `type` 只能是 `单选 | 多选 | 填空 | 解答`；`knowledge` 只能取 10 个固定标签：函数与导数、数列、三角与解三角形、平面向量、立体几何、解析几何、概率与统计、不等式、复数、集合与逻辑。
-- 每题 `methods` ≥3 种；确实不足 3 种时标 `"methods_limited": true`。当前 72 道全部有 3 种方法。
-- 可选附加字段：`origin`（`real_exam` / `ai_example`）、`is_sample`、`curation_note`、`answer_note`、`methods_ai_supplemented`、`source_title` 等。`ai_generated` 与 `source_url` 必须如实填写。
-- 页面判定标签：`origin === "real_exam"` 或 `ai_generated === false` → 「真题 · 来源可追溯」；`ai_generated === true` 且 `origin === "ai_example"` → 「AI 生成 · 示例题」；LLM 额外补的方法带「AI 补充」标记。
+- 每题 `methods` ≥3 种；确实不足 3 种时标 `"methods_limited": true`。当前 10000 道全部有 3 种方法。
+- 可选附加字段：`origin`（`real_exam` / `ai_example`）、`is_sample`、`curation_note`、`generation_note`、`answer_note`、`answer_source`、`methods_ai_supplemented`、`source_title` 等。`ai_generated` 与 `source_url` 必须如实填写。
+- 页面判定标签：`origin === "real_exam"` 或 `ai_generated === false` → 「真题 · 公开来源」；`ai_generated === true` 且 `origin === "ai_example"` → 「AI 生成题（非真题）」；LLM 额外补的方法带「AI 补充」标记。
+- 排版：题干/选项/答案/方法中的公式可直接写 LaTeX（`$...$`、`$$...$$`、`\(...\)`、`\[...\]`），也可写纯文本数学（`x^2`、`√(...)`、`a_n`、`π`、`≥` 等），前端 `frontend/js/mathfmt.js` 会自动转 LaTeX 并由内置 KaTeX 渲染。
 
 ### 4.2 三类数据（当前状态）
 
 | 类别 | 数量 | 标记 | 来源 |
 | --- | --- | --- | --- |
 | 真实公开题 | 20 | `origin: "real_exam"`, `ai_generated: false`, 带 `source_url` | 4 份公开试卷页，每卷 5 题，来源见下 |
-| AI 原创示例 | 52 | `origin: "ai_example"`, `ai_generated: true`, `is_sample: true`, `source_url: ""` | `scripts/build_sample_bank.py` 原创，题干/答案/方法均为 AI 编写，页面标「AI 生成」 |
+| AI 生成题（非真题） | 9980 | `origin: "ai_example"`, `ai_generated: true`, `is_sample: true`, `source_url: ""` | 52 道 `build_sample_bank.py` 手写示例 + 9928 道 `build_ai_hard_bank.py` 参数化原创题（71 个题族），页面统一标「AI 生成题（非真题）」 |
 | AI 补充方法 | 1 道 | `methods_ai_supplemented: true` | 浙江五校第 8 题页面无解析，3 种方法由 AI 补充，题面与答案来自公开页 |
 
 4 份真实公开试卷（均无需登录的公开页面）：
@@ -195,7 +202,7 @@ math-idea-trainer/
 
 - 索引：`data/questions/index.json`，含 `total`、`by_year`、`by_type`、`by_knowledge`、`by_origin`、`shards`（分片文件名与题数）、`years`、`regions`、`generated_at`、`schema_version`，**不含题面**。首页统计只请求索引。
 - 分片：`data/questions/{year}-{type}.json`（如 `2024-解答.json`）。后端按需读取分片并缓存到内存（带 mtime 校验，文件被导入替换后自动失效）；`_idmap.json` 记录 `题目 id → 分片/位置`，详情与答案查询直接定位分片；列表接口分页返回摘要（默认 12 条/页，最大 50 条/页），首页列表支持翻页；前端不会一次拿到全量题面。
-- 筛选：题型、知识点、年份、地区、数据来源（全部 / 仅真题 / 仅 AI 示例）、关键词、优先做没做过的（随机抽题 `prefer_unseen: true`，并携带 `seen_ids` 做已做 id 集合，后端在未做过的题中优先抽取）。
+- 筛选：题型、知识点、年份、地区、数据来源（全部 / 仅真题 / 仅 AI 生成题）、关键词、优先做没做过的（随机抽题 `prefer_unseen: true`，并携带 `seen_ids` 做已做 id 集合，后端在未做过的题中优先抽取）。
 
 ### 4.4 脚本用法
 
@@ -247,6 +254,18 @@ python scripts\generate_bank.py --count 4 --dry-run
 
 **示例题库生成：`scripts/build_sample_bank.py`**：生成 `data/sample_questions.json`（52 道，覆盖 4 种题型、3/4/5 三个难度星级、9 个知识点标签；缺的「集合与逻辑」由 2 道真题覆盖，全库合计覆盖全部 10 个标签）。
 
+**10000 题扩库：`scripts/build_ai_hard_bank.py`**：
+
+```bat
+python scripts\build_ai_hard_bank.py     :: 生成 9928 道参数化原创题（非真题），与原 72 道合并为 10000 题并重建索引
+python scripts\build_static_site.py      :: 重建 site/（含 KaTeX 与 10000 题分片）
+```
+
+- 题族位于 `scripts/bank10000/`（`common.py` + `topics_func_seq.py` / `topics_trig_vector.py` / `topics_geometry.py` / `topics_prob_ineq.py` / `topics_complex_logic.py`，共 71 个题族），离线运行、不调用网络或 LLM。
+- 生成 9928 道新题全部写入 `id` 前缀 `ai-hard10000-`，统一标注 `ai_generated: true`、`origin: "ai_example"`、`is_sample: true`、`region: "AI 生成"`、`exam: "AI 生成压轴题（非真题）"`、`source_url: ""`，并带 `curation_note` / `generation_note` / `answer_source` 说明。
+- 脚本幂等：重复运行会先剔除已有 `ai-hard10000-*` 题再重建；首次运行前会备份原 72 题。最终题型 单选 3200 / 多选 1600 / 填空 2400 / 解答 2800，知识点覆盖全部 10 类，每题 3 种方法。
+- 详细分布与质量修复记录见 `docs/题库现状报告.md` 与 `data/hard10000_report.json`。
+
 ---
 
 ## 5. 计时规则
@@ -256,7 +275,7 @@ python scripts\generate_bank.py --count 4 --dry-run
   - 基准：单选 60 / 多选 75 / 填空 75 / 解答 120 秒；
   - 系数：3★ = 0.8，4★ = 1.0，5★ = 1.3；
   - 两者均可在「设置」里修改。
-  - 当前 52 道 AI 示例都显式填了 `time_limit`（48–156 秒）；20 道真实题 `time_limit` 为空（5★），按规则推算为：单选 78 / 多选 98 / 填空 98 / 解答 156 秒（所以题库里能看到单选/多选/填空/解答时长不同、5★ 明显长于 3★）。
+  - 当前 9980 道 AI 生成题都显式填了 `time_limit`（按题型基础时长 × 难度系数生成：单选 60s、多选/填空 75s、解答 120s；3★×0.8、4★×1.0、5★×1.3）；20 道真实题 `time_limit` 为空（5★），按规则推算为：单选 78 / 多选 98 / 填空 98 / 解答 156 秒（所以题库里能看到单选/多选/填空/解答时长不同、5★ 明显长于 3★）。
 - **固定时长模式**：设置里开启后所有题统一用 `fixedDuration`（10–1800 秒，默认 120）。
 - 开始前可在时长卡片手动 ±10 秒或直接输入调整（10–1800 秒），调整值会保留到本题开始；开始后不能再改初始时长。
 - **加时**：作答中点「加时 +30 秒」，次数 `extraTimeCount`（默认 2，可在设置改 0–10），每次秒数 `extraTimeSeconds`（默认 30，5–300）。用完禁用；记录 `extended_count` 与实际 `extra_seconds`。
@@ -316,7 +335,7 @@ python scripts\generate_bank.py --count 4 --dry-run
 - 保护：学生思路里的任何指令都当普通文本（提示词明确要求）；输入 <10 字直接 422「请说具体一些（至少 10 个字），再提交判分。」不调用 AI。
 - 缓存：同一题 + 去空白后同一思路 + 同一模型命中内存缓存（最多 1000 条），返回 `cached: true`。
 - 失败：网络/超时/HTTP 错误显示中文错误条 + 「重试判分」「返回修改」（返回修改会恢复倒计时并保留作答），不记 0 分、不写历史。AI 服务未配置时返回 503 中文提示。
-- 正确思路：结果页判分成功后取 `/solution`，折叠卡片展示每种方法的 方法名 / 核心思想 / 关键步骤 / 易错点 / 适用条件；若题库方法 <3 种，调 `/api/methods` 由 AI 补足并缓存到 `data/method_cache.json`（标「AI 补充」）。当前 72 道题均已 ≥3 种方法，不会触发补足。
+- 正确思路：结果页判分成功后取 `/solution`，折叠卡片展示每种方法的 方法名 / 核心思想 / 关键步骤 / 易错点 / 适用条件；若题库方法 <3 种，调 `/api/methods` 由 AI 补足并缓存到 `data/method_cache.json`（标「AI 补充」）。当前 10000 道题均有 3 种方法，不会触发补足。
 - 演示模式（设置开关）：做题页出现「演示模式」入口，AI 在限时内生成思路示范，用户自评（0–100）或让 AI 互评，可查看正确思路；记录 `mode: "demo"`，**不计入统计主指标**（统计页单独显示演示次数）。
 - 其它 AI 代理：`POST /api/chat` 通用代理（消息总长 ≤3 万字符）；`POST /api/correct`；`POST /api/asr`（≤10MB）；`POST /api/demo`。
 
@@ -324,7 +343,7 @@ python scripts\generate_bank.py --count 4 --dry-run
 
 ## 8. 页面与功能
 
-- **首页**：题库统计（总量 / 可追溯真题 / AI 生成示例 / 已做与平均分）、不足 10000 提示、筛选（题型、知识点、年份、地区、来源）、优先做没做过的开关、开始练习、题目列表分页、导入题库、空结果/加载/错误状态。
+- **首页**：题库统计（总量 10000 / 可追溯真题 20 / AI 生成题（非真题）9980 / 已做与平均分）、规模提示（总量已达成 10000；若按真题口径仍差 9980 道）、筛选（题型、知识点、年份、地区、来源）、优先做没做过的开关、开始练习、题目列表分页（题干用 TeX 排版）、导入题库、空结果/加载/错误状态。
 - **做题页**：题目卡片（题型、来源年份地区考试题号、知识点、来源标签）、倒计时圆环（剩余时间 + 本题时长 + 规则说明）、开始前手动调时、作答中加时、麦克风按钮 + 音量条 + 实时识别文本、可编辑输入框（≤3000 字）、清空/重说、提交/跳过、暂停离开恢复（切页暂停计时与语音）。
 - **判分结果页**：分数、档位色带、评语、建议、用时/限时/加时/超时标记、命中点、缺失点、最接近的方法、原话→纠错后对比与变更表、≥3 种正确思路折叠卡、加入/移出错题本、再来一题、重做（重做同一题带 `redo=1` 保留原题）。
 - **错题本**：列表（题目、我的思路、纠错后文本、分数、时间、用时）、全部重做、单条重做、删除（确认）、清空、导出 JSON、导入 JSON（合并去重）。
@@ -360,11 +379,12 @@ python scripts\generate_bank.py --count 4 --dry-run
 - 自动化结果（真实 Edge 无头浏览器 + 本地 OpenAI 兼容 mock；Python 3.13 / Node 22 / Edge 159）：
   - 主流程 E2E（本地完整版）：**55/55 通过**（首页统计/筛选、倒计时圆环、手动调时、加时次数、语音 UI、短文本拦截、本地+LLM 纠错弹窗三选择、判分 86 分、≥3 方法折叠卡、原话对比、历史字段、错题本、统计、设置/测试 AI 连接、深色模式、演示模式、时间到未作答/自动提交、刷新恢复、统计排除演示、390px 手机布局、无 JS 异常）；在加入静态模式改造后已用 `http://127.0.0.1:8010` 完整回归一遍，仍 55/55。
   - 边界 E2E（本地完整版）：**27/27 通过**（浏览器不支持语音的中文指引与重试、权限被拒指引、AI 500 报错与重试判分/返回修改且不记 0 分、时间到提示不强制提交、错题本导出/删除/导入、首页导入题库 dry-run 错误明细与正式导入、恢复题库）。
-  - GitHub Pages 静态版 E2E（`python -m http.server` 托管 `site/` + 支持 CORS 的 mock OpenAI + 无头 Edge）：**23/23 通过**（静态首页加载 72 题与缺口提示、静态模式说明、筛选 26 道解答题、设置页静态文案与禁用后端 ASR、浏览器直连 mock 测试连接成功、配置存 localStorage、5★ 解答题规则 156 秒、判分前不渲染答案、倒计时递减、无 Key 中文提示且不记 0 分、返回修改保留作答、本地纠错 + LLM 纠错三选择弹窗、直连判分 86 分、结果页 3 种方法、历史 raw_text/text/score 字段、刷新不丢历史、导入弹窗提示、无 JS 异常）。
-  - 线上 GitHub Pages 验证（无头 Edge 打开 `https://hefulong1017.github.io/math-idea-trainer/`）：**13/13 通过**（静态开关生效、首页 72/20/52/9928 与静态说明、筛选 26 道、设置页静态文案且禁用后端 ASR、5★ 解答题 02:36、判分前无答案、无 Key 提交中文提示且不记 0 分、无 4xx/5xx 资源请求、无 JS 异常）。
+  - GitHub Pages 静态版 E2E（10000 题 + TeX 版：`python -m http.server` 托管 `site/` + 支持 CORS 的 mock OpenAI + 无头 Edge）：**23/23 通过**（静态首页加载 10000 题、20 真题 / 9980 AI 生成题与真题缺口说明、静态模式说明、筛选 2800 道解答题、设置页静态文案与禁用后端 ASR、浏览器直连 mock 测试连接成功、配置存 localStorage、5★ 解答题规则 156 秒、判分前不渲染答案、倒计时递减、无 Key 中文提示且不记 0 分、返回修改保留作答、本地纠错 + LLM 纠错三选择弹窗、直连判分 86 分、结果页 3 种方法、历史 raw_text/text/score 字段、刷新不丢历史、导入弹窗提示、无 JS 异常）。
+  - TeX 渲染自检：Node + 本地 KaTeX 遍历全库 10000 题共 243,721 个题面/解析文本字段，转换与解析 **0 错误**；无头 Edge 截图确认题卡、选项、答案、方法、首页列表均以 KaTeX 排版（真分数、根号、上下标）。
+  - 线上 GitHub Pages 验证（10000 题 + TeX 版，无头 Edge 打开 `https://hefulong1017.github.io/math-idea-trainer/`）：**13/13 通过**（静态开关生效、首页 10000 / 20 / 9980 与真题缺口说明、筛选 2800 道、设置页静态文案且禁用后端 ASR、5★ 解答题 02:36、判分前无答案、无 Key 提交中文提示且不记 0 分、含 `vendor/katex` 与 `js/mathfmt.js` 资源全部 200 无 404、无 JS 异常）。
   - 本地纠错单元测试：19 条原始用例 + 14 条补充用例全部按预期输出（见 docs/纠错测试用例.md）。
 - **未在线验证**：由于环境没有真实 DeepSeek API Key，真实线上 LLM 判分/纠错/ASR 的响应质量只通过协议一致的本地 mock 验证了完整链路；接真实 Key 后若遇模型输出格式问题，后端/静态适配层带 JSON 修复重试，仍可在页面重试。浏览器 Web Speech 识别质量依赖 Chrome/Edge 与麦克风，E2E 中通过接口注入验证了 UI 与流程，真实语音请在 Chrome/Edge + `https://`（或 `127.0.0.1`）下体验。公开静态站点上线后，真实 DeepSeek Key 的直连效果需在设置页填入自己的 Key 人工复验。
-- 题库规模：72 道 << 10000 道（差 9928 道；其中真实公开题 20 道，差 9980 道）。采集脚本当前适配一个公开站点结构，扩到 10000 道需要接入更多公开来源（各站点 DOM 不同需适配解析器、或引入 Playwright 渲染动态页），并批量运行、人工抽检与版权合规审查。详见题库现状报告。
+- 题库规模：总量 **10000 道**已达到 10000 道规模目标，但其中真实公开题仍为 **20 道**、AI 生成题（非真题）**9980 道**；若以「10000 道可追溯真题」为目标仍差 9980 道。参数化题已通过逐题结构校验、脚本质量扫描与 KaTeX 全量渲染校验，但未逐题人工验算全部 9928 道；AI 生成题仅作训练用途，不能当作真题引用。详见题库现状报告。
 - 已知小瑕疵：AI 上游鉴权失败（502）时前端仍会显示「重试」按钮（重试无副作用）；本地纠错对「三/二」等中文数字与部分带空格的口语表达保持原样（交给 LLM 纠错或用户手动编辑）。
 
 ---
@@ -390,7 +410,7 @@ A：防止提前看答案影响思考；判分接口只返回评分，答案与�
 A：可以。网页首页「导入题库」支持 JSON（先校验后导入）；CSV/Excel 用 `scripts/import_bank.py`。结构见 4.1，或运行 `python scripts\import_bank.py --template` 生成模板。
 
 **Q：题库怎么扩到 10000 道？**
-A：在 `scripts/collect_bank.py` 增加公开来源（优先各考试院/教育局公开页、公开试卷汇总页），为不同站点补解析器；先小批量（100 道）跑通校验再扩容。没有公开来源时用 `generate_bank.py` 生成并明确标注 AI 生成，绝不伪装真题。
+A：本轮已用 `scripts/build_ai_hard_bank.py` 生成 9928 道参数化原创题（非真题），使总量达到 10000 道；真实真题仍为 20 道。要继续扩充真实真题：在 `scripts/collect_bank.py` 增加公开来源（优先各考试院/教育局公开页、公开试卷汇总页），为不同站点补解析器；先小批量（100 道）跑通校验再扩容。没有公开来源时用 `generate_bank.py` 或参数化题族生成并明确标注 AI 生成，绝不伪装真题。
 
 **Q：日志在哪？**
 A：`logs/app.log`（运行期 AI/判分/纠错/ASR/导入）、`logs/collector.log`（采集）、`logs/generator.log`（生成）。
@@ -409,7 +429,7 @@ A：运行 `python scripts\build_static_site.py` 重新生成 `site/`，把 `sit
 ## 13. 文档索引
 
 - [docs/架构与接口设计.md](docs/架构与接口设计.md)：架构图、关键决策、题库 JSON 结构、REST API 表、判分/纠错提示词设计、持久化与安全。
-- [docs/题库现状报告.md](docs/题库现状报告.md)：72 道题库明细、来源分布、采集执行结果、缺口与扩容方案、真实性标注与存疑说明。
+- [docs/题库现状报告.md](docs/题库现状报告.md)：10000 道题库明细（20 真题 + 9980 AI 生成题）、来源分布、题族与质量修复记录、TeX 排版、真题缺口与扩容方案、真实性标注与存疑说明。
 - [docs/纠错测试用例.md](docs/纠错测试用例.md)：26 条「识别错误 → 纠正结果」实测用例与说明。
 - [docs/验收测试清单.md](docs/验收测试清单.md)：需求 18 项逐条验收结果与证据，附自动化测试明细。
 - [docs/GitHub-Pages部署.md](docs/GitHub-Pages部署.md)：静态版原理与能力对比、构建与本地预览、无 git 时用 GitHub REST API 发布、发布后验证清单、限制与常见问题。
