@@ -5,10 +5,13 @@
 //   · AI：由浏览器直接请求用户在「设置」里填写的 OpenAI 兼容接口（API Key 只保存在本机 localStorage）
 //   · 导入题库 / 后端 ASR：静态版没有后端，返回明确的中文提示
 
-const DEFAULT_BASE_URL = 'https://api.deepseek.com';
-const DEFAULT_MODEL = 'deepseek-chat';
+// 默认接入火山方舟（豆包）API：DeepSeek V4.1 Flash 最新推荐版本，最高思考强度 max
+const DEFAULT_BASE_URL = 'https://ark.cn-beijing.volces.com/api/v3';
+const DEFAULT_MODEL = 'deepseek-v4-1-flash-261214';
+const DEFAULT_REASONING_EFFORT = 'max';
+const ALLOWED_EFFORTS = ['none', 'low', 'high', 'max'];
 const LEVELS = ['正确', '基本正确', '部分正确', '方向错误'];
-const AI_TIMEOUT_MS = 30000;
+const AI_TIMEOUT_MS = 180000;
 
 export function isStaticMode() {
   if (typeof window === 'undefined' || typeof location === 'undefined') return false;
@@ -173,6 +176,7 @@ export async function staticHealth() {
     ai_configured: false,
     asr_configured: false,
     default_model: DEFAULT_MODEL,
+    default_reasoning_effort: DEFAULT_REASONING_EFFORT,
     static_mode: true,
   };
 }
@@ -181,8 +185,9 @@ export async function staticConfig() {
   return {
     default_base_url: DEFAULT_BASE_URL,
     default_model: DEFAULT_MODEL,
+    default_reasoning_effort: DEFAULT_REASONING_EFFORT,
     env_ai_configured: false,
-    allowed_ai_hosts: ['api.deepseek.com', 'api.openai.com', 'dashscope.aliyuncs.com', 'api.siliconflow.cn', 'open.bigmodel.cn', 'api.moonshot.cn', 'api.minimax.chat'],
+    allowed_ai_hosts: ['ark.cn-beijing.volces.com', 'api.deepseek.com', 'api.openai.com', 'dashscope.aliyuncs.com', 'api.siliconflow.cn', 'open.bigmodel.cn', 'api.moonshot.cn', 'api.minimax.chat'],
     asr_configured: false,
     rate_limits: { chat_per_min: 0, judge_per_min: 0, correct_per_min: 0, asr_per_min: 0, demo_per_min: 0, methods_per_min: 0, import_per_min: 0 },
     static_mode: true,
@@ -312,7 +317,14 @@ function resolveCreds(creds) {
   if (!/^[A-Za-z0-9._\-/:]{1,120}$/.test(model)) {
     throw new StaticApiError('模型名不合法。', 400, false, 'bad_model');
   }
-  return { base_url: base, api_key: apiKey, model };
+  let effort = c.reasoning_effort === undefined || c.reasoning_effort === null
+    ? DEFAULT_REASONING_EFFORT
+    : String(c.reasoning_effort).trim().toLowerCase();
+  if (effort === 'default') effort = '';
+  if (effort && !ALLOWED_EFFORTS.includes(effort)) {
+    throw new StaticApiError('推理强度不合法：可选 max / high / low / none，或留空表示不传。', 400, false, 'bad_effort');
+  }
+  return { base_url: base, api_key: apiKey, model, reasoning_effort: effort };
 }
 
 const sleepMs = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -320,7 +332,9 @@ const sleepMs = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 async function callChat(messages, creds, { temperature = 0.2, max_tokens = 1024 } = {}) {
   const c = resolveCreds(creds);
   const url = c.base_url + '/chat/completions';
-  const body = JSON.stringify({ model: c.model, messages, temperature, max_tokens, stream: false });
+  const payload = { model: c.model, messages, temperature, max_tokens, stream: false };
+  if (c.reasoning_effort) payload.reasoning_effort = c.reasoning_effort;
+  const body = JSON.stringify(payload);
   let lastErr = null;
   for (let attempt = 0; attempt < 2; attempt++) {
     const ctrl = new AbortController();
@@ -336,9 +350,9 @@ async function callChat(messages, creds, { temperature = 0.2, max_tokens = 1024 
     } catch (err) {
       clearTimeout(timer);
       if (err && err.name === 'AbortError') {
-        lastErr = new StaticApiError('AI 请求超时（30 秒），请检查网络后重试。', 504, true, 'timeout');
+        lastErr = new StaticApiError(`AI 请求超时（${Math.round(AI_TIMEOUT_MS / 1000)} 秒），请检查网络后重试。`, 504, true, 'timeout');
       } else {
-        lastErr = new StaticApiError('无法连接 AI 服务：可能是网络异常，或该服务不允许浏览器跨域（CORS）。DeepSeek 官方接口支持浏览器直连；其它兼容服务请确认支持 CORS。', 502, true, 'network');
+        lastErr = new StaticApiError('无法连接 AI 服务：可能是网络异常，或该服务不允许浏览器跨域（CORS）。火山方舟（豆包）API 支持浏览器直连；其它兼容服务请确认支持 CORS。', 502, true, 'network');
       }
       if (attempt === 0) { await sleepMs(600); continue; }
       throw lastErr;
@@ -559,14 +573,14 @@ export async function staticJudge({ questionId, text, elapsedSeconds, timeLimit,
     throw new StaticApiError('请说具体一些（至少 10 个字），再提交判分。', 422, false, 'too_short');
   }
   const c = resolveCreds(creds);
-  const ck = `${questionId}\n${studentText.replace(/\s+/g, '')}\n${c.model}`;
+  const ck = `${questionId}\n${studentText.replace(/\s+/g, '')}\n${c.model}\n${c.reasoning_effort}`;
   if (_judgeCache.has(ck)) return Object.assign({}, _judgeCache.get(ck), { cached: true });
   const limit = Number(timeLimit) || Number(q.time_limit) || 120;
   const messages = buildJudgeMessages(q, studentText, Math.round(Number(elapsedSeconds) || 0), Math.round(limit));
   const t0 = performance.now();
   const parsed = await callJson(messages, creds, {
     temperature: 0,
-    max_tokens: 900,
+    max_tokens: 16384,
     validator: (obj) => ('score' in obj) && ('comment' in obj || 'level' in obj),
   });
   const result = normalizeJudge(parsed.obj);
@@ -582,7 +596,7 @@ export async function staticJudge({ questionId, text, elapsedSeconds, timeLimit,
 export async function staticCorrect({ text, creds }) {
   const original = String(text || '').trim();
   if (!original) throw new StaticApiError('没有可纠正的文本。', 422, false, 'empty');
-  const parsed = await callJson(buildCorrectMessages(original), creds, { temperature: 0, max_tokens: 1000 });
+  const parsed = await callJson(buildCorrectMessages(original), creds, { temperature: 0, max_tokens: 8192 });
   const result = normalizeCorrection(parsed.obj, original);
   result.changed = result.corrected !== original;
   result.model = parsed.model;
@@ -594,7 +608,7 @@ export async function staticDemo({ questionId, timeLimit, creds }) {
   const q = all.find((x) => String(x.id) === String(questionId));
   if (!q) throw new StaticApiError('题目不存在。', 404, false, 'not_found');
   const limit = Math.min(1800, Math.max(10, Math.round(Number(timeLimit) || 120)));
-  const res = await callChat(buildDemoMessages(q, limit), creds, { temperature: 0.5, max_tokens: 1200 });
+  const res = await callChat(buildDemoMessages(q, limit), creds, { temperature: 0.5, max_tokens: 8192 });
   return { demo: res.content, model: res.model };
 }
 
@@ -610,7 +624,7 @@ export async function staticSupplementMethods({ questionId, creds }) {
   }
   const parsed = await callJson(buildMethodsMessages(q, existing, need), creds, {
     temperature: 0.3,
-    max_tokens: 1400,
+    max_tokens: 16384,
     validator: (obj) => Array.isArray(obj.methods) && obj.methods.length > 0,
   });
   const extra = parsed.obj.methods.map((m) => ({
