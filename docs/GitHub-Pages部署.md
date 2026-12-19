@@ -114,7 +114,7 @@ git subtree push --prefix site origin gh-pages
 
 ## 5. 发布后验证清单
 
-> 2026-12-19 已按本清单实测：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源均 200；无头 Edge 打开线上地址 13/13 通过（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
+> 2026-12-19 已按本清单实测：GitHub Pages `status=built`，HTTP 侧首页/索引/全部分片/关键静态资源（含 `js/mathfmt.js`、`vendor/katex/*`）均 200；无头 Edge 打开线上地址 **23/23 通过**（详见 `docs/验收测试清单.md` 的「线上 GitHub Pages 验证」与 `verify_online_10000.log`）。真实 DeepSeek Key 的直连判分需使用者自行在设置页填 Key 复验。
 
 - `GET https://<owner>.github.io/math-idea-trainer/` 返回 200，页面标题与首页统计（题库总量 10000 / 可追溯真题 20 / AI 生成题（非真题）9980 / 真题缺口 9980）正确。
 - `GET .../data/questions/index.json`、任一分片、`js/static_backend.js`、`js/mathfmt.js`、`vendor/katex/katex.min.js`、`vendor/katex/katex.min.css` 均返回 200；页面出现 `.katex` 渲染节点。
@@ -136,7 +136,7 @@ git subtree push --prefix site origin gh-pages
 6. **答案数据可被查看**：静态 JSON 对任何访问者可见，只是界面在判分前不渲染；请勿把需要保密的题目放进公开仓库。
 7. **题库规模口径**：总量 10000 道已达成，但其中真实公开题仍为 20 道、AI 生成题（非真题）9980 道（52 道手写示例 + 9928 道参数化原创题）；若以 10000 道可追溯真题为目标仍差 9980 道。首页与文档均分开显示，不因上线而改变。
 8. **静态包体积**：`site/` 约 24.7 MB（其中题库 JSON 约 23.6 MB，KaTeX 与字体约 1.4 MB），静态版浏览器会加载全部分片，首次打开比旧 72 题版慢，网络较慢时请耐心等待加载提示。
-9. **未用真实 DeepSeek Key 做线上实测**：静态版的完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」23/23 项 E2E 验证；线上站点另用无头 Edge 跑 13/13 项验证；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
+9. **未用真实 DeepSeek Key 做线上实测**：静态版的完整链路通过「本地静态服务器 + 支持 CORS 的 OpenAI 兼容 mock + 无头 Edge」23/23 项 E2E 验证；线上站点另用无头 Edge 跑 23/23 项验证（含 14 项静态资源直查与 KaTeX 渲染检查）；真实 Key 的线上人工复验需使用者在设置页填入自己的 Key 完成。
 
 ---
 
