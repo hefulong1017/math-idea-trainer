@@ -73,6 +73,9 @@ export function credsFromSettings(settings) {
   if (s.baseUrl && String(s.baseUrl).trim()) creds.base_url = String(s.baseUrl).trim();
   if (s.apiKey && String(s.apiKey).trim()) creds.api_key = String(s.apiKey).trim();
   if (s.model && String(s.model).trim()) creds.model = String(s.model).trim();
+  if (s.reasoningEffort !== undefined && s.reasoningEffort !== null && String(s.reasoningEffort).trim()) {
+    creds.reasoning_effort = String(s.reasoningEffort).trim().toLowerCase();
+  }
   return creds;
 }
 
@@ -136,7 +139,7 @@ export function judgeAnswer({ questionId, text, elapsedSeconds, timeLimit, creds
   }
   return apiRequest('/api/judge', {
     method: 'POST',
-    timeout: 75000, // 后端 30s 超时 × 最多 2 次调用（修复 JSON 重试）+ 余量
+    timeout: 380000, // 后端单次 180s 超时 × 最多 2 次调用（修复 JSON 重试）+ 余量
     body: {
       ...(creds || {}),
       question_id: questionId,
@@ -151,7 +154,7 @@ export function correctText({ text, creds }) {
   if (staticBackend.isStaticMode()) return staticBackend.staticCorrect({ text, creds });
   return apiRequest('/api/correct', {
     method: 'POST',
-    timeout: 50000,
+    timeout: 380000,
     body: { ...(creds || {}), text },
   });
 }
@@ -162,7 +165,7 @@ export function chatCompletion({ messages, temperature = 0.2, maxTokens = 512, c
   }
   return apiRequest('/api/chat', {
     method: 'POST',
-    timeout: 45000,
+    timeout: 190000,
     body: { ...(creds || {}), messages, temperature, max_tokens: maxTokens },
   });
 }
@@ -171,7 +174,7 @@ export function demoSolution({ questionId, timeLimit, creds }) {
   if (staticBackend.isStaticMode()) return staticBackend.staticDemo({ questionId, timeLimit, creds });
   return apiRequest('/api/demo', {
     method: 'POST',
-    timeout: 60000,
+    timeout: 190000,
     body: { ...(creds || {}), question_id: questionId, time_limit: Math.max(20, Math.round(Number(timeLimit) || 120)) },
   });
 }
@@ -180,7 +183,7 @@ export function supplementMethods({ questionId, creds }) {
   if (staticBackend.isStaticMode()) return staticBackend.staticSupplementMethods({ questionId, creds });
   return apiRequest('/api/methods', {
     method: 'POST',
-    timeout: 60000,
+    timeout: 380000,
     body: { ...(creds || {}), question_id: questionId },
   });
 }

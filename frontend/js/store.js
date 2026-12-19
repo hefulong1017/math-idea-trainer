@@ -14,10 +14,11 @@ export const KNOWLEDGE_TAGS = [
 export const QUESTION_TYPES = ['单选', '多选', '填空', '解答'];
 
 export const DEFAULT_SETTINGS = {
-  // AI 接口（留空表示使用后端 .env 配置）
+  // AI 接口（留空表示使用默认配置：火山方舟豆包 API + DeepSeek V4.1 Flash）
   baseUrl: '',
   apiKey: '',
   model: '',
+  reasoningEffort: 'max', // max | high | low | none | ''（不传）
   // 计时
   timerMode: 'adaptive', // adaptive | fixed
   fixedDuration: 120,
@@ -84,6 +85,8 @@ export function normalizeSettings(input) {
   s.baseUrl = String(s.baseUrl || '').trim().replace(/\/+$/, '');
   s.apiKey = String(s.apiKey || '').trim();
   s.model = String(s.model || '').trim();
+  const effort = String(s.reasoningEffort || '').trim().toLowerCase();
+  s.reasoningEffort = ['max', 'high', 'low', 'none', ''].includes(effort) ? effort : 'max';
   s.timerMode = s.timerMode === 'fixed' ? 'fixed' : 'adaptive';
   s.fixedDuration = Math.round(clampNum(s.fixedDuration, 10, 1800, 120));
   const bd = { ...DEFAULT_SETTINGS.baseDurations, ...(input && input.baseDurations ? input.baseDurations : {}) };

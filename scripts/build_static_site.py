@@ -14,7 +14,7 @@
     site/404.html              与 index.html 相同（SPA 兜底）
 
 说明：静态模式下没有 FastAPI 后端；AI 判分/纠错由浏览器直接请求用户在设置页填写的
-OpenAI 兼容接口（推荐默认 DeepSeek，支持 CORS）。网页内导入题库与后端 ASR 不可用。
+OpenAI 兼容接口（默认火山方舟 / 豆包 API：deepseek-v4-1-flash-261214，reasoning_effort=max，支持 CORS）。网页内导入题库与后端 ASR 不可用。
 """
 from __future__ import annotations
 

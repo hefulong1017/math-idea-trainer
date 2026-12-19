@@ -39,7 +39,7 @@
 3. `frontend/js/app.js`：首页增加静态版说明条；设置页在静态模式下改为「自带 Key、浏览器直连」文案，禁用并说明后端 ASR；其余页面与交互完全复用。
 4. `scripts/build_static_site.py`：把 `frontend/`、`data/math_lexicon.json`、`data/questions/index.json` 与索引列出的全部分片复制到 `site/`，在 `index.html` 的 `js/app.js` 之前注入 `<script>window.__MATH_STATIC_MODE__ = true;</script>`，并生成 `404.html`（SPA 兜底）、`.nojekyll`（关闭 Jekyll）与 `build_meta.json`。
 
-静态模式下 AI 的默认值是 DeepSeek 官方 `https://api.deepseek.com` / `deepseek-chat`（实测其接口允许浏览器跨域并放行 `Authorization` 头）。用户也可以在设置页换成其它支持 CORS 的 OpenAI 兼容服务；`http://127.0.0.1` / `http://localhost` 仅用于本地 mock 测试。HTTPS 页面请求非本地的 `http://` 接口会被浏览器混合内容策略拦截，适配层会提前给出中文提示。
+静态模式下 AI 的默认值是**火山方舟（豆包）API** `https://ark.cn-beijing.volces.com/api/v3` + `deepseek-v4-1-flash-261214`（DeepSeek V4.1 Flash 最新推荐版本），并默认携带 `reasoning_effort: "max"`（最高思考强度）；实测其接口允许 GitHub Pages 来源跨域并放行 `Authorization` 头。用户需要填写自己在火山引擎火山方舟控制台创建的 API Key。也可以在设置页换成其它支持 CORS 的 OpenAI 兼容服务；`http://127.0.0.1` / `http://localhost` 仅用于本地 mock 测试。HTTPS 页面请求非本地的 `http://` 接口会被浏览器混合内容策略拦截，适配层会提前给出中文提示。
 
 > API Key 安全提示：静态版没有后端代管 Key，Key 仅存于用户自己浏览器的 `localStorage`，请求由浏览器直接发往 AI 服务，不经过本项目的任何服务器。公共电脑使用后请在设置页清空并保存。
 
@@ -146,7 +146,7 @@ git subtree push --prefix site origin gh-pages
 A：确认推送 `gh-pages` 的是 `site/` 目录**里面的内容**而不是 `site/` 这一层文件夹；确认 `data/questions/index.json` 与全部分片、`.nojekyll` 都在仓库根目录；在浏览器 DevTools Network 看哪个请求 404；等待 Pages 首次构建完成（Actions 或 Settings → Pages 可看进度）。
 
 **Q：点「测试 AI 连接」提示 CORS / 无法连接？**
-A：确认 Base URL 是 `https://api.deepseek.com`（不要带 `/chat/completions` 或 `/v1` 后缀，除非服务商文档要求）；确认服务商允许浏览器跨域；静态版不能访问 `http://` 的非本地地址。
+A：默认 Base URL 是 `https://ark.cn-beijing.volces.com/api/v3`（火山方舟，不要带 `/chat/completions` 后缀）；确认填写的是火山方舟控制台「API Key 管理」里创建的 API Key，且账号已开通 `deepseek-v4-1-flash-261214`（DeepSeek V4.1 Flash）模型；确认网络可访问 `ark.cn-beijing.volces.com`；`reasoning_effort=max` 响应较慢，页面超时为 180 秒，请耐心等待；静态版不能访问 `http://` 的非本地地址。
 
 **Q：为什么设置页里的「后端语音转写」点不了？**
 A：静态版没有 FastAPI 后端，没有 `/api/asr` 转发；这是预期行为，设置页有文字说明。Chrome / Edge 的浏览器自带语音识别不受影响。

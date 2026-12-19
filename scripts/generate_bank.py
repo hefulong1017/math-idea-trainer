@@ -82,17 +82,21 @@ def extract_json_array(text: str) -> list[dict]:
     raise ValueError("模型输出不是合法 JSON 数组")
 
 
-def call_llm(messages: list[dict], retry: int = 1, timeout: int = 60) -> str:
-    base_url = os.getenv("AI_BASE_URL", "https://api.deepseek.com").rstrip("/")
+def call_llm(messages: list[dict], retry: int = 1, timeout: int = 180) -> str:
+    base_url = os.getenv("AI_BASE_URL", "https://ark.cn-beijing.volces.com/api/v3").rstrip("/")
     api_key = os.getenv("AI_API_KEY", "").strip()
-    model = os.getenv("AI_MODEL", "deepseek-chat")
+    model = os.getenv("AI_MODEL", "deepseek-v4-1-flash-261214")
+    effort = os.getenv("AI_REASONING_EFFORT", "max").strip().lower()
+    payload = {"model": model, "messages": messages, "temperature": 0.6}
+    if effort and effort not in {"default", "none"}:
+        payload["reasoning_effort"] = effort
     last_err: Exception | None = None
     for attempt in range(retry + 1):
         try:
             resp = requests.post(
                 f"{base_url}/chat/completions",
                 headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-                json={"model": model, "messages": messages, "temperature": 0.6},
+                json=payload,
                 timeout=timeout,
             )
             resp.raise_for_status()

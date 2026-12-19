@@ -7,8 +7,8 @@
 - 形态：原生 ES Modules 单页应用 + 极简 FastAPI 后端（同源托管静态页面与 `/api`）；同一套前端可构建为**纯静态站点**发布到 GitHub Pages
 - 两种运行方式：
   - **本地完整版**：`start.bat` 启动 FastAPI，支持后端代理 AI、网页导入题库、后端 ASR；
-  - **GitHub Pages 公共静态版**：`site/` 目录托管在 GitHub Pages，无需服务器；题库走静态 JSON，AI 由用户在设置页填写自己的 API Key 后浏览器直连 DeepSeek 等兼容接口，语音用浏览器自带 Web Speech。详见 [docs/GitHub-Pages部署.md](docs/GitHub-Pages部署.md)。
-- 默认 AI：DeepSeek（OpenAI 兼容 Chat Completions，`https://api.deepseek.com` / `deepseek-chat`）
+  - **GitHub Pages 公共静态版**：`site/` 目录托管在 GitHub Pages，无需服务器；题库走静态 JSON，AI 由用户在设置页填写自己的火山方舟（豆包）API Key 后浏览器直连，语音用浏览器自带 Web Speech。详见 [docs/GitHub-Pages部署.md](docs/GitHub-Pages部署.md)。
+- 默认 AI：**火山方舟（豆包）API**（OpenAI 兼容 Chat Completions，`https://ark.cn-beijing.volces.com/api/v3` / `deepseek-v4-1-flash-261214`），模型为 **DeepSeek V4.1 Flash**，默认最高思考强度 `reasoning_effort=max`，请求超时 180 秒
 - 数据：JSON 分片题库（按「年份-题型」拆分），首页只读索引，按需加载分片
 
 > 真实性声明：当前题库共 **10000 道**，由 **930 道可追溯公开真题** 与 **9070 道 AI 生成题（非真题：52 道早期手写示例 + 9018 道参数化原创题，`ai_generated: true`，页面统一带「AI 生成题（非真题）」标签）** 组成。其中 910 道为 **2016–2026 年高考数学真题精选（较难/压轴题）**，整理自开源项目 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex)（CC BY 4.0），每题附 GitHub 原文链接、CC BY 4.0 署名与「解析为开源作者独立推导、非官方标准答案」说明；原 20 道公开来源题保留。本轮替换了 910 道较容易的 AI 题以保持总数 10000；未找到可批量获取、公式完整且带解析的近十年模拟卷文字源，因此这 910 道是**高考真题，不是模拟卷**，不编造、不冒充。全部题干、选项、答案与解析由内置 KaTeX 以 TeX 排版。详见 [docs/题库现状报告.md](docs/题库现状报告.md)。
@@ -53,7 +53,7 @@ python -m http.server 8765 --directory site  # 本地预览静态版
 静态版与本地完整版的差异：
 
 - 题库：浏览器直接读 `data/questions/index.json` 与分片，筛选、随机、分页、判分前不渲染答案等行为一致；
-- AI 判分 / LLM 纠错 / 演示 / 补充方法：**浏览器直连**用户在「设置」页填写的 OpenAI 兼容接口（默认 DeepSeek `https://api.deepseek.com` / `deepseek-chat`），API Key 只保存在用户本机 `localStorage`，不经过任何中转服务器；不填 Key 时仍可刷题、计时、本地纠错、错题本与统计，判分时给出中文提示；
+- AI 判分 / LLM 纠错 / 演示 / 补充方法：**浏览器直连**用户在「设置」页填写的 OpenAI 兼容接口（默认火山方舟（豆包）API `https://ark.cn-beijing.volces.com/api/v3` / `deepseek-v4-1-flash-261214`，默认 `reasoning_effort=max` 最高思考强度），API Key 只保存在用户本机 `localStorage`，不经过任何中转服务器；不填 Key 时仍可刷题、计时、本地纠错、错题本与统计，判分时给出中文提示；
 - 语音：只用浏览器自带 Web Speech API（Chrome / Edge，HTTPS 或 localhost 下可用）；后端 ASR 开关在设置页禁用并说明；
 - 不支持在网页内导入题库（无后端可写），请用本地完整版导入或 `scripts/import_bank.py` 后重新构建、推送；
 - 公开站点地址：`https://hefulong1017.github.io/math-idea-trainer/`（源码仓库 `https://github.com/hefulong1017/math-idea-trainer`，`gh-pages` 分支托管 `site/`；发布步骤、REST API 推送方式、验证清单与限制见 [docs/GitHub-Pages部署.md](docs/GitHub-Pages部署.md)）。
@@ -133,12 +133,13 @@ math-idea-trainer/
 
 | 变量 | 默认 | 说明 |
 | --- | --- | --- |
-| `AI_BASE_URL` | `https://api.deepseek.com` | OpenAI 兼容接口地址（https，需在白名单内） |
-| `AI_API_KEY` | 空 | 主 AI 的 Key；为空时 AI 功能返回 503 中文提示 |
-| `AI_MODEL` | `deepseek-chat` | 模型名 |
-| `AI_TIMEOUT` | `30` | 单次上游请求超时秒数 |
+| `AI_BASE_URL` | `https://ark.cn-beijing.volces.com/api/v3` | OpenAI 兼容接口地址（火山方舟 / 豆包，https，需在白名单内） |
+| `AI_API_KEY` | 空 | 火山方舟 API Key；为空时 AI 功能返回 503 中文提示 |
+| `AI_MODEL` | `deepseek-v4-1-flash-261214` | 模型名（DeepSeek V4.1 Flash 最新推荐版本） |
+| `AI_REASONING_EFFORT` | `max` | 思考强度：`none` / `low` / `high` / `max`（最高） |
+| `AI_TIMEOUT` | `180` | 单次上游请求超时秒数（最高推理较慢） |
 | `ASR_BASE_URL` / `ASR_API_KEY` / `ASR_MODEL` | 空 / 空 / `whisper-1` | 可选后端语音转写（OpenAI `/audio/transcriptions` 兼容） |
-| `ALLOWED_AI_HOSTS` | 内置 7 个常见域名 | 允许前端在设置页指定的 AI 域名白名单（逗号分隔） |
+| `ALLOWED_AI_HOSTS` | 内置 8 个常见域名 | 允许前端在设置页指定的 AI 域名白名单（逗号分隔，含 `ark.cn-beijing.volces.com`） |
 | `RATE_LIMIT_*` | judge/chat/asr/demo/methods=10，correct=20，import=20（次/分钟） | 0 表示不限制；按客户端 IP 令牌桶限流 |
 | `ALLOW_LOCAL_AI_FOR_TESTS` | `0` | 仅自动化测试用：为 1 时允许 `http://127.0.0.1/localhost` 指向 mock 服务 |
 | `APP_PORT` | `8000` | `start.bat` 读取的端口 |
@@ -371,7 +372,7 @@ python scripts\build_static_site.py      :: 重建 site/（含 KaTeX 与 10000 �
 ## 10. 安全要点
 
 1. API Key 不写在代码里；`.env` 不入库（见 `.gitignore`），或仅存用户本机浏览器设置。
-2. 后端只向白名单 `https` 主机转发（默认 DeepSeek/OpenAI/通义/硅基/智谱/Kimi/MiniMax），拒绝 `http`、非法端口、userinfo、query/fragment、路径穿越；只有显式 `ALLOW_LOCAL_AI_FOR_TESTS=1` 才允许 localhost 用于测试 → 防 SSRF。
+2. 后端只向白名单 `https` 主机转发（默认火山方舟/DeepSeek/OpenAI/通义/硅基/智谱/Kimi/MiniMax），拒绝 `http`、非法端口、userinfo、query/fragment、路径穿越；只有显式 `ALLOW_LOCAL_AI_FOR_TESTS=1` 才允许 localhost 用于测试 → 防 SSRF。
 3. 前端渲染用户输入、题干、AI 输出全部走 `esc()` 转义；动态链接经 `safeUrl()` 过滤；无内联事件。
 4. 输入限制：思路最大 3000 字（前端 `maxlength=3000` 与后端 `max_length=3000`）、判分 <10 字拒绝、chat 总长 ≤30000、导入文件 ≤5MB、ASR ≤10MB。
 5. 限流：按 IP 每分钟 judge/chat/demo/methods/asr 10 次、correct 20 次、import 20 次，超限返回 429 中文和 `Retry-After`。
@@ -424,7 +425,7 @@ A：总量 10000 道 = 930 道可追溯公开真题（原 20 道 + 2016–2026 �
 A：`logs/app.log`（运行期 AI/判分/纠错/ASR/导入）、`logs/collector.log`（采集）、`logs/generator.log`（生成）。
 
 **Q：GitHub Pages 静态版提示「AI 服务未配置」？**
-A：静态版没有后端，判分/纠错/演示都要用你自己的 API Key：到「设置」页填写 API Key（默认 Base URL `https://api.deepseek.com`、模型 `deepseek-chat`）并保存，再点「测试 AI 连接」。Key 只存在当前浏览器，不会上传到本项目。
+A：静态版没有后端，判分/纠错/演示都要用你自己的 API Key：到「设置」页填写**火山方舟（豆包）API Key**并保存（默认 Base URL `https://ark.cn-beijing.volces.com/api/v3`、模型 `deepseek-v4-1-flash-261214`、推理强度 `max`），再点「测试 AI 连接」。Key 只存在当前浏览器，不会上传到本项目。火山方舟 API Key 需在火山引擎控制台 → 火山方舟 → 「API Key 管理」中创建，并确认账号已开通 DeepSeek V4.1 Flash 模型权限。
 
 **Q：静态版为什么导入题库、后端语音转写用不了？**
 A：这两项需要后端写文件或转发录音，纯静态站点做不到；静态版会自动禁用并给出说明。导入题库请用本地完整版或 `scripts/import_bank.py`，语音请用 Chrome/Edge 自带的 Web Speech 识别。

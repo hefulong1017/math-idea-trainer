@@ -386,7 +386,7 @@ async function renderHome() {
       <span class="c-ico">${icon('info')}</span>
       <div>
         <strong>GitHub Pages 公共静态版：</strong>题库、倒计时、语音识别（Chrome/Edge）、本地纠错、错题本与统计可直接使用。
-        AI 判分 / LLM 纠错 / 演示模式需要你到「设置」填写<strong>自己的 API Key</strong>（只保存在本机浏览器，由浏览器直接请求 DeepSeek 等兼容服务，默认 DeepSeek 支持跨域）。
+        AI 判分 / LLM 纠错 / 演示模式已默认接入<strong>火山方舟（豆包）API</strong>，调用 <strong>DeepSeek V4.1 Flash</strong>（<code>deepseek-v4-1-flash-261214</code>，最高推理强度 <code>max</code>）；你只需到「设置」填写<strong>自己的火山方舟 API Key</strong>（只保存在本机浏览器，由浏览器直接请求）。
         网页内导入题库与后端 ASR 在静态版不可用，本地完整版（FastAPI）仍保留全部功能。
       </div>
     </div>` : '';
@@ -2970,17 +2970,34 @@ function renderSettings() {
     <form class="settings-grid" id="settingsForm" autocomplete="off">`;
 
   // AI 配置
+  const effortOptions = [
+    ['max', 'max（最高 · 推荐）'],
+    ['high', 'high（深度）'],
+    ['low', 'low（快速）'],
+    ['none', 'none（关闭思考）'],
+    ['', '不传（由服务商默认）'],
+  ];
+  const currentEffort = (s.reasoningEffort === undefined || s.reasoningEffort === null) ? 'max' : String(s.reasoningEffort);
+  const defaultBaseUrl = (cfg.default_base_url) || 'https://ark.cn-beijing.volces.com/api/v3';
+  const defaultModel = (cfg.default_model) || 'deepseek-v4-1-flash-261214';
+  const defaultEffort = (cfg.default_reasoning_effort === undefined ? 'max' : cfg.default_reasoning_effort) || '(不传)';
   html += `<div class="card lg">
-    <div class="card-title"><span class="ico">${icon('sparkles')}</span>AI 接口（OpenAI 兼容 Chat Completions）</div>
+    <div class="card-title"><span class="ico">${icon('sparkles')}</span>AI 接口（火山方舟 / 豆包 · OpenAI 兼容 Chat Completions）</div>
     <p class="section-desc">${staticMode
-      ? '当前是 GitHub Pages 公共静态版：AI 请求由浏览器直接发往下面填写的服务，API Key 只保存在本机浏览器 localStorage。默认 DeepSeek（<code>https://api.deepseek.com</code> / <code>deepseek-chat</code>）支持浏览器跨域；其它兼容服务需确认支持 CORS。必须填写你自己的 API Key，否则仅能使用本地纠错与题库功能。'
-      : '默认使用 DeepSeek：<code>https://api.deepseek.com</code>，模型 <code>deepseek-chat</code>。留空的项目会使用后端 <code>.env</code> 中的配置；后端只允许转发到白名单域名（防 SSRF）。'}</p>
+      ? '当前是 GitHub Pages 公共静态版：AI 请求由浏览器直接发往下面填写的服务，API Key 只保存在本机浏览器 localStorage。默认已接入火山方舟（豆包）API：<code>https://ark.cn-beijing.volces.com/api/v3</code> + <code>deepseek-v4-1-flash-261214</code>（DeepSeek V4.1 Flash 最新推荐版本），并默认使用最高思考强度 <code>reasoning_effort=max</code>。请填写你自己的火山方舟 API Key，否则仅能使用本地纠错与题库功能。'
+      : '默认使用火山方舟（豆包）API：<code>https://ark.cn-beijing.volces.com/api/v3</code>，模型 <code>deepseek-v4-1-flash-261214</code>（DeepSeek V4.1 Flash 最新推荐版本），默认最高思考强度 <code>reasoning_effort=max</code>。留空的项目会使用后端 <code>.env</code> 中的配置；后端只允许转发到白名单域名（防 SSRF）。'}</p>
     <div class="form-grid">
-      <div class="field"><label for="setBaseUrl">API Base URL</label><input class="input" id="setBaseUrl" type="url" placeholder="${staticMode ? '默认：https://api.deepseek.com' : '留空使用后端默认：https://api.deepseek.com'}" value="${escAttr(s.baseUrl)}" /><span class="hint">只填到 /v1 或根路径，例如 https://api.deepseek.com 或 https://api.openai.com/v1</span></div>
-      <div class="field"><label for="setModel">模型名</label><input class="input" id="setModel" type="text" placeholder="${staticMode ? '默认：deepseek-chat' : '留空使用后端默认：deepseek-chat'}" value="${escAttr(s.model)}" /></div>
+      <div class="field"><label for="setBaseUrl">API Base URL</label><input class="input" id="setBaseUrl" type="url" placeholder="${staticMode ? `默认：${escAttr(defaultBaseUrl)}` : `留空使用后端默认：${escAttr(defaultBaseUrl)}`}" value="${escAttr(s.baseUrl)}" /><span class="hint">火山方舟填 https://ark.cn-beijing.volces.com/api/v3；只填到版本路径（/v1、/v2、/v3 或根路径），不要带 /chat/completions</span></div>
+      <div class="field"><label for="setModel">模型名</label><input class="input" id="setModel" type="text" placeholder="${staticMode ? `默认：${escAttr(defaultModel)}` : `留空使用后端默认：${escAttr(defaultModel)}`}" value="${escAttr(s.model)}" /><span class="hint">默认 DeepSeek V4.1 Flash 最新推荐版本；也可填你在火山方舟创建的接入点 ID（<code>ep-…</code>）</span></div>
+      <div class="field"><label for="setReasoningEffort">推理强度（reasoning_effort）</label>
+        <select class="select" id="setReasoningEffort">
+          ${effortOptions.map(([val, label]) => `<option value="${val}" ${currentEffort === val ? 'selected' : ''}>${label}</option>`).join('')}
+        </select>
+        <span class="hint">DeepSeek V4.1 Flash 在火山方舟支持 none / low / high / max，<strong>max 为最高</strong>；思考更充分，但响应更慢、token 消耗更高。</span>
+      </div>
       <div class="field" style="grid-column:1/-1"><label for="setApiKey">API Key</label>
         <div class="flex gap-8">
-          <input class="input" id="setApiKey" type="password" placeholder="${staticMode ? '填写你自己的 API Key（仅保存在本机浏览器）' : '留空使用后端 .env 中的 AI_API_KEY；填写后仅保存在本机浏览器'}" value="${escAttr(s.apiKey)}" autocomplete="new-password" />
+          <input class="input" id="setApiKey" type="password" placeholder="${staticMode ? '填写你的火山方舟 API Key（仅保存在本机浏览器）' : '留空使用后端 .env 中的 AI_API_KEY；填写后仅保存在本机浏览器'}" value="${escAttr(s.apiKey)}" autocomplete="new-password" />
           <button type="button" class="btn btn-ghost" id="toggleApiKeyBtn" title="显示/隐藏 API Key">${icon('eye')}</button>
         </div>
         <span class="hint">${staticMode ? '安全提示：静态版没有后端代理，API Key 保存在当前浏览器 localStorage，并由浏览器直接发送给上方 AI 服务；请勿在公共电脑上保存。' : '安全提示：API Key 只保存在当前浏览器 localStorage，并通过同源后端代理转发；请勿在公共电脑上保存。生产部署建议只在后端 .env 配置。'}</span>
@@ -2992,9 +3009,9 @@ function renderSettings() {
     <div id="aiTestResult" class="mt-8"></div>
     <div class="kv-list">
       <div class="kv"><span class="k">运行模式：</span><span>${staticMode ? 'GitHub Pages 静态版（浏览器直连 AI，无后端代理）' : '本地 FastAPI 后端代理'}</span></div>
-      <div class="kv"><span class="k">${staticMode ? '是否已填写本机 API Key：' : '后端 .env 是否已配置 AI：'}</span><span>${staticMode ? (s.apiKey ? '是' : '否（请在设置页填写 API Key 后测试连接）') : (cfg.env_ai_configured ? '是' : '否（可在上方填写本机 Key，或配置 .env 后重启后端）')}</span></div>
-      <div class="kv"><span class="k">后端默认 Base URL / 模型：</span><span><code>${esc(safeText(cfg.default_base_url || 'https://api.deepseek.com'))}</code> / <code>${esc(safeText(cfg.default_model || 'deepseek-chat'))}</code></span></div>
-      <div class="kv"><span class="k">允许的 AI 域名白名单：</span><span>${staticMode ? '由 AI 服务自身 CORS 策略决定（推荐 api.deepseek.com）' : esc(allowedHosts)}</span></div>
+      <div class="kv"><span class="k">${staticMode ? '是否已填写本机 API Key：' : '后端 .env 是否已配置 AI：'}</span><span>${staticMode ? (s.apiKey ? '是' : '否（请在设置页填写火山方舟 API Key 后测试连接）') : (cfg.env_ai_configured ? '是' : '否（可在上方填写本机 Key，或配置 .env 后重启后端）')}</span></div>
+      <div class="kv"><span class="k">默认 Base URL / 模型 / 推理强度：</span><span><code>${esc(safeText(defaultBaseUrl))}</code> / <code>${esc(safeText(defaultModel))}</code> / <code>${esc(safeText(defaultEffort))}</code></span></div>
+      <div class="kv"><span class="k">允许的 AI 域名白名单：</span><span>${staticMode ? '由 AI 服务自身 CORS 策略决定（火山方舟 ark.cn-beijing.volces.com 支持浏览器直连）' : esc(allowedHosts)}</span></div>
       <div class="kv"><span class="k">限流（次/分钟）：</span><span>${staticMode ? '静态版无后端限流，受 AI 服务商自身限额约束' : `判分 ${esc(safeText(rl.judge_per_min))} · 纠错 ${esc(safeText(rl.correct_per_min))} · 演示 ${esc(safeText(rl.demo_per_min ?? 10))} · 通用对话 ${esc(safeText(rl.chat_per_min))}`}</span></div>
     </div>
   </div>`;
@@ -3125,18 +3142,21 @@ function bindSettingsForm() {
     const baseUrl = (document.getElementById('setBaseUrl') || {}).value || '';
     const apiKey = (document.getElementById('setApiKey') || {}).value || '';
     const model = (document.getElementById('setModel') || {}).value || '';
+    const reasoningEffort = (document.getElementById('setReasoningEffort') || {}).value ?? 'max';
     const creds = {};
     if (baseUrl.trim()) creds.base_url = baseUrl.trim();
     if (apiKey.trim()) creds.api_key = apiKey.trim();
     if (model.trim()) creds.model = model.trim();
+    creds.reasoning_effort = reasoningEffort;
     const orig = testBtn.innerHTML;
     testBtn.disabled = true;
-    testBtn.innerHTML = `<span class="spinner sm"></span> 测试中…`;
+    testBtn.innerHTML = `<span class="spinner sm"></span> 测试中…（最高推理会稍慢）`;
     if (box) box.innerHTML = '';
     try {
-      const res = await chatCompletion({ messages: [{ role: 'user', content: '这是连通性测试，请只回复：OK' }], temperature: 0, maxTokens: 16, creds });
+      const res = await chatCompletion({ messages: [{ role: 'user', content: '这是连通性测试，请只回复：OK' }], temperature: 0, maxTokens: 4096, creds });
       const reply = (res && res.content ? String(res.content) : '').trim().slice(0, 80);
-      if (box) box.innerHTML = `<div class="callout success"><span class="c-ico">${icon('check')}</span><div><strong>连接成功</strong>（模型：${esc(safeText(res && res.model))}）：${esc(reply || '（空回复）')}</div></div>`;
+      const effortLabel = reasoningEffort ? reasoningEffort : '不传';
+      if (box) box.innerHTML = `<div class="callout success"><span class="c-ico">${icon('check')}</span><div><strong>连接成功</strong>（模型：${esc(safeText(res && res.model))} · 推理强度：${esc(safeText(effortLabel))}）：${esc(reply || '（空回复）')}</div></div>`;
     } catch (err) {
       if (box) box.innerHTML = `<div class="callout danger"><span class="c-ico">${icon('alert')}</span><div><strong>连接失败：</strong>${esc(err && err.message ? err.message : '未知错误')}</div></div>`;
     } finally {
@@ -3159,6 +3179,7 @@ function bindSettingsForm() {
       baseUrl: (document.getElementById('setBaseUrl') || {}).value || '',
       apiKey: (document.getElementById('setApiKey') || {}).value || '',
       model: (document.getElementById('setModel') || {}).value || '',
+      reasoningEffort: (document.getElementById('setReasoningEffort') || {}).value ?? 'max',
       timerMode: (document.getElementById('setTimerMode') || {}).value || 'adaptive',
       fixedDuration: readNumberInput('setFixedDuration', 120),
       baseDurations,

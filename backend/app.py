@@ -74,9 +74,13 @@ def log_event(event: str, **fields: Any) -> None:
 # ---------------------------------------------------------------------------
 # 配置与安全工具
 # ---------------------------------------------------------------------------
-DEFAULT_AI_BASE_URL = "https://api.deepseek.com"
-DEFAULT_AI_MODEL = "deepseek-chat"
+DEFAULT_AI_BASE_URL = "https://ark.cn-beijing.volces.com/api/v3"
+DEFAULT_AI_MODEL = "deepseek-v4-1-flash-261214"
+DEFAULT_REASONING_EFFORT = "max"
+ALLOWED_REASONING_EFFORTS = {"none", "low", "high", "max"}
+DEFAULT_AI_TIMEOUT = 180.0
 DEFAULT_ALLOWED_HOSTS = {
+    "ark.cn-beijing.volces.com",
     "api.deepseek.com",
     "api.openai.com",
     "dashscope.aliyuncs.com",
@@ -151,8 +155,16 @@ def ai_credentials(payload: dict | None = None) -> dict:
         )
     if not re.match(r"^[A-Za-z0-9._\-/:]{1,120}$", model):
         raise HTTPException(status_code=400, detail="模型名不合法")
-    timeout = float(os.getenv("AI_TIMEOUT", "30") or 30)
-    return {"base_url": base, "api_key": api_key, "model": model, "timeout": timeout}
+    raw_effort = payload.get("reasoning_effort")
+    if raw_effort is None:
+        raw_effort = os.getenv("AI_REASONING_EFFORT", DEFAULT_REASONING_EFFORT)
+    effort = str(raw_effort).strip().lower()
+    if effort in {"", "default"}:
+        effort = ""
+    elif effort not in ALLOWED_REASONING_EFFORTS:
+        raise HTTPException(status_code=400, detail="推理强度不合法：可选 max / high / low / none，或留空表示不传。")
+    timeout = float(os.getenv("AI_TIMEOUT", str(DEFAULT_AI_TIMEOUT)) or DEFAULT_AI_TIMEOUT)
+    return {"base_url": base, "api_key": api_key, "model": model, "reasoning_effort": effort, "timeout": timeout}
 
 
 class RateLimiter:
@@ -204,6 +216,7 @@ class CredentialMixin(BaseModel):
     base_url: str | None = Field(default=None, max_length=300)
     api_key: str | None = Field(default=None, max_length=256)
     model: str | None = Field(default=None, max_length=120)
+    reasoning_effort: str | None = Field(default=None, max_length=20)
 
 
 class ChatMessage(BaseModel):
@@ -221,7 +234,7 @@ class ChatMessage(BaseModel):
 class ChatRequest(CredentialMixin):
     messages: list[ChatMessage] = Field(min_length=1, max_length=20)
     temperature: float = Field(default=0.2, ge=0, le=2)
-    max_tokens: int = Field(default=1024, ge=1, le=4096)
+    max_tokens: int = Field(default=4096, ge=1, le=65536)
 
 
 class CorrectRequest(CredentialMixin):
@@ -287,6 +300,8 @@ async def call_chat_upstream(
         "max_tokens": max_tokens,
         "stream": False,
     }
+    if creds.get("reasoning_effort"):
+        body["reasoning_effort"] = creds["reasoning_effort"]
     if json_mode:
         # 不是所有兼容服务都支持 response_format；默认不发送，由提示词约束 + 解析兜底
         pass
@@ -468,9 +483,9 @@ METHOD_CACHE_FILE = DATA_DIR / "method_cache.json"
 METHOD_CACHE: dict[str, list[dict]] | None = None
 
 
-def judge_cache_key(qid: str, text: str, model: str) -> str:
+def judge_cache_key(qid: str, text: str, model: str, effort: str = "") -> str:
     norm = re.sub(r"\s+", "", text or "")
-    return hashlib.sha256(f"{qid}|{norm}|{model}".encode("utf-8")).hexdigest()
+    return hashlib.sha256(f"{qid}|{norm}|{model}|{effort}".encode("utf-8")).hexdigest()
 
 
 def _load_method_cache() -> dict[str, list[dict]]:
@@ -541,14 +556,16 @@ async def api_health():
         "ai_configured": bool(os.getenv("AI_API_KEY")),
         "asr_configured": bool(os.getenv("ASR_BASE_URL") and os.getenv("ASR_API_KEY")),
         "default_model": os.getenv("AI_MODEL") or DEFAULT_AI_MODEL,
+        "default_reasoning_effort": os.getenv("AI_REASONING_EFFORT") or DEFAULT_REASONING_EFFORT,
     }
 
 
 @app.get("/api/config")
 async def api_config():
     return {
-        "default_base_url": DEFAULT_AI_BASE_URL,
-        "default_model": DEFAULT_AI_MODEL,
+        "default_base_url": os.getenv("AI_BASE_URL") or DEFAULT_AI_BASE_URL,
+        "default_model": os.getenv("AI_MODEL") or DEFAULT_AI_MODEL,
+        "default_reasoning_effort": os.getenv("AI_REASONING_EFFORT") or DEFAULT_REASONING_EFFORT,
         "env_ai_configured": bool(os.getenv("AI_API_KEY")),
         "allowed_ai_hosts": sorted(allowed_ai_hosts()),
         "asr_configured": bool(os.getenv("ASR_BASE_URL") and os.getenv("ASR_API_KEY")),
@@ -689,7 +706,7 @@ async def api_judge(req: JudgeRequest, request: Request):
     if len(student_text) < 10:
         raise HTTPException(status_code=422, detail="请说具体一些（至少 10 个字），再提交判分。")
     creds = ai_credentials(req.model_dump())
-    ck = judge_cache_key(req.question_id, student_text, creds["model"])
+    ck = judge_cache_key(req.question_id, student_text, creds["model"], creds.get("reasoning_effort", ""))
     if ck in JUDGE_CACHE:
         cached = dict(JUDGE_CACHE[ck])
         cached["cached"] = True
@@ -701,7 +718,7 @@ async def api_judge(req: JudgeRequest, request: Request):
     log_event("ai_judge_start", qid=req.question_id, chars=len(student_text), elapsed=req.elapsed_seconds, model=creds["model"])
     t0 = time.monotonic()
     try:
-        parsed = await call_json_with_repair(messages, creds, temperature=0.0, max_tokens=900, validator=judge_validator)
+        parsed = await call_json_with_repair(messages, creds, temperature=0.0, max_tokens=16384, validator=judge_validator)
     except UpstreamError as exc:
         log_event("ai_judge_error", qid=req.question_id, error=exc.message)
         raise HTTPException(status_code=exc.status_code, detail=exc.message)
@@ -729,7 +746,7 @@ async def api_correct(req: CorrectRequest, request: Request):
     messages = prompts.build_correct_messages(text)
     log_event("ai_correct_start", chars=len(text), model=creds["model"])
     try:
-        parsed = await call_json_with_repair(messages, creds, temperature=0.0, max_tokens=1000)
+        parsed = await call_json_with_repair(messages, creds, temperature=0.0, max_tokens=8192)
     except UpstreamError as exc:
         log_event("ai_correct_error", error=exc.message)
         raise HTTPException(status_code=exc.status_code, detail=exc.message)
@@ -749,7 +766,7 @@ async def api_demo(req: DemoRequest, request: Request):
     messages = prompts.build_demo_messages(question, req.time_limit)
     log_event("ai_demo_start", qid=req.question_id, model=creds["model"])
     try:
-        result = await call_chat_upstream(messages, creds, temperature=0.5, max_tokens=1200)
+        result = await call_chat_upstream(messages, creds, temperature=0.5, max_tokens=8192)
     except UpstreamError as exc:
         log_event("ai_demo_error", error=exc.message)
         raise HTTPException(status_code=exc.status_code, detail=exc.message)
@@ -776,7 +793,7 @@ async def api_methods(req: MethodsRequest, request: Request):
     log_event("ai_methods_start", qid=req.question_id, need=need, model=creds["model"])
     try:
         parsed = await call_json_with_repair(
-            messages, creds, temperature=0.3, max_tokens=1800,
+            messages, creds, temperature=0.3, max_tokens=16384,
             validator=lambda o: isinstance(o.get("methods"), list),
         )
     except UpstreamError as exc:

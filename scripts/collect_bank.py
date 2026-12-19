@@ -254,11 +254,12 @@ def split_methods_from_solution(answer_block: str) -> list[dict]:
     return methods[:4]
 
 
-def llm_supplement(item: dict, need: int, timeout: int = 30) -> list[dict]:
+def llm_supplement(item: dict, need: int, timeout: int = 180) -> list[dict]:
     """调用 OpenAI 兼容接口补充方法；未配置 API Key 时返回空列表。"""
-    base_url = os.getenv("AI_BASE_URL", "https://api.deepseek.com").rstrip("/")
+    base_url = os.getenv("AI_BASE_URL", "https://ark.cn-beijing.volces.com/api/v3").rstrip("/")
     api_key = os.getenv("AI_API_KEY", "").strip()
-    model = os.getenv("AI_MODEL", "deepseek-chat")
+    model = os.getenv("AI_MODEL", "deepseek-v4-1-flash-261214")
+    effort = os.getenv("AI_REASONING_EFFORT", "max").strip().lower()
     if not api_key:
         log.warning("未配置 AI_API_KEY，无法调用 LLM 补充方法：%s", item.get("id"))
         return []
@@ -268,11 +269,14 @@ def llm_supplement(item: dict, need: int, timeout: int = 30) -> list[dict]:
         "name/idea/steps(字符串数组)/pitfalls(字符串数组)/condition。不要输出多余文字。\n"
         f"题目：{item.get('stem')}\n标准答案：{item.get('answer')}\n已有方法：{json.dumps(item.get('methods', []), ensure_ascii=False)}"
     )
+    payload = {"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.3}
+    if effort and effort not in {"default", "none"}:
+        payload["reasoning_effort"] = effort
     try:
         resp = requests.post(
             f"{base_url}/chat/completions",
             headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.3},
+            json=payload,
             timeout=timeout,
         )
         resp.raise_for_status()
