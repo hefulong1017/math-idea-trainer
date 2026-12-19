@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-19T14:50:00+08:00",
+  "built_at": "2026-12-19T15:21:45+08:00",
   "mode": "static-github-pages",
-  "total": 1097,
+  "total": 1198,
   "shards": [
     {
       "file": "2016-单选.json",
@@ -81,7 +81,7 @@
     },
     {
       "file": "2021-解答.json",
-      "count": 53
+      "count": 56
     },
     {
       "file": "2022-单选.json",
@@ -97,7 +97,7 @@
     },
     {
       "file": "2022-解答.json",
-      "count": 54
+      "count": 58
     },
     {
       "file": "2023-单选.json",
@@ -113,7 +113,7 @@
     },
     {
       "file": "2023-解答.json",
-      "count": 48
+      "count": 54
     },
     {
       "file": "2024-单选.json",
@@ -129,7 +129,7 @@
     },
     {
       "file": "2024-解答.json",
-      "count": 30
+      "count": 60
     },
     {
       "file": "2025-单选.json",
@@ -145,7 +145,7 @@
     },
     {
       "file": "2025-解答.json",
-      "count": 94
+      "count": 98
     },
     {
       "file": "2026-单选.json",
@@ -161,12 +161,12 @@
     },
     {
       "file": "2026-解答.json",
-      "count": 53
+      "count": 95
     },
     {
       "file": "2027-解答.json",
-      "count": 60
+      "count": 72
     }
   ],
-  "total_from_shards": 1097
+  "total_from_shards": 1198
 }

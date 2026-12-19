@@ -839,6 +839,82 @@
   "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
  },
  {
+  "id": "mock-2026-EMQ4LRBD-18",
+  "year": 2026,
+  "region": "全国",
+  "exam": "2026届天域全国名校协作体高三10月联考",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\frac{(x^{2})}{(a^{2})}+\\frac{(y^{2})}{(b^{2})}=1 ( a>b>0 )$的离心率为 $\\frac{1}{2}$ ，$A$，$B$分别为椭圆的左，右顶点，$C$为椭圆的上顶点，且 $CA\\cdot CB=-4$.直线 $l$：$x=my+3$交椭圆于 $M$，$N$两点.\n\n(1) 求椭圆的标准方程；\n\n(2) 若直线$AM$的斜率为 $k_{1}$ ，直线$BN$的斜率为 $k_{2}$ ，求 $\\frac{(k_{1})}{(k_{2})}$的值；\n\n(3) 若 $P(5,0)$，证明：当 $m^{2}\\in [\\frac{1}{5},\\frac{1}{2}]$ 时， $\\triangle MNP$为锐角三角形.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解析：(1)由题意知， $C A=(-a,-b) C B=(a,-b)$\n\n所以 $CA\\cdot CB=-a^{2}+b^{2}=-c^{2}=-4$即 $c=2$.\n\n又 $e=\\frac{c}{a}=\\frac{1}{2}$ ，所以 $a=4$ ， $b=\\sqrt{a^{2}-c^{2}}=2\\sqrt{3}$.\n\n所以椭圆的标准方程为 $\\frac{(x^{2})}{(1 6)}+\\frac{(y^{2})}{(1 2)}=1 4$分\n\n(2) 直线 $l: x=my+3$.\n\n由 $x = my + 3$ $\\frac{(x^{2})}{(16)} +\\frac{(y^{2})}{(12)} = 1$ ，得 $( 3 m^{2}+4) y^{2}+1 8 m y-2 1=0$设 $M (x_{1}, y_{1}), N (x_{2}, y_{2})$, ，则 $y_{1}+y_{2}=-\\frac{1 8 m}{(3 m^{2}+4)}, y_{1} y_{2}=-\\frac{2 1}{(3 m^{2}+4)}$,所以 $m y_{1} y_{2}=\\frac{7}{6} (y_{1}+y_{2}) 7$分\n\n因为椭圆的左，右顶点分别为 $A(-2,0), B(2,0)$ ，所以 $k_{1}=\\frac{(y_{1})}{(x_{1}+4)}, k_{2}=\\frac{(y_{2})}{(x_{2}-4)}$,\n\n所以 $\\frac{(k_{1})}{(k_{2})}=(y_{1}(x_{2}-4))/(y_{2}(x_{1}+4))=\\frac{(m y_{1} y_{2}-y_{1})}{(m y_{1} y_{2}+7 y_{2})}=(\\frac{7}{6}(y_{1}+y_{2})-y_{1})/(\\frac{7}{6}(y_{1}+y_{2})+7 y_{2})=(\\frac{1}{6} y_{1}+\\frac{7}{6} y_{2})/(\\frac{7}{6} y_{1}+\\frac{4 9}{6} y_{2})=\\frac{1}{7} 10$分\n\n(3)直线 $MN$的方向向量为 $e=(m,1)$ ，所以由锐角三角形知，$PM\\cdot PN>0$ ① ， $MP\\cdot MN>0$ ② ， $NP\\cdot NM>0$ ③，\n\n由 ①得： $(x_{1}-5)(x_{2}-5)+y_{1} y_{2}>0$ 化简得 $(m^{2}+1)y_{1} y_{2}-2 m(y_{1}+y_{2})+4>0$，进而化简得 $m^{2}>\\frac{5}{27}$ ④ ； 12分\n\n由 ②③得， $(MP\\cdot e)(NP\\cdot e)<0$ ，化简得 $(m(x_{1}-5)+y_{1})(m(x_{2}-5)+y_{2})<0$，进而化简得 $((m^{2}+1)y_{1}-2 m)((m^{2}+1)y_{2}-2 m)=(m^{2}+1)^{2}y_{1} y_{2}-2 m(m^{2}+1)(y_{1}+y_{2})+4 m^{2}<0$进而化简得 $2 7 m^{4}+1 0 m^{2}-2 1<0$ ⑤ ， 15分当 $m^{2}\\in [\\frac{1}{5},\\frac{1}{2}]$时，同时满足 ④⑤ ，所以此时 $\\triangle MNP$为锐角三角形. 17分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2026天域全国名校协作体高三10月联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2026天域全国名校协作体高三10月联考数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2025-10-13"
+ },
+ {
+  "id": "mock-2026-EMQ4LRBD-19",
+  "year": 2026,
+  "region": "全国",
+  "exam": "2026届天域全国名校协作体高三10月联考",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "线性反馈移位寄存器是现代通信应用中的关键技术，利用它进行简单的逻辑运算和移位操作能生成伪随机序列，因而被广泛用于干扰码、加密和同步等场景.某线性反馈移位寄存器通过以下规则生成由0和1组成的序列：\n\n①初始设置：前三位为 $a_{1}=1, a_{2}=1, a_{3}=1$；\n\n②生成规则：从第4位开始，计算公式为$a_{n + 3} = 0, a_{n + 1} + a_{n}$ 为 偶 数,$1, a_{n + 1} + a_{n}$ 为 奇 数,其中 $n$是正整数.\n\n(1) 求数列 $a_{n}$的前9项；\n\n(2) 设 $T=\\Sigma_{1\\le i,j\\le 20}(|a_{i}-a_{j}|+2^{a_{i}-a_{j}})$,求$T$的值；\n\n(3) 证明 $S_{n}\\le \\frac{4n+9}{7}$ ，并求满足 $S_{n}\\le 100$的最大正整数$n$.\n\n（其中$T$表示 $i,j$取遍1到20的所有数字时，式子 $|a_{i}-a_{j}|+2^{a_{i}-a_{j}}$的求和).\n\n审题：合肥一六八中学$2025-2026$学年第一学期天域全国名校协作体联考",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(1)由递推关系得，$a_{1}=1, a_{2}=1, a_{3}=1, a_{4}=0, a_{5}=0, a_{6}=1, a_{7}=0, a_{8}=1, a_{9}=1$;\n\n4分\n\n(2)由： $a_{1}=1, a_{2}=1, a_{3}=1, a_{4}=0, a_{5}=0, a_{6}=1, a_{7}=0, a_{8}=1, a_{9}=1, a_{10}=1$, …可知：数列 $a_{n}$的周期 $T=7$，6分而数列的前20项中有12个数字1，有8个数字0，故选 $a_{i}, a_{j}$共有 $2 0 \\times 2 0=4 0 0$种选法，分成3种情况：\n\n①当 $a_{i}=a_{j}$时，有20种情况，每一种情况 $| a_{i}-a_{j} |+2^{a_{i}-a_{j}}=1$，故这类求和为20，\n\n②当 $a_{i}=1, a_{j}=0$时，有 $C_{2 0}^{2}=1 9 0$种情况，每一种情况 $| a_{i}-a_{j} |+2^{a_{i}-a_{j}}=3$，\n\n故这类求和为 $3 \\times 1 9 0=5 7 0$，\n\n③当 $a_{i}=0, a_{j}=1$时，有 $C_{2 0}^{2}=1 9 0$种情况，每一种情况 $| a_{i}-a_{j} |+2^{a_{i}-a_{j}}=\\frac{3}{2}$，9分\n\n故这类求和为 $\\frac{3}{2} \\times 1 9 0=2 8 5$，10分\n\n综上可得 $T=\\Sigma_{1 \\le i,j \\le 2 0}(| a_{i}-a_{j} |+2^{a_{i}-a_{j}})=2 0+5 7 0+2 8 5=8 7 5$.\n\n(3)当 $n=7 k+1$时， $S_{n}=\\frac{4}{7} n+\\frac{3}{7}$；\n\n当 $n=7 k+2$时， $S_{n}=\\frac{4}{7} n+\\frac{6}{7}$；\n\n当 $n=7 k+3$时， $S_{n}=\\frac{4}{7} n+\\frac{9}{7}$；\n\n当 $n=7 k+4$时， $S_{n}=\\frac{4}{7} n+\\frac{5}{7}$；\n\n当 $n=7k+5$时， $S_{n}=\\frac{4}{7} n+\\frac{1}{7}$当 $n=7k+6$时， $S_{n}=\\frac{4}{7} n+\\frac{4}{7}$当 $n = 7k + 7$ 时， $S_{n} = \\frac{4}{7} n$；\n\n14分\n\n由此推出， $S_{n}\\le \\frac{4}{7} n+\\frac{9}{7}$每个周期内，数列的和为4，而100被4整除，所以恰好25个周期，故 $S_{n}\\le 100$的最大 $n=25\\times 7=175. 17$分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2026天域全国名校协作体高三10月联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/EMQ4LRBD）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2026天域全国名校协作体高三10月联考数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2025-10-13"
+ },
+ {
   "id": "mock-2026-aD4LoGGD-19",
   "year": 2026,
   "region": "四川",
@@ -2265,5 +2341,1505 @@
   "question_no": "21",
   "exam_date": "2026届二模",
   "quality_flag": "ok"
+ },
+ {
+  "id": "sh-essay-f18c55649493",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市七宝中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知曲线 $E \\colon y = { \\sqrt { 4 - x ^ { 2 } } }$ ，曲线 $F \\colon y = \\log _ { a } { ( x + 1 ) }$ )，其 $\\mathrm { \\# } a > 1$\n\n(1) 求曲线F在x = 0处的切线；\n\n(2) 证明：E与F存在唯一交点；\n\n(3) 在（2）的条件下，设交点为 $A \\left( x _ { 0 } , y _ { 0 } \\right)$ ，作E在点A处的切线，交x轴于点 $B ,$ ，证明:$| A B | \\leq 2 \\log _ { a }$ e",
+  "options": [],
+  "answer": "(1) $y = { \\frac { 1 } { \\ln a } } \\cdot x$\n\n(2) 证明见解析\n\n(3) 证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 对 $\\dot { \\boldsymbol { y } } = \\log _ { a } \\left( \\boldsymbol { x } + 1 \\right)$ 求导得 $\\ \\cdot y ^ { \\prime } = { \\frac { 1 } { ( x + 1 ) \\ln a } }$ 当x = 0时，切线斜率为 $\\vert y ^ { \\prime } = { \\frac { 1 } { \\ln a } } , \\ y = \\log _ { a } \\left( 0 + 1 \\right) = 0 ,$ 所以所求切线方程为 $y = { \\frac { 1 } { \\ln a } } \\cdot x ;$\n\n(2) 记h $\\left( x \\right) = \\sqrt { 4 - x ^ { 2 } } - \\log _ { a } \\left( x + 1 \\right) \\left( - 1 < x \\leq 2 , a < 1 \\right)$ 则当 $x \\in ( - 1 , 0 ]$ 时， $\\sqrt { 4 - x ^ { 2 } } > 0 , - \\log _ { a } { ( x + 1 ) } > 0$ ，故h $( x ) > 0$ $\\widehat { \\Pi } h \\left( 0 \\right) = 2 > 0 .$ ，故此时h(x)无零点；当 $\\mathrm { \\Phi } | x \\in ( 0 , 2 ]$ 时，函数 $\\dot { y } = \\sqrt { 4 - x ^ { 2 } } \\mathfrak { F } \\mathbb { H } y = - \\log _ { a } { ( x + 1 ) } ( a > 1 )$ 均为减函数，所 $\\mathcal { V } h \\left( x \\right) \\overline { { \\mathcal { N } } }$ 格递减，且 $h \\left( 0 \\right) = 2 , h \\left( 2 \\right) = - \\log _ { a } 3 < 0$ ，故h(x)有唯一零点.综上，E与F有唯一交点.\n\n(3) 由（2）得 $y _ { 0 } = { \\sqrt { 4 - x _ { 0 } ^ { 2 } } } = { \\frac { \\ln \\left( x _ { 0 } + 1 \\right) } { \\ln a } } ( 0 < x _ { 0 } < 2 ) \\left( * \\right)$ ，对 $y = { \\sqrt { 4 - x ^ { 2 } } }$ 求导得$y ^ { \\prime } = - { \\frac { x } { \\sqrt { 4 - x ^ { 2 } } } } ;$ 故E在点A处的切线斜率为 $- \\frac { x _ { 0 } } { \\sqrt { 4 - x _ { 0 } ^ { 2 } } }$ 所以E在点A处的切线方程为 $y = - \\frac { x _ { 0 } } { \\sqrt { 4 - x _ { 0 } ^ { 2 } } } ( x - x _ { 0 } ) + \\sqrt { 4 - x _ { 0 } ^ { 2 } } ,$ $\\stackrel {  } { \\vec { \\triangledown } } y = 0 \\acute { 1 } \\stackrel { \\triangledown } { \\vec { \\triangledown } } x = \\frac { 4 } { x _ { 0 } }$ ，故B $\\left( \\frac { 4 } { x _ { 0 } } , 0 \\right)$ 要证 $A B | \\leq 2 \\log _ { a } \\mathrm { e } = { \\frac { 2 } { \\ln a } }$ 只需证 $\\left( \\sqrt { 4 - x _ { 0 } ^ { 2 } } \\right) ^ { 2 } + \\left( x _ { 0 } - \\frac { 4 } { x _ { 0 } } \\right) ^ { 2 } \\leq \\left( \\frac { 2 } { \\ln a } \\right) ^ { 2 }$ 即$\\frac { 4 } { x _ { 0 } ^ { 2 } } - 1 \\leq \\frac { 1 } { \\ln ^ { 2 } a }$ 由（∗）式得 $\\frac { 1 } { \\ln ^ { 2 } a } = \\frac { 4 - x _ { 0 } ^ { 2 } } { \\ln ^ { 2 } \\left( x _ { 0 } + 1 \\right) }$ ，故只需证 $x _ { 0 } > \\ln { ( x _ { 0 } + 1 ) } ( x _ { 0 } \\in ( 0 , 2 ) )$ 记 $\\mid g ( x ) = x - \\ln ( x + 1 ) , g ^ { \\prime } ( x ) = { \\frac { x } { x + 1 } } > 0 , g ( x ) \\overleftarrow { \\operatorname { / E } } ( 0 , 2 )$ 上单调递增，所以 $g \\left( x _ { 0 } \\right) > g \\left( 0 \\right) = 0$ ，即 $x _ { 0 } > \\ln { \\left( x _ { 0 } + 1 \\right) }$ ，故得证."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市七宝中学高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市七宝中学高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-d3dcec8f8468",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市六校期中联考高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "给定函数f (x)，若过点P恰能作曲线 $y = f \\left( x \\right)$ 的k条切线 $( k \\in \\mathbf { N } )$ ，则称P是f (x)的“k秩点”，切点的横坐标为f (x)的“k秩数”.\n\n(1) 若A (1, 0)是函数 $\\cdot y = x ^ { 2 }$ 的“k秩点”，求其“k秩数”；\n\n(2) 证明：B (0, 2)是函数 $\\langle y = \\cos x \\left( - 2 \\pi \\leq x \\leq 2 \\pi \\right)$ 的“0秩点”；\n\n(3) 记使函数 $\\left[ { { y } = { x } ^ { 3 } - { x } } | \\right]$ 的“1秩数”小于0的“1秩点”构成的集合为Γ.证明：对 $\\forall M \\left( x _ { 1 } , y _ { 1 } \\right)$ $N \\left( x _ { 2 } , y _ { 2 } \\right) \\in \\Gamma$ ，且 $x _ { 2 } - x _ { 1 } > 1$ ，有 $2 y _ { 1 } + y _ { 2 } > 0 .$",
+  "options": [],
+  "answer": "(1) 0和2\n\n(2) 证明见解析\n\n(3) 证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 设切点为 $\\left( t , t ^ { 2 } \\right)$ ，由已知得 $y ^ { \\prime } = 2 x$ ，所以切线方程为 $y = 2 t \\left( x - t \\right) + t ^ { 2 }$ 又切线过点A(1,0)，将其代入切线方程得 $\\mathrm { \\Omega } 0 = 2 t - t ^ { 2 }$ ，即(2 − t)t = 0，所以t = 0或2，则“k秩数”为0和2.(2) 假设过点B(0,2)存在切线与函数 $y = \\cos x$ 相切，设切点为(t,cost)，且有 $y ^ { \\prime } = - \\sin x$ 所以切线方程为 $\\begin{array} { r } { y = - \\sin t \\left( x - t \\right) + \\cos t , } \\end{array}$ 又切线过点B(0,2)，所以 $\\underline { { { \\sf \\sf } } } = t \\sin t + \\cos t ,$ 令 $\\begin{array} { r } { \\mathrm {  ~ \\widetilde { \\ g } ~ } ( t ) = t \\sin t + \\cos t - 2 , t \\in [ - 2 \\pi , 2 \\pi ] , \\mathbb { M } g ^ { \\prime } \\left( t \\right) = t \\cos t . } \\end{array}$ $\\widehat { \\vec { \\bf { \\tau } } ^ { \\prime } } g ^ { \\prime } \\left( t \\right) = 0 .$ ，解得t ${ \\bf \\xi } = - \\frac { 3 } { 2 } \\pi , { \\bf \\zeta } - \\frac { \\pi } { 2 } , { \\bf \\zeta } 0 , { \\frac { \\pi } { 2 } } \\bar { \\breve { \\bf z } } \\bar { \\breve { \\bf z } } \\pi ,$ 当 $t \\in \\left[ - 2 \\pi , - \\frac { 3 } { 2 } \\pi \\right) \\cup \\left( - \\frac { \\pi } { 2 } , 0 \\right) \\cup \\left( \\frac { \\pi } { 2 } , \\frac { 3 } { 2 } \\pi \\right)$ 时 $g ^ { \\prime } ( t ) < 0$ 当$t \\in \\left( - \\frac { 3 } { 2 } \\pi , - \\frac { \\pi } { 2 } \\right) \\cup \\left( 0 , \\frac { \\pi } { 2 } \\right) \\cup \\left( \\frac { 3 } { 2 } \\pi , 2 \\pi \\right]$ 时， $g ^ { \\prime } \\left( t \\right) > 0 ,$ 故g (t)在区间 $\\left[ - 2 \\pi , - \\frac { 3 \\pi } { 2 } \\right) , \\left( - \\frac { \\pi } { 2 } , 0 \\right) ^ { - } , \\left( \\frac { \\pi } { 2 } , \\frac { 3 } { 2 } \\pi \\right)$ 上单调递减，在区间 $\\left( - \\frac { 3 } { 2 } \\pi , - \\frac { \\pi } { 2 } \\right)$ $\\left( 0 , \\frac { \\pi } { 2 } \\right) , \\left( \\frac 3 2 \\pi , 2 \\pi \\right]$ 上单调递增，所 以 $\\tilde { g ( t ) } _ { \\mathrm { m a x } } = \\bar { \\left\\{ { g ( - 2 \\pi ) , g \\left( - \\frac { \\pi } { 2 } \\right) , g \\left( \\frac { \\pi } { 2 } \\right) , g \\left( 2 \\pi \\right) } \\right\\} } _ { \\mathrm { m a x } }$ ， 又 $g \\left( - 2 \\pi \\right) = g \\left( 2 \\pi \\right) = - 1$ $g \\left( - \\frac { \\pi } { 2 } \\right) = g \\left( \\frac { \\pi } { 2 } \\right) = \\frac { \\pi } { 2 } - 2 ,$ 故 $\\left[ g ( t ) _ { \\mathrm { m a x } } = \\frac { \\pi } { 2 } - 2 < 0 \\right.$ ，故∀ $\\because \\in [ - 2 \\pi , 2 \\pi ] , g ( t ) < 0$ ，即方程 $\\vdots 2 = t \\sin t + \\cos$ t无实数解，假设不成立.故B (0, 2)是 $y = \\cos x \\left( - 2 \\pi \\leq x \\leq 2 \\pi \\right)$ 的“0秩点”.\n\n(3) 证明：由已知得 $y ^ { \\prime } = 3 x ^ { 2 } - 1$ ，则曲线 $y = x ^ { 3 } - x$ 在点 $\\left( t , t ^ { 3 } - t \\right)$ 处的切线方程为$y - \\left( t ^ { 3 } - t \\right) = \\left( 3 t ^ { 2 } - 1 \\right) \\left( x - t \\right)$ 故点 $( a , b ) \\in \\Gamma$ 当且仅当关于 的方程 − $\\left( t ^ { 3 } - t \\right) = \\left( 3 t ^ { 2 } - 1 \\right) \\left( a - t \\right)$ 即 $\\begin{array} { r l r } { \\mathrm { { J } } 2 t ^ { 3 } - 3 a t ^ { 2 } + ( a + b ) = ~ } & { { } } & { } \\end{array}$ 0恰有一个实数解，且该解为负值.设h $\\ r ( t ) = 2 t ^ { 3 } - 3 a t ^ { 2 } + ( a + b )$ ，则点 $( a , b ) \\in \\Gamma$ 当且仅当y = h(t)恰有一个零点，且该零点小于0.\n\n①若a = 0，则 $h \\left( t \\right) = 2 t ^ { 3 } +$ b在R上是增函数， $h ( 0 ) = b$ ，要想y = h(t)恰有一个零点，且该 零点小于0，需满足 $b > 0 ;$\n\n②若 $\\dot { \\boldsymbol { a } } > 0 ,$ 因为 $h ^ { \\prime } \\left( t \\right) = 6 t ^ { 2 } - 6 a t ,$ ，令 $\\mathbf { \\nabla } \\cdot h ^ { \\prime } \\left( t \\right) = 0 .$ ，解得 $\\begin{array} { r } { \\mathbf { \\nabla } \\cdot t = 0 \\exists \\vec { \\Xi } \\vec { \\mathcal { X } } t = a , } \\end{array}$ 列表如下：\n\nt(-∞,0)0(0,a)a(a,+∞)h&#x27;(t)+0-0+h(t)↗极大值h(0)↘极小值h(a)↗\n\n所以 $\\mathrm { \\Large ~ \\mathfrak ~ { 2 } ~ } ( a ) = b + a - a ^ { 3 } > 0 \\quad$ ，即 $\\left| b > a ^ { 3 } - a ; \\right.$ ；\n\n③若 $\\dot { \\mathbf { \\zeta } } a < 0 ,$ ，同理可得 $h \\left( 0 \\right) = a + b > 0$ ，即 $) > - a$\n\n综上所述， $\\Gamma = \\big \\{ ( a , b ) | b > a ^ { 3 } - a .$ 且a ≥ 0} ∪ {(a, b)|b > −a > 0}，\n\n所以对 $\\forall M \\left( x _ { 1 } , y _ { 1 } \\right) , N \\left( x _ { 2 } , y _ { 2 } \\right) \\in \\Gamma$ ，若 $x _ { i } \\geq 0$ ，则 $y _ { i } > x _ { i } ^ { 3 } - x _ { i } ;$ 若 $x _ { i } \\leq 0$ ，则 $y _ { i } > - x _ { i }$ $i = 1 , 2 )$\n\n①当 $x _ { 2 } \\leq 0$ 时， $x _ { 1 } < x _ { 2 } - 1$ ，所以 $2 y _ { 1 } + y _ { 2 } > - 2 x _ { 1 } - x _ { 2 } > - 2 \\left( x _ { 2 } - 1 \\right) - x _ { 2 } = 2 - 3 x _ { 2 } \\geq 2$ ，即 $2 y _ { 1 } + y _ { 2 } > 0$\n\n② 当 $x _ { 1 } < 0 < x _ { 2 }$ 时 ， $x _ { 1 } < x _ { 2 } - 1$ 所 以\n\n$$\n2 y _ {1} + y _ {2} > - 2 x _ {1} + x _ {2} ^ {3} - x _ {2} > 2 - 2 x _ {2} + x _ {2} ^ {3} - x _ {2} = x _ {2} ^ {3} - 3 x _ {2} + 2.\n$$\n\n$\\widehat { \\vec { \\triangledown } } m \\left( \\boldsymbol { x } \\right) = \\boldsymbol { x } ^ { 3 } - 3 \\boldsymbol { x } + 2 , \\ \\boldsymbol { x } > 0 ,$ ，则 $m ^ { \\prime } \\left( x \\right) = 3 x ^ { 2 } - 3$ $\\diamondsuit m ^ { \\prime } ( x ) = 0$ ，得x = 1，\n\n$\\sharp 0 < x < 1$ 1时， $m ^ { \\prime } \\left( x \\right) < 0 , m \\left( x \\right)$ 单调递减；当x > 1时， $m ^ { \\prime } \\left( x \\right) > 0 , m \\left( x \\right)$ 单调递增.\n\n所以 $m \\left( x \\right) \\geq m \\left( 1 \\right) = 0$ ，所以 $. 2 y _ { 1 } + y _ { 2 } > 0$\n\n③ 当 x1 ≥ 0 时 $x _ { 2 } > x _ { 1 } + 1 \\ge 1$ ， 所 以\n\n$$\n2 y _ {1} + y _ {2} > 2 \\left(x _ {1} ^ {3} - x _ {1}\\right) + \\left(x _ {2} ^ {3} - x _ {2}\\right) > 2 x _ {1} ^ {3} - 2 x _ {1} + (x _ {1} + 1) ^ {3} - (x _ {1} + 1) = 3 x _ {1} ^ {3} + 3 x _ {1} ^ {2}.\n$$\n\n令 $\\mathbf { \\bar { \\rho } } n \\left( x \\right) = 3 x ^ { 3 } + 3 x ^ { 2 } , x \\geq 0 .$ ，则 $| n ^ { \\prime } ( x ) = 9 x ^ { 2 } + 6 x \\ge 0$ ，所以n(x)单调递增，\n\n所以 $\\iota \\left( x \\right) \\geq n \\left( 0 \\right) = 0$ ，所 $\\Sigma \\lambda 2 y _ { 1 } + y _ { 2 } > 0$\n\n综上所述，对 $\\forall M \\left( x _ { 1 } , y _ { 1 } \\right)$ $N \\left( x _ { 2 } , y _ { 2 } \\right) \\in \\Gamma$ ，且 $x _ { 2 } - x _ { 1 } > 1$ ，有 $2 y _ { 1 } + y _ { 2 } > 0$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市六校期中联考高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市六校期中联考高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-e2b845cc5380",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市嘉定区第一中学高三期中数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{a^{2}-1}=1\\ (a>1)$。\n\n(1) $a=2$，求双曲线 $C$ 的渐近线方程；\n\n(2) 设 $A_{1},A_{2}$ 为双曲线 $C$ 的左右顶点，双曲线 $C$ 上一点 $E$ 的纵坐标为 1，且 $\\overrightarrow{EA_{1}}\\cdot\\overrightarrow{EA_{2}}=3$，求 $a$ 的值；\n\n(3) 已知点 $A(2,1)$ 在双曲线上，直线 $l$ 交 $C$ 于 $P,Q$ 两点，直线 $AP,AQ$ 的斜率之和为 0，求直线 $l$ 的斜率。",
+  "options": [],
+  "answer": "(1) $y=\\pm\\dfrac{\\sqrt{3}}{2}x$\n\n(2) $a=\\sqrt{2}$\n\n(3) $-1$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 当 $a=2$ 时，双曲线 $C$ 的方程为 $\\dfrac{x^{2}}{4}-\\dfrac{y^{2}}{3}=1$，则双曲线 $C$ 的渐近线方程为 $y=\\pm\\dfrac{\\sqrt{3}}{2}x$。\n\n(2) 由题意 $A_{1}(-a,0)$，$A_{2}(a,0)$，设 $E(x_{0},1)$，则 $\\overrightarrow{EA_{1}}=(-a-x_{0},-1)$，$\\overrightarrow{EA_{2}}=(a-x_{0},-1)$，\n\n则 $\\overrightarrow{EA_{1}}\\cdot\\overrightarrow{EA_{2}}=(-a-x_{0})(a-x_{0})+1=x_{0}^{2}-a^{2}+1=3$，故 $x_{0}^{2}=a^{2}+2$。\n\n又点 $E(x_{0},1)$ 在双曲线 $C$ 上，则 $\\dfrac{a^{2}+2}{a^{2}}-\\dfrac{1}{a^{2}-1}=1$，化简得 $a^{2}=2$，又 $a>1$，所以 $a=\\sqrt{2}$。\n\n(3) 将点 $A$ 代入双曲线方程得 $\\dfrac{4}{a^{2}}-\\dfrac{1}{a^{2}-1}=1$，解得 $a^{2}=2$，故双曲线方程为 $\\dfrac{x^{2}}{2}-y^{2}=1$。\n\n设直线 $AP$ 斜率为 $k$，则直线 $AQ$ 斜率为 $-k$。直线 $AP$ 方程为 $y=k(x-2)+1$，联立双曲线 $C$ 与直线 $AP$：\n\n$\\begin{cases}\\dfrac{x^{2}}{2}-y^{2}=1\\\\ y=k(x-2)+1\\end{cases}\\Rightarrow(1-2k^{2})x^{2}-4k(1-2k)x-2(1-2k)^{2}-2=0$，\n\n其中 $\\begin{cases}1-2k^{2}\\ne0\\\\ \\Delta=16(k-1)^{2}>0\\end{cases}$，即 $k\\ne\\pm\\dfrac{\\sqrt{2}}{2}$ 且 $k\\ne1$。\n\n由韦达定理 $x_{A}+x_{P}=\\dfrac{4k(1-2k)}{1-2k^{2}}$，又 $x_{A}=2$，则 $x_{P}=\\dfrac{4k-4k^{2}-2}{1-2k^{2}}$。\n\n同理以 $-k$ 代 $k$，则 $x_{Q}=\\dfrac{-4k-4k^{2}-2}{1-2k^{2}}$，\n\n则 $x_{P}-x_{Q}=\\dfrac{8k}{1-2k^{2}}$，$y_{P}-y_{Q}=\\bigl[k(x_{P}-2)+1\\bigr]-\\bigl[-k(x_{Q}-2)+1\\bigr]=\\dfrac{-8k}{1-2k^{2}}$，\n\n故 $k_{PQ}=\\dfrac{y_{P}-y_{Q}}{x_{P}-x_{Q}}=-1$。\n\n---"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市嘉定区第一中学高三期中第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市嘉定区第一中学高三期中数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-58cf87c80fad",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市市北中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f \\left( x \\right) = \\frac { 1 } { 3 } x ^ { 3 } - x ^ { 2 } + a x - a \\left( a \\in \\mathrm { R } \\right)$\n\n(1) 当a = −3时，求函数f(x)的极值；\n\n(2) 设 $: g ( x ) = f ( x ) + f ^ { \\prime } ( x ) + a x ^ { 2 }$ ，若函数g(x)在区间(−1,1)有极值，求a的取值范围；\n\n(3) 若函数f(x)的图象与x轴有且只有一个交点，求a的取值范围",
+  "options": [],
+  "answer": "(1) 极大值为 $\\frac { 1 4 } { 3 }$ ，极小值为 −6.\n\n(2) $( - \\infty , - 1 ) \\cup \\left( \\frac { 1 } { 3 } , + \\infty \\right)$\n\n(3) $( 0 , + \\infty )$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 当 $a=-3$ 时，$f(x)=\\dfrac{1}{3}x^{3}-x^{2}-3x+3$，则\n\n$$f'(x)=x^{2}-2x-3=(x-3)(x+1).$$\n\n令 $f'(x)=0$，得 $x_{1}=-1$ 或 $x_{2}=3$。\n\n当 $x<-1$ 时 $f'(x)>0$，则 $f(x)$ 在 $(-\\infty,-1)$ 上单调递增；\n\n当 $-13$ 时 $f'(x)>0$，$f(x)$ 在 $(3,+\\infty)$ 上单调递增；\n\n所以 $f(x)$ 极大值 $f(-1)=-\\dfrac{1}{3}-1+3+3=\\dfrac{14}{3}$，极小值 $f(3)=\\dfrac{1}{3}\\times 27-9-9+3=-6$。\n\n(2) 由题设\n\n$$g(x)=\\frac{1}{3}x^{3}+ax^{2}+(a-2)x,$$\n\n则 $g'(x)=x^{2}+2ax+a-2$，而 $\\Delta=4a^{2}-4(a-2)>0$，\n\n问题转化为 $g'(x)=0$ 在区间 $(-1,1)$ 内有解。\n\n又 $g'\\left(-\\dfrac{1}{2}\\right)=-\\dfrac{7}{4}<0$ 且开口向上：\n\n当对称轴 $x=-a\\le 0$，只需 $g'(1)=3a-1>0$，即 $a>\\dfrac{1}{3}$；\n\n当对称轴 $x=-a>0$，只需 $g'(-1)=-a-1>0$，即 $a<-1$。\n\n综上，$a<-1$ 或 $a>\\dfrac{1}{3}$，故 $a$ 的取值范围为 $(-\\infty,-1)\\cup\\left(\\dfrac{1}{3},+\\infty\\right)$。\n\n(3) 由题设 $f'(x)=x^{2}-2x+a$，则 $\\Delta=4(1-a)$。\n\n若 $a\\ge 1$，则 $\\Delta\\le 0$，此时 $f'(x)\\ge 0$ 在 $\\mathbf{R}$ 上恒成立，即 $f(x)$ 在 $\\mathbf{R}$ 上单调递增；\n\n又 $f(0)=-a<0$，$f(3)=2a>0$，故 $f(x)$ 的图象与 $x$ 轴有且只有一个交点。\n\n若 $a<1$，则 $\\Delta>0$，$f'(x)=0$ 有两个不相等的实数根，不妨设为 $x_{1},x_{2}$ 且 $x_{1}0$ 得 $a>0$；当 $00$，\n\n故当 $0<a<1$ 时，函数 $f(x)$ 的图象与 $x$ 轴有且只有一个交点。\n\n综上，$a$ 的取值范围是 $(0,+\\infty)$。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市市北中学高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市市北中学高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-72428903fba2",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市徐汇中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f \\left( x \\right) = { \\frac { a x ^ { 2 } + x - 1 } { \\mathrm { e } ^ { x } } } , a \\in \\mathrm { R }$\n\n(1) 当a = 0时，求曲线 $y = f \\left( x \\right)$ 在点(0, f (0))处的切线方程；\n\n(2) 求f (x)的单调区间；\n\n(3) 当 $a > 0 \\sharp$ 时，若对于任意 $x \\in [ 1 , 3 ]$ ，不等式 $\\frac { 1 } { 2 } \\leq f \\left( x \\right) \\leq 1 + \\frac { 1 } { \\mathrm { e } ^ { 2 } }$ 恒成立，求a的取值范围",
+  "options": [],
+  "answer": "(1) $2 x - y - 1 = 0$\n\n(2) 答案见解析\n\n(3) $\\left[ { \\frac { \\mathrm { e } } { 2 } } , { \\frac { \\mathrm { e } ^ { 2 } } { 4 } } \\right]$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 因为 $a=0$，所以\n\n$$f(x)=\\frac{x-1}{\\mathrm{e}^{x}},\\quad f'(x)=\\frac{2-x}{\\mathrm{e}^{x}},$$\n\n所以 $f'(0)=2$，又 $f(0)=-1$，\n\n所以曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程为 $y+1=2x$，即 $2x-y-1=0$。\n\n(2) $f(x)=\\dfrac{ax^{2}+x-1}{\\mathrm{e}^{x}}$，定义域为 $\\mathbf{R}$，所以\n\n$$f'(x)=-\\frac{ax^{2}-2ax+x-2}{\\mathrm{e}^{x}}=-\\frac{(ax+1)(x-2)}{\\mathrm{e}^{x}}.$$\n\n**当 $a>0$ 时**，令 $f'(x)=0$，即 $(ax+1)(x-2)=0$，解得 $x_{1}=-\\dfrac{1}{a}$，$x_{2}=2$，所以 $-\\dfrac{1}{a}<0<2$。当 $x$ 变化时，$f'(x)$、$f(x)$ 的变化情况如下表所示：\n\n| $x$ | $\\left(-\\infty,-\\dfrac{1}{a}\\right)$ | $-\\dfrac{1}{a}$ | $\\left(-\\dfrac{1}{a},2\\right)$ | $2$ | $(2,+\\infty)$ |\n|---|---|---|---|---|---|\n| $f'(x)$ | − | 0 | + | 0 | − |\n| $f(x)$ | 单调递减 | 极小值 | 单调递增 | 极大值 | 单调递减 |\n\n此时 $f(x)$ 的单调递减区间为 $\\left(-\\infty,-\\dfrac{1}{a}\\right)$ 和 $(2,+\\infty)$，单调递增区间为 $\\left(-\\dfrac{1}{a},2\\right)$。\n\n**当 $a=0$ 时**，$f'(x)=\\dfrac{2-x}{\\mathrm{e}^{x}}$，易知 $x\\in(-\\infty,2)$ 时 $f'(x)>0$，$x\\in(2,+\\infty)$ 时 $f'(x)<0$。此时 $f(x)$ 的单调递减区间为 $(2,+\\infty)$，单调递增区间为 $(-\\infty,2)$。\n\n**当 $a<0$ 时**，令 $f'(x)=0$，即 $(ax+1)(x-2)=0$，解得 $x_{1}=-\\dfrac{1}{a}$，$x_{2}=2$。\n\n若 $-\\dfrac{1}{a}<2$，即 $a<-\\dfrac{1}{2}$ 时，当 $x$ 变化时，$f'(x)$、$f(x)$ 的变化情况如下表所示：\n\n| $x$ | $\\left(-\\infty,-\\dfrac{1}{a}\\right)$ | $-\\dfrac{1}{a}$ | $\\left(-\\dfrac{1}{a},2\\right)$ | $2$ | $(2,+\\infty)$ |\n|---|---|---|---|---|---|\n| $f'(x)$ | + | 0 | − | 0 | + |\n| $f(x)$ | 单调递增 | 极大值 | 单调递减 | 极小值 | 单调递增 |\n\n此时 $f(x)$ 的单调递增区间为 $\\left(-\\infty,-\\dfrac{1}{a}\\right)$ 和 $(2,+\\infty)$，单调递减区间为 $\\left(-\\dfrac{1}{a},2\\right)$。\n\n若 $-\\dfrac{1}{a}=2$，即 $a=-\\dfrac{1}{2}$ 时，$f'(x)\\ge 0$ 恒成立，当且仅当 $x=2$ 时取等号，此时 $f(x)$ 在 $\\mathbf{R}$ 上单调递增。\n\n若 $-\\dfrac{1}{a}>2$，即 $-\\dfrac{1}{2}0$ 且 $x\\in[1,3]$ 时，由（2）知，$f(x)$ 在区间 $[1,2)$ 上单调递增，在区间 $(2,3]$ 上单调递减。\n\n因为对于任意 $x\\in[1,3]$，不等式 $\\dfrac{1}{2}\\le f(x)\\le 1+\\dfrac{1}{\\mathrm{e}^{2}}$ 恒成立，\n\n所以\n\n$$f(1)\\ge\\frac{1}{2},\\quad f(3)\\ge\\frac{1}{2},\\quad f(2)\\le 1+\\frac{1}{\\mathrm{e}^{2}}.$$\n\n于是\n\n$$f(1)=\\frac{a}{\\mathrm{e}}\\ge\\frac{1}{2}\\ \\Rightarrow\\ a\\ge\\frac{\\mathrm{e}}{2};$$\n\n$$f(3)=\\frac{9a+2}{\\mathrm{e}^{3}}\\ge\\frac{1}{2}\\ \\Rightarrow\\ a\\ge\\frac{\\mathrm{e}^{3}-4}{18};$$\n\n$$f(2)=\\frac{4a+1}{\\mathrm{e}^{2}}\\le 1+\\frac{1}{\\mathrm{e}^{2}}\\ \\Rightarrow\\ 4a+1\\le \\mathrm{e}^{2}+1\\ \\Rightarrow\\ a\\le\\frac{\\mathrm{e}^{2}}{4}.$$\n\n因为\n\n$$\\frac{\\mathrm{e}}{2}-\\frac{\\mathrm{e}^{3}-4}{18}=\\frac{9\\mathrm{e}-\\mathrm{e}^{3}+4}{18}>\\frac{9\\mathrm{e}-\\mathrm{e}^{3}}{18}>0,$$\n\n所以 $\\dfrac{\\mathrm{e}}{2}>\\dfrac{\\mathrm{e}^{3}-4}{18}$，\n\n所以 $a$ 的取值范围是 $\\left[\\dfrac{\\mathrm{e}}{2},\\dfrac{\\mathrm{e}^{2}}{4}\\right]$。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市徐汇中学高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市徐汇中学高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-ae62061826f1",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市曹杨第二中学高三开学考数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "**题目**　已知椭圆 $E:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的长轴长是短轴长的两倍，且过点 $(-\\sqrt3,\\frac12)$。\n\n(1) 求椭圆方程；\n\n(2) 若 $S(1,0)$，点 $T$ 为椭圆上任意一点，求 $|\\overrightarrow{TS}|$ 的最大值与最小值；\n\n(3) 设椭圆下顶点为 $A$，不过点 $A$ 且不垂直于坐标轴的直线 $l$ 交椭圆于 $P,Q$，直线 $AP,AQ$ 分别与 $x$ 轴交于 $M,N$。若 $M,N$ 横坐标之积为 2，证明直线 $l$ 过定点。",
+  "options": [],
+  "answer": "(1) $\\boxed{\\dfrac{x^2}{4}+y^2=1}$；(2) 最小值 $\\dfrac{\\sqrt6}{3}$，最大值 $3$；(3) 直线过定点 $(0,3)$。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 长轴长是短轴长的两倍，故 $a=2b$。代入已知点得 $b=1,a=2$。\n\n(2) 设 $T(x_0,y_0)$，则\n$$\n|TS|^2=(1-x_0)^2+y_0^2=\\frac34x_0^2-2x_0+2\n=\\frac34\\left(x_0-\\frac43\\right)^2+\\frac23.\n$$\n因 $-2\\le x_0\\le2$，最小值在 $x_0=4/3$ 取得，最大值在 $x_0=-2$ 取得，结论如上。\n\n(3) 设 $l:y=kx+m$，交点为 $P(x_1,y_1),Q(x_2,y_2)$。因 $A=(0,-1)$，有\n$$\nx_M=\\frac{x_1}{y_1+1},\\qquad x_N=\\frac{x_2}{y_2+1}.\n$$\n联立直线与椭圆，利用韦达定理：\n$$\n(4k^2+1)x^2+8kmx+4m^2-4=0.\n$$\n将 $x_1+x_2,x_1x_2$ 代入 $x_Mx_N=2$，化简得 $m=3$，所以 $l:y=kx+3$ 恒过定点 $(0,3)$。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市曹杨第二中学高三开学考第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市曹杨第二中学高三开学考数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年开学考",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-e244ece9c509",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市曹杨第二中学高三开学考数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "**题目**　设 $f(x)=x+k\\ln(1+x)$（$k\\ne0$），直线 $l$ 是曲线 $y=f(x)$ 在 $A(t,f(t))$（$t>0$）处的切线。\n\n(1) 当 $k=-1$ 时，求 $f(x)$ 的单调区间；\n\n(2) 证明 $l$ 不经过 $(0,0)$；\n\n(3) 当 $k=1$ 时，设 $O(0,0)$，$B$ 为 $l$ 与 $y$ 轴交点，$C=(0,f(t))$。若 $S_{\\triangle ACO},S_{\\triangle ABO}$ 分别表示两三角形面积，问是否存在 $A$ 使 $2S_{\\triangle ACO}=15S_{\\triangle ABO}$？若存在，这样的点 $A$ 有几个？",
+  "options": [],
+  "answer": "(1) 在 $(-1,0)$ 上单调递减，在 $(0,+\\infty)$ 上单调递增；(2) 证明见解析；(3) 存在，且有 2 个。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 当 $k=-1$ 时，定义域为 $(-1,+\\infty)$，且\n$$\nf'(x)=1-\\frac1{1+x}=\\frac{x}{1+x}.\n$$\n故单调性如答案。\n\n(2) 切线方程为\n$$\ny-f(t)=\\left(1+\\frac{k}{1+t}\\right)(x-t).\n$$\n若过原点，则\n$$\n\\ln(1+t)=\\frac{t}{1+t}.\n$$\n令 $F(t)=\\ln(1+t)-\\dfrac{t}{1+t}$，则\n$$\nF'(t)=\\frac{t}{(1+t)^2}>0,\n$$\n且 $F(0)=0$，所以 $F(t)>0$（$t>0$），矛盾。\n\n(3) 当 $k=1$ 时，\n$$\nA=(t,t+\\ln(1+t)),\\quad C=(0,t+\\ln(1+t)),\n$$\n$$\nB=\\left(0,\\ln(1+t)-\\frac{t}{1+t}\\right).\n$$\n面积条件化为\n$$\ng(t)=2t-13\\ln(1+t)+\\frac{15t}{1+t}=0,\n$$\n其中\n$$\ng'(t)=\\frac{(2t-1)(t-4)}{(1+t)^2}.\n$$\n函数在 $(0,1/2)$、$(4,+\\infty)$ 上递增，在 $(1/2,4)$ 上递减；又 $g(1/2)>0,g(4)<0,g(8)>0$，故在 $(0,+\\infty)$ 上有两个零点，因而有两个满足条件的点 $A$。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市曹杨第二中学高三开学考第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市曹杨第二中学高三开学考数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年开学考",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-e95d2c2adb91",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市杨浦高级中学高三摸底考数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "（本题满分18分，第1小题满分4分，第2小题满分6分，第3小题满分8分）\n\n已知椭圆 $C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$（$a>b>0$）的左、右焦点分别为 $F_1,F_2$。过点 $F_2$ 作 $x$ 轴的垂线，交椭圆 $C$ 于点 $C,D$，$|CD|=2$，且 $\\triangle CF_1D$ 的周长为12。\n\n（1）求椭圆的标准方程；\n\n（2）直线 $y=mx$ 与椭圆交于 $A,B$ 两点，求 $\\triangle ABF_2$ 的周长的取值范围；\n\n（3）在 $x$ 轴上是否存在一定点 $P$，使得过点 $P$ 的任意直线与椭圆相交于两点 $M,N$，有 $\\dfrac1{|PM|^2}+\\dfrac1{|PN|^2}$ 为定值？若存在，求出定点 $P$ 的坐标；若不存在，请说明理由。",
+  "options": [],
+  "answer": "（1）$\\frac{x^2}9+\\frac{y^2}3=1$；（2）$(6+2\\sqrt3,12)$；（3）存在，$P=(\\pm3/\\sqrt2,0)$，定值为 $\\frac43$。\n\n**核心考点：** 焦点弦确定椭圆并参数化任意方向。\n\n**易卡点：** 竖直线漏掉；退化三角形端点未说明。\n\n**关联考点：** 椭圆；周长；韦达定理；定值。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "第(1)问：由焦点弦得 $b^2/a=1$。$CF_2=DF_2=1$，$CF_1=DF_1=2a-1$，三角形周长 $2(2a-1)+2=12$，故 $a=3,b^2=3$。椭圆为 $x^2/9+y^2/3=1$，$c=\\sqrt6$。\n\n第(2)问：中心对称得 $AF_2+BF_2=AF_2+AF_1=6$。直线 $y=mx$ 的半弦长\n\n$$\nr=3\\sqrt{\\frac{1+m^2}{1+3m^2}}\\in(\\sqrt3,3].\n$$\n\n由于题目求三角形的周长，必须排除 $m=0$ 时 $A,B,F_2$ 共线的退化情形。故 $r<3$，周长范围为\n\n$$\n(6+2\\sqrt3,12).\n$$\n\n**条件说明：** 原题未另写 $m\\ne0$。若将“周长”理解为三段长度之和并允许退化情形，则 $m=0$ 时为12，相应范围为 $(6+2\\sqrt3,12]$。本版主答按非退化三角形处理，未改动原题条件。\n\n第(3)问：存在 $P=(\\pm3/\\sqrt2,0)$，定值为 $4/3$。为同时覆盖竖直线，令过 $P=(h,0)$ 的任意直线参数为 $(x,y)=(h,0)+t(u,v)$，其中 $u^2+v^2=1$。交点参数 $t_1,t_2$ 满足\n\n$$\nAt^2+Bt+C=0,\\quad A=\\frac{u^2}{9}+\\frac{v^2}{3},\\quad B=\\frac{2hu}{9},\\quad C=\\frac{h^2}{9}-1.\n$$\n\n因 $|PM|^2=t_1^2$、$|PN|^2=t_2^2$，有\n\n$$\n\\frac1{|PM|^2}+\\frac1{|PN|^2}=\\frac{B^2-2AC}{C^2}\n=\\frac{-\\frac23(\\frac{h^2}{9}-1)+(\\frac{8h^2}{81}-\\frac49)u^2}{(\\frac{h^2}{9}-1)^2}.\n$$\n\n与方向无关须 $8h^2/81-4/9=0$，即 $h^2=9/2$，代回为 $4/3$。这两点均在椭圆内部，所以每个方向确有两个不同交点且距离均非零。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市杨浦高级中学高三摸底考第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市杨浦高级中学高三摸底考数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年摸底考",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-497658ed67fb",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市格致中学高三期中数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "双曲线 $C:x^{2}-\\dfrac{y^{2}}{b^{2}}=1\\ (b>0)$ 的左顶点为A，右焦点为F，点B是双曲线C上一点。\n\n（1）当b = 2时，求双曲线两条渐近线的夹角；\n\n（2）若直线BF的倾斜角为 $\\dfrac{\\pi}{4}$，与双曲线C的另一交点为D，且 $\\vert BD\\vert=8$，求b的值；\n\n（3）若 $\\overrightarrow{AF}\\cdot\\overrightarrow{BF}=0$，且 $\\left\\vert\\overrightarrow{AF}\\right\\vert=\\left\\vert\\overrightarrow{BF}\\right\\vert$，点E是双曲线C上位于第一象限的动点，求证：$\\angle EFA=2\\angle EAF.$",
+  "options": [],
+  "answer": "（1）$\\arctan\\dfrac{4}{3}$；（2）$b=\\dfrac{\\sqrt{6}}{3}$ 或 $\\sqrt{2}$；（3）证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）当b = 2时，求得双曲线C的渐近线方程，结合两直线的夹角公式，即可求解；\n\n（2）设 $F(c,0)$，得到直线BF的方程为 $y=x-c$，代入双曲线的方程，结合弦长公式列出方程，即可求解；\n\n（3）得到点B的纵坐标 $\\vert y_{B}\\vert=b^{2}$，求得双曲线的方程，设 $E(x_{0},y_{0})$，求得 $\\tan\\angle EFA=-\\dfrac{y_{0}}{x_{0}-2}$，$\\tan\\angle EAF=\\dfrac{y_{0}}{x_{0}+1}$，进而得到 $\\tan\\angle EFA=\\tan 2\\angle EAF$，即可得证.\n\n（1）当 $b=2$ 时，双曲线 $C:x^{2}-\\dfrac{y^{2}}{4}=1$ 的渐近线方程为 $y=\\pm 2x$。\n\n设两条渐近线的夹角为θ，则 $\\tan\\theta=\\dfrac{\\vert 2-(-2)\\vert}{1+2\\times(-2)}=\\dfrac{4}{3}$。\n\n所以两条渐近线的夹角为 $\\arctan\\dfrac{4}{3}$。\n\n（2）设 $F(c,0)$，其中 $c=\\sqrt{b^{2}+1}$，则直线BF的方程为 $y=x-c$。\n\n代入双曲线 $C:x^{2}-\\dfrac{y^{2}}{b^{2}}=1$，整理得 $(b^{2}-1)x^{2}+2cx-c^{2}-b^{2}=0$。\n\n由题意，可得 $\\begin{cases}b^{2}-1\\neq 0\\\\[4pt]\\Delta=4c^{2}+4(b^{2}-1)(c^{2}+b^{2})>0,\\end{cases}$\n\n$$\nB(x_{1},y_{1}),\\ D(x_{2},y_{2}),\\ x_{1}+x_{2}=\\dfrac{2c}{1-b^{2}},\\ x_{1}x_{2}=\\dfrac{c^{2}+b^{2}}{1-b^{2}}\n$$\n\n$$\n\\vert BD\\vert=\\sqrt{1+k^{2}}\\vert x_{1}-x_{2}\\vert=\\sqrt{2}\\cdot\\dfrac{\\sqrt{4c^{2}+4(b^{2}-1)(c^{2}+b^{2})}}{\\vert b^{2}-1\\vert}=8\n$$\n\n又由 $c=\\sqrt{b^{2}+1}$，即 $\\sqrt{2}\\cdot\\dfrac{\\sqrt{4(b^{2}+1)+4(b^{2}-1)(2b^{2}+1)}}{\\vert b^{2}-1\\vert}=8$，解得 $b=\\dfrac{\\sqrt{6}}{3}$ 或 $\\sqrt{2}$。\n\n（3）由题意 $A(-1,0)$，$F(c,0)$，故点B的纵坐标满足 $\\vert y_{B}\\vert=b^{2}$。\n\n由 $1+c=b^{2}$，所以 $1+c=c^{2}-1$，所以 $c=2$，$b^{2}=3$，所以双曲线的方程是 $x^{2}-\\dfrac{y^{2}}{3}=1$。设 $E(x_{0},y_{0})(x_{0}>0,y_{0}>0)$，则 $\\tan\\angle EFA=-k_{EF}=-\\dfrac{y_{0}}{x_{0}-2}$，$\\tan\\angle EAF=k_{EA}=\\dfrac{y_{0}}{x_{0}+1}$。\n\n$$\n\\tan 2\\angle EAF=\\dfrac{2\\tan\\angle EAF}{1-\\tan^{2}\\angle EAF}=\\dfrac{\\dfrac{2y_{0}}{x_{0}+1}}{1-\\left(\\dfrac{y_{0}}{x_{0}+1}\\right)^{2}}=\\dfrac{2y_{0}(x_{0}+1)}{(x_{0}+1)^{2}-y_{0}^{2}}\n$$\n\n$$\n=\\dfrac{2y_{0}(x_{0}+1)}{-2x_{0}^{2}+2x_{0}+4}=-\\dfrac{y_{0}}{x_{0}-2}\n$$\n\n所以 $\\tan\\angle EFA=\\tan 2\\angle EAF$。\n\n又因为 $\\angle EFA\\in\\left(0,\\dfrac{2\\pi}{3}\\right)$，$\\angle EAF\\in\\left(0,\\dfrac{\\pi}{3}\\right)$，所以 $\\angle EFA=2\\angle EAF$。\n\n直线与圆锥曲线的综合问题的求解策略：\n\n对于直线与圆锥曲线的位置关系的综合应用问题，通常联立直线方程与圆锥曲线方程，应用一元二次方程根与系数的关系，以及弦长公式等进行求解，此类问题易错点是复杂式子的变形能力不足，导致错解，能较好的考查考生的逻辑思维能力、运算求解能力。\n\n---"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市格致中学高三期中第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市格致中学高三期中数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-32f9e6be1d93",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市浦东新区期中联考高三期中数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=ax+\\ln x+1$．\n\n(1) 当 $a=1$ 时，求函数在点 $(1,2)$ 处的切线方程；\n\n(2) 讨论函数的单调性；\n\n(3) 对任意的 $x>0$，$f(x)\\le 0$ 恒成立，求实数 $a$ 的取值范围．",
+  "options": [],
+  "answer": "(1) $2x-y=0$\n\n(2) 答案见解析\n\n(3) $(-\\infty,-1]$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 当 $a=1$ 时，$f(x)=x+\\ln x+1$，则 $f'(x)=1+\\dfrac{1}{x}$，\n\n所以 $f(1)=2$，$f'(1)=2$，\n\n所以函数在点 $(1,2)$ 处的切线方程为 $y-2=2(x-1)$，即 $2x-y=0$．\n\n(2) 函数 $f(x)$ 的定义域为 $(0,+\\infty)$，$f'(x)=a+\\dfrac{1}{x}=\\dfrac{ax+1}{x}$．\n\n当 $a\\ge 0$ 时，对任意的 $x>0$ 有 $f'(x)>0$，此时函数 $f(x)$ 的单调递增区间为 $(0,+\\infty)$；\n\n当 $a<0$ 时，由 $f'(x)>0$ 可得 $0-\\dfrac{1}{a}$，此时函数 $f(x)$ 的单调递增区间为 $\\left(0,-\\dfrac{1}{a}\\right)$，单调减区间为 $\\left(-\\dfrac{1}{a},+\\infty\\right)$．\n\n综上所述，当 $a\\ge 0$ 时，函数 $f(x)$ 的单调递增区间为 $(0,+\\infty)$；当 $a<0$ 时，函数 $f(x)$ 的单调递增区间为 $\\left(0,-\\dfrac{1}{a}\\right)$，单调减区间为 $\\left(-\\dfrac{1}{a},+\\infty\\right)$．\n\n(3) 对任意的 $x>0$，$f(x)=ax+\\ln x+1\\le 0$，可得\n\n$$\n-a\\ge\\frac{\\ln x+1}{x}.\n$$\n\n令 $g(x)=\\dfrac{\\ln x+1}{x}$，其中 $x>0$，则\n\n$$\ng'(x)=\\frac{1-(\\ln x+1)}{x^{2}}=-\\frac{\\ln x}{x^{2}}.\n$$\n\n由 $g'(x)>0$ 得 $01$，所以函数 $g(x)$ 的单调递增区间为 $(0,1)$，单调递减区间为 $(1,+\\infty)$．\n\n所以 $-a\\ge g(x)_{\\max}=g(1)=1$，解得 $a\\le -1$（当 $a=-1$ 时 $f(1)=0$，不等式仍成立，端点可取）．\n\n因此实数 $a$ 的取值范围是 $(-\\infty,-1]$．\n\n---"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市浦东新区期中联考高三期中第 20 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市浦东新区期中联考高三期中数学第20题（函数与导数）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-090c5f1cd90e",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市浦东新区期中联考高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $y=f(x)$ 的定义域为 $D$，给定区间 $[a,b]\\subseteq D$，若存在 $x_{0}\\in(a,b)$，使得 $f(x_{0})=\\dfrac{f(b)-f(a)}{b-a}$，则称函数 $y=f(x)$ 为区间 $[a,b]$ 上的“均值函数”，$x_{0}$ 为函数 $y=f(x)$ 的“均值点”．\n\n(1) 试判断函数 $y=x^{2}$ 是否为区间 $[1,2]$ 上的“均值函数”，如果是，请求出其“均值点”；如果不是，请说明理由；\n\n(2) 已知函数 $y=-2^{2x-1}+m\\cdot 2^{x-1}-12$ 是区间 $[1,3]$ 上的“均值函数”，求实数 $m$ 的取值范围；\n\n(3) 若函数 $y=\\dfrac{x^{2}+a}{2(x^{2}-2x+2)}$（常数 $a\\in\\mathbf{R}$）是区间 $[-2,2]$ 上的“均值函数”，且 $\\dfrac{2}{3}$ 为其“均值点”．将区间 $[-2,0]$ 任意划分成 $m+1\\ (m\\in\\mathbf{N})$ 份，设分点的横坐标从小到大依次为 $t_{1},t_{2},\\cdots,t_{m}$，记 $t_{0}=-2$，$t_{m+1}=0$，$G=\\sum\\limits_{i=0}^{m}\\left\\vert f(t_{i+1})-f(t_{i})\\right\\vert$．再将区间 $[0,2]$ 等分成 $2^{n}+1\\ (n\\in\\mathbf{N})$ 份，设等分点的横坐标从小到大依次为 $x_{1},x_{2},\\cdots,x_{2^{n}}$，记 $H=\\sum\\limits_{i=1}^{2^{n}}f(x_{i})$．求使得 $H\\cdot G>2023$ 的最小整数 $n$ 的值．",
+  "options": [],
+  "answer": "(1) $y=x^{2}$ 为区间 $[1,2]$ 上的“均值函数”，且 $\\sqrt{3}$ 为其“均值点”\n\n(2) $(-\\infty,2)\\cup\\left[2\\sqrt{3}+6,+\\infty\\right)$\n\n(3) $15$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 解：设函数 $y=x^{2}$ 是区间 $[1,2]$ 上的“均值函数”，且均值点为 $x_{0}\\in[1,2]$，\n\n可得 $x_{0}^{2}=\\dfrac{2^{2}-1^{2}}{2-1}=3$，解得 $x_{0}=\\sqrt{3}$ 或 $x_{0}=-\\sqrt{3}$（舍去，因 $-\\sqrt{3}\\notin(1,2)$）．\n\n所以 $y=x^{2}$ 为区间 $[1,2]$ 上的“均值函数”，且 $\\sqrt{3}$ 为其“均值点”．\n\n(2) 解：设 $x_{0}$ 为该函数的“均值点”，则 $x_{0}\\in(1,3)$，且\n\n$$\n-2^{2x_{0}-1}+m\\cdot 2^{x_{0}-1}-12=\\frac{(-2^{5}+m\\cdot 2^{2}-12)-(-2+m\\cdot 2^{0}-12)}{3-1},\n$$\n\n整理得关于 $x_{0}$ 的方程 $2^{2x_{0}}-m\\cdot 2^{x_{0}}+3m-6=0$ 在区间 $(1,3)$ 上有解，即\n\n$$\n(2^{x_{0}}-3)m=2^{2x_{0}}-6.\n$$\n\n① 当 $2^{x_{0}}=3$ 时，$0\\cdot m=3$，方程无解；\n\n② 当 $2^{x_{0}}\\ne 3$ 时，可得 $m=\\dfrac{2^{2x_{0}}-6}{2^{x_{0}}-3}$．\n\n令 $t=2^{x_{0}}-3$，则 $t\\in(-1,0)\\cup(0,5)$，且 $2^{x_{0}}=t+3$，于是\n\n$$\nm=\\frac{(t+3)^{2}-6}{t}=t+\\frac{3}{t}+6.\n$$\n\n由对勾函数的性质，函数 $y=t+\\dfrac{3}{t}+6$ 在 $t\\in(-1,0)$ 上是严格减函数，在 $t\\in\\left(0,\\sqrt{3}\\right]$ 上是严格减函数，在 $t\\in\\left[\\sqrt{3},5\\right)$ 上是严格增函数，\n\n所以当 $t\\in(-1,0)$ 时，$y<2$；当 $t\\in(0,5)$ 时，$y\\ge 2\\sqrt{3}+6$．\n\n所以 $m\\in(-\\infty,2)\\cup\\left[2\\sqrt{3}+6,+\\infty\\right)$，即实数 $m$ 的取值范围是 $(-\\infty,2)\\cup\\left[2\\sqrt{3}+6,+\\infty\\right)$．\n\n(3) 解：由函数 $y=\\dfrac{x^{2}+a}{2(x^{2}-2x+2)}$ 是区间 $[-2,2]$ 上的“均值函数”，且 $\\dfrac{2}{3}$ 为其“均值点”，可得\n\n$$\nf\\left(\\frac{2}{3}\\right)=\\frac{f(2)-f(-2)}{2-(-2)},\n$$\n\n即\n\n$$\n\\frac{\\left(\\dfrac{2}{3}\\right)^{2}+a}{2\\left[\\left(\\dfrac{2}{3}\\right)^{2}-2\\times\\dfrac{2}{3}+2\\right]}=\\frac{\\dfrac{4+a}{2(4-4+2)}-\\dfrac{4+a}{2(4+4+2)}}{4},\n$$\n\n解得 $a=0$，所以 $f(x)=\\dfrac{x^{2}}{2(x^{2}-2x+2)}$．\n\n则\n\n$$\nf'(x)=\\frac{1}{2}\\cdot\\frac{2x(x^{2}-2x+2)-x^{2}(2x-2)}{(x^{2}-2x+2)^{2}}=\\frac{x(2-x)}{(x^{2}-2x+2)^{2}}.\n$$\n\n当 $x\\in[-2,0]$ 时，$f'(x)\\le 0$，即 $f(x)=\\dfrac{x^{2}}{2(x^{2}-2x+2)}$ 在 $[-2,0]$ 上单调递减，\n\n所以 $f(t_{i})\\ge f(t_{i+1})\\ (i=0,1,2,\\cdots,m)$，于是\n\n$$\nG=\\sum_{i=0}^{m}\\left\\vert f(t_{i+1})-f(t_{i})\\right\\vert=\\sum_{i=0}^{m}\\left[f(t_{i})-f(t_{i+1})\\right]=f(t_{0})-f(t_{m+1})=f(-2)-f(0)=\\frac{1}{5}.\n$$\n\n又因为\n\n$$\nf(x)+f(2-x)=\\frac{x^{2}}{2(x-1)^{2}+2}+\\frac{(2-x)^{2}}{2(1-x)^{2}+2}=\\frac{x^{2}+(2-x)^{2}}{2(x^{2}-2x+2)}=1,\n$$\n\n而\n\n$$\nH=f(x_{1})+f(x_{2})+\\cdots+f(x_{2^{n}}),\\quad H=f(x_{2^{n}})+f(x_{2^{n}-1})+\\cdots+f(x_{1}),\n$$\n\n两式相加并利用 $2-x_{i}=x_{2^{n}+1-i}$，得 $2H=2^{n}$，即 $H=2^{n-1}$．\n\n由 $\\dfrac{1}{5}\\cdot 2^{n-1}>2023$，即 $2^{n}>20230$，可得 $n>\\log_{2}20230\\approx 14.3$，\n\n故使得 $H\\cdot G>2023$ 的最小整数 $n$ 的值为 $15$．"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市浦东新区期中联考高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市浦东新区期中联考高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-4f5923c77c00",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市行知中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "若实数 $x$、$y\\in[0,2\\pi]$，且满足 $\\cos(x+y)=\\cos x+\\cos y$，则称 $x$、$y$ 是“余弦相关”的．\n\n(1) 若 $x=\\dfrac{\\pi}{2}$，求出所有与之“余弦相关”的实数 $y$；\n\n(2) 若实数 $x$、$y$ 是“余弦相关”的，求 $x$ 的取值范围；\n\n(3) 若不相等的两个实数 $x$、$y$ 是“余弦相关”的，求证：存在实数 $z$，使得 $x$、$z$ 为“余弦相关”的，$y$、$z$ 也为“余弦相关”的．",
+  "options": [],
+  "answer": "(1) $\\dfrac{3\\pi}{4}$ 或 $\\dfrac{7\\pi}{4}$\n\n(2) $\\left[\\arccos\\left(\\sqrt{3}-1\\right),\\ 2\\pi-\\arccos\\left(\\sqrt{3}-1\\right)\\right]$\n\n(3) 见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 把 $x=\\dfrac{\\pi}{2}$ 代入定义式得\n\n$$\n\\cos\\left(\\frac{\\pi}{2}+y\\right)=\\cos y,\\qquad \\text{即}\\quad -\\sin y=\\cos y,\n$$\n\n所以 $\\tan y=-1$．又 $y\\in[0,2\\pi]$，故\n\n$$\ny=\\frac{3\\pi}{4}\\quad\\text{或}\\quad y=\\frac{7\\pi}{4}.\n$$\n\n(2) 由 $\\cos(x+y)=\\cos x+\\cos y$ 展开得\n\n$$\n\\cos x\\cos y-\\sin x\\sin y=\\cos x+\\cos y,\n$$\n\n移项整理为关于 $y$ 的方程\n\n$$\n\\sin x\\sin y+(1-\\cos x)\\cos y=-\\cos x.\n$$\n\n令 $A=\\sin x$、$B=1-\\cos x$、$C=-\\cos x$，则上式即 $A\\sin y+B\\cos y=C$．该方程关于 $y$ 有解当且仅当\n\n$$\nC^{2}\\le A^{2}+B^{2},\n$$\n\n即\n\n$$\n\\cos^{2}x\\le \\sin^{2}x+(1-\\cos x)^{2}.\n$$\n\n右边展开为\n\n$$\n\\sin^{2}x+1-2\\cos x+\\cos^{2}x=2-2\\cos x,\n$$\n\n故得 $\\cos^{2}x\\le 2-2\\cos x$，即\n\n$$\n\\cos^{2}x+2\\cos x-2\\le 0.\n$$\n\n解关于 $\\cos x$ 的二次不等式，其两根为 $-1\\pm\\sqrt{3}$，而 $\\cos x\\ge -1>-1-\\sqrt{3}$，故\n\n$$\n-1\\le\\cos x\\le \\sqrt{3}-1.\n$$\n\n又 $x\\in[0,2\\pi]$，所以\n\n$$\nx\\in\\left[\\arccos\\left(\\sqrt{3}-1\\right),\\ 2\\pi-\\arccos\\left(\\sqrt{3}-1\\right)\\right].\n$$\n\n(3) 证明：先证 $\\pi\\le x+y\\le 3\\pi$．\n\n**证 $x+y\\ge\\pi$：**反证，假设 $x+y<\\pi$．则 $x<\\pi$、$y<\\pi$，由余弦函数在 $[0,\\pi]$ 上单调递减及 $x+y>x$、$x+y>y$，得\n\n$$\n\\cos(x+y)\\le\\cos x.\n$$\n\n于是\n\n$$\n\\cos y=\\cos(x+y)-\\cos x\\le 0,\n$$\n\n结合 $y\\in[0,2\\pi]$ 得 $y\\ge\\dfrac{\\pi}{2}$．同理可得 $x\\ge\\dfrac{\\pi}{2}$．故 $x+y\\ge\\pi$，与假设矛盾，所以 $x+y\\ge\\pi$．\n\n**证 $x+y\\le 3\\pi$：**因为 $x,y\\in[0,2\\pi]$，所以 $2\\pi-x,2\\pi-y\\in[0,2\\pi]$，且\n\n$$\n\\cos\\bigl[(2\\pi-x)+(2\\pi-y)\\bigr]=\\cos\\bigl(4\\pi-(x+y)\\bigr)=\\cos(x+y),\n$$\n\n$$\n\\cos(2\\pi-x)+\\cos(2\\pi-y)=\\cos x+\\cos y.\n$$\n\n由 $x$、$y$ 余弦相关知 $\\cos(x+y)=\\cos x+\\cos y$，故\n\n$$\n\\cos\\bigl[(2\\pi-x)+(2\\pi-y)\\bigr]=\\cos(2\\pi-x)+\\cos(2\\pi-y),\n$$\n\n即 $2\\pi-x$、$2\\pi-y$ 也是余弦相关的．由已经证得的结论，\n\n$$\n(2\\pi-x)+(2\\pi-y)\\ge\\pi,\n$$\n\n即 $x+y\\le 3\\pi$．\n\n综上，$\\pi\\le x+y\\le 3\\pi$．\n\n记 $z=3\\pi-(x+y)$，由 $x+y\\in[\\pi,3\\pi]$ 知 $z\\in[0,2\\pi]$．于是\n\n$$\n\\cos(x+z)=\\cos\\bigl(x+3\\pi-x-y\\bigr)=\\cos(3\\pi-y)=-\\cos y,\n$$\n\n而\n\n$$\n\\cos x+\\cos z=\\cos x+\\cos\\bigl(3\\pi-x-y\\bigr)=\\cos x-\\cos(x+y)=\\cos x-(\\cos x+\\cos y)=-\\cos y,\n$$\n\n两者相等，故 $\\cos(x+z)=\\cos x+\\cos z$，即 $x$、$z$ 为“余弦相关”的．\n\n同理，$\\cos(y+z)=\\cos\\bigl(3\\pi-x\\bigr)=-\\cos x=\\cos y+\\cos z$，故 $y$、$z$ 也为“余弦相关”的．\n\n所以存在实数 $z$，使得 $x$、$z$ 为“余弦相关”的，$y$、$z$ 也为“余弦相关”的．"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市行知中学高三期中第 21 题，三角板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市行知中学高三期中数学第21题（三角）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-40fc40edc2a1",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年上海市风华中学高三期中数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$ 经过点 $(2,3)$，离心率 2，直线 $l$ 交双曲线于 $A$、$B$ 两点。\n\n(1) 求双曲线 $C$ 的方程；\n\n(2) 若 $l$ 过原点，$P$ 为双曲线上异于 $A$、$B$ 的一点，且直线 $PA$、$PB$ 的斜率 $k_{PA}$、$k_{PB}$ 均存在，求证：$k_{PA}\\cdot k_{PB}$ 为定值；\n\n(3) 若 $l$ 过双曲线的右焦点 $F_2$，是否存在 $x$ 轴上的点 $M(m,0)$，使得直线 $l$ 绕点 $F_2$ 无论怎么转动，都有 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$ 成立？若存在，求出 $M$ 的坐标；若不存在，请说明理由。",
+  "options": [],
+  "answer": "(1) $C:x^2-\\dfrac{y^2}3=1$\n\n(2) 证明见解析\n\n(3) 存在，$(-1,0)$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 由题意得 $\\begin{cases}\\dfrac4{a^2}-\\dfrac9{b^2}=1\\\\ \\dfrac ca=2\\\\ c^2=a^2+b^2\\end{cases}$，解得 $\\begin{cases}a^2=1\\\\ b^2=3\\end{cases}$，则双曲线 $C:x^2-\\dfrac{y^2}3=1$。\n\n(2) 证明：设 $A$ 点坐标为 $(x_0,y_0)$，则由对称性知 $B$ 点坐标为 $B(-x_0,-y_0)$。\n\n设 $P(x,y)$，则 $k_{PA}\\cdot k_{PB}=\\dfrac{y-y_0}{x-x_0}\\cdot\\dfrac{y+y_0}{x+x_0}=\\dfrac{y^2-y_0^2}{x^2-x_0^2}$；\n\n由 $\\begin{cases}x^2-\\dfrac{y^2}3=1\\\\ x_0^2-\\dfrac{y_0^2}3=1\\end{cases}$，得 $y^2-y_0^2=3(x^2-x_0^2)$，\n\n所以 $k_{PA}\\cdot k_{PB}=\\dfrac{y^2-y_0^2}{x^2-x_0^2}=3$。\n\n(3) 存在。当直线 $l$ 的斜率存在时，设直线 $l$ 方程为 $y=k(x-2)$，与双曲线方程联立消 $y$ 得\n\n$(k^2-3)x^2-4k^2x+4k^2+3=0$，\n\n所以 $\\begin{cases}k^2-3\\ne0\\\\ \\Delta>0\\end{cases}$，得 $k^2\\ne3$，且 $\\begin{cases}x_1+x_2=\\dfrac{4k^2}{k^2-3}\\\\ x_1x_2=\\dfrac{4k^2+3}{k^2-3}\\end{cases}$。\n\n设 $A(x_1,y_1)$，$B(x_2,y_2)$，\n\n$\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=(x_1-m)(x_2-m)+y_1y_2=(k^2+1)x_1x_2-(2k^2+m)(x_1+x_2)+m^2+4k^2=\\dfrac{3-(4m+5)k^2}{k^2-3}+m^2$。\n\n假设存在实数 $m$，使得 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$，则 $3(1-m^2)+k^2(m^2-4m-5)=0$ 对任意 $k^2\\ne3$ 恒成立，\n\n所以 $\\begin{cases}1-m^2=0\\\\ m^2-4m-5=0\\end{cases}$，解得 $m=-1$。\n\n当直线 $l$ 的斜率不存在时，由 $A(2,3)$、$B(2,-3)$ 及 $M(-1,0)$ 知结论也成立。\n\n综上，存在 $M(-1,0)$，使 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$。\n\n---"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年上海市风华中学高三期中第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年上海市风华中学高三期中数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-ab7f0d20e427",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年华东师范大学第二附属中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知数集 $\\Omega=\\left\\{2^{0},2^{1},\\cdots,2^{n}\\right\\}\\ (n\\in\\mathbf{N}^{*})$。若 $\\Omega$ 的两个非空子集 $T_{1}$ 和 $T_{2}$ 满足：$T_{1}\\cap T_{2}=\\varnothing$，$T_{1}\\cup T_{2}=\\Omega$，则称集合 $T_{1}$ 和 $T_{2}$ 是 $\\Omega$ 的一个“分拆”。已知 $A$ 和 $B$ 是 $\\Omega$ 的一个分拆，$S(M)$ 表示数集 $M$ 中所有元素的和。\n\n(1) 若 $n=10$，$A=\\{x\\mid x=2^{2k-1},\\ k=1,2,3,4,5\\}$，求 $S(B)$；（用数值表示）\n\n(2) 证明：$S(A)\\ne S(B)$；\n\n(3) 若 $n$ 为给定的偶数，关于 $x$ 的方程 $x^{2}-S(A)x+S(B)=0$ 有整数根，求 $S(A)$ 的最小值，并写出取到最小值时的所有的集合 $A$。",
+  "options": [],
+  "answer": "(1) $1365$　(2) 证明见解析　(3) $2^{\\frac{n}{2}}+2^{\\frac{n}{2}+1}-2$；$A=\\left\\{2,4,8,\\cdots,2^{\\frac{n}{2}-2},2^{\\frac{n}{2}-1},2^{\\frac{n}{2}+1}\\right\\}$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 由题，当 $n=10$ 时，\n\n$$\nS(\\Omega)=1+2+2^{2}+\\cdots+2^{10}=\\dfrac{1\\times(2^{11}-1)}{2-1}=2047.\n$$\n\n又 $S(A)=2+2^{3}+2^{5}+2^{7}+2^{9}=2\\times\\dfrac{4^{5}-1}{4-1}=682$，结合题意 $S(A)+S(B)=S(\\Omega)$，\n\n则 $S(B)=S(\\Omega)-S(A)=2047-682=1365$。\n\n(2) 证明：由题可知 $S(A)$、$S(B)$ 均为正整数。假设 $S(A)=S(B)$，由 $S(A)+S(B)=S(\\Omega)$ 得\n\n$$\nS(A)=S(B)=\\dfrac{S(\\Omega)}{2}.\n$$\n\n注意到 $S(\\Omega)=1+2+2^{2}+\\cdots+2^{n}=2^{n+1}-1$ 为奇数，则 $\\dfrac{S(\\Omega)}{2}$ 不为整数，这与 $S(A)$、$S(B)$ 均为正整数相矛盾，故 $S(A)\\ne S(B)$。\n\n(3) 设 $S(A)=t$，由（2）可知 $S(\\Omega)=2^{n+1}-1$，又 $S(A)+S(B)=S(\\Omega)$，则\n\n$$\nx^{2}-S(A)x+S(B)=0\\ \\Longleftrightarrow\\ x^{2}-tx+(2^{n+1}-1-t)=0.\n$$\n\n因其有整数根，则其判别式 $\\Delta=t^{2}-4(2^{n+1}-1-t)=(t+2)^{2}-2^{n+3}$ 为完全平方数（否则根一定含 $\\sqrt{\\Delta}$ 为无理数，与题意不符）。\n\n设 $\\Delta=(t+2)^{2}-2^{n+3}=m^{2}$，其中 $m\\in\\mathbf{N}^{*}$。则\n\n$$\n(t+2)^{2}-m^{2}=2^{n+3}\\ \\Rightarrow\\ (t+2-m)(t+2+m)=2^{n+3}.\n$$\n\n因 $n,t,m$ 均为正整数，则 $\\begin{cases}t+2-m=2^{\\lambda}\\\\ t+2+m=2^{\\mu}\\end{cases}$，其中 $\\lambda+\\mu=n+3$，$\\lambda,\\mu\\in\\mathbf{N}^{*}$，则 $t=\\dfrac{2^{\\lambda}+2^{\\mu}}{2}-2$。\n\n构造函数 $f(x)=2^{x}+2^{n+3-x}$，其中 $x>0$，则 $f'(x)=2^{x}\\ln 2-2^{n+3-x}\\ln 2$。令 $g(x)=f'(x)$，则 $g'(x)=(\\ln 2)^{2}\\left(2^{x}+2^{n+3-x}\\right)>0$，故 $g(x)=f'(x)$ 在 $(0,+\\infty)$ 上单调递增。\n\n注意到 $f'\\left(\\dfrac{n+3}{2}\\right)=0$，则 $f'(x)>0\\Rightarrow x>\\dfrac{n+3}{2}$，$f'(x)<0\\Rightarrow 0<x<\\dfrac{n+3}{2}$，得 $f(x)$ 在 $\\left(0,\\dfrac{n+3}{2}\\right)$ 上单调递减，在 $\\left(\\dfrac{n+3}{2},+\\infty\\right)$ 上单调递增。\n\n则 $f(x)=2^{x}+2^{n+3-x}$（$x\\in\\mathbf{N}^{*}$）要取最小值，$x$ 应为离 $\\dfrac{n+3}{2}$ 最近的整数，即 $x=\\dfrac{n+2}{2}$ 或 $x=\\dfrac{n+4}{2}$。\n\n则 $t=\\dfrac{2^{\\lambda}+2^{\\mu}}{2}-2\\ge\\dfrac{f}{2}-2$，其中\n\n$$\nf=\\min\\left\\{f\\left(\\dfrac{n+2}{2}\\right),\\ f\\left(\\dfrac{n+4}{2}\\right)\\right\\}=2^{\\frac{n+2}{2}}+2^{\\frac{n+4}{2}}.\n$$\n\n即 $S(A)\\ge 2^{\\frac{n}{2}}+2^{\\frac{n}{2}+1}-2$，故 $S(A)$ 的最小值为 $2^{\\frac{n}{2}}+2^{\\frac{n}{2}+1}-2$。\n\n注意到\n\n$$\n2^{\\frac{n}{2}}+2^{\\frac{n}{2}+1}-2=2^{\\frac{n}{2}}-1+2^{\\frac{n}{2}+1}-1=1+2+\\cdots+2^{\\frac{n}{2}-1}+1+2+\\cdots+2^{\\frac{n}{2}}\n=2+4+\\cdots+2^{\\frac{n}{2}-1}+2^{\\frac{n}{2}+1},\n$$\n\n因任意正整数在二进制下的表示唯一，则当 $S(A)$ 取最小值 $2^{\\frac{n}{2}}+2^{\\frac{n}{2}+1}-2$ 时，集合 $A$ 只能为\n\n$$\n\\left\\{2,4,8,\\cdots,2^{\\frac{n}{2}-2},2^{\\frac{n}{2}-1},2^{\\frac{n}{2}+1}\\right\\}.\n$$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年华东师范大学第二附属中学高三期中第 21 题，数列板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年华东师范大学第二附属中学高三期中数学第21题（数列）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-e49315075966",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年同济大学第一附属中学高三期中数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=x^{3}+bx^{2}+cx\\ (b,c\\in\\mathbf R)$，其导函数为 $f'(x)$．\n\n(1) 若函数 $f(x)$ 有三个零点 $x_{1},x_{2},x_{3}$，且 $x_{1}+x_{2}+x_{3}=3$，$x_{1}x_{3}=-9$，试比较 $f(3)-f(0)$ 与 $3f'(2)$ 的大小；\n\n(2) 若 $f'(1)=-2$，试判断 $f(x)$ 在区间 $(0,2)$ 上是否存在极值点，并说明理由；\n\n(3) 在（1）的条件下，对任意的 $m,n\\in\\mathbf R$，总存在 $x\\in[0,3]$ 使得 $\\vert f(x)+mx+n\\vert\\ge t$ 成立，求实数 $t$ 的最大值．",
+  "options": [],
+  "answer": "(1) $f(3)-f(0)=3f'(2)$　(2) 存在，理由见解析　(3) $2$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) $f(x)=x^{3}+bx^{2}+cx=x(x^{2}+bx+c)$，故 $x=0$ 是一个零点。由 $x_{1}x_{3}=-9<0$ 知另两个零点异号，故 $x_{2}=0$，且 $x_{1},x_{3}$ 是方程 $x^{2}+bx+c=0$ 的两根。\n\n由韦达定理 $x_{1}+x_{3}=-b$，$x_{1}x_{3}=c$；又 $x_{1}+0+x_{3}=3$，$x_{1}x_{3}=-9$，故 $b=-3$，$c=-9$。\n\n于是 $f(x)=x^{3}-3x^{2}-9x$，$f'(x)=3x^{2}-6x-9$，$f'(2)=12-12-9=-9$；又 $f(3)-f(0)=27-27-27=-27$，$3f'(2)=-27$，所以\n\n$$\nf(3)-f(0)=3f'(2).\n$$\n\n(2) $f'(x)=3x^{2}+2bx+c$，开口向上。由 $f'(1)=3+2b+c=-2$ 得 $2b+c=-5$；又 $f'(0)=c$，$f'(2)=12+4b+c=12+2(2b+c)-c=2-c$。\n\n① 当 $c>0$ 时，$f'(1)\\cdot f'(0)=-2c<0$，由零点存在定理，存在 $x_{0}\\in(0,1)$ 使 $f'(x_{0})=0$；且 $x\\in(0,x_{0})$ 时 $f'(x)>0$，$x\\in(x_{0},1)$ 时 $f'(x)<0$，故 $f(x)$ 在 $(0,2)$ 上存在极大值点。\n\n② 当 $c\\le0$ 时，$f'(2)=2-c>0$，而 $f'(1)=-2<0$，故 $f'(1)\\cdot f'(2)<0$，存在 $x_{0}\\in(1,2)$ 使 $f'(x_{0})=0$；且 $x\\in(1,x_{0})$ 时 $f'(x)<0$，$x\\in(x_{0},2)$ 时 $f'(x)>0$，故 $f(x)$ 在 $(0,2)$ 上存在极小值点。\n\n综上，$f(x)$ 在区间 $(0,2)$ 上总存在极值点。\n\n(3) 在 (1) 的条件下 $f(x)=x^{3}-3x^{2}-9x$，且 $f(0)=0$，$f(2)=-22$，$f(3)=-27$。\n\n记 $M=\\max\\limits_{x\\in[0,3]}\\left\\vert f(x)+mx+n\\right\\vert$，则“对任意 $m,n$，总存在 $x\\in[0,3]$ 使 $\\vert f(x)+mx+n\\vert\\ge t$”等价于“对任意 $m,n$ 都有 $M\\ge t$”，故 $t$ 的最大值即 $M$ 的最小值。\n\n由 $x=0,2,3$ 三点得\n\n$$\n\\vert n\\vert\\le M\\ \\ (1),\\qquad \\vert -22+2m+n\\vert\\le M\\ \\ (2),\\qquad \\vert -27+3m+n\\vert\\le M\\ \\ (3).\n$$\n\n由 $(1)+(3)\\times2$ 得 $3M\\ge\\vert n\\vert+2\\vert-27+3m+n\\vert\\ge\\vert-54+6m+3n\\vert$；由 $(2)\\times3$ 得 $3M\\ge\\vert-66+6m+3n\\vert$。\n\n两式相加：\n\n$$\n6M\\ge\\vert-54+6m+3n\\vert+\\vert-66+6m+3n\\vert\\ge\\left\\vert(-54+6m+3n)-(-66+6m+3n)\\right\\vert=12,\n$$\n\n故 $M\\ge2$。\n\n又当 $\\begin{cases}n=2\\\\-22+2m+n=-2\\\\-27+3m+n=2\\end{cases}$ 即 $m=9,\\ n=2$ 时，上述不等式均取等号，此时 $M=2$ 可以取到。\n\n所以实数 $t$ 的最大值为 2。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年同济大学第一附属中学高三期中第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年同济大学第一附属中学高三期中数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年期中",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-4bc6f8deaa60",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年复旦大学附属中学高三考试名称待核数学",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C:\\frac{x^2}{9}+\\frac{y^2}{8}=1$，点 $O$ 为坐标原点，椭圆的右顶点为 $A$，左右焦点分别为 $F_1,F_2$，点 $E$ 为椭圆在 $x$ 轴上方的一个动点。\n\n(1) 求椭圆 $C$ 的焦距与 $\\triangle EF_1F_2$ 的周长；\n\n(2) 若 $\\overrightarrow{EA}\\cdot\\overrightarrow{EF_1}=\\frac94$，求点 $E$ 到 $x$ 轴的距离；\n\n(3) 过点 $F_1$ 作斜率为 $k$ 的直线 $l$ 交 $y$ 轴正半轴于点 $P$，点 $P$ 位于椭圆内，直线 $l$ 与椭圆 $C$ 交于 $G,H$ 两点，记 $\\triangle OGH,\\triangle OF_1P$ 的面积分别为 $S_1,S_2$，求 $\\frac{S_1}{S_2}$ 的取值范围。",
+  "options": [],
+  "answer": "(1) 焦距为 $2$，周长为 $8$；(2) $\\sqrt6$；(3) $(\\frac95,6)$\n\n【破题眼】第 (3) 问别硬算两个三角形。$G,H$ 在同一条直线上，先用“底乘高”把面积比化简。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 椭圆中 $a=3$，$b=2\\sqrt2$，所以 $c=\\sqrt{a^2-b^2}=1$。焦距 $2c=2$。又椭圆上点满足 $EF_1+EF_2=2a=6$，所以 $\\triangle EF_1F_2$ 的周长为 $EF_1+EF_2+F_1F_2=6+2=8$。\n\n(2) 设 $E=(x,y)$，$y>0$。右顶点 $A=(3,0)$，左焦点 $F_1=(-1,0)$。则 $\\overrightarrow{EA}=(3-x,-y)$，$\\overrightarrow{EF_1}=(-1-x,-y)$。\n\n点积为 $(3-x)(-1-x)+y^2=x^2-2x-3+y^2$。由椭圆方程得 $y^2=8-\\frac89x^2$，所以点积 $=\\frac19x^2-2x+5$。令其等于 $\\frac94$，得 $\\frac19x^2-2x+\\frac{11}{4}=0$，解得 $x=\\frac32$（另一个根不在椭圆范围内）。于是 $y^2=8-\\frac89\\cdot\\frac94=6$，点 $E$ 到 $x$ 轴的距离为 $\\sqrt6$。\n\n(3) $F_1=(-1,0)$，直线 $l$ 为 $y=k(x+1)$。它交 $y$ 轴正半轴于 $P=(0,k)$，且 $P$ 在椭圆内，所以 $0<k<2\\sqrt2$。\n\n设 $G(x_1,k(x_1+1))$，$H(x_2,k(x_2+1))$。先算 $S_2$：$OF_1=1$，$OP=k$，所以 $S_2=\\frac12\\cdot1\\cdot k=\\frac k2$。\n\n再算 $S_1$。线段 $GH$ 在直线 $y=k(x+1)$ 上，长度为 $\\sqrt{1+k^2}|x_1-x_2|$。原点 $O$ 到直线 $y=kx+k$ 的距离为 $\\frac{k}{\\sqrt{1+k^2}}$。所以 $S_1=\\frac12\\cdot\\sqrt{1+k^2}|x_1-x_2|\\cdot\\frac{k}{\\sqrt{1+k^2}}=\\frac k2|x_1-x_2|$。\n\n因此 $\\frac{S_1}{S_2}=|x_1-x_2|$。\n\n联立 $y=k(x+1)$ 与 $\\frac{x^2}{9}+\\frac{y^2}{8}=1$，得 $(8+9k^2)x^2+18k^2x+9k^2-72=0$。两根差的绝对值为 $|x_1-x_2|=\\frac{\\sqrt\\Delta}{8+9k^2}$，其中 $\\Delta=2304(k^2+1)$。\n\n因此 $\\frac{S_1}{S_2}=\\frac{48\\sqrt{k^2+1}}{9k^2+8}$。令 $u=k^2$，因为 $0<k<2\\sqrt2$，所以 $0<u<8$。为避免根号干扰，比较平方：$\\left(\\frac{S_1}{S_2}\\right)^2=\\frac{2304(u+1)}{(9u+8)^2}$。设 $F(u)=\\frac{u+1}{(9u+8)^2}$，则 $F'(u)=\\frac{-9u-10}{(9u+8)^3}<0$，所以原式随 $u$ 增大而减小。\n\n当 $u$ 越接近 $0$ 时，$\\frac{S_1}{S_2}$ 越接近 $\\frac{48}{8}=6$；当 $u$ 越接近 $8$ 时，$\\frac{S_1}{S_2}$ 越接近 $\\frac{48\\cdot3}{80}=\\frac95$。但 $u$ 不能等于 $0$ 或 $8$，所以两个端点都取不到，取值范围为 $(\\frac95,6)$。\n\n【方法总结】解析几何面积题先找“底”和“高”。这里 $G,H$ 同在直线 $l$ 上，用 $GH$ 作底，原点到直线 $l$ 的距离作高，面积会自动化简。\n\n【易错点】$P$ 在椭圆内给的是 $0<k<2\\sqrt2$，端点不能取，所以最终区间也是开区间。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年复旦大学附属中学高三考试名称待核第 20 题，解析几何板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年复旦大学附属中学高三考试名称待核数学第20题（解析几何）",
+  "question_no": "20",
+  "exam_date": "2025-2026学年考试名称待核",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh-essay-df0d75284ec3",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2025-2026学年复旦大学附属中学高三考试名称待核数学",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设 $s,t\\in\\mathbf R$，对于定义域为 $D$ 的函数 $y=f(x)$ 与 $y=g(x)$，设 $h(x)=sf(x)+tg(x)$，若函数 $y=h(x)$ 是区间 $D$ 上的单调函数，则称 $y=f(x)$ 与 $y=g(x)$ 在区间 $D$ 上满足“性质 $M(s,t)$”。\n\n(1) 设 $D=[2,+\\infty)$，$f(x)=x^2$，$g(x)=x$，函数 $y=f(x)$ 与 $y=g(x)$ 在区间 $D$ 上满足“性质 $M(1,t)$”，求 $t$ 的取值范围；\n\n(2) 已知 $s>0$，$D=(0,1]$，$f(x)=x$，$g(x)=-\\frac3{2x}$，若 $y=f(x)$ 与 $y=g(x)$ 在区间 $D$ 上满足“性质 $M(s,t)$”，求 $\\frac ts$ 的取值范围；\n\n(3) 设 $D=\\mathbf R$，若对任意的实数 $s,t$，函数 $y=f(x)$ 与 $y=g(x)$ 在 $\\mathbf R$ 上都满足“性质 $M(s,t)$”，求证：存在不全为 $0$ 的实数 $A,B$，使得函数 $y=Af(x)+Bg(x)$ 为常值函数。",
+  "options": [],
+  "answer": "(1) $t\\in[-4,+\\infty)$；(2) $\\frac ts\\in(-\\infty,-\\frac23]\\cup[0,+\\infty)$；(3) 见解析\n\n【破题眼】前两问看导数符号；第三问抓住一句话：任意 $sf+tg$ 都单调，说明 $f,g$ 的变化方向不能乱变。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 此时 $h(x)=x^2+tx$。在 $[2,+\\infty)$ 上，$h'(x)=2x+t$。随着 $x$ 变大，$h'(x)$ 会越来越大，所以 $h$ 不可能在整个区间上单调递减；只能考虑单调递增。需 $h'(x)\\geq0$ 对所有 $x\\geq2$ 成立，即 $4+t\\geq0$。故 $t\\in[-4,+\\infty)$。\n\n(2) 设 $r=\\frac ts$。因为 $s>0$，$h(x)=s\\left(x-\\frac{3r}{2x}\\right)$，乘以正数 $s$ 不影响单调性。令 $\\phi(x)=x-\\frac{3r}{2x}$，则 $\\phi'(x)=1+\\frac{3r}{2x^2}$。\n\n若 $\\phi$ 单调递增，需 $\\phi'(x)\\geq0$ 对 $x\\in(0,1]$ 恒成立。若 $r\\geq0$，成立；若 $r<0$，取很小的正数 $x$，$\\frac{3r}{2x^2}$ 会是很大的负数，导数会小于 $0$，不成立。所以递增对应 $r\\geq0$。\n\n若 $\\phi$ 单调递减，需 $\\phi'(x)\\leq0$ 对 $x\\in(0,1]$ 恒成立。此时必须 $r<0$，且最容易失败的是 $x=1$，需 $1+\\frac32r\\leq0$，所以 $r\\leq-\\frac23$。\n\n综上，$\\frac ts=r\\in(-\\infty,-\\frac23]\\cup[0,+\\infty)$。\n\n(3) 先翻译“单调”这件事。对任意 $x_10$，同时 $s\\Delta f_2+t\\Delta g_2<0$。这时 $h=sf+tg$ 对一组点是增的，对另一组点是减的，不可能在全体实数上单调，矛盾。\n\n所以，所有非零变化量 $(\\Delta f,\\Delta g)$ 都平行。\n\n若所有变化量都是 $(0,0)$，则 $f,g$ 本身都是常值函数，取 $A=1,B=0$ 即可。\n\n否则，取一组非零变化量 $(u,v)$。因为所有变化量都与 $(u,v)$ 平行，所以对任意 $x_1<x_2$，都有 $(\\Delta f,\\Delta g)=\\lambda(u,v)$。取 $A=v,B=-u$，这两个数不全为 $0$，且 $A\\Delta f+B\\Delta g=v\\lambda u-u\\lambda v=0$。\n\n于是对任意 $x_1<x_2$，$A(f(x_2)-f(x_1))+B(g(x_2)-g(x_1))=0$，也就是 $Af(x_2)+Bg(x_2)=Af(x_1)+Bg(x_1)$。任意两点函数值都相同，所以 $y=Af(x)+Bg(x)$ 为常值函数。证毕。\n\n【方法总结】新定义证明题先把定义翻译成最普通的语言。本题的核心翻译是：对任意 $s,t$，所有变化量 $s\\Delta f+t\\Delta g$ 不能同时出现正负号。\n\n【易错点】第 (3) 问不是要证明 $f,g$ 各自常值，而是证明存在一个非零线性组合为常值。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "shanghai-math-essay-collection 公开大题汇编"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/shanghai-math-essay-collection/blob/main/上海高中数学大题分类汇编.md",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/shanghai-math-essay-collection《上海高中数学大题分类汇编》（2025-2026学年复旦大学附属中学高三考试名称待核第 21 题，函数与导数板块；公开 Markdown+LaTeX 整理稿，非 AI 生成）。原整理稿保留学校、原题号与考点说明；答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2025-2026学年复旦大学附属中学高三考试名称待核数学第21题（函数与导数）",
+  "question_no": "21",
+  "exam_date": "2025-2026学年考试名称待核",
+  "quality_flag": "school_test"
+ },
+ {
+  "id": "sh2026-1mo-5f89df865bc0",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市奉贤区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "记 $y = f'(x)$ ， $y = g'(x)$ 分别为函数 $y = f(x)$ 和 $y = g(x)$ 的导数，存在 $x_0 \\in \\mathbf{R}$ ，满足 $f(x_0) = g(x_0)$ 且 $f'(x_0) = g'(x_0)$ ，则称 $x_0$ 为 $y = f(x)$ 和 $y = g(x)$ 的一个“Ω点”.\n\n（1）若函数 $f(x) = ax^2 - 1$ 与 $g(x) = \\ln x$ 存在“Ω点”，求实数 $a$ 的值；\n\n（2）证明函数 $f(x)=\\sin x$ 与 $g(x)=x^{2}+2x-2$ 不存在“Ω点”；\n\n（3）已知函数 $f(x) = -x^2 + a$ ， $g(x) = \\frac{be^x}{x}$ ，对任意的 $a > 0$ ，判断是否存在 $b > 0$ ，使得函数 $y = f(x)$ 和 $y = g(x)$ 在区间 $(0, +\\infty)$ 内存在“ $\\Omega$ 点”，请说明理由.",
+  "options": [],
+  "answer": "(1) $a=\\frac{e}{2}$ ;\n\n（2）证明见解析； （3）存在，理由见解析.",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）求导，设“Ω点”为 $x_{0}$ ，解方程组 $\\left\\{\\begin{aligned}f(x_{0})&=g(x_{0})\\\\ f'(x_{0})&=g'(x_{0})\\end{aligned}\\right.$ ，可得结论.\n\n（2）假设存在“ $\\Omega$ 点”为 $x_0$ ，解方程组 $\\left\\{ \\begin{array}{l} f(x_0) = g(x_0) \\\\ f'(x_0) = g'(x_0) \\end{array} \\right.$ ，应用等式无解可得结论；\n\n（3）设“ $\\Omega$ 点”为 $x_0$ ，由 $\\left\\{ \\begin{array}{l} f(x_0) = g(x_0) \\\\ f'(x_0) = g'(x_0) \\end{array} \\right.$ ，用 $x_0$ 表示出 $a$ ，由 $a > 0$ 求得 $x_0$ 的范围，利用导数求得 $b$ 的范围即可求解.\n\n【小问 1 详解】\n\n设 $f(x) = ax^{2} - 1$ ， $g(x) = \\ln x$ ，则 $f^{\\prime}(x) = 2ax$ ， $g^{\\prime}(x) = \\frac{1}{x}$\n\n由题意得： $x_{0}$ 需同时满足： $\\left\\{\\begin{aligned}f(x_{0})&=g(x_{0})\\\\ f'(x_{0})&=g'(x_{0})\\end{aligned}\\right.$ ，故 $\\left\\{\\begin{aligned}ax_{0}^{2}&-1=\\ln x_{0}\\\\ 2ax_{0}&=\\frac{1}{x_{0}}\\Rightarrow ax_{0}^{2}=\\frac{1}{2}\\end{aligned}\\right.$\n\n所以 $\\frac{1}{2} - 1 = \\ln x_0 \\Rightarrow -\\frac{1}{2} = \\ln x_0 \\Rightarrow x_0 = e^{-\\frac{1}{2}} = \\frac{1}{\\sqrt{e}}$\n\n得 $a \\cdot \\left(\\frac{1}{\\sqrt{\\mathrm{e}}}\\right)^2 = \\frac{1}{2} \\Rightarrow a \\cdot \\frac{1}{\\mathrm{e}} = \\frac{1}{2} \\Rightarrow a = \\frac{\\mathrm{e}}{2}$ ，所以 $a = \\frac{\\mathrm{e}}{2}$ .\n\n【小问 2 详解】\n\n由题意 $x_0$ 需同时满足： $\\left\\{ \\begin{array}{l}f(x_0) = g(x_0)\\\\ f'(x_0) = g'(x_0) \\end{array} \\right.$\n\n令 $\\sin x_{0}=x_{0}^{2}+2x_{0}-2$\n\n函数 $f(x)=\\sin x$ 有 $f'(x)=\\cos x$ ，函数 $g(x)=x^{2}+2x-2$ ，有 $g'(x)=2x+2$ ，\n\n令 $2x_{0} + 2 = \\cos x_{0}$ ，所以 $\\sin^2 x_0 + \\cos^2 x_0 = (x_0^2 + 2x_0 - 2)^2 + (2x_0 + 2)^2 = 1$\n\n$$\n\\left(x _ {0} + 1\\right) ^ {4} - 2 \\left(x _ {0} + 1\\right) ^ {2} + 8 = 0\n$$\n\n因为 $\\Delta = 4 - 4\\times 1\\times 8 = -28 <   0$ ，所以 $x_0$ 无解，\n\n故函数 $f(x) = \\sin x$ 与 $g(x) = x^2 + 2x - 2$ 不存在“Ω点”；\n\n【小问 3 详解】\n\n对任意的 a > 0，存在 b > 0，使得函数 $y = f(x)$ 和 $y = g(x)$ 在区间 $(0, +\\infty)$ 内存在“Ω 点”.\n\n设 $f(x) = -x^{2} + a$ ， $g(x) = \\frac{be^x}{x}$ ，则 $f^{\\prime}(x) = -2x$ ， $g^{\\prime}(x) = b\\cdot \\frac{\\mathrm{e}^{x}(x - 1)}{x^{2}}$\n\n函数 $y = f(x)$ 与 $y = g(x)$ 在区间 $(0, +\\infty)$ 内存在“Ω 点”，\n\n则 $x_{0}>0$ 且需同时满足： $\\left\\{\\begin{aligned}f(x_{0})&=g(x_{0})\\\\ f'(x_{0})&=g'(x_{0})\\end{aligned}\\right.$ ，即 $\\left\\{\\begin{aligned}-x_{0}^{2}+a&=\\frac{b\\mathrm{e}^{x_{0}}}{x_{0}}\\\\ -2x_{0}&=b\\cdot\\frac{\\mathrm{e}^{x_{0}}(x_{0}-1)}{x_{0}^{2}}\\end{aligned}\\right.$\n\n得： $b=\\frac{(-x_{0}^{2}+a)x_{0}}{\\mathrm{e}^{x_{0}}}$ 且 $b=\\frac{-2x_{0}^{3}}{\\mathrm{e}^{x_{0}}(x_{0}-1)}$ ,\n\n联立得： $\\frac{-2x_0^3}{\\mathrm{e}^{x_0}(x_0 - 1)} = \\frac{(-x_0^2 + a)x_0}{\\mathrm{e}^{x_0}}\\Rightarrow \\frac{2x_0^3}{x_0 - 1} = (x_0^2 -a)x_0,$\n\n因为 $x_0 > 0$\n\n所以 $\\frac{2x_0^2}{x_0 - 1} = x_0^2 - a \\Rightarrow a = -\\frac{2x_0^2}{x_0 - 1} + x_0^2 = x_0^2\\left(1 - \\frac{2}{x_0 - 1}\\right) = x_0^2 \\cdot \\frac{x_0 - 3}{x_0 - 1}$ ,\n\n由 $a > 0$ 得： $x_0^2\\cdot \\frac{x_0 - 3}{x_0 - 1} >0$ ，\n\n又因为 $x_0 > 0$ ，所以 $\\frac{x_0 - 3}{x_0 - 1} > 0$ ，解得 $x_0 \\in (3, +\\infty) \\cup (0, 1)$ ，\n\n此时 $b = \\frac{-2x_0^3}{\\mathrm{e}^{x_0}(x_0 - 1)}$ ，当 $b > 0$ ，所以 $x_0\\in (0,1)$\n\n当 $x \\in (0,1)$ ，设 $s(x) = x^2 \\cdot \\frac{x - 3}{x - 1}$ ， $s'(x) = \\frac{2x(x^2-3x+3)}{(x-1)^2} > 0$ ，\n\n故 $s(x)$ 在 $(0,1)$ 为增函数，且 $s(0) = 0$ ，而 $x\\to 1$ 时， $s(x)\\rightarrow +\\infty$\n\n故对于任意 a > 0，总存在 $x_{0} \\in (0,1)$ ，使得 $\\frac{2x_{0}^{2}}{x_{0}-1} = x_{0}^{2} - a$ ，\n\n令 $h(x)=\\frac{-2x^{3}}{\\mathrm{e}^{x}(x-1)},0<x<1,$\n\n求导得 $h'(x)=-\\frac{6x^{2}\\cdot\\mathrm{e}^{x}(x-1)-2x^{3}\\cdot\\mathrm{e}^{x}(x-1)-2x^{3}\\cdot\\mathrm{e}^{x}}{\\left[\\mathrm{e}^{x}(x-1)\\right]^{2}}$\n\n$$\n= - \\frac {2 x ^ {2} \\cdot \\mathrm{e} ^ {x} \\cdot (3 x - 3 - x ^ {2})}{\\left[ \\mathrm{e} ^ {x} (x - 1) \\right] ^ {2}} = \\frac {2 x ^ {2} \\cdot \\mathrm{e} ^ {x} \\cdot \\left[ \\left(x - \\frac {3}{2}\\right) ^ {2} + \\frac {3}{4} \\right]}{\\left[ \\mathrm{e} ^ {x} (x - 1) \\right] ^ {2}} > 0,\n$$\n\n故函数 $h(x)$ 在 $(0,1)$ 单调递增，故 $x \\in (0,1)$ , $h(x) > h(0) = 0$ ,\n\n所以存在 $b > 0$ 满足题意；\n\n所以存在 b > 0，使得函数 $y = f(x)$ 和 $y = g(x)$ 在区间 $(0, +\\infty)$ 内存在“Ω 点”.\n\n勘误：原解析此处求导有误，已更正；在 $(0,1)$ 上导数仍为正。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海奉贤区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市奉贤区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-0d8654de2dca",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市宝山区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知连续函数 $y = f(x)$ 和 $y = g(x)$ ，设 $F(x) = f(x) - g(x)$ ，集合 $M = \\{x \\mid F(x) \\geq 0\\}$ .\n\n（1）若指数函数 $y = g(x)$ 的图像过点 $\\left(\\frac{1}{2}, 2\\right)$ ，且 $f(x) = g(2x)$ ，求 $M$ ；\n\n（2）若 $f(x) = \\mathrm{e}^x - a\\ln x$ ， $g(x) = a - e^x$ ，且 $y = f(x)$ 在区间(0,1)上存在极值点 $t$ ，求实数 $a$ 的取值范围，并判断 $t$ 是否属于 $M$ ，请说明理由；\n\n（3）若 $y = f(x)$ 的导函数 $y = f'(x)$ 是 R 上的严格减函数， $g(x) = ax + b(a, b \\in \\mathbb{R})$ ，且函数 $y = f(x)$ 在 $x = x_{0}$ 处的切线方程是 $y = h(x)$ ．求证：“ $M = \\{x_{0}\\}$ ”的充要条件是 “ $h(x) = g(x)$ ”.",
+  "options": [],
+  "answer": "（1） $M=\\left\\{x\\mid x\\geq0\\right\\}$\n\n(2) 0 < a < e, $t \\in M$ ; (3) 证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据指数函数的解析式代入计算求解得出 a=4，再解指数不等式得出 $M=\\left\\{x \\mid x \\geq 0\\right\\}$ ;\n\n（2）构造函数 $h(x) = x\\mathrm{e}^{x} - a,0 <   x <   1$ ，再根据导数得出函数单调性及极值，结合新定义得出即 $t\\in M$ ：\n\n（3）根据充分条件及必要条件定义应用导数结合切线及单调性计算证明即可.\n\n【小问 1 详解】\n\n设 $g(x) = a^x, a > 0, a \\neq 1$ ，由题意可知 $g\\left(\\frac{1}{2}\\right) = a^{\\frac{1}{2}} = 2$ ，则 $a = 4$ ，\n\n所以 $f(x)=4^{2x}, g(x)=4^{x}$ ,\n\n由 $4^{2x} - 4^x = 4^x(4^x - 1) \\geq 0$ ，得 $x \\geq 0$ ，\n\n即 $M=\\left\\{x \\mid x \\geq 0\\right\\}$ ;\n\n【小问 2 详解】\n\n因为 $f(x)=\\mathrm{e}^{x}-a\\ln x$ ，所以 $f'(x)=\\mathrm{e}^{x}-\\frac{a}{x}=\\frac{x\\mathrm{e}^{x}-a}{x}$ ，\n\n设 $h(x)=xe^{x}-a,0<x<1$ ，因为 $h'(x)=(x+1)e^{x}>0$ ，所以 $h(x)$ 在 $(0,1)$ 上是增函数，\n\n所以 $-a < h(x) < e - a$ ，又因为 $y = f(x)$ 在区间 $(0,1)$ 上存在极值点 t，\n\n所以 $-a(\\mathbf{e} - a) < 0$ ，解得 $0 < a < \\mathbf{e}$ ，由 $f^{\\prime}(t) = 0$ 得 $t\\mathrm{e}^{t} - a = 0$ ，则 $\\mathbf{e}^t = \\frac{a}{t}$\n\n$$\nF (t) = f (t) - g (t) = 2 \\mathrm{e} ^ {t} - a \\ln t - a = \\frac {2 a}{t} - a \\ln t - a = \\frac {a (2 - t - t \\ln t)}{t}\n$$\n\n因为 0 < a < e, 0 < t < 1，所以 $2 - t - t \\ln t > 0$ ，所以 $F(t) > 0$ ，即 $t \\in M$ ;\n\n【小问 3 详解】\n\n已知 $M = \\{x_0\\}$ ，则当 $x \\neq x_0$ 时， $F(x) < 0$\n\n因为 $y = F(x)$ 是连续函数且 $F(x_0) \\geq 0$ ，所以 $F(x_0) = 0$ ，\n\n所以 $x_{0}$ 是 $y = F(x)$ 得一个极大值点，故 $F'(x_{0}) = 0$ ，\n\n又 $F(x) = f(x) - (ax + b)$ ，于是 $\\begin{cases} f(x_0) - (ax_0 + b) = 0 \\\\ f'(x_0) - a = 0 \\end{cases}$ ，\n\n所以函数 $y = f(x)$ 在 $x = x_{0}$ 处的切线方程是 $y - f(x_{0}) = f'(x_{0})(x - x_{0})$ .\n\n代入化简得 $y = ax + b$ ，即 $h(x) = g(x)$ ，充分性成立；\n\n已知 $h(x) = g(x) = ax + b$ ，又函数 $y = f(x)$ 在 $x = x_0$ 处的切线方程是\n\n$$\ny - f \\left(x _ {0}\\right) = f ^ {\\prime} \\left(x _ {0}\\right) \\left(x - x _ {0}\\right)\n$$\n\n即 $h(x)=f'(x_{0})x+f(x_{0})-x_{0}f'(x_{0})$ ,\n\n于是 $\\left\\{ \\begin{array}{l} f'(x_0) = a \\\\ f(x_0) - x_0 f'(x_0) = b \\end{array} \\right.$ ，所以 $F'(x_0) = 0$ ， $F(x_0) = 0$ ，\n\n因为 $F'(x)=f'(x)-a$ ，又因为函数 $y=f'(x)$ 是 R 上的减函数，\n\n所以函数 $y = F'(x)$ 是 R 上的减函数，\n\n当 $x > x_0$ 时， $F'(x) < F'(x_0) = 0$\n\n所以 $y = F(x)$ 是在 $(x_{0}, +\\infty)$ 上单调递减，则 $F(x) < F(x_{0})$ ,\n\n当 $x < x_0$ 时， $F'(x) > F'(x_0) = 0$\n\n所以 $y = F(x)$ 是在 $(-∞, x_{0})$ 上单调递增，则 $F(x) < F(x_{0})$ ,\n\n所以 $M = \\{x \\mid F(x) \\geq 0\\} = \\{x_0\\}$ ，必要性成立；\n\n综上，“ $M=\\left\\{x_{0}\\right\\}$ ”的充要条件是“ $h(x)=g(x)$ ”."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海宝山区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市宝山区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-5b4d3900a31d",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市崇明区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\Gamma: \\frac{x^2}{2} + y^2 = 1$ ， $F_1, F_2$ 分别是 $\\Gamma$ 的左右焦点，点 $A, B, C, D$ 均在 $\\Gamma$ 上，且点 $A$ 是第一象限点，直线 $AB$ 经过点 $F_1$ ，直线 $AC, BD$ 均经过点 $F_2$ .\n\n（1）求椭圆 $\\Gamma$ 的离心率；\n\n(2) 若 $\\overrightarrow{F_{1}A} \\cdot \\overrightarrow{F_{2}A} = \\frac{1}{2}$ ，直线 AB 的方程；\n\n（3）求证： $\\frac{k_{CD}}{k_{AB}}$ 为定值.",
+  "options": [],
+  "answer": "(1) $\\frac{\\sqrt{2}}{2}$\n\n(2) $\\sqrt{2} x - 4y + \\sqrt{2} = 0$\n\n(3) 5",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据题意，求得 $a = \\sqrt{2}, b = 1$ ，得到 $c = \\sqrt{a^2 - b^2} = 1$ ，结合椭圆离心率的定义，即可求解；\n\n(2) 设 $A(x_{1}, y_{1})$ ，得到 $\\frac{x_{1}^{2}}{2} + y_{1}^{2} = 1$ ，由 $\\overrightarrow{F_{1}A} \\cdot \\overrightarrow{F_{2}A} = \\frac{1}{2}$ ，代入求得 $A(1, \\frac{\\sqrt{2}}{2})$ ，结合 $k_{AB} = k_{AF}$ ，结合直线的点斜式方程，即可求解；\n\n（3）设 $AB$ 的方程为 $y = k(x + 1)$ ，联立方程组求得 $x_{1} + x_{2} = -\\frac{4k^{2}}{1 + 2k^{2}}, x_{1}x_{2} = \\frac{2(k^{2} - 1)}{1 + 2k^{2}}$ ，再设 $AC$ 的方程为 $x = ty + 1$ ，联立方程组，求得 $x_{3} = \\frac{3x_{1} - 4}{2x_{1} - 3}$ ， $y_{3} = \\frac{y_{1}}{2x_{1} - 3}$ ，同理求得 $x_{4} = \\frac{3x_{2} - 4}{2x_{2} - 3}$ ， $y_{4} = \\frac{y_{2}}{2x_{2} - 3}$ ，结合 $y_{1} = k(x_{1} + 1), y_{2} = k(x_{2} + 1)$ ，化简得到 $k_{CD} = 5k$ ，即可得证.\n\n【小问 1 详解】\n\n解：由椭圆 $\\Gamma : \\frac{x^2}{2} + y^2 = 1$ ，可得 $a^2 = 2, b^2 = 1$ ，则 $a = \\sqrt{2}, b = 1$ ，\n\n所以 $c = \\sqrt{a^2 - b^2} = 1$ ，所以椭圆 $\\Gamma$ 的离心率为 $e = \\frac{c}{a} = \\frac{\\sqrt{2}}{2}$\n\n【小问 2 详解】\n\n解：由（1）知，椭圆 $\\Gamma$ 的左焦点 $F_{1}(-1,0)$ , $F_{2}(1,0)$ ,\n\n设 $A(x_{1},y_{1})$ ，其中 $x_{1} > 0,y_{1} > 0$ ，则 $\\frac{x_1^2}{2} +y_1^2 = 1$\n\n则向量 $\\overrightarrow{F_{1}A}=(x_{1}+1,y_{1}),\\overrightarrow{F_{2}A}=(x_{1}-1,y_{1})$ ，可得 $\\overrightarrow{F_{1}A}\\cdot\\overrightarrow{F_{2}A}=x_{1}^{2}-1+y_{1}^{2}=\\frac{1}{2}$\n\n将 $y_{1}^{2} = 1 - \\frac{x_{1}^{2}}{2}$ 代入得 $x_{1}^{2} - 1 + (1 - \\frac{x_{1}^{2}}{2}) = \\frac{1}{2}$ ，解得 $x_{1} = 1$ ，则 $y_{1} = \\frac{\\sqrt{2}}{2}$ ，即 $A(1, \\frac{\\sqrt{2}}{2})$ ，\n\n可得 $k_{AB} = k_{AF} = \\frac{\\frac{\\sqrt{2}}{2} - 0}{1 - (-1)} = \\frac{\\sqrt{2}}{4},$\n\n又由 $AB$ 过点 $F_{1}$ ，所以 $AB$ 的方程为 $y - 0 = \\frac{\\sqrt{2}}{4} (x + 1)$ ，即 $\\sqrt{2} x - 4y + \\sqrt{2} = 0$ .\n\n【小问 3 详解】\n\n证明：设直线 AB 的斜率为 k，则方程为 $y = k(x + 1)$ ，联立方程组 $\\left\\{ \\begin{array}{l} y = k(x + 1) \\\\ \\frac{x^2}{2} + y^2 = 1 \\end{array} \\right.$ ，整理得 $(1 + 2k^2)x^2 + 4k^2x + 2k^2 - 2 = 0$ ，设 $A(x_1, y_1), B(x_2, y_2)$ ，可得 $x_1 + x_2 = -\\frac{4k^2}{1 + 2k^2}, x_1x_2 = \\frac{2(k^2 - 1)}{1 + 2k^2}$ ，由直线 $AC$ 过 $F_2(1,0)$ ，设其直线方程为 $x = ty + 1$ ，联立方程组 $\\left\\{ \\begin{array}{l} x = ty + 1 \\\\ \\frac{x^2}{2} + y^2 = 1 \\end{array} \\right.$ ，整理得 $(t^2 + 2)y^2 + 2ty - 1 = 0$ ，设 $C(x_3, y_3)$ ，可得 $y_1y_3 = -\\frac{1}{t^2 + 2}$ ，因为 $A(x_1, y_1)$ 在直线 $AC$ 上，可得 $t = \\frac{x_1 - 1}{y_1}$ ，化简得 $y_3 = \\frac{y_1}{2x_1 - 3}$ ，则 $x_3 = \\frac{3x_1 - 4}{2x_1 - 3}$ ，同理可得：设 $D(x_4, y_4)$ ，可得 $y_4 = \\frac{y_2}{2x_2 - 3}$ ，则 $x_4 = \\frac{3x_2 - 4}{2x_2 - 3}$ ，又因为 $y_1 = k(x_1 + 1), y_2 = k(x_2 + 1)$ ，又由 $k_{CD} = \\frac{y_4 - y_3}{x_4 - x_3} = \\frac{\\frac{y_2}{2x_2 - 3} - \\frac{y_1}{2x_1 - 3}}{\\frac{3x_2 - 4}{2x_2 - 3} - \\frac{3x_1 - 4}{2x_1 - 3}} = \\frac{\\frac{k(x_2 + 1)}{2x_2 - 3} - \\frac{k(x_1 + 1)}{2x_1 - 3}}{\\frac{3x_2 - 4}{2x_2 - 3} - \\frac{3x_1 - 4}{2x_1 - 3}} = 5k$ ，即 $k_{CD} = 5k_{AB}$ ，所以 $\\frac{k_{CD}}{k_{AB}} = 5$ 。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海崇明区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市崇明区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-3a3458b098c7",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市崇明区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $y = f(x), x \\in D$ ，其导函数是 $y = f'(x)$ 。对于任意 $t \\in D$ ，记曲线 $y = f(x)$ 在点 $P(t, f(t))$ 处的切线方程为 $y = l_{t}(x)$ 。定义集合 $M(f, t) = \\{x \\mid f(x) \\leq l_{t}(x), x \\in D\\}$ .\n\n（1）若 $f(x)=x^{3}-2x^{2}+x$ ，求集合 $M(f,1)$ ;\n\n（2）若定义域 $D = \\mathbf{R}$ 且函数 $y = f(x)$ 是偶函数，证明：若 $x_0 \\in M(f, t)$ 则 $-x_0 \\in M(f, -t)$ ；\n\n（3）设 $f(x) = a\\ln x + \\frac{1}{2} x^2 (a < 1)$ ，若集合 $M(f,1) = \\{1\\}$ ，求实数 $a$ 的取值范围.",
+  "options": [],
+  "answer": "（1） $\\{x \\mid x \\leq 0 \\text{ 或 } x = 1\\}$\n\n(2) 证明见解析 (3) $(- \\infty, 0]$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）利用导数的几何意义，求得 $f(x)$ 在 $(1, f(1))$ 处的切线方程 $y = 0$ ，得到 $l_{1}(x) = 0$ ，由 $f(x) \\leq l_{1}(x)$ ，得出 $x^{3} - 2x^{2} + x \\leq 0$ ，即可求解；\n\n（2）求得点 $P(t, f(t))$ 和 $P(-t, f(-t))$ 处的切线方程，得到 $l_{t}(x) = f'(t)(x - t) + f(t)$ 和 $l_{-t}(x) = f'(-t)(x + t) + f(-t)$ ，结合题意，化简得到 $l_{-t}(x) = -f'(t)(x + t) + f(t)$ ，由 $x_{0} \\in M(f, t)$ ，得到 $f(x_{0}) \\leq f'(t)(x_{0} - t) + f(t)$ ，转化为证明 $f(-x_{0}) \\leq l_{-t}(-x_{0})$ ，即可得证；\n\n（3）求得 $l_{1}(x) = (a + 1)(x - 1) + \\frac{1}{2}$ ，得到 $a\\ln x + \\frac{1}{2} x^2 \\leq (a + 1)(x - 1) + \\frac{1}{2}$ 的解集为 $\\{1\\}$ ，令 $g(x) = a\\ln x + \\frac{1}{2} x^2 - (a + 1)(x - 1) - \\frac{1}{2}$ ，求得 $g'(x) = \\frac{(x - 1)(x - a)}{x}$ ，分 $a \\leq 0$ 和 $0 < a < 1$ ，两种情况讨论，求得其单调性和极值，结合 $g(1) = 0$ ，即可求解.\n\n【小问 1 详解】\n\n解：由函数 $f(x) = x^3 - 2x^2 + x$ ，可得 $f'(x) = 3x^2 - 4x + 1$ ，\n\n则 $f'(1)=0$ 且可得 $f(1)=0$ ,\n\n所以曲线 $f(x)$ 在 $(1,0)$ 处的切线方程为 y=0 ，即 $l_{1}(x)=0$ ，\n\n又由 $f(x) \\leq l_1(x)$ ，可得 $x^3 - 2x^2 + x \\leq 0$ ，解 $x(x^2 - 2x + 1) = x(x - 1)^2 \\leq 0$ ，\n\n解得 $x \\leq 0$ 或 $x = 1$ ，所以 $M(f, 1) = \\{x \\mid x \\leq 0$ 或 $x = 1\\}$ .\n\n【小问 2 详解】\n\n解：因为函数 $y = f(x)$ 是偶函数，所以 $f(-x) = f(x)$ ，且 $f'(-x) = -f'(x)$ ，\n\n则在点 $P(t, f(t))$ 处的切线方程为 $y - f(t) = f'(t)(x - t)$ ，即 $l_{t}(x) = f'(t)(x - t) + f(t)$ ，\n\n在点 $P(-t, f(-t))$ 处的切线方程为 $y - f(-t) = f'(-t)(x + t)$ ,\n\n即 $l_{-t}(x)=f'(-t)(x+t)+f(-t)$ ,\n\n又因为 $f(-t) = f(t)$ 且 $f'(-t) = -f'(t)$ ，所以 $l_{-t}(x) = -f'(t)(x + t) + f(t)$ ，\n\n因为 $x_0 \\in M(f, t)$ ，则 $f(x_0) \\leq l_t(x_0)$ ，即 $f(x_0) \\leq f'(t)(x_0 - t) + f(t)$ ，\n\n要证明 $-x_0 \\in M(f, -t)$ ，即证明 $f(-x_0) \\leq l_{-t}(-x_0)$ ，\n\n因为 $f(-x_{0})=f(x_{0}), l_{-t}(-x_{0})=-f'(t)(-x_{0}+t)+f(t)=f'(t)(x_{0}-t)+f(t)$\n\n所以 $f(-x_{0}) \\leq l_{-t}(-x_{0})$ ，即 $-x_{0} \\in M(f, -t)$ .\n\n【小问 3 详解】\n\n解：由函数 $f(x) = a\\ln x + \\frac{1}{2} x^2 (a < 1)$ ，可得 $f'(x) = \\frac{a}{x} + x$ ，\n\n当 $x = 1$ 时，可得 $f(1) = \\frac{1}{2}, f'(1) = a + 1$\n\n所以切线方程为 $y-\\frac{1}{2}=(a+1)(x-1)$ ，即 $l_{1}(x)=(a+1)(x-1)+\\frac{1}{2}$ ,\n\n因为集合 $M(f,1) = \\{1\\}$ ，所以 $f(x) \\leq l_1(x)$ 的解集为 $\\{1\\}$ ，\n\n即 $a\\ln x + \\frac{1}{2} x^2\\leq (a + 1)(x - 1) + \\frac{1}{2}$ 的解集为 $\\{1\\}$\n\n令 $g(x) = a\\ln x + \\frac{1}{2} x^2 - (a + 1)(x - 1) - \\frac{1}{2}$ ，则 $g(x) \\leq 0$ 的解集为 $\\{1\\}$ ，且 $g(1) = 0$ ，\n\n又由 $g'(x)=\\frac{a}{x}+x-(a+1)=\\frac{x^{2}-(a+1)x+a}{x}=\\frac{(x-1)(x-a)}{x}$\n\n若 $a \\leq 0$ ，当 $x \\in (0,1)$ 时， $g'(x) < 0$ ， $g(x)$ 单调递减；\n\n当 $x \\in (1, +\\infty)$ 时， $g'(x) > 0$ ， $g(x)$ 单调递增，\n\n所以 $g(x)$ 在 x=1 处取得极小值 $g(1)=0$ ，满足 $g(x)\\leq0$ 的解集为 $\\{1\\}$ ;\n\n若 0 < a < 1，当 $x \\in (0, a)$ 时， $g'(x) > 0$ ， $g(x)$ 单调递增；\n\n当 $x \\in (a,1)$ 时， $g'(x) < 0$ ， $g(x)$ 单调递减；\n\n当 $x \\in (1, +\\infty)$ 时， $g'(x) > 0$ ， $g(x)$ 单调递增，所以 $g(x)$ 在 x=a 处取得极大值 $g(a)>g(1)=0$ ，不满足 $g(x)\\leq0$ 的解集为 $\\{1\\}$ ，综上可得，实数 a 的取值范围为 $(-∞,0]$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海崇明区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市崇明区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-51763e0e1302",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市徐汇区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "数列"
+  ],
+  "stem": "已知函数 $y = f(x)$ 的定义域为 D，若其导函数 $y = f'(x)$ 在 D 上是严格减函数，则称 $f(x)$ 是一个 “S 函数”.\n\n（1）设 $f_{1}(x)=\\ln x$ ， $f_{2}(x)=\\mathrm{e}^{x}$ ，分别判断 $y=f_{1}(x)$ 、 $y=f_{2}(x)$ 是否为“S函数”，并说明理由；\n\n（2）已知数列 $\\{b_{n}\\}$ 是公差为 $d(d > 0)$ 的等差数列，且 $\\{b_{n}\\}$ 的各项都为正数，若定义在 $(0, +\\infty)$ 上的函数 $y = g(x)$ 是“S函数”，求证： $g(b_{n+3}) - g(b_{n+2}) < g(b_{n+1}) - g(b_{n})$ 。\n\n（3）已知“S函数” $y = F(x)$ 的定义域为R，不等式 $F(x) > 0$ 的解集为 $(-\\infty, 0)$ 。证明：函数 $y = F(x)$ 在R上是严格减函数。",
+  "options": [],
+  "answer": "（1）函数 $y = f_{1}(x)$ 为 “S 函数”，函数 $y = f_{2}(x)$ 不是 “S 函数”\n\n(2) 证明见解析 (3) 证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据 “S 函数” 的定义判断即可；\n\n(2) 要证 $g(b_{n+3}) - g(b_{n+2}) < g(b_{n+1}) - g(b_n)$ ，即证\n\n$g(b_{n}+3d)-g(b_{n}+2d)<g(b_{n}+d)-g(b_{n})$ ，构造函数 $h(x)=g(x+d)-g(x)$ ，其中x>0，利用“S函数”的定义结合导数分析函数 $h(x)$ 在 $(0,+\\infty)$ 上的单调性，即可得出结论；\n\n（3）利用反证法，假设 $F(x)$ 不是减函数，分两种情况讨论， $F(x)$ 为增函数、 $F(x)$ 不单调，结合 “S 函数” 的定义分析函数 $F(x)$ 的单调性，分析函数 $F(x)$ 的函数值变化，对不等式 $F(x) > 0$ 的解集进行分析，推出矛盾，即可证得结论成立.\n\n【小问 1 详解】\n\n函数 $f_{1}(x) = \\ln x$ 的定义域为 $(0, +\\infty)$ ，其导函数 $f_{1}^{\\prime}(x) = \\frac{1}{x}$ 在 $(0, +\\infty)$ 上为减函数，\n\n函数 $f_{2}(x) = \\mathrm{e}^{x}$ 的定义域为 $\\mathbf{R}$ ，其导函数 $f_{2}^{\\prime}(x) = \\mathrm{e}^{x}$ 在 $\\mathbf{R}$ 上为增函数，\n\n故函数 $y = f_{1}(x)$ 为 “S 函数”，函数 $y = f_{2}(x)$ 不是 “S 函数”.\n\n【小问 2 详解】\n\n因为数列 $\\{b_n\\}$ 是公差为 $d(d > 0)$ 的等差数列，\n\n所以 $b_{n+1}=b_{n}+d$ ， $b_{n+2}=b_{n}+2d$ ， $b_{n+3}=b_{n}+3d$ ，\n\n要证 $g(b_{n + 3}) - g(b_{n + 2}) <   g(b_{n + 1}) - g(b_n)$ ，即证\n\n$$\ng \\left(b _ {n} + 3 d\\right) - g \\left(b _ {n} + 2 d\\right) <   g \\left(b _ {n} + d\\right) - g \\left(b _ {n}\\right),\n$$\n\n设函数 $h(x)=g(x+d)-g(x)$ ，其中 x>0，则 $h'(x)=g'(x+d)-g'(x)$ ，\n\n因为函数 $g(x)$ 为 “S 函数”，则函数 $g'(x)$ 在 $(0, +\\infty)$ 上为减函数，且 $x + d > x$ ，\n\n所以 $g'(x+d)<g'(x)$ ，故 $h'(x)=g'(x+d)-g'(x)<0$ 对任意的 x>0 恒成立，\n\n故函数 $h(x)$ 在 $(0, +\\infty)$ 上为减函数，\n\n又因为对任意的 $n \\in \\mathbf{N}^*$ ， $b_n > 0$ ，所以 $h(b_n + 2d) < h(b_n)$ ，\n\n即 $g(b_{n} + 3d) - g(b_{n} + 2d) <   g(b_{n} + d) - g(b_{n})$ ，故\n\n$$\ng \\left(b _ {n + 3}\\right) - g \\left(b _ {n + 2}\\right) <   g \\left(b _ {n + 1}\\right) - g \\left(b _ {n}\\right).\n$$\n\n【小问 3 详解】\n\n假设函数 $F(x)$ 不是减函数，因为不等式 $F(x)>0$ 的解集为 $(-∞,0)$ ,\n\n若函数 $F(x)$ 在R上为增函数，则不等式 $F(x)>0$ 的解集中必包含正无穷大，不合乎题意，\n\n所以函数 $F(x)$ 在 R 上存在极值点，即存在 $x_{0} \\in R$ ，使得 $F'(x_{0}) = 0$ ，\n\n因为函数 $F(x)$ 为 “S 函数”，所以函数 $F'(x)$ 为减函数，\n\n故当 $x \\in (-\\infty, x_0)$ 时， $F'(x) > 0$ ，即函数 $F(x)$ 在 $(- \\infty, x_0)$ 上单调递增，\n\n当 $x \\in (x_0, +\\infty)$ 时， $F'(x) < 0$ ，即函数 $F(x)$ 在 $(x_0, +\\infty)$ 上单调递减，\n\n取 $x_{1} < x_{0}$ ，则 $F^{\\prime}(x_1) > F^{\\prime}(x_0) = 0$\n\n所以函数 $F(x)$ 在 $x = x_{1}$ 处的切线方程为 $y - F(x_{1}) = F'(x_{1})(x - x_{1})$ ，即\n\n$$\ny = F ^ {\\prime} \\left(x _ {1}\\right) \\left(x - x _ {1}\\right) + F \\left(x _ {1}\\right)\n$$\n\n令 $\\varphi (x) = F^{\\prime}(x_{1})(x - x_{1}) + F(x_{1})$ ，令 $\\varphi (x) = 0$ ，可得 $x = -\\frac{F(x_1)}{F'(x_1)} +x_1$ ，记\n\n$$\nx _ {2} = - \\frac {F \\left(x _ {1}\\right)}{F ^ {\\prime} \\left(x _ {1}\\right)} + x _ {1},\n$$\n\n构造函数 $p(x)=\\varphi(x)-F(x)=F'(x_{1})(x-x_{1})+F(x_{1})-F(x)$ ，则 $p(x_{1})=0$ ，\n\n所以 $p'(x)=F'(x_{1})-F'(x)$ ,\n\n因为函数 $F'(x)$ 在 R 上为减函数，当 $x > x_1$ 时， $p'(x) = F'(x_1) - F'(x) > 0$ ，即 $p(x)$ 在 $(x_1, +\\infty)$ 上为增函数，\n\n当 $x < x_{1}$ 时， $p^{\\prime}(x) = F^{\\prime}(x_{1}) - F^{\\prime}(x) < 0$ ，即函数 $p(x)$ 在 $(- \\infty, x_{1})$ 上为减函数，\n\n所以 $p(x) \\geq p(x_{1}) = 0$ ，即 $\\varphi(x) - F(x) \\geq 0$ ，即 $\\varphi(x) \\geq F(x)$ ，当且仅当 $x = x_{1}$ 时，等号成立，\n\n而 $p\\left(x_{2}\\right) = 0$ ，结合 $F^{\\prime}(x) > 0$ ，可知函数 $\\varphi (x)$ 为增函数，\n\n故当 $x < x_{2}$ 时， $F(x) \\leq \\varphi(x) < \\varphi(x_{2}) = 0$\n\n与不等式 $F(x)>0$ 的解集为 $(-∞,0)$ 矛盾，假设不成立，\n\n故函数 $F(x)$ 在 R 上为减函数."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海徐汇区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市徐汇区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-1b5b3b16bbf1",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市普陀区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "设 $a > 2, m \\in \\mathbb{R}, k, t$ 是不全为零的实数，椭圆 $\\Gamma: \\frac{x^2}{a^2} + \\frac{y^2}{4} = 1, F_1, F_2$ 分别为 $\\Gamma$ 的左、右两个焦点，直线 $l: kx + ty + m = 0$ 与 $\\Gamma$ 交于 $A, B$ 两点， $O$ 为坐标原点.\n\n（1）若 $k=0, t+m=0$ ，且四边形 $ABF_{1}F_{2}$ 为矩形，求 $\\Gamma$ 的离心率；\n\n（2）若 t=0，且 $\\triangle F_{1}AB$ 的周长的最大值为 12，求 $\\Gamma$ 的方程；\n\n（3）若 $a = 4, t = -1, \\lambda > 0$ ，直线 $OA$ 与 $OB$ 的斜率之积为 $-\\frac{1}{4}$ ， $C$ 为 $OA$ 上的一点，且 $\\overrightarrow{OA} = \\overrightarrow{AC}$ ，直线 $BC$ 与椭圆 $\\Gamma$ 交于点 $D$ ，且 $\\overrightarrow{BD} = \\lambda \\overrightarrow{DC}$ ，求 $\\lambda$ 的值以及 $\\triangle ABD$ 的面积 $S$ 的值.",
+  "options": [],
+  "answer": "(1) $\\frac{\\sqrt{3}}{2}$\n\n(2) $\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1.$\n\n(3) $\\lambda = \\frac{2}{3}, S_{\\triangle ABD} = \\frac{8}{5}$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）求出 $\\left|AB\\right|=\\sqrt{3}a$ ，根据题意得到 $\\sqrt{3}a=2c$ ，从而求出离心率；\n\n（2）根据 $\\left|AF_1\\right| + \\left|BF_1\\right| + \\left|AB\\right|\\leq \\left|AF_1\\right| + \\left|BF_1\\right| + \\left|AF_2\\right| + \\left|BF_2\\right|$ ，再由题意可求出 $a = 3$ ，即可求出方程；\n\n（3）设 $A(x_{1},y_{1}),B(x_{2},y_{2}),D(x_{0},y_{0})$ ，根据题目信息求出 $D\\left(\\frac{x_2 + 2\\lambda x_1}{1 + \\lambda},\\frac{y_2 + 2\\lambda y_1}{1 + \\lambda}\\right)$\n\n将点 D 代入椭圆方程并化简得到\n\n$4\\lambda^{2}\\left(\\frac{x_{1}^{2}}{16}+\\frac{y_{1}^{2}}{4}\\right)+\\left(\\frac{x_{2}^{2}}{16}+\\frac{y_{2}^{2}}{4}\\right)+\\frac{\\lambda}{4}\\left(x_{1}x_{2}+4y_{1}y_{2}\\right)=\\left(1+\\lambda\\right)^{2}$ ，根据点A,B均在 $\\Gamma$ 上以及 $k_{OA}\\cdot k_{OB}=-\\frac{1}{4}$ 得到 $4\\lambda^{2}+1=\\left(1+\\lambda\\right)^{2}$ ，解方程即可求出 $\\lambda$ ；根据题目信息及求出的 $\\lambda$ 可得 $S_{\\triangle ABD}=\\frac{2}{5}S_{\\triangle OAB}$ ，求出 $|AB|$ 的长及原点O到直线l的距离，利用三角形面积公式即可求出答案.\n\n【小问 1 详解】\n\n由 $k = 0$ ， $t + m = 0$ 得， $l:y = 1$\n\n将 $y = 1$ 代入椭圆方程得 $\\frac{x^2}{a^2} +\\frac{1}{4} = 1$ ，解得 $x = \\pm \\frac{\\sqrt{3}}{2} a$ ，则 $\\left|AB\\right| = \\sqrt{3} a$\n\n又四边形 $ABF_{1}F_{2}$ 是矩形，则 $\\sqrt{3}a = 2c$ ，即离心率 $e = \\frac{c}{a} = \\frac{\\sqrt{3}}{2}$ .\n\n【小问 2 详解】\n\n由 $t = 0$ 得， $l: x = -\\frac{m}{k}$ ，即 $AB \\perp x$ 轴，\n\n则 $\\left|AF_1\\right| + \\left|BF_1\\right| + \\left|AB\\right|\\leq \\left|AF_1\\right| + \\left|BF_1\\right| + \\left|AF_2\\right| + \\left|BF_2\\right| = 4a$\n\n当且仅当 $AB$ 过右焦点 $F_{2}$ 时等号成立，即 $\\triangle F_{1}AB$ 的周长的最大值为 $4a$ 即 $4a = 12$ ，即 $a = 3$\n\n则 $\\Gamma$ 方程为 $\\frac{x^{2}}{9} + \\frac{y^{2}}{4} = 1$ .\n\n设 $A(x_{1},y_{1}),B(x_{2},y_{2}),D(x_{0},y_{0})$ ,\n\n由 $\\overrightarrow{OA} = \\overrightarrow{AC}$ 得，点 $C(2x_{1}, 2y_{1})$ ，又 $\\overrightarrow{BD} = \\lambda \\overrightarrow{DC}$ ，\n\n则 $x_0 = \\frac{x_2 + 2\\lambda x_1}{1 + \\lambda}, y_0 = \\frac{y_2 + 2\\lambda y_1}{1 + \\lambda}$ 因为点 $D$ 在 $\\Gamma$ 上，所以 $\\frac{\\left(\\frac{x_2 + 2\\lambda x_1}{1 + \\lambda}\\right)^2}{16} + \\frac{\\left(\\frac{y_2 + 2\\lambda y_1}{1 + \\lambda}\\right)^2}{4} = 1$ 则 $4\\lambda^2\\left(\\frac{x_1^2}{16} + \\frac{y_1^2}{4}\\right) + \\left(\\frac{x_2^2}{16} + \\frac{y_2^2}{4}\\right) + \\frac{\\lambda}{4}(x_1x_2 + 4y_1y_2) = (1 + \\lambda)^2,$ 又点 $A, B$ 均在 $\\Gamma$ 上，则 $\\frac{x_1^2}{16} + \\frac{y_1^2}{4} = 1, \\frac{x_2^2}{16} + \\frac{y_2^2}{4} = 1,$ 由 $k_{OA} \\cdot k_{OB} = -\\frac{1}{4}$ 得 $\\frac{y_1y_2}{x_1x_2} = -\\frac{1}{4}$ ，即 $x_1x_2 + 4y_1y_2 = 0$ ，则 $4\\lambda^2 + 1 = (1 + \\lambda)^2$ ，又 $\\lambda > 0$ ，即 $\\lambda = \\frac{2}{3}$ . 由 $\\overrightarrow{BD} = \\frac{2}{3}\\overrightarrow{DC}, \\overrightarrow{OA} = \\overrightarrow{AC}$ 得， $S_{\\triangle ABD} = \\frac{2}{5} S_{\\triangle ABC} = \\frac{2}{5} S_{\\triangle OAB}$ ，又 $a = 4, t = -1$ ，即直线 $l: y = kx + m$ ，由 $\\left\\{ \\begin{array}{l} y = kx + m \\\\ \\frac{x^2}{16} + \\frac{y^2}{4} = 1 \\end{array} \\right.$ 得， $(1 + 4k^2)x^2 + 8kmx + 4m^2 - 16 = 0,$ 则 $x_1 + x_2 = \\frac{-8km}{1 + 4k^2}, x_1x_2 = \\frac{4m^2 - 16}{1 + 4k^2}$ ，则 $|AB| = \\sqrt{1 + k^2}|x_1 - x_2|$ $= \\sqrt{1 + k^2}\\sqrt{(x_1 + x_2)^2 - 4x_1x_2}$ $= \\sqrt{1 + k^2}\\sqrt{\\left(\\frac{-8km}{1 + 4k^2}\\right)^2 - 4 \\cdot \\frac{4m^2 - 16}{1 + 4k^2}}$ $= \\frac{4\\sqrt{1 + k^2}}{1 + 4k^2}\\sqrt{4 + 16k^2 - m^2}$ 由 $x_1x_2 + 4y_1y_2 = 0$ 得， $x_1x_2 + 4y_1y_2 = x_1x_2 + 4(kx_1 + m)(kx_2 + m) = 0$ 即 $(1 + 4k^2)x_1x_2 + 4km(x_1 + x_2) + 4m^2 = 0$ ，即 $(1 + 4k^2)\\frac{4m^2 - 16}{1 + 4k^2} - \\frac{32k^2m^2}{1 + 4k^2} + 4m^2 = 0$\n\n化简整理得， $m^2 = 8k^2 +2$ ，则 $\\left|AB\\right| = \\frac{4\\sqrt{2\\left(1 + k^2\\right)}}{\\sqrt{1 + 4k^2}}$\n\n又原点 $O$ 到直线 $l$ 的距离为 $d = \\frac{|m|}{\\sqrt{1 + k^2}} = \\frac{\\sqrt{2(1 + 4k^2)}}{\\sqrt{1 + k^2}}$\n\n$$\nS _ {\\triangle O A B} = \\frac {1}{2} \\times \\frac {4 \\sqrt {2 (1 + k ^ {2})}}{\\sqrt {1 + 4 k ^ {2}}} \\times \\frac {\\sqrt {2 (1 + 4 k ^ {2})}}{\\sqrt {1 + k ^ {2}}} = 4.\n$$\n\n则 $S_{\\triangle ABD} = \\frac{2}{5} S_{\\triangle OAB} = \\frac{8}{5}$"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海普陀区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市普陀区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-733a858a358d",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市普陀区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $y = f(x)$ 的定义域为 D，导函数为 $y = f'(x)$ ，对于实数 t，若存在 $x_0 \\in D$ ，使得 $f(tx_0) = tf'(x_0)$ 成立，则称函数 $y = f(x)$ 具有性质 $P(t)$ .\n\n（1）若函数 $f(x)=\\ln x$ ，请判断该函数是否具有性质 $P(1)$ ，并说明理由；\n\n（2）设 $a \\in \\mathbb{R}$ ，若函数 $f(x) = x^3 + a$ 具有性质 $P(2)$ ，且 $x_0$ 的值恰有三个，求 $a$ 的取值范围；\n\n（3）若函数 $f(x)=\\mathrm{e}^{x}+x$ ，求证：该函数具有性质 $P(t)$ 的充要条件是 t>0.",
+  "options": [],
+  "answer": "（1）函数 $f(x)=\\ln x$ 具有性质，理由见解析\n\n(2) $\\left(0,\\frac{1}{2}\\right)$\n\n（3）证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）求导，将问题转化为函数 $p(x)=f(x)-f'(x)=\\ln x-\\frac{1}{x}$ ，x>0 的零点问题，进而结合单调性与零点存在性定理求解即可；\n\n（2）根据 $P(2)$ 函数定义，将问题转化为存在实数 $x_{0}$ ，使得 $a = -8x_{0}^{3} + 6x_{0}^{2}$ 有三个实数根问题，再构造函数求解即可.\n\n（3）由题将问题转化为 $g(x) = \\mathrm{e}^{tx} - t\\mathrm{e}^x + t(x - 1)$ 存在实数根的充要条件为 $t > 0$ . 充分性的证明方面，先验证当 $t = 1$ 时，函数 $f(x)$ 具有性质 $P(1)$ ，再讨论当 $t > 0$ 且 $t \\neq 1$ 时，结合函数隐零点得存在 $x_0 \\in (-\\infty, 1)$ 满足 $g(x_0) = 0$ ，即 $f(tx_0) = tf'(x_0)$ 成立；再证必要性：先说明 $t = 0$ 不成立，再研究 $t < 0$ 的性质得函数 $g(x)$ 在 $x \\in (-\\infty, m)$ 严格减函数， $x \\in (m, +\\infty)$ 严格增函数，进而得 $g(x) \\geq g(m) > 0$ 得矛盾即可证明.\n\n【小问 1 详解】\n\n解：由 $f(x) = \\ln x$ 得， $f'(x) = \\frac{1}{x}$\n\n设 $p(x) = f(x) - f'(x) = \\ln x - \\frac{1}{x}, x > 0$\n\n当 $x > 0$ 时， $p'(x) = \\frac{1}{x} + \\frac{1}{x^2} > 0$\n\n又 $p(1) = \\ln 1 - \\frac{1}{1} = -1\\left\\langle 0, p(\\mathrm{e}) = \\ln \\mathrm{e} - \\frac{1}{\\mathrm{e}} = 1 - \\frac{1}{\\mathrm{e}}\\right\\rangle 0,$\n\n则存在 $x_0 \\in (1, \\mathbf{e})$ ，使得 $p(x_0) = 0$ ，即 $f(x_0) = f'(x_0)$\n\n故函数 $f(x)=\\ln x$ 具有性质 $P(1)$ .\n\n【小问 2 详解】\n\n解：由 $f(x) = x^3 + a$ 得， $f'(x) = 3x^2$ ，\n\n因为函数 $f(x)=x^{3}+a$ 具有性质 $P(2)$ ,\n\n所以存在实数 $x_0$ ，使得 $f(2x_0) = 2f'(x_0)$\n\n即 $\\left(2x_0\\right)^3 + a = 2\\left(3x_0^2\\right)$ ，即 $a = -8x_0^3 + 6x_0^2$\n\n即存在实数 $x_0$ ，使得 $a = -8x_0^3 + 6x_0^2$ 有三个实数根\n\n设 $h(x) = -8x^{3} + 6x^{2}$ ，则 $h'(x) = -24x^{2} + 12x = -12x(2x - 1)$ ，\n\n令 $h^\\prime (x) = 0$ ，解得 $x = 0$ 或 $x = \\frac{1}{2}$ ，列表如下：\n\n因为函数 $f(x) = x^3 + a$ 具有性质 $P(2)$ 时， $x_0$ 的值恰有三个，\n\n所以满足条件的 $a$ 的取值范围是 $\\left(0, \\frac{1}{2}\\right)$ .\n\n【小问 3 详解】\n\n证明：由 $f(x) = \\mathrm{e}^x + x$ 得， $f'(x) = \\mathrm{e}^x + 1$\n\n由 $f(tx) = tf'(x)$ 得， $\\mathbf{e}^{tx} + tx = t\\left(\\mathbf{e}^x +1\\right),$\n\n设 $g(x) = \\mathrm{e}^{tx} - t\\mathrm{e}^x +t(x - 1)$\n\n先证充分性：当 t > 0 时， $g(1) = e^{t} - te$ ，\n\n考虑函数 $y = e^{x} - xe$ ，则 $y' = e^{x} - e$ ，\n\n当0<x<1时， $y^{\\prime}<0$ ，当x=1时， $y^{\\prime}=0$ ，当x>1时， $y^{\\prime}>0$ ，\n\n所以函数 $y = e^{x} - xe$ 在 $(0,1)$ 上严格单调递减，在 $(1,+\\infty)$ 上严格单调递增，在 x = 1 时有极小值 0，\n\n所以，当 $t = 1$ 时， $g(1) = \\mathrm{e}^t - te = 0$ ，函数 $f(x)$ 具有性质 $P(1)$ ，\n\n当 $t > 0$ 且 $t \\neq 1$ 时， $g(1) = e^t - te > e^1 - 1 \\cdot e = 0$\n\n且当 $x \\to -\\infty$ 时， $\\mathrm{e}^{tx} \\to 0, -\\mathrm{e}^x \\to 0, t(x - 1) \\to -\\infty$ ，则 $g(x) \\to -\\infty$ ，\n\n则存在 $x_0 \\in (-\\infty, 1)$ 满足 $g(x_0) = 0$ ，即 $f(tx_0) = tf'(x_0)$ 成立，\n\n所以函数 $y = f(x)$ 具有性质 $P(t)$\n\n再证必要性：即证函数 $f(x)=\\mathrm{e}^{x}+x$ 具有性质 $P(t)$ ，则 t>0.\n\n由 $g(x)=\\mathrm{e}^{tx}-t\\mathrm{e}^{x}+t(x-1)$ 得 $g'(x)=t\\left(\\mathrm{e}^{tx}-\\mathrm{e}^{x}+1\\right)$ ,\n\n若 t=0，则 $g(x)=1$ ，与已知矛盾；\n\n若 t<0，设 $h(x)=\\mathrm{e}^{tx}-\\mathrm{e}^{x}+1$ ，则 $h'(x)=te^{tx}-\\mathrm{e}^{x}<0$ ，即函数 $h(x)$ 是严格减函数，\n所以函数 $g'(x)=t\\left(\\mathrm{e}^{tx}-\\mathrm{e}^{x}+1\\right)$ 是严格增函数，\n\n又 $g^{\\prime}(0) = t\\left(\\mathrm{e}^{0} - \\mathrm{e}^{0} + 1\\right) = t <   0$ ， $g^{\\prime}(1) = t\\left(\\mathrm{e}^{t} - \\mathrm{e} + 1\\right) > t(2 - \\mathrm{e}) > 0$\n\n则存在 $m \\in (0,1)$ 使得 $g'(m) = 0$ ，即 $\\mathrm{e}^{tm} - \\mathrm{e}^m + 1 = 0$ ，\n\n当 $x \\in (-\\infty, m)$ 时， $g'(x) < 0$ ，即函数 $g(x)$ 严格减函数，\n\n当 $x \\in (m, +\\infty)$ 时， $g'(x) > 0$ ，即函数 $g(x)$ 严格增函数，\n\n所\n\n以\n\n$$\ng (x) \\geq g (m) = \\mathrm{e} ^ {t m} - t \\mathrm{e} ^ {m} + t (m - 1) = \\mathrm{e} ^ {m} - 1 - t \\mathrm{e} ^ {m} + t (m - 1) = (1 - t) \\mathrm{e} ^ {m} + t (m - 1) - 1,\n$$\n\n需证 $\\mathbf{e}^m\\geq m + 1$\n\n令 $y=e^{x}-x-1, x\\in(0,1)$ ，则 $y' = e^{x} - 1 > 0$ ， $y=e^{x}-x-1$ 在 $(0,1)$ 单调递增，\n\n所以 $y=e^{x}-x-1>e^{0}-1=0$ ,\n\n所以 $g(x) \\geq g(m) > (1 - t)(m + 1) + t(m - 1) - 1 = m - 2t > 0$ ,\n\n则不存在 $x_0 \\in D$ ，使得 $f(tx_0) = tf'(x_0)$ 成立，与 $y = f(x)$ 具有性质 $P(t)$ 矛盾；综上，函数 $y = f(x)$ 具有性质 $P(t)$ 的充要条件为 $t > 0$ 。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海普陀区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市普陀区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-0599ca2f591b",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市杨浦区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知区间 $I \\subseteq \\mathbf{R}$ ，函数 $y = f(x)$ 的定义域为 $I$ ，若函数 $y = f(x)$ 满足：对任意 $x_{1}, x_{2} \\in I$ ，均有 $\\left|f(x_{1}) - f(x_{2})\\right| \\leq \\left|x_{1} - x_{2}\\right|$ ，则称函数 $y = f(x)$ 为压缩函数.\n\n（1）判断函数 $f(x) = x^2$ ， $x \\in \\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$ ，是否为压缩函数？并说明理由；\n\n（2）若函数 $f(x) = \\mathrm{e}^{x} + kx$ ， $x \\in [0,1]$ 为压缩函数，求实数 $k$ 的取值范围；\n\n（3）已知函数 $y = f(x)$ ， $x \\in I$ 为压缩函数，求证： $y = f(x)$ ， $x \\in I$ 为单调函数的充要条件是：对任意 $x_{1}, x_{2} \\in I$ ，均有 $\\left(f(x_{1}) - f\\left(\\frac{x_{1} + x_{2}}{2}\\right)\\right) \\cdot \\left(f(x_{2}) - f\\left(\\frac{x_{1} + x_{2}}{2}\\right)\\right) \\leq 0$ .",
+  "options": [],
+  "answer": "（1）是压缩函数.\n\n(2) $[-2, 1 - e]$\n\n（3）证明过程详见解析.",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据压缩函数的定义，判断对于任意 $x_{1}, x_{2} \\in \\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$ ，是否都有 $\\left|f(x_{1}) - f(x_{2})\\right| \\leq \\left|x_{1} - x_{2}\\right|$ 成立.\n\n（2）根据压缩函数的定义，得到关于 $k$ 的不等式，进而求出 $k$ 的取值范围.\n\n（3）结合压缩函数的定义，分充分性和必要性进行证明.\n\n【小问1详解】\n\n已知函数 $f(x) = x^2$ ，则 $\\left|f(x_1) - f(x_2)\\right| = \\left|x_1^2 - x_2^2\\right| = \\left|x_1 + x_2\\right|\\left|x_1 - x_2\\right|$ .\n\n因为 $x \\in \\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$ ，所以 $\\left|x_{1} + x_{2}\\right| \\leq \\left|x_{1}\\right| + \\left|x_{2}\\right| \\leq \\frac{1}{2} + \\frac{1}{2} = 1$ ，\n\n那么 $\\left|f\\left(x_1\\right) - f\\left(x_2\\right)\\right| = \\left|x_1 + x_2\\right|\\left|x_1 - x_2\\right|\\leq \\left|x_1 - x_2\\right|$\n\n所以函数 $f(x) = x^2$ ， $x \\in \\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$ ，是压缩函数.\n\n【小问 2 详解】\n\n因为函数 $f(x)=\\mathrm{e}^{x}+kx,\\quad x\\in[0,1]$ 为压缩函数，\n\n所以对于任意 $x_{1}, x_{2} \\in [0,1]$ ，均有 $\\left|f(x_1) - f(x_2)\\right| \\leq \\left|x_1 - x_2\\right|$ .\n\n不妨设 $x_{1} > x_{2}$ ，则不等式可化为： $-\\left(x_{1} - x_{2}\\right)\\leq f\\left(x_{1}\\right) - f\\left(x_{2}\\right)\\leq x_{1} - x_{2},$\n\n即 $-1 \\leq \\frac{f(x_{1}) - f(x_{2})}{x_{1} - x_{2}} \\leq 1.$\n\n有导数的定义，当 $x_{1}\\rightarrow x_{2}$ ， $\\frac{f(x_1) - f(x_2)}{x_1 - x_2}\\rightarrow f'(x)$\n\n因此需满足 $-1 \\leq f'(x) \\leq 1$ 对任意 $x \\in [0,1]$ 恒成立.\n\n$f^{\\prime}(x) = \\mathrm{e}^{x} + k$ ，则\n\n① $f'(x) \\leq 1$ 对任意 $x \\in [0,1]$ 恒成立，即 $e^{x} + k \\leq 1$ ，所以 $k \\leq 1 - e^{x}$\n\n又 $e^x\\in [1,\\mathbf{e}]$ ，故 $1 - \\mathrm{e}^{x}\\in [1 - \\mathrm{e},0]$ ，因此 $k\\leq 1 - \\mathrm{e}$\n\n② $f'(x) \\geq -1$ 对任意 $x \\in [0,1]$ 恒成立，即 $e^x + k \\geq -1$ ，所以 $k \\geq -1 - e^x$ ，\n\n又 $e^x\\in [1,\\mathbf{e}]$ ，故 $-1 - \\mathbf{e}^x\\in [-1 - \\mathbf{e}, - 2]$ ，因此 $k\\geq -2$\n\n综上， $k$ 的取值范围为 $[-2,1 - e]$\n\n【小问 3 详解】\n\n必要性证明\n\n设 $f(x)$ 单调，不妨设 $f(x)$ 单调递增（单调递减同理），\n\n任取 $x_{1}, x_{2} \\in I$ ，不妨设 $x_{1} \\leq x_{2}$ ，则 $x_{1} \\leq \\frac{x_{1} + x_{2}}{2} \\leq x_{2}$ ，\n\n所以 $f(x_{1})\\leq f\\left(\\frac{x_{1} + x_{2}}{2}\\right)\\leq f(x_{2}),$\n\n故 $\\left(f(x_{1})-f\\left(\\frac{x_{1}+x_{2}}{2}\\right)\\right)\\cdot\\left(f(x_{2})-f\\left(\\frac{x_{1}+x_{2}}{2}\\right)\\right)\\leq0.$\n\n充分性证明\n\n假设 $f(x)$ 不单调，则存在 $a, b, c \\in I$ ， $a < b < c$ ，使得 $f(a) \\langle f(b) \\rangle f(c)$ （或\n\n$$\nf (a) > f (b) <   f (c)),\n$$\n\n不妨设 $f(a)\\langle f(b)\\rangle f(c)$ ，取实数 $\\lambda_1 < \\lambda_2$ 满足 $f(a), f(c) < \\lambda_1, f(b) > \\lambda_2$\n\n记 $I_{1} = \\left[a_{1},c_{1}\\right] = \\left[a,c\\right]$ ，由于 $\\left(f(x_1) - f\\left(\\frac{x_1 + x_2}{2}\\right)\\right)\\cdot \\left(f(x_2) - f\\left(\\frac{x_1 + x_2}{2}\\right)\\right)\\leq 0,$\n\n可知： $f\\left(\\frac{a+c}{2}\\right)<\\lambda_{1}$ ，所以 $\\frac{a+c}{2}\\neq b$ ，\n\n若 $\\frac{a + c}{2} < b$ ，记 $I_{2} = [a_{2},c_{2}] = \\left[a,\\frac{a + c}{2}\\right]$ （若 $\\frac{a + c}{2} >b$ ，记 $I_{2} = [a_{2},c_{2}] = \\left[\\frac{a + c}{2},c\\right]$ ）\n\n重复上面的操作，可得到区间 $I_{n} = \\left[a_{n},c_{n}\\right]$ 满足： $a_{n} < b < c_{n}\\left(n\\in \\mathbb{N}^{*}\\right)$ ，且区间 $I_{n}$ 的长度 $I_{n} = c_{n} - a_{n} = \\frac{1}{2^{n - 1}} (c - a),f(a_{n}),f(c_{n}) <   \\lambda_{1},$\n\n因为函数 $y = f(x)$ ， $x \\in I$ 为压缩函数，\n\n可得： $\\left|f(b)-f(a_{n})\\right|\\leq\\left|b-a_{n}\\right|\\leq\\left|c_{n}-a_{n}\\right|=\\frac{1}{2^{n-1}}(c-a)$\n\n又 $\\left|f(b)-f(a_{n})\\right|=f(b)-f(a_{n})>\\lambda_{2}-\\lambda_{1}$ ，记 $\\lambda>\\lambda_{2}-\\lambda_{1}>0$ ，\n\n所以 $\\lambda < \\frac{1}{2^{n - 1}} (c - a)$ 对任意 $n\\in \\mathbf{N}^*$ 恒成立.\n\n取 $n_0 > 1 + \\log_2\\left(\\frac{c - a}{\\lambda}\\right), n_0 \\in \\mathbb{N}^*$ ，则与 $\\lambda > \\frac{1}{2^{n_0 - 1}}(c - a)$ 矛盾，\n\n所以 $y = f(x)$ ， $x \\in I$ 为单调函数.\n\n综上， $y = f(x)$ ， $x \\in I$ 为单调函数的充要条件是：对任意 $x_{1}, x_{2} \\in I$ ，均有\n\n$\\left(f(x_{1}) - f\\left(\\frac{x_{1} + x_{2}}{2}\\right)\\right) \\cdot \\left(f(x_{2}) - f\\left(\\frac{x_{1} + x_{2}}{2}\\right)\\right) \\leq 0$ 成立."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海杨浦区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市杨浦区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-c6f059271cf8",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市松江区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 (a > b > 0)$ 的左焦点为 $F$ ，过点 $F$ 的直线交椭圆于 $A, B$ 两点。 $\\left|AF\\right|$ 的最大值是 $M$ ， $\\left|BF\\right|$ 的最小值是 $m$ ，满足 $M \\cdot m = \\frac{3a^2}{4}$ 。\n\n（1）求该椭圆的离心率；\n\n（2）若 $a = 2$ ，点 $P$ 在椭圆上，且在 $x$ 轴上方，线段 $\\left|PF\\right|$ 的中点 $Q$ 在以原点 $O$ 为圆心， $\\left|OF\\right|$ 为半径的圆上，求直线 $PF$ 的斜率；\n\n（3）设线段 $AB$ 的中点为 $G, AB$ 的垂直平分线与 $x$ 轴和 $y$ 轴分别交于 $D, E$ 两点， $O$ 是坐标原点．记 $\\triangle GFD$ 的面积为 $S_{1}$ ， $\\triangle OED$ 的面积为 $S_{2}$ ，求 $\\frac{2S_{1}S_{2}}{S_{1}^{2} + S_{2}^{2}}$ 的取值范围.",
+  "options": [],
+  "answer": "(1) $\\frac{1}{2}$\n\n(2) $\\sqrt{3}$\n\n(3) $\\left(0,\\frac{9}{41}\\right)$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）过点 F 的直线交椭圆于 A, B 两点，由椭圆性质得 $M = a + c, m = a - c$ ，结合题意得到 a = 2c，即可求出离心率；\n\n（2）若 a=2，结合（1）得到 c=1 和椭圆的方程，设点 $P(x_{1},y_{1})(y_{1}>0)$ ，线段 $\\left|PF\\right|$ 的中点 $Q\\left(\\frac{x_{1}-1}{2},\\frac{y_{1}}{2}\\right)$ ，列方程组计算得到点 $P(0,\\sqrt{3})$ ，再根据直线的斜率公式计算即可.\n\n(3) 根据题意, 设出椭圆方程和直线方程, 两方程联立, 消参, 利用韦达定理, 得到 $x_{1} + x_{2}$ 和 $x_{1}x_{2}$ , 利用三角形相似得到所求的比例值, 最后求范围.\n\n【小问 1 详解】\n\n设 $F(-c,0)(c>0)$ ，则根据椭圆性质得 $M=a+c,m=a-c$ ，\n\n而 $M \\cdot m = \\frac{3a^2}{4}$ ，所以有 $a^2 - c^2 = \\frac{3a^2}{4}$ ，即 $a^2 = 4c^2, a = 2c$ ，\n\n因此椭圆的离心率为 $e = \\frac{c}{a} = \\frac{1}{2}$ .\n\n【小问 2 详解】\n\n若 $a = 2$ ，因为 $a = 2c$ ，所以 $c = 1$ ，且 $b = \\sqrt{a^2 - c^2} = \\sqrt{3}$ ， $F(-1,0)$\n\n以原点 O 为圆心， $\\left|OF\\right|$ 为半径的圆的方程为 $x^{2} + y^{2} = 1$ ，\n\n设点 $P(x_{1},y_{1})(y_{1} > 0)$ ，线段 $\\left|PF\\right|$ 的中点 $Q\\left(\\frac{x_1 - 1}{2},\\frac{y_1}{2}\\right),$\n\n则 $\\left\\{ \\begin{array}{l} \\left( \\frac{x_1 - 1}{2} \\right)^2 + \\left( \\frac{y_1}{2} \\right)^2 = 1 \\\\ \\frac{x_1^2}{4} + \\frac{y_1^2}{3} = 1 \\end{array} \\right.$ ，消 $y_1$ 化简可得 $x_1(x_1 - 8) = 0$ ，解得 $x_1 = 0$ 或 $x_1 = 8$ ，\n\n因为 $x_{1} \\in [-2, 2]$ ，所以 $x_{1} = 0$ ，计算得 $y_{1} = \\sqrt{3}$ ，点 $P(0, \\sqrt{3})$\n\n所以直线 PF 的斜率为 $\\frac{\\sqrt{3}-0}{0+1}=\\sqrt{3}$ ;\n\n【小问 3 详解】\n\n由（1）可知， $a = 2c, b = \\sqrt{a^2 - c^2} = \\sqrt{3} c$ ，椭圆的方程为 $\\frac{x^2}{4c^2} + \\frac{y^2}{3c^2} = 1$ .\n\n根据条件直线 AB 的斜率一定存在且不为零，设直线 AB 的方程为 $y = k(x + c)$ ,\n\n并设 $A(x_{1},y_{1}),B(x_{2},y_{2})$ 则由 $\\left\\{ \\begin{array}{l} \\frac{x^2}{4c^2} +\\frac{y^2}{3c^2} = 1\\\\ y = k(x + c) \\end{array} \\right.$ 消去 $y$ 并整理得\n\n$$\n\\left(4 k ^ {2} + 3\\right) x ^ {2} + 8 c k ^ {2} x + 4 k ^ {2} c ^ {2} - 1 2 c ^ {2} = 0\n$$\n\n从而有 $x_{1} + x_{2} = -\\frac{8ck^{2}}{4k^{2} + 3},y_{1} + y_{2} = k(x_{1} + x_{2} + 2c) = \\frac{6ck}{4k^{2} + 3}$\n\n所以 $G\\left(-\\frac{4ck^{2}}{4k^{2}+3},\\frac{3ck}{4k^{2}+3}\\right)$ .\n\n因为 $DG \\perp AB$ ，所以 $\\frac{\\frac{3ck}{4k^2 + 3}}{-\\frac{4ck^2}{4k^2 + 3} - x_D} \\cdot k = -1, x_D = -\\frac{ck^2}{4k^2 + 3}$ ，.\n\n由 Rt△FGD 与 Rt△EOD 相似，\n\n$$\n\\frac {S _ {1}}{S _ {2}} = \\frac {G D ^ {2}}{O D ^ {2}} = \\frac {\\left(- \\frac {4 c k ^ {2}}{4 k ^ {2} + 3} + \\frac {c k ^ {2}}{4 k ^ {2} + 3}\\right) ^ {2} + \\left(\\frac {3 c k}{4 k ^ {2} + 3}\\right) ^ {2}}{\\left(- \\frac {c k ^ {2}}{4 k ^ {2} + 3}\\right) ^ {2}} = 9 + \\frac {9}{k ^ {2}} > 9\n$$\n\n令 $\\frac{S_1}{S_2} = t$ ，则 $t > 9$ ，从而 $\\frac{2S_1S_2}{S_1^2 + S_2^2} = \\frac{2}{t + \\frac{1}{t}} < \\frac{2}{9 + \\frac{1}{9}} = \\frac{9}{41}$\n\n即 $\\frac{2S_1S_2}{S_1^2 + S_2^2}$ 的取值范围是 $\\left(0, \\frac{9}{41}\\right)$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海松江区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市松江区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-66fa514f2426",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市松江区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "数列"
+  ],
+  "stem": "已知函数 $y = x - 1 - a \\ln x$ ，正常数 $a \\in R$ ，记 $y = f(x)$ .\n\n（1）当 $a = 1$ 时，试判断函数 $y = f(x)$ 在区间 $[1, +\\infty)$ 上的单调性，并说明理由；\n\n（2）若函数 $g(x)=x^{2}-f(x)$ 既存在极小值也存在极大值，求实数 a 的取值范围；\n\n（3）求证：对于任意正整数 n，都有 $1+\\frac{1}{3}+\\frac{1}{5}+\\cdots+\\frac{1}{2n+1}>\\frac{1}{2}\\ln\\left[2(n+1)\\right]$ .",
+  "options": [],
+  "answer": "（1）函数 $y = f(x)$ 在区间 $[1, +\\infty)$ 上单调递增，理由见详解\n\n(2) $\\left(0, \\frac{1}{8}\\right)$\n\n（3）证明见详解",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）利用导数判断函数的单调性即可；\n\n（2）对 $g(x)$ 求导得 $g'(x) = 2x - 1 + \\frac{a}{x} = \\frac{2x^2 - x + a}{x}$ ，将 $g(x)$ 既存在极小值也存在极大值转化为方程 $h(x) = 0$ 在 $(0, +\\infty)$ 上有两个不同的正实数根即可求解；\n\n（3）利用（1）的结论得到 $x-1>\\ln x$ ，再令 $x=\\frac{2k+1}{2k-1}(k=1,2,3,\\cdots,n+1)$ 进行累加，即可得证.\n\n【小问 1 详解】\n\n函数 $y = f(x)$ 在区间 $[1, +\\infty)$ 上单调递增，理由如下：\n\n当 $a = 1$ 时， $f(x) = x - 1 - \\ln x$ ，定义域为 $(0, +\\infty)$ ，则 $f'(x) = 1 - \\frac{1}{x} = \\frac{x - 1}{x}$ ，\n\n$\\because x \\in [1, +\\infty)$ ， $\\therefore x - 1 \\geq 0$ 且 $x > 0$ ， $\\therefore f'(x) \\geq 0$ ，当且仅当 $x = 1$ 时取等号，\n\n∴函数 $y = f(x)$ 在区间 $[1, +\\infty)$ 上单调递增；\n\n【小问 2 详解】\n\n$g(x)=x^{2}-f(x)=x^{2}-x+1+a\\ln x$ ，定义域为 $(0,+\\infty)$ ,\n\n则 $g'(x)=2x-1+\\frac{a}{x}=\\frac{2x^{2}-x+a}{x}$ ，设 $h(x)=2x^{2}-x+a(x>0)$ ,\n\n$\\because x>0,\\therefore g'(x)$ 的符号由分子 $2x^{2}-x+a$ 决定，\n\n函数 $g(x)$ 既存在极小值也存在极大值等价于方程 $h(x)=0$ 在 $(0,+\\infty)$ 上有两个不同的正实数根，\n\n$\\therefore \\left\\{ \\begin{array}{l} \\Delta = 1 - 8a > 0 \\\\ \\frac{1}{2} > 0 \\\\ \\frac{a}{2} > 0 \\end{array} \\right.$ ，解得 $0 < a < \\frac{1}{8}$ ， $\\therefore$ 实数 $a$ 的取值范围是 $\\left(0, \\frac{1}{8}\\right)$ ；\n\n【小问 3 详解】\n\n由（1）知，当 $x > 1$ 时， $f(x) = x - 1 - \\ln x > f(1) = 0$ ，即 $x - 1 > \\ln x$\n\n令 $x=\\frac{2k+1}{2k-1}(k=1,2,3,\\cdots,n+1)$ ,\n\n则 $\\frac{2k + 1}{2k - 1} - 1 = \\frac{2}{2k - 1} > \\ln \\frac{2k + 1}{2k - 1}$ ，即 $\\frac{1}{2k - 1} > \\frac{1}{2} \\ln \\frac{2k + 1}{2k - 1}$\n\n将 $k = 1$ 到 $k = n + 1$ 累加得，\n\n$$\n1 + \\frac {1}{3} + \\frac {1}{5} + \\dots + \\frac {1}{2 n + 1} > \\frac {1}{2} \\left(\\ln \\frac {3}{1} + \\ln \\frac {5}{3} + \\ln \\frac {7}{5} + \\dots + \\ln \\frac {2 n + 3}{2 n + 1}\\right),\n$$\n\n$$\n\\text {即} 1 + \\frac {1}{3} + \\frac {1}{5} + \\dots + \\frac {1}{2 n + 1} > \\frac {1}{2} \\left[ \\ln \\left(\\frac {3}{1} \\times \\frac {5}{3} \\times \\frac {7}{5} \\times \\dots \\times \\frac {2 n + 3}{2 n + 1}\\right) \\right] = \\frac {1}{2} \\ln (2 n + 3) > \\frac {1}{2} \\ln 2 (n + 1),\n$$\n\n$$\n\\therefore 1 + \\frac {1}{3} + \\frac {1}{5} + \\dots + \\frac {1}{2 n + 1} > \\frac {1}{2} \\ln \\left[ 2 (n + 1) \\right], \\text {得证.}\n$$"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海松江区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市松江区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-890ab1334542",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市浦东区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C: \\frac{x^2}{9} + \\frac{y^2}{8} = 1$ ，点 $O$ 为坐标原点，椭圆的右顶点为 $A$ ，左右焦点分别为 $F_1$ 、 $F_2$ ，点 $E$ 为椭圆在 $x$ 轴上方的一动点.\n\n（1）求椭圆 C 的焦距与 $\\triangle EF_{1}F_{2}$ 的周长；\n\n（2）若 $\\overrightarrow{EA} \\cdot \\overrightarrow{EF_1} = \\frac{9}{4}$ ，求点 $E$ 到 $x$ 轴的距离；\n\n（3）过点 $F_{1}$ 作斜率为 $k$ 的直线 $l$ 交 $y$ 轴正半轴于点 $P$ ，点 $P$ 位于椭圆内. 直线 $l$ 与椭圆 $C$ 交于 $G$ 、 $H$ 两点，记 $\\triangle OGH$ 、 $\\triangle OF_{1}P$ 的面积分别为 $S_{1}$ 、 $S_{2}$ ，求 $\\frac{S_{1}}{S_{2}}$ 的取值范围.",
+  "options": [],
+  "answer": "（1）焦距为2， $\\triangle EF_{1}F_{2}$ 的周长8；\n\n(2) $\\sqrt{6}$ ;\n\n(3) $(\\frac{9}{5}, 6)$ .",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）求出椭圆 C 的长短半轴长及半焦距，再结合椭圆定义求解.\n\n（2）由（1）求出点 $A, F_{1}$ 坐标，设出点 $E$ 坐标，再利用数量积的坐标表示列式求解.\n\n（3）设直线 l 的方程为 x=my-1，求出 m 范围，联立直线与椭圆方程，结合韦达定理表示出 $\\frac{S_{1}}{S_{2}}$ ，再利用对勾函数单调性求出范围.\n\n【小问 1 详解】\n\n椭圆 $C: \\frac{x^2}{9} + \\frac{y^2}{8} = 1$ 的长短半轴长分别为 $a = 3, b = 2\\sqrt{2}$ ，则半焦距 $c = \\sqrt{a^2 - b^2} = 1$ ，所以椭圆 $C$ 的焦距 $2c = 2$ ， $\\triangle EF_1F_2$ 的周长 $2a + 2c = 8$ 。\n\n【小问 2 详解】\n\n由（1）得 $A(3,0)$ , $F_{1}(-1,0)$ ，设 $E(x_{0},y_{0})$ , $y_{0}>0$ ，则 $\\frac{x_{0}^{2}}{9}+\\frac{y_{0}^{2}}{8}=1$ ，即 $y_{0}^{2}=8-\\frac{8x_{0}^{2}}{9}$ ， $\\overrightarrow{EA}=(3-x_{0},-y_{0}),\\overrightarrow{EF_{1}}=(-1-x_{0},-y_{0})$ ，由 $\\overrightarrow{EA}\\cdot\\overrightarrow{EF_{1}}=\\frac{9}{4}$ 得 $\\overrightarrow{EA}\\cdot\\overrightarrow{EF_{1}}=(3-x_{0})(-1-x_{0})+y_{0}^{2}=x_{0}^{2}-2x_{0}-3+y_{0}^{2}=\\frac{1}{9}x_{0}^{2}-2x_{0}+5=\\frac{9}{4}$ 整理得 $4x_{0}^{2}-72x_{0}+99=0$ ，而 $-3<x_{0}<3$ ，解得 $x_{0}=\\frac{3}{2}$ ， $y_{0}=\\sqrt{6}$ ，点 $E(\\frac{3}{2},\\sqrt{6})$\n\n所以点 E 到 x 轴的距离为 $\\sqrt{6}$ .\n\n【小问3详解】\n\n设直线 $l$ 的方程为 $x = my - 1$ ，因为直线 $l$ 与 $y$ 轴正半轴相交，故 $m \\neq 0$ ，\n\n则 $P(0, \\frac{1}{m})$ ，由点 $P$ 在 $y$ 轴正半轴上，且位于椭圆内，\n\n得 $0 < \\frac{1}{m} < 2\\sqrt{2}$ ，即 $m > \\frac{\\sqrt{2}}{4}$ ，\n\n由 $\\left\\{\\begin{aligned}x&=my-1\\\\ 8x^{2}&+9y^{2}=72\\end{aligned}\\right.$ ，消去x得 $(8m^{2}+9)y^{2}-16my-64=0$ ，\n\n$\\Delta = 256m^{2} + 256(8m^{2} + 9) > 0$ ，设 $G(x_{1},y_{1}),H(x_{2},y_{2})$ ，则\n\n$$\ny _ {1} + y _ {2} = \\frac {1 6 m}{8 m ^ {2} + 9}, y _ {1} y _ {2} = \\frac {- 6 4}{8 m ^ {2} + 9},\n$$\n\n$$\n\\left| y _ {1} - y _ {2} \\right| = \\sqrt {\\left(y _ {1} + y _ {2}\\right) ^ {2} - 4 y _ {1} y _ {2}} = \\sqrt {\\left(\\frac {1 6 m}{8 m ^ {2} + 9}\\right) ^ {2} + \\frac {2 5 6}{8 m ^ {2} + 9}} = \\frac {4 8 \\sqrt {m ^ {2} + 1}}{8 m ^ {2} + 9},\n$$\n\n$$\nS _ {1} = S _ {\\triangle O G H} = \\frac {1}{2} | O F _ {1} | \\cdot | y _ {1} - y _ {2} | = \\frac {1}{2} | y _ {1} - y _ {2} |, S _ {2} = S _ {\\triangle O F _ {1} P} = \\frac {1}{2} | O F _ {1} | \\cdot \\frac {1}{m} = \\frac {1}{2 m},\n$$\n\n因此 $\\frac{S_1}{S_2} = m|y_1 - y_2| = \\frac{48m\\sqrt{m^2 + 1}}{8m^2 + 9} = 48\\sqrt{\\frac{m^2(m^2 + 1)}{(8m^2 + 9)^2}}$ ，令 $m^2 = t > \\frac{1}{8}$ ， $\\frac{S_1}{S_2} = 48\\sqrt{\\frac{t(t + 1)}{(8t + 9)^2}}$\n\n而 $f(t) = \\frac{t(t + 1)}{(8t + 9)^2} = \\frac{1 + \\frac{1}{t}}{(8 + \\frac{9}{t})^2}$ ，令 $1 + \\frac{1}{t} = u \\in (1,9)$ ，则 $f(t) = \\frac{u}{(9u - 1)^2} = \\frac{1}{81u + \\frac{1}{u} - 18}$ ，\n\n函数 $y = 81u + \\frac{1}{u} - 18$ 在(1,9)上单调递增， $64 < 81u + \\frac{1}{u} - 18 < \\frac{6400}{9}$ ，\n\n因此 $\\frac{9}{6400} < \\frac{t(t + 1)}{(8t + 9)^2} < \\frac{1}{64}$ , $\\frac{3}{80} < \\sqrt{\\frac{t(t + 1)}{(8t + 9)^2}} < \\frac{1}{8}$ , 则 $\\frac{9}{5} < \\frac{S_1}{S_2} < 6$ ,\n\n所以 $\\frac{S_1}{S_2}$ 的取值范围是 $(\\frac{9}{5}, 6)$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海浦东区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市浦东区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-485938fae59e",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市浦东区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y = f(x)$ 的定义域为 D. 若对任意区间 $I \\subseteq D$ ，存在正整数 k，使得 $I_k \\cap I \\neq \\varnothing$ ，则称函数 $y = f(x)$ 为“回归函数”，k 为回归指数. 其中 $I_n = \\left\\{ f^{(n)}(x) | x \\in I \\right\\}$ ， $f^{(1)}(x)=f(x),\\quad f^{(2)}(x)=f(f(x)),\\quad\\ldots\\ldots,\\quad f^{(n+1)}(x)=f\\left(f^{(n)}(x)\\right).$\n\n（1）若 $f(x) = \\frac{1}{x}$ ， $g(x) = x^2$ . 请分别判断函数 $y = f(x)$ 、 $y = g(x)$ 是否为回归指数为 2 的“回归函数”；\n\n（2）若 $f(x) = \\frac{x + 1}{1 - x}$ ， $D = \\{x \\mid x \\in \\mathbf{R}, \\text{且} x \\neq 0, x \\neq 1, x \\neq -1\\}$ . 求证：函数 $y = f(x)$ 是“回归函数”，并求满足条件的回归指数 $k$ 的最小值.\n\n(3) 若 $y = f(x)$ 是定义域为 $(0,1]$ 的函数，且 $f(x) = \\begin{cases} \\frac{x}{a}, & 0 < x \\leq a, \\\\ \\frac{x - a}{1 - a}, & a < x \\leq 1. \\end{cases}$ ，其中 $a \\in (0,1)$ .\n\n请判断函数 $y = f(x)$ 是否为“回归函数”? 若是，请写出证明过程；若不是，请说明理由.",
+  "options": [],
+  "answer": "（1） $y = f(x)$ 是回归指数为2的\"回归函数\"， $y = g(x)$ 不是回归指数为2的\"回归函数\"；\n\n（2）证明见解析，k 的最小值为 4;\n\n（3）函数 $y = f(x)$ 是 “回归函数”，证明见解析.",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）计算出 $f^{(1)}(x) = \\frac{1}{x}, f^{(2)}(x) = x$ ，从而得到 $I_2 \\cap I \\neq \\emptyset$ 即可判断 $y = f(x)$ ，再计算 $g^{(2)}(x) = x^4$ ，取 $I = [2,3]$ 即可判断；\n\n（2）计算得 $f^{(5)}(x)=f^{(1)}(x),\\cdots,f^{(k+4)}(x)=f^{(k)}(x)$ ，再取 $I=(2,3)$ ，分析得\n\n$I_{4m - 3}\\cap I = \\emptyset ,I_{4m - 2}\\cap I = \\emptyset ,I_{4m - 1}\\cap I = \\emptyset$ ，则得到 $k$ 的最小值；\n\n（3）首先求出函数 $y = f(x)$ 的值域为(0,1]，再分区间求出对应直线斜率，再设区间 $I$ 的长度为 $L, L > 0$ ，根据变换则区间长度也会变化，最后分析得总存在这样的正整数 $k$ ，使得 $I_{k} \\cap I \\neq \\emptyset$ .\n\n【小问 1 详解】\n\n由题意， $y = f(x)$ 的定义域 $D = (-\\infty, 0) \\cup (0, +\\infty)$ .\n\n$$\nf ^ {(1)} (x) = f (x) = \\frac {1}{x}, f ^ {(2)} (x) = f (f (x)) = f \\left(\\frac {1}{x}\\right) = x,\n$$\n\n故对任意区间 $I \\subseteq (-\\infty, 0) \\cup (0, +\\infty)$ ，必有 $I_{2} = I$ ，即 $I_{2} \\cap I \\neq \\varnothing$ .\n\n因此 $y = f(x)$ 是回归指数为 2 的 \"回归函数\".\n\n又 $y = g(x)$ 的定义域 $D = \\mathrm{R},g^{(2)}(x) = \\left(x^2\\right)^2 = x^4$\n\n取区间 $I = [2,3]$ ，则 $I_{2} = [16,81]$ 。显然， $I \\cap I_{2} = \\varnothing$ 。\n\n显然， $y = g(x)$ 不是回归指数为 2 的 \"回归函数\".\n\n【小问 2 详解】\n\n由题意，对任意 $x \\in D, f^{(1)}(x) = \\frac{x + 1}{1 - x}$ ， $f^{(2)}(x) = \\frac{\\frac{x + 1}{1 - x} + 1}{1 - \\frac{x + 1}{1 - x}} = \\frac{2}{-2x} = -\\frac{1}{x}$ ，\n\n$$\nf ^ {(3)} (x) = \\frac {- \\frac {1}{x} + 1}{1 - \\left(- \\frac {1}{x}\\right)} = \\frac {x - 1}{x + 1}, f ^ {(4)} (x) = \\frac {\\frac {x - 1}{x + 1} + 1}{1 - \\frac {x - 1}{x + 1}} = \\frac {2 x}{2} = x,\n$$\n\n$$\nf ^ {(5)} (x) = f ^ {(1)} (x), \\dots , f ^ {(k + 4)} (x) = f ^ {(k)} (x).\n$$\n\n显然，对任意区间 $I \\subseteq D$ ，都存在正整数 $m$ ，使得 $I_{4m} = I$ ，即 $I_{4m} \\cap I \\neq \\emptyset$\n\n若取区间 $I = (2,3)$ ，则 $I_{1} = (-3, - 2), I_{2} = \\left(\\frac{1}{3},\\frac{1}{2}\\right), I_{3} = \\left(-\\frac{1}{2}, - \\frac{1}{3}\\right)$ .\n\n$$\nI _ {4 m - 3} = I _ {1} = (- 3, - 2), I _ {4 m - 2} = I _ {2} = \\left(\\frac {1}{3}, \\frac {1}{2}\\right), I _ {4 m - 1} = I _ {3} = \\left(- \\frac {1}{2}, - \\frac {1}{3}\\right).\n$$\n\n故 $I_{4m-3} \\cap I = \\varnothing, I_{4m-2} \\cap I = \\varnothing, I_{4m-1} \\cap I = \\varnothing$ .\n\n综上，函数 $y = f(x)$ 是 \"回归函数\"，且满足条件的回归指数 k 的最小值为 4.\n\n【小问 3 详解】\n\n当 $x \\in (0, a]$ 时， $f(x) = \\frac{x}{a}, f(x) \\in (0, 1]$ .\n\n当 $x \\in (a,1]$ 时， $f(x) = \\frac{x - a}{1 - a}, f(x) \\in (0,1]$ .\n\n因此，函数 $y = f(x)$ 的值域为(0,1]，即对任意 $y \\in (0,1]$ ，总存在 $x \\in (0,1]$ 使得 $f(x) = y$ .\n\n在区间 $(0, a]$ 上，函数为 $f(x) = \\frac{x}{a}$ ，对应直线的斜率 $k = \\frac{1}{a} > 1$ 。\n\n在区间 $(a,1]$ 上， $f(x) = \\frac{x - a}{1 - a}$ ，对应直线的斜率 $k = \\frac{1}{1 - a} > 1$ 。\n\n显然，对任意区间 $I \\subseteq D$ ，作用函数 $y = f(x)$ 后，区间长度必然会变大.\n\n假设常数 $c = \\min \\left\\{\\frac{1}{a},\\frac{1}{1 - a}\\right\\}$ ，必有 $c > 1$ ，即每次变换后区间长度至少放大 $c$ 倍.\n\n设区间 I 的长度为 L, L > 0 。则经过 k 次变换后， $I_{k}$ 的长度至少为 $L \\cdot c^{k}$\n\n当 k 足够大时，必有 $L \\cdot c^{k} > 1$ 。又函数 $y = f(x)$ 的值域为 $(0,1]$ ，\n\n即 $I_{k} \\subseteq (0,1]$ ，所以 $I_{k}$ 的长度不能超过1，矛盾.\n\n实际上，由于 $y = f(x)$ 的图像是分段线性且连续的，变换过程中 $I_{k}$ 会覆盖(0,1]的每个非空开区间子集.\n\n必存在正整数 $k$ ，使得 $I_{k} \\cap I \\neq \\emptyset$\n\n否则，如果所有 $I_{k}$ 都与 I 不相交，则 $I_{k}$ 始终停留在区间 $(0,1]$ 或区间 I 中，\n\n但区间长度作用函数 $y = f(x)$ 后会变大，即 $I_{k}$ 长度的不断增长，最终必须与区间 I 相交.\n\n因此，总存在这样的正整数 $k$ ，使得 $I_{k} \\cap I \\neq \\emptyset$\n\n综上所述，函数 $y = f(x)$ 是 \"回归函数\"."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海浦东区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市浦东区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-63e96ae475c7",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市虹口区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\Gamma: \\frac{x^2}{2} + y^2 = 1$ 的左、右焦点分别为 $F_1$ 和 $F_2$ ，点 $P$ 是 $\\Gamma$ 的长轴上的动点，点 $Q$ 为 $\\Gamma$ 上的动点，且异于点 $P$ .\n\n（1）当点 P 位于椭圆 $\\Gamma$ 的左焦点，且 Q、P、 $F_{2}$ 能构成三角形时，求 $\\triangle QPF_{2}$ 的周长；\n\n（2）当点 $P$ 位于椭圆 $\\Gamma$ 的左顶点时，直线 $PQ$ 与 $y$ 轴交于点 $B\\left(0, \\frac{1}{2}\\right)$ ， $\\overrightarrow{PB} = \\lambda \\overrightarrow{BQ}$ ，求实数 $\\lambda$ 的值；\n\n（3）当点 $P$ 与椭圆 $\\Gamma$ 的左、右顶点均不重合时，记直线 $PQ$ 与椭圆 $\\Gamma$ 的另一个交点为S，过点 $P$ 作直线 $l$ 与椭圆 $\\Gamma$ 交于 $C$ 、 $D$ 两点，设 $M$ 和 $N$ 分别为弦 $QS$ 和弦 $CD$ 的中点，若 $P$ 、 $Q$ 、\n\n$M$ 、 $N$ 为四个相异的点， $\\left|\\overrightarrow{PM} +\\overrightarrow{PN}\\right| = \\left|\\overrightarrow{MN}\\right|$ ，且直线 $MN$ 恒过定点 $\\left(-\\frac{1}{3},0\\right)$ ，求点 $P$ 的坐标.",
+  "options": [],
+  "answer": "(1) $2\\sqrt{2}+2$\n\n(2) $\\frac{3}{5}$\n\n(3) $P\\left(-\\frac{1}{2},0\\right)$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据焦点三角形的周长计算公式求解出结果；\n\n（2）联立直线 $PB$ 与椭圆方程，求得 $Q$ 点坐标，然后根据纵坐标求得 $\\lambda$ 的值；\n\n（3）先判断出 $QS, CD$ 的位置关系，然后通过联立直线与椭圆方程求得中点 $M, N$ 的坐标，由此可表示出直线 $MN$ 的方程，根据直线 $MN$ 过定点可求解出结果.\n\n【小问1详解】\n\n由椭圆方程可知， $a = \\sqrt{2}, c = \\sqrt{2 - 1} = 1$\n\n所以 $\\triangle QPF_{2}$ 的周长为 $C_{\\triangle QPF_2} = |QP| + |QF_2| + |PF_2| = 2a + 2c = 2\\sqrt{2} +2$\n\n【小问 2 详解】\n\n因为 $P\\left(-\\sqrt{2},0\\right),Q\\left(0,\\frac{1}{2}\\right)$ ，所以 $k_{PQ} = \\frac{\\frac{1}{2} - 0}{0 - (-\\sqrt{2})} = \\frac{\\sqrt{2}}{4}$ ，则 $PQ:x + \\sqrt{2} = 2\\sqrt{2} y$ ，即 $PQ:x = 2\\sqrt{2} y - \\sqrt{2}$\n\n联立 $\\left\\{ \\begin{array}{l} x = 2\\sqrt{2} y - \\sqrt{2} \\\\ x^2 + 2y^2 = 2 \\end{array} \\right.$ ，可得 $10y^{2} - 8y = 0$ ，解得 $y = 0$ 或 $y = \\frac{4}{5}$ ，所以 $y_{Q} = \\frac{4}{5}$ ，\n\n因为 $\\overrightarrow{PB} = \\lambda \\overrightarrow{BQ}$ ，所以 $y_{B} - y_{P} = \\lambda (y_{Q} - y_{B})$\n\n所以 $\\lambda=\\frac{y_{Q}-y_{B}}{y_{B}-y_{P}}=\\frac{\\frac{4}{5}-\\frac{1}{2}}{\\frac{1}{2}-0}=\\frac{3}{5}$ ;\n\n【小问 3 详解】\n\n因为 $\\left|\\overrightarrow{PM}+\\overrightarrow{PN}\\right|=\\left|\\overrightarrow{MN}\\right|$ ，所以 $\\left|\\overrightarrow{PM}+\\overrightarrow{PN}\\right|=\\left|\\overrightarrow{PN}-\\overrightarrow{PM}\\right|$ ,\n\n所以 $\\overrightarrow{PM}^{2} + \\overrightarrow{PN}^{2} + 2\\overrightarrow{PM} \\cdot \\overrightarrow{PN} = \\overrightarrow{PM}^{2} + \\overrightarrow{PN}^{2} - 2\\overrightarrow{PM} \\cdot \\overrightarrow{PN}$ ,\n\n所以 $\\overrightarrow{PM} \\cdot \\overrightarrow{PN} = 0$ ，所以 $PM \\perp PN$ ，所以 $PQ \\perp CD$ ;\n\n当 PQ, CD 中有一条直线斜率不存在时，此时一定有一条弦的中点和 P 点重合，故不符合条件；\n\n当 P 为坐标原点时，此时 M, N 均与 P 点重合，故不符合条件；\n\n由上可知， $PQ, CD$ 的斜率都存在，设 $P(m,0)\\left(m\\in\\left[-\\sqrt{2},0\\right)\\cup\\left(0,\\sqrt{2}\\right]\\right)$\n\n$$\nP Q: y = k (x - m), C D: y = - \\frac {1}{k} (x - m),\n$$\n\n联立 $\\left\\{\\begin{aligned}y&=k(x-m)\\\\ x^{2}&+2y^{2}=2\\end{aligned}\\right.$ ，可得 $\\left(1+2k^{2}\\right)x^{2}-4k^{2}mx+2k^{2}m^{2}-2=0$ ，\n\n所以 $x_{Q} + x_{S} = \\frac{4k^{2}m}{1 + 2k^{2}}$ ，所以 $\\frac{x_Q + x_S}{2} = \\frac{2k^2m}{1 + 2k^2}$ ，所以$\\frac{y_Q + y_S}{2} = k \\cdot \\left( \\frac{2k^2m}{1 + 2k^2} - m \\right) = \\frac{-km}{1 + 2k^2}$ ，所以 $M\\left( \\frac{2k^2m}{1 + 2k^2}, \\frac{-km}{1 + 2k^2} \\right)$ ，\n同理可得 $N\\left( \\frac{2\\left(-\\frac{1}{k}\\right)^2m}{1 + 2\\left(-\\frac{1}{k}\\right)^2}, \\frac{-\\left(-\\frac{1}{k}\\right)m}{1 + 2\\left(-\\frac{1}{k}\\right)^2} \\right)$ ，即 $N\\left( \\frac{2m}{k^2 + 2}, \\frac{km}{k^2 + 2} \\right)$ ，\n所以 $k_{MN} = \\frac{\\frac{km}{k^2 + 2} - \\frac{-km}{1 + 2k^2}}{\\frac{2m}{k^2 + 2} - \\frac{2k^2m}{1 + 2k^2}} = \\frac{3k}{2(1 - k^2)}$ ，所以 $MN: y - \\left( -\\frac{mk}{1 + 2k^2} \\right) = \\frac{3k}{2(1 - k^2)} \\left( x - \\frac{2k^2m}{1 + 2k^2} \\right)$ ，\n令 $y = 0$ ，解得 $x = \\frac{mk}{1 + 2k^2} \\cdot \\frac{2(1 - k^2)}{3k} + \\frac{2k^2m}{1 + 2k^2} = \\frac{2m + 4mk^2}{3(1 + 2k^2)} = \\frac{2m}{3}$ ，\n因为直线 $MN$ 恒过定点 $\\left(-\\frac{1}{3}, 0\\right)$ ，所以 $\\frac{2m}{3} = -\\frac{1}{3}$ ，所以 $m = -\\frac{1}{2}$ ，\n所以 $P\\left(-\\frac{1}{2}, 0\\right)$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海虹口区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市虹口区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-b68e4bf2143c",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市虹口区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y = f(x)$ 的定义域为 $D$ （ $D \\subseteq \\mathbf{R}$ ），记 $g(x) = f(x + a) - f(x)$ ，其中 $a \\in D$ ，且 $x + a \\in D$ .\n\n（1）当 $D = \\mathbf{R}$ ， $f(x) = x^{2}$ ， $a = 1$ ，求函数 $y = g(x)$ 的零点；\n\n（2）当 $D = \\left[-1, + \\infty\\right)$ ， $f(x) = x^3 -3x$ ，若恒有 $g(x) > 0$ ，求实数 $a$ 的取值范围；\n\n(3) 当 $D = \\mathbf{Q}$ , 求证: “对于任意的正有理数 $a$ , 函数 $y = g(x)$ 在 $D$ 上均是严格增函数”的充要条件是“任取 $D$ 中两个不相同的元素 $x_{1}$ 和 $x_{2}$ , 均有\n\n$$\n\nf \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) <   \\frac {1}{2} \\left(f \\left(x _ {1}\\right) + f \\left(x _ {2}\\right)\\right),\n\n$$",
+  "options": [],
+  "answer": "(1) $-\\frac{1}{2}$\n\n(2) $(3, +\\infty)$\n\n（3）证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）求出 $g(x)$ ，令 $g(x)=0$ 解方程即可得到答案；\n\n(2) 求出 $g(x)$ 并根据题意化简得到 $3x^{2} + 3ax + a^{2} - 3 > 0$ ，令 $h(x) = 3x^{2} + 3ax + a^{2} - 3$ ，\n根据题意得到 $h(-1)=a^{2}-3a>0$ ，解得 a>3，再结合二次函数图象即可求得答案；\n\n（3）利用充要条件的定义，结合函数严格递增的概念进行证明.\n\n【小问 1 详解】\n\n当 $D = \\mathbf{R}$ ， $f(x) = x^2$ ， $a = 1$ 时， $g(x) = f(x + 1) - f(x) = (x + 1)^2 -x^2 = 2x + 1$ ，令 $g(x) = 0$ ，解得 $x = -\\frac{1}{2}$ 所以函数 $y = g(x)$ 的零点为 $-\\frac{1}{2}$\n\n【小问 2 详解】\n\n$$\ng (x) = (x + a) ^ {3} - 3 (x + a) - x ^ {3} + 3 x = 3 a x ^ {2} + 3 a ^ {2} x + a ^ {3} - 3 a > 0, x \\geq - 1,\n$$\n\n若 $a \\leq 0$ ，当 a < 0 时 $g(x)$ 的二次项系数为负导致当 $x \\to +\\infty$ 时， $g(x) \\to -\\infty$ ，\n\n$$\ng (x) > 0\n$$\n\n$$\na > 0\n$$\n\n所以 $3x^{2} + 3ax + a^{2} - 3 > 0$ ，设 $h(x) = 3x^{2} + 3ax + a^{2} - 3$\n\n则 $h(-1) = a^2 - 3a > 0$ ，解得 $a > 3$ 或 $a < 0$ （舍去），即 $a > 3$ ，\n\n此时 $-\\frac{a}{2} < -\\frac{3}{2} < -1$ ，所以 $h(x) = 3x^{2} + 3ax + a^{2} - 3$ 在 $[-1, +\\infty)$ 上单调递增，\n\n所以 $x \\in [-1, +\\infty)$ ， $h(x) \\geq h(-1) > 0$\n\n所以实数 a 的取值范围为 $(3, +\\infty)$ .\n\n【小问 3 详解】\n\n必要性：对于 $x_{1} < x_{2}$ ，取 $a = \\frac{x_2 - x_1}{2}$\n\n因为函数 $y = g(x)$ 在 $D$ 上是严格增函数且 $x_{1} < \\frac{x_{1} + x_{2}}{2}$ ，所以 $g(x_{1}) < g\\left(\\frac{x_{1} + x_{2}}{2}\\right)$ ，\n\n即 $f(x_{1}+a)-f(x_{1})<f\\left(\\frac{x_{1}+x_{2}}{2}+a\\right)-f\\left(\\frac{x_{1}+x_{2}}{2}\\right)$ ,\n\n即 $f\\left(\\frac{x_1 + x_2}{2}\\right) - f(x_1) <   f(x_2) - f\\left(\\frac{x_1 + x_2}{2}\\right),$\n\n所以 $f\\left(\\frac{x_1 + x_2}{2}\\right) < \\frac{1}{2}\\left[f(x_1) + f(x_2)\\right]$ .\n\n充分性： $\\forall x_{1}\\in \\mathbf{Q}$ ， $\\forall a\\in \\mathbf{Q}$ 且 $a > 0$\n\n因为 $f\\left(\\frac{x_1 + (x_1 + 2a)}{2}\\right) < \\frac{1}{2}\\left[f(x_1) + f(x_1 + 2a)\\right]$ ,\n\n所以 $f(x_{1} + 2a) - f(x_{1} + a) > f(x_{1} + a) - f(x_{1})$\n\n即 $g(x_{1} + a) > g(x_{1})$ ，又 $x_{1} + a > x_{1}$\n\n所以函数 $y = g(x)$ 在 $D$ 上是严格增函数."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海虹口区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市虹口区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-858923f3c7ac",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市金山区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "现给出“U函数”的定义与性质。\n\n定义：若函数 $y=f(x)$ 在区间 $D$ 上连续，且对于区间 $D$ 内任意两数 $x_1,x_2$，如果都有 $f\\left(\\frac{x_1+x_2}{2}\\right)\\leq\\frac{f(x_1)+f(x_2)}{2}$ 成立，则称函数 $y=f(x)$ 为区间 $D$ 上的“U函数”；\n\n性质：若函数 $y=f(x)$ 为区间 $D$ 上的“U函数”，则对于任意 $x_1,x_2,\\ldots,x_n\\in D$ 和满足 $\\lambda_1+\\lambda_2+\\cdots+\\lambda_n=1$ 的正数 $\\lambda_1,\\lambda_2,\\ldots,\\lambda_n$，有\n\n$$f\\left[\\sum_{i=1}^{n}(\\lambda_i x_i)\\right]\\leq\\sum_{i=1}^{n}[\\lambda_i f(x_i)]\\quad(n\\geq2,\\ n\\in\\mathbb N)$$\n\n成立。\n\n（1）判断下列两个函数是否为其定义域上的“U函数”（不需要说明理由）：\n\n① $y=\\sin x,\\ x\\in(0,\\frac{\\pi}{2})$；② $y=x^2+2x$。\n\n（2）若函数 $y=x-\\frac ax$ 为区间 $(0,+\\infty)$ 上的“U函数”，求实数 $a$ 的取值范围；\n\n（3）若 $g_i(x)=\\begin{cases}1-|x-1|,&0\\leq x<2,\\\\a_i\\cdot g_i(x-2),&x\\geq2,\\end{cases}$（$1\\leq i\\leq2025$ 且 $i\\in\\mathbb N$），记 $S_i$ 为函数 $y=g_i(x)$ 的图像与 $x$ 轴所围成的图形面积，当 $a_i>0$ 且 $\\sum_{i=1}^{2025}a_i=1$ 时，求 $\\sum_{i=1}^{2025}S_i$ 的最小值。",
+  "options": [],
+  "answer": "（1）①不是；②是；\n\n(2) $a \\leq 0$ ;\n\n(3) $\\frac{2025^{2}}{2024}$ .",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）设 $f(x) = \\sin x, x \\in \\left(0, \\frac{\\pi}{2}\\right), s(x) = x^2 + 2x$ ，由“ $U$ 函数”定义，比较 $f\\left(\\frac{x_1 + x_2}{2}\\right) - \\frac{f(x_1) + f(x_2)}{2}$ 以及 $\\frac{s(x_1) + s(x_2)}{2} - s\\left(\\frac{x_1 + x_2}{2}\\right)$ 与 0 的大小关系，可完成判断；\n\n（2）设 $t(x) = x - \\frac{a}{x}, x \\in (0, +\\infty)$ ，由题可得 $\\frac{t(x_1) + t(x_2)}{2} - t\\left(\\frac{x_1 + x_2}{2}\\right) \\geq 0$ ，据此可得答案；\n\n（3）由题可得 $2n - 2 \\leq x \\leq 2n - 1, n \\in \\mathbb{N}^*$ ， $g_i(x) = a_i^{n-1}(x - 2n + 2)$ ， $2n - 1 < x < 2n, n \\in \\mathbb{N}^*$ ， $g_i(x) = a_i^{n-1}(2n - x)$ ，据此可得 $g_i(x)$ 大致图像以及\n\n$S_{i}=\\frac{1}{1-a_{i}}$ ，设 $h(x)=\\frac{1}{1-x}$ ， $x\\in(0,1)$ ，由题可得 $h(x)=\\frac{1}{1-x}$ 为区间 $(0,1)$ 上的 “U 函数”。然后由题干提供信息结合取 $\\lambda_{1}=\\lambda_{2}=\\cdots=\\lambda_{2025}=\\frac{1}{2025}$ 可得答案。\n\n【小问 1 详解】\n\n设 $f(x) = \\sin x, x \\in \\left(0, \\frac{\\pi}{2}\\right)$ ，取 $x_{1}, x_{2} \\in \\left(0, \\frac{\\pi}{2}\\right)$ 则 $f\\left(\\frac{x_{1} + x_{2}}{2}\\right) = \\sin \\frac{x_{1} + x_{2}}{2}$ ， $\\frac{f(x_{1}) + f(x_{2})}{2} = \\frac{1}{2} (\\sin x_{1} + \\sin x_{2}) = \\frac{1}{2} \\times 2 \\sin \\frac{x_{1} + x_{2}}{2} \\cos \\frac{x_{1} - x_{2}}{2} = \\sin \\frac{x_{1} + x_{2}}{2} \\cos \\frac{x_{1} - x_{2}}{2}$\n\n$$\nf \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) - \\frac {f (x _ {1}) + f (x _ {2})}{2} = \\sin \\frac {x _ {1} + x _ {2}}{2} \\left(1 - \\cos \\frac {x _ {1} - x _ {2}}{2}\\right)\n$$\n\n因 $x_{1}, x_{2} \\in \\left(0, \\frac{\\pi}{2}\\right)$ ，则 $\\frac{x_{1} + x_{2}}{2} \\in \\left(0, \\frac{\\pi}{2}\\right), \\frac{x_{1} - x_{2}}{2} \\in \\left(-\\frac{\\pi}{4}, \\frac{\\pi}{4}\\right)$ ，\n\n从而 $\\sin \\frac{x_1 + x_2}{2} > 0$ ， $\\cos \\frac{x_1 - x_2}{2} \\in \\left(\\frac{\\sqrt{2}}{2}, 1\\right]$ ，则 $\\sin \\frac{x_1 + x_2}{2} \\left(1 - \\cos \\frac{x_1 - x_2}{2}\\right) \\geq 0$ ，\n\n即 $f\\left(\\frac{x_1 + x_2}{2}\\right) \\geq \\frac{f(x_1) + f(x_2)}{2}$ ，当且仅当 $x_1 = x_2$ 时取等号，\n\n则 $y = \\sin x, \\quad x \\in \\left(0, \\frac{\\pi}{2}\\right)$ 不是定义域上的 “U 函数”；\n\n设 $s(x) = x^2 + 2x$ ， $x_1, x_2 \\in \\mathbb{R}$ ，\n\n$$\ns \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) = \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) ^ {2} + x _ {1} + x _ {2}, \\quad \\frac {s (x _ {1}) + s (x _ {2})}{2} = \\frac {x _ {1} ^ {2} + x _ {2} ^ {2}}{2} + x _ {1} + x _ {2},\n$$\n\n$$\n\\frac {s \\left(x _ {1}\\right) + s \\left(x _ {2}\\right)}{2} - s \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) = \\frac {x _ {1} ^ {2} + x _ {2} ^ {2}}{2} - \\frac {x _ {1} ^ {2} + x _ {2} ^ {2} + 2 x _ {1} x _ {2}}{4} = \\frac {\\left(x _ {1} - x _ {2}\\right) ^ {2}}{4} \\geq 0,\n$$\n\n当且仅当 $x_{1} = x_{2}$ 时取等号，则 $y = x^{2} + 2x$ 是定义域上的“ $U$ 函数”；\n\n【小问 2 详解】\n\n设 $t(x) = x - \\frac{a}{x}$ ， $x \\in (0, +\\infty)$ ，因 $y = x - \\frac{a}{x}$ 是 $(0, +\\infty)$ 上的“ $U$ 函数”，\n\n$$\n\\forall x _ {1}, x _ {2} \\in (0,+\\infty), \\frac {t \\left(x _ {1}\\right) + t \\left(x _ {2}\\right)}{2} - t \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) \\geq 0 \\Rightarrow a \\left(\\frac {2}{x _ {1} + x _ {2}} - \\frac {x _ {1} + x _ {2}}{2 x _ {1} x _ {2}}\\right) \\geq 0,\n$$\n\n注意到 $\\frac{2}{x_1 + x_2} -\\frac{x_1 + x_2}{2x_1x_2} = \\frac{4x_1x_2 - (x_1 + x_2)^2}{2x_1x_2(x_1 + x_2)} = \\frac{-(x_1 - x_2)^2}{2x_1x_2(x_1 + x_2)}\\leq 0$ ，则 $a\\leq 0$\n\n【小问 3 详解】\n\n由题可得 $g_{i}(x)=\\left\\{\\begin{aligned}x,0&\\leq x\\leq1\\\\ 2-x,1&<x<2\\end{aligned}\\right.$\n\n当 $2 \\leq x \\leq 3$ 时， $0 \\leq x - 2 \\leq 1$ ，则 $g_{i}(x) = a_{i} g_{i}(x - 2) = a_{i}(x - 2)$ ；\n\n当 $3 < x < 4$ ， $1 < x - 2 < 2$ ，则 $g_{i}(x) = a_{i}g(x - 2) = a_{i}[2 - (x - 2)] = a_{i}(4 - x)$\n\n当 $4 \\leq x \\leq 5$ 时， $2 \\leq x - 2 \\leq 3$ ，则 $g_{i}(x) = a_{i} g_{i}(x - 2) = a_{i}^{2}(x - 4)$ ;\n\n当 $5 < x < 6$ ， $3 < x - 2 < 4$ ，则 $g_{i}(x) = a_{i}g(x - 2) = a_{i}^{2}[4 - (x - 2)] = a_{i}^{2}(6 - x)$\n\n依次类推可得： $2n-2\\leq x\\leq2n-1,\\quad n\\in\\mathbb{N}^{*},\\quad g_{i}(x)=a_{i}^{n-1}(x-2n+2)$\n\n$2n - 1 < x < 2n, n \\in \\mathbf{N}^{*}, g_{i}(x) = a_{i}^{n - 1}(2n - x).$\n\n据此可得 $g_{i}(x)$ 大致图像如下：\n\n$$\nS _ {i} = \\frac {1}{2} \\times 2 \\times \\left(1 + a _ {i} + a _ {i} ^ {2} + \\dots + a _ {i} ^ {n} + \\dots\\right) = \\lim _ {n \\rightarrow + \\infty} \\frac {1 - a _ {i} ^ {n}}{1 - a _ {i}} = \\frac {1}{1 - a _ {i}},\n$$\n\n则 $\\sum_{i=1}^{2025} S_i = \\sum_{i=1}^{2025} \\frac{1}{1 - a_i}$ .\n\n设 $h(x) = \\frac{1}{1 - x}, x \\in (0,1)$ ，则 $\\sum_{i=1}^{2025} S_i = \\sum_{i=1}^{2025} h(a_i)$\n\n取 $\\forall x_{1},\\quad x_{2}\\in(0,1)$ ,\n\n$$\n\\frac {h \\left(x _ {1}\\right) + h \\left(x _ {2}\\right)}{2} - h \\left(\\frac {x _ {1} + x _ {2}}{2}\\right) = \\frac {2 - \\left(x _ {1} + x _ {2}\\right)}{2 \\left(1 - x _ {1}\\right) \\left(1 - x _ {2}\\right)} - \\frac {2}{2 - \\left(x _ {1} + x _ {2}\\right)}\n$$\n\n$$\n= \\frac {\\left[ 2 - \\left(x _ {1} + x _ {2}\\right) \\right] ^ {2} - 4 \\left(1 - x _ {1}\\right) \\left(1 - x _ {2}\\right)}{2 \\left(1 - x _ {1}\\right) \\left(1 - x _ {2}\\right) \\left[ 2 - \\left(x _ {1} + x _ {2}\\right) \\right]} = \\frac {\\left(x _ {1} - x _ {2}\\right) ^ {2}}{2 \\left(1 - x _ {1}\\right) \\left(1 - x _ {2}\\right) \\left[ 2 - \\left(x _ {1} + x _ {2}\\right) \\right]}\n$$\n\n因 $x_{1}, x_{2} \\in (0,1)$ ，则 $1 - x_{1} > 0$ ， $1 - x_{2} > 0$ ， $2 - (x_{1} + x_{2}) > 0$ ，\n\n$2(1-x_{1})(1-x_{2})\\left[2-(x_{1}+x_{2})\\right]>0$ ，从而 $\\frac{h(x_{1})+h(x_{2})}{2}\\geq h\\left(\\frac{x_{1}+x_{2}}{2}\\right)$ ,\n\n即 $h(x)=\\frac{1}{1-x}$ 为区间 $(0,1)$ 上的 “U 函数”.\n\n由题干提供信息可得：取 $\\lambda_{1}=\\lambda_{2}=\\cdots=\\lambda_{2025}=\\frac{1}{2025}$\n\n$$\n\\frac {1}{2 0 2 5} \\sum_ {i = 1} ^ {2 0 2 5} h \\left(a _ {i}\\right) \\geq h \\left(\\frac {1}{2 0 2 5} \\sum_ {i = 1} ^ {2 0 2 5} a _ {i}\\right) \\Rightarrow\n$$\n\n$$\n\\sum_ {i = 1} ^ {2 0 2 5} S _ {i} = \\sum_ {i = 1} ^ {2 0 2 5} h \\left(a _ {i}\\right) \\geq 2 0 2 5 \\times h \\left(\\frac {1}{2 0 2 5}\\right) = 2 0 2 5 \\times \\frac {1}{1 - \\frac {1}{2 0 2 5}} = \\frac {2 0 2 5 ^ {2}}{2 0 2 4}\n$$\n\n当且仅当 $a_1=a_2=\\cdots=a_{2025}=\\frac1{2025}$ 时取等。\n\n回源核对说明：题面已对照本地整理版PDF第6页核实；源解析按正确条件整理，非完整独立数学终审。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海金山区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市金山区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-12209e68c796",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市长宁区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知抛物线 $\\Gamma: y^{2} = 4x$ 的焦点为 F，经过点 F 的直线 l 与抛物线 $\\Gamma$ 交于 A、B 两点.\n\n（1）设 $|AF|=5$ ，求点A的横坐标；\n\n（2）设 $O$ 为坐标原点，线段 $AB$ 中点的纵坐标为 $\\frac{3}{2}$ ，求 $\\triangle OAB$ 的面积；\n\n（3）设线段 $AB$ 的垂直平分线与抛物线 $\\Gamma$ 交于点 $M$ 、 $N$ ，若以线段 $MN$ 为直径的圆经过点 $A$ 、 $B$ ，求直线 $l$ 的方程.",
+  "options": [],
+  "answer": "(1) 4\n\n(2) $\\frac{5}{2}$\n\n(3) $x = \\pm y + 1$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据抛物线的定义及 $\\left|AF\\right|=5$ ，求出 $x_{1}=4$ ；\n\n（2）设 $A(x_{1},y_{1}),B(x_{2},y_{2})$ ，设直线 $l$ 的直线方程为 $x = my + 1$ ，与抛物线方程联立，根据韦达定理得到 $y_{1} + y_{2} = 4m$ ， $y_{1}y_{2} = -4$ ，再根据中点的纵坐标为 $\\frac{3}{2}$ ，可解得结果；\n\n（2）设 $MN:y - 2m = -m(x - 2m^2 -1)$ ， $M(x_{3},y_{3}),N(x_{4},y_{4})$ ，求出\n\n$y_{3}+y_{4}=-\\frac{4}{m}\\ y_{3}y_{4}=-8m^{2}-12$ ，利用 $\\overrightarrow{AN}\\cdot\\overrightarrow{AM}=0$ 可得结果.\n\n【小问 1 详解】\n\n由抛物线方程知： $F(1,0)$ ，设 $A(x_{1},y_{1})$ ，\n\n由 $\\left|AF\\right|=5$ 得： $x_{1}+1=5,\\therefore x_{1}=4$ .\n\n【小问 2 详解】\n\n由题意知：直线 l 斜率不为零，可设 $l: x = my + 1$ ， $A(x_{1}, y_{1}), B(x_{2}, y_{2})$ ，\n\n由 $\\left\\{\\begin{aligned}y^{2}&=4x\\\\ x&=my+1\\end{aligned}\\right.$ 得： $y^{2}-4my-4=0$ ，则 $\\Delta=16m^{2}+16>0$ ，\n\n$$\n\\therefore y _ {1} + y _ {2} = 4 m, \\quad y _ {1} y _ {2} = - 4\n$$\n\n$\\because F(1,0)$ ，又因为 $A,B$ 中点的纵坐标为 $\\frac{3}{2}$ ，所以 $y_{1} + y_{2} = 4m = 3$\n\n所以 $\\triangle OAB$ 的面积为 $\\frac{1}{2} |OF| \\times |y_1 - y_2| = \\frac{1}{2} \\times 1 \\times \\sqrt{3^2 - 4 \\times (-4)} = \\frac{1}{2} \\times 5 = \\frac{5}{2}$ ;\n\n【小问 3 详解】\n\n由题意知：直线 l 斜率不为零，可设 $l: x = my + 1$ ， $A(x_{1}, y_{1}), B(x_{2}, y_{2})$ ，\n\n由 $\\left\\{ \\begin{array}{l} y^{2} = 4x \\\\ x = my + 1 \\end{array} \\right.$ 得： $y^{2} - 4my - 4 = 0$ ，则 $\\Delta = 16m^2 + 16 > 0$\n\n$\\therefore y_{1} + y_{2} = 4m, y_{1}y_{2} = -4$ ，所以 $AB$ 中点为 $(2m^{2} + 1,2m)$\n\n因为线段 $AB$ 的垂直平分线与抛物线 $\\Gamma$ 交于点 $M$ 、 $N$ ，设 $MN:y - 2m = -m(x - 2m^2 -1),M(x_3,y_3),N(x_4,y_4)$ 联立 $\\left\\{ \\begin{array}{l}y - 2m = -m(x - 2m^2 -1)\\\\ y^2 = 4x \\end{array} \\right.$ 可得 $y^{2} + \\frac{4}{m} y - 8m^{2} - 12 = 0$ ，由韦达定理可得 $y_{3} + y_{4} = -\\frac{4}{m},y_{3}y_{4} = -8m^{2} - 12,$ 若以线段MN为直径的圆经过点A、B， $\\overrightarrow{AM} = (x_3 - x_1,y_3 - y_1),\\overrightarrow{AN} = (x_4 - x_1,y_4 - y_1)$ $\\therefore \\overrightarrow{AM}\\cdot \\overrightarrow{AN} = (x_3 - x_1)(x_4 - x_1) + (y_3 - y_1)(y_4 - y_1)$ $= \\frac{(y_3 - y_1)(y_4 - y_1)}{16}\\times [(y_3 + y_1)(y_4 + y_1) + 16] = 0,\\quad y_1,y_2$ 不相等， $y_{3},y_{4}$ 不相等，所以 $y_{3}y_{4} + y_{1}(y_{3} + y_{4}) + y_{1}^{2} + 16 = 0$ ，同理 $y_{3}y_{4} + y_{2}(y_{3} + y_{4}) + y_{2}^{2} + 16 = 0$ 可得 $(y_{1} - y_{2})(y_{3} + y_{4}) + y_{1}^{2} - y_{2}^{2} = (y_{1} - y_{2})(y_{3} + y_{4} + y_{1} + y_{2}) = 0,\\quad y_{1},y_{2}$ 不相等，所以 $(y_{1} + y_{2}) + (y_{3} + y_{4}) = 4m - \\frac{4}{m} = 0$ 即 $m^2 = 1$ ，解得 $m = \\pm 1$\n\n所以直线 l 的方程为 $x = \\pm y + 1$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海长宁区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市长宁区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-ffe882a9b68b",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市长宁区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知 $a \\in \\mathbb{R}$ , $f(x) = 2x - \\ln x + a$ .\n\n（1）求函数 $y = f(x)$ 的驻点；\n\n（2）设 $g(x) = \\begin{cases} f(x), & x > 0 \\\\ g(x + 1), & x < 0 \\end{cases}$ ，若关于 $x$ 的方程 $g(x) + g(-x) = 0$ 在区间 $(-1, 0)$ 内有解，求 $a$ 的取值范围：\n\n（3）定义 $\\operatorname{sgn}(x) = \\begin{cases} 1, & x > 0 \\\\ 0, & x = 0 \\\\ -1, & x < 0 \\end{cases}$ ，设\n\n$h(x)=2x-\\left(2x-f(x)\\right)\\mathrm{sgn}\\left(2x-f(x)\\right),\\quad h(x_{0})=\\frac{t}{a}$ ，若存在实数a，使得 $\\left\\{x\\mid h(x)\\geq\\frac{t}{a}\\right\\}\\neq\\left[x_{0},+\\infty\\right)$ ，求实数t的最小值.",
+  "options": [],
+  "answer": "（1） $x=\\frac{1}{2}$\n\n(2) $a \\leq -1 - \\ln 2$\n\n(3) $-\\frac{2}{e}$",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）确定函数定义域，根据驻点定义求解即可；\n\n（2）先根据函数推出 $g(x) + g(-x) = 2 + 2a - \\ln (x + 1) - \\ln (-x)$ ，再根据参变分离确定参数范围即可；\n\n（3）根据题意可得 $h(x) = \\left\\{ \\begin{array}{l} 2x - \\ln x + a, x > \\mathrm{e}^a \\\\ 2x + \\ln x - a, 0 < x \\leq \\mathrm{e}^a \\end{array} \\right.$ ，再由题意可得 $\\frac{t}{a} \\leq h(\\mathrm{e}^a) = 2\\mathrm{e}^a$ ，则 $t \\geq 2a\\mathrm{e}^a$ ，令 $\\varphi(a) = 2a\\mathrm{e}^a$ ，求导，利用导数求函数 $\\varphi(a)$ 最值即可.\n\n【小问 1 详解】\n\n函数 $f(x)$ 定义域为 $(0, +\\infty)$ ， $f'(x) = 2 - \\frac{1}{x}$ ，\n\n令 $f'(x)=2-\\frac{1}{x}=0$ ，解得 $x=\\frac{1}{2}$ ，\n\n所以函数 $y = f(x)$ 的驻点为 $x = \\frac{1}{2}$ ;\n\n【小问 2 详解】\n\n$$\n\\because x \\in (- 1, 0), \\therefore - x \\in (0, 1), x + 1 \\in (0, 1),\n$$\n\n则 $g(x) = g(x + 1) = f(x + 1) = 2(x + 1) - \\ln (x + 1) + a$\n\n$$\ng (- x) = f (- x) = - 2 x - \\ln (- x) + a,\n$$\n\n$$\n\\therefore g (x) + g (- x) = 2 + 2 a - \\ln (x + 1) - \\ln (- x),\n$$\n\n又关于 $x$ 的方程 $g(x) + g(-x) = 0$ 在区间 $(-1,0)$ 内有解，\n\n所以 $2 + 2a - \\ln (x + 1) - \\ln (-x) = 0$ 在区间 $(-1,0)$ 内有解，\n\n即 $2 + 2a = \\ln(x + 1) + \\ln(-x) = \\ln(-x^{2} - x)$ ,\n\n$$\n\\because x \\in (- 1, 0), \\therefore - x ^ {2} - x = - \\left(x + \\frac {1}{2}\\right) ^ {2} + \\frac {1}{4} \\in \\left(0, \\frac {1}{4} \\right],\n$$\n\n$$\n\\therefore \\ln (- x ^ {2} - x) \\in (- \\infty , - 2 \\ln 2 ],\n$$\n\n即 $2 + 2a \\leq -2\\ln 2$\n\n解得 $a \\leq -1 - \\ln 2$ ；\n\n【小问 3 详解】\n\n由题意可得 $2x - f(x) = \\ln x - a$ ,\n\n$$\nh (x) = \\left\\{ \\begin{array}{l} 2 x - (\\ln x - a), \\ln x - a > 0 \\\\ 2 x, \\ln x - a = 0, \\\\ 2 x + \\ln x - a, \\ln x - a <   0 \\end{array} \\right.\n$$\n\n即 $h(x)=\\left\\{\\begin{aligned}&2x-\\ln x+a,x>\\mathrm{e}^{a}\\\\ &2x+\\ln x-a,0<x\\leq\\mathrm{e}^{a}\\end{aligned}\\right.$\n\n又∵ $y=2x+\\ln x-a$ 是增函数，\n\n由（1）知 $y = 2x - \\ln x + a$ 在 $\\left(0, \\frac{1}{2}\\right)$ 单调递减，在 $\\left(\\frac{1}{2}, +\\infty\\right)$ 单调递增，\n\n又∵ $h(x_{0})=\\frac{t}{a}$ ，且存在实数a，使得 $\\left\\{x\\mid h(x)\\geq\\frac{t}{a}\\right\\}\\neq\\left[x_{0},+\\infty\\right)$ ，\n\n所以 $h(x)$ 不单调， $\\therefore \\mathrm{e}^a <  \\frac{1}{2}$ ，解得 $a <   \\ln \\frac{1}{2} = -\\ln 2$\n\n即 $h(x)$ 在 $\\left(0, \\mathrm{e}^a\\right)$ 单调递增，在 $\\left(\\mathrm{e}^a, \\frac{1}{2}\\right)$ 单调递减，在 $\\left(\\frac{1}{2}, +\\infty\\right)$ 单调递增，\n\n$\\therefore \\frac{t}{a} \\leq h\\left(\\mathrm{e}^{a}\\right) = 2\\mathrm{e}^{a}$ ，又 $a < -\\ln 2$\n\n$\\therefore t \\geq 2a\\mathrm{e}^{a}$\n\n令 $\\varphi(a)=2a\\mathrm{e}^{a}$ ， $\\varphi'(a)=2\\mathrm{e}^{a}(a+1)$\n\n当 $a < -1$ 时， $\\varphi'(a) < 0$ ， $\\varphi(a)$ 单调递减；\n\n当 $a > -1$ 时， $\\varphi^{\\prime}(a) > 0$ ， $\\varphi (a)$ 单调递增；\n\n$$\n\\therefore \\varphi (a) _ {\\min} = \\varphi (- 1) = - \\frac {2}{\\mathrm{e}}\n$$\n\n故 $t \\geq -\\frac{2}{e}$ ,\n\n即实数 $t$ 的最小值为 $-\\frac{2}{\\mathrm{e}}$\n\n读题说明：题中的分式 $t/a$ 要求 $a\\neq0$，按此隐含限制阅读。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海长宁区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市长宁区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-a5a666f18aaa",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市闵行区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $\\Gamma:x^2-y^2=1$，直线 $l$ 过点 $M(m,0)$，$m\\in\\mathbb R$，且与 $\\Gamma$ 的右支交于 $P,Q$ 两点，与 $\\Gamma$ 的两条渐近线分别交于 $A,B$ 两点，其中 $A,P$ 在第一象限，$B,Q$ 在第四象限。\n\n（1）求 $\\Gamma$ 的两条渐近线的夹角；\n\n（2）若 $M$ 为 $\\Gamma$ 的右焦点，求 $\\triangle OAB$ 的面积的最小值；\n\n（3）若 $|AP|=|PQ|=|QB|$，求 $m$ 的取值范围。",
+  "options": [],
+  "answer": "（1）$\\frac\\pi2$；（2）$2$；（3）$(1,\\frac{3\\sqrt2}{4}]$。\n\n【解析·参考原解整理】\n\n（1）两条渐近线为 $y=\\pm x$，夹角为 $\\frac\\pi2$。\n\n（2）设 $l:x=ty+\\sqrt2$，由 $A,B$ 在第一、第四象限得 $-1<t<1$，两点横坐标分别为 $\\frac{\\sqrt2}{1-t},\\frac{\\sqrt2}{1+t}$。故 $S_{OAB}=\\frac2{1-t^2}\\ge2$，当 $t=0$ 时取等，满足题意。\n\n（3）设 $l:x=ty+m$。由 $A,B$ 分别在第一、第四象限及 $P,Q$ 在双曲线右支两侧可得 $-1<t<1$，$m>1$。设 $A,B,P,Q$ 的纵坐标依次为 $y_1,y_2,y_3,y_4$，由韦达定理，$y_1+y_2=y_3+y_4=\\frac{-2tm}{t^2-1}$，$y_1y_2=\\frac{m^2}{t^2-1}$，$y_3y_4=\\frac{m^2-1}{t^2-1}$。于是 $AB,PQ$ 中点重合；由 $|AP|=|PQ|=|QB|$ 得 $|y_1-y_2|=3|y_3-y_4|$，代入得 $t^2=1-\\frac{8m^2}{9}$。因此 $1<m\\le\\frac{3\\sqrt2}{4}$。反之该范围内可取满足上式的 $t\\in(-1,1)$，并由 $m>1$ 验证四点位置与等长条件，故所求范围为 $(1,\\frac{3\\sqrt2}{4}]$。\n\n回源核对说明：对照题面与标答PDF；解析参考原标答重新整理，非逐字转录，待独立复核。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）$\\frac\\pi2$；（2）$2$；（3）$(1,\\frac{3\\sqrt2}{4}]$。\n\n【解析·参考原解整理】\n\n（1）两条渐近线为 $y=\\pm x$，夹角为 $\\frac\\pi2$。\n\n（2）设 $l:x=ty+\\sqrt2$，由 $A,B$ 在第一、第四象限得 $-1<t<1$，两点横坐标分别为 $\\frac{\\sqrt2}{1-t},\\frac{\\sqrt2}{1+t}$。故 $S_{OAB}=\\frac2{1-t^2}\\ge2$，当 $t=0$ 时取等，满足题意。\n\n（3）设 $l:x=ty+m$。由 $A,B$ 分别在第一、第四象限及 $P,Q$ 在双曲线右支两侧可得 $-1<t<1$，$m>1$。设 $A,B,P,Q$ 的纵坐标依次为 $y_1,y_2,y_3,y_4$，由韦达定理，$y_1+y_2=y_3+y_4=\\frac{-2tm}{t^2-1}$，$y_1y_2=\\frac{m^2}{t^2-1}$，$y_3y_4=\\frac{m^2-1}{t^2-1}$。于是 $AB,PQ$ 中点重合；由 $|AP|=|PQ|=|QB|$ 得 $|y_1-y_2|=3|y_3-y_4|$，代入得 $t^2=1-\\frac{8m^2}{9}$。因此 $1<m\\le\\frac{3\\sqrt2}{4}$。反之该范围内可取满足上式的 $t\\in(-1,1)$，并由 $m>1$ 验证四点位置与等长条件，故所求范围为 $(1,\\frac{3\\sqrt2}{4}]$。\n\n回源核对说明：对照题面与标答PDF；解析参考原标答重新整理，非逐字转录，待独立复核。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海闵行区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市闵行区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-ea68ec834245",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市闵行区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y=f(x)$ 的定义域为 $\\mathbb R$，对于 $x_0\\in\\mathbb R$，若 $\\{x\\mid f(x)\\le f(x_0)\\}=(-\\infty,x_0]$，且 $\\{x\\mid f(x)\\ge f(x_0)\\}=[x_0,+\\infty)$，则称 $x_0$ 为 $y=f(x)$ 的一个“M点”，记 $M_f$ 为 $y=f(x)$ 的所有“M点”构成的集合。\n\n（1）若 $f(x)=\\begin{cases}0,&x=0,\\\\1/x,&x\\ne0,\\end{cases}$ 分别判断 $0\\in M_f$ 与 $1\\in M_f$ 是否正确；\n\n（2）证明：“$x_0\\in M_f$”的一个充要条件为“当 $x\\ne x_0$ 时，$\\frac{f(x)-f(x_0)}{x-x_0}>0$”；\n\n（3）已知 $f(x)=(a-1)|x-b|+(a+1)|x+b|$，$g(x)=ax^4+2x^3-3(b+1)x^2+6bx+2b$，其中 $a,b\\in\\mathbb R$，记 $A=\\{y\\mid y=f(x_0),x_0\\in M_f\\}\\ne\\varnothing$，$B=\\{y\\mid y=g(x_0),x_0\\in M_g\\}\\ne\\mathbb R$。若 $A\\cap B=A$，求 $a+b$ 的取值范围。",
+  "options": [],
+  "answer": "（1）$0\\in M_f$ 正确，$1\\in M_f$ 不正确；（2）证明见解析；（3）$[\\frac13,1)\\cup(1,3]$\n\n【解析·参考原解整理】\n\n（1）当 $x<0$ 时 $1/x<0$，当 $x>0$ 时 $1/x>0$，故 $0\\in M_f$。但 $x=2$ 时 $f(2)<f(1)$ 且 $2>1$，故 $1\\notin M_f$。\n\n（2）若 $x_0\\in M_f$，则 $f(x)=f(x_0)$ 只能在 $x=x_0$ 成立；由两集合条件，$x<x_0$ 时 $f(x)<f(x_0)$，$x>x_0$ 时 $f(x)>f(x_0)$，因此差商恒正。反过来若差商恒正，则左右两侧分别严格小于、大于 $f(x_0)$，故两集合等式成立，$x_0\\in M_f$。\n\n（3）若 $a>0$，则 $x\\to-\\infty$ 时 $f(x)\\to+\\infty$，不可能有M点；若 $a<0$，则 $x\\to+\\infty$ 时 $f(x)\\to-\\infty$，也不可能有M点。因此 $a=0$。当 $b\\le0$ 时函数非增，无M点；当 $b>0$ 时，$M_f\\ne\\varnothing$ 当且仅当 $a=0,b>0$，此时 $f(x)$ 在 $[-b,b]$ 间为 $2x$、两侧分别为常数 $-2b,2b$，故 $A=(-2b,2b)$。此时 $g(x)=2x^3-3(b+1)x^2+6bx+2b$，$g\\prime(x)=6(x-1)(x-b)$。当 $b=1$ 时 $g$ 严格递增，$B=\\mathbb R$，不合题意。当 $b>1$ 时 $B=(-\\infty,g(b))\\cup(g(1),+\\infty)$，由 $A\\subseteq B$ 得 $g(b)\\ge2b$，化简得 $1<b\\le3$。当 $0<b<1$ 时 $B=(-\\infty,g(1))\\cup(g(b),+\\infty)$，由 $A\\subseteq B$ 得 $g(1)\\ge2b$，化简得 $\\frac13\\le b<1$。因此 $a+b\\in[\\frac13,1)\\cup(1,3]$。\n\n回源核对说明：逐题对照该PDF题面页面视觉核对；答案转录自第7或12页，非独立数学复核。",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）$0\\in M_f$ 正确，$1\\in M_f$ 不正确；（2）证明见解析；（3）$[\\frac13,1)\\cup(1,3]$\n\n【解析·参考原解整理】\n\n（1）当 $x<0$ 时 $1/x<0$，当 $x>0$ 时 $1/x>0$，故 $0\\in M_f$。但 $x=2$ 时 $f(2)<f(1)$ 且 $2>1$，故 $1\\notin M_f$。\n\n（2）若 $x_0\\in M_f$，则 $f(x)=f(x_0)$ 只能在 $x=x_0$ 成立；由两集合条件，$x<x_0$ 时 $f(x)<f(x_0)$，$x>x_0$ 时 $f(x)>f(x_0)$，因此差商恒正。反过来若差商恒正，则左右两侧分别严格小于、大于 $f(x_0)$，故两集合等式成立，$x_0\\in M_f$。\n\n（3）若 $a>0$，则 $x\\to-\\infty$ 时 $f(x)\\to+\\infty$，不可能有M点；若 $a<0$，则 $x\\to+\\infty$ 时 $f(x)\\to-\\infty$，也不可能有M点。因此 $a=0$。当 $b\\le0$ 时函数非增，无M点；当 $b>0$ 时，$M_f\\ne\\varnothing$ 当且仅当 $a=0,b>0$，此时 $f(x)$ 在 $[-b,b]$ 间为 $2x$、两侧分别为常数 $-2b,2b$，故 $A=(-2b,2b)$。此时 $g(x)=2x^3-3(b+1)x^2+6bx+2b$，$g\\prime(x)=6(x-1)(x-b)$。当 $b=1$ 时 $g$ 严格递增，$B=\\mathbb R$，不合题意。当 $b>1$ 时 $B=(-\\infty,g(b))\\cup(g(1),+\\infty)$，由 $A\\subseteq B$ 得 $g(b)\\ge2b$，化简得 $1<b\\le3$。当 $0<b<1$ 时 $B=(-\\infty,g(1))\\cup(g(b),+\\infty)$，由 $A\\subseteq B$ 得 $g(1)\\ge2b$，化简得 $\\frac13\\le b<1$。因此 $a+b\\in[\\frac13,1)\\cup(1,3]$。\n\n回源核对说明：逐题对照该PDF题面页面视觉核对；答案转录自第7或12页，非独立数学复核。"
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海闵行区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市闵行区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-dd103bed0ef1",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市青浦区高三一模数学",
+  "number": 20,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\Gamma: \\frac{x^2}{a^2} + \\frac{y^2}{a^2 - 4} = 1 (a > 2)$ 的左、右焦点分别为 $F_1, F_2, A, B$ 为 $\\Gamma$ 上两个不同的点，记 $\\triangle ABF_1$ 的周长和面积分别为 $C$ 和 $S$ .\n\n（1）若 $\\Gamma$ 的离心率为 $\\frac{1}{2}$ ，求 $a$ 的值；\n\n（2）若满足 $\\left|AF_{1}\\right|=10$ 的点A有且仅有两个，求a的取值范围；\n\n（3）若 $a = \\sqrt{5}$ ，是否存在点 $A, B$ 使得 $C$ 和 $S$ 同时取到最大值？若存在，求出直线 $AB$ 的方程；若不存在，说明理由.",
+  "options": [],
+  "answer": "(1) $a = 4$\n\n(2) $(8,12)$\n\n（3）不存在，理由见解析.",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据离心率的定义计算；\n\n（2）根据椭圆的对称性以及 $a - 2 \\leq \\left|AF_{1}\\right| \\leq a + 2$ 即可求出；\n\n（3）根据椭圆的定义得出 $C = 4\\sqrt{5} + |AB| - \\left(|AF_2| + |BF_2|\\right)$ ，得出当 $A, B, F_2$ 三点共线时 $C$ 最大，进而设 $AB: x = my + n$ ，与椭圆方程联立，再分别令 $n = 2$ ， $n = \\sqrt{3}$ ，结合基本不等式分别求面积的最大值，再作比较即可.\n\n【小问1详解】\n\n由题意知， $b^{2}=a^{2}-4$ ，则 $c^{2}=a^{2}-b^{2}=4$ ，\n\n因 $a > 2$ ，则离心率为 $\\frac{2}{a} = \\frac{1}{2}$ ，得 $a = 4$\n\n【小问 2 详解】\n\n对于椭圆上任意一点 A，有 $a-2 \\leq \\left|AF_{1}\\right| \\leq a+2$ ，\n\n因满足 $\\left|AF_{1}\\right|=10$ 的点A有且仅有两个且椭圆为对称图形，则 $a-2<10<a+2$ ，\n\n得 $8 < a < 12$\n\n故 $a$ 的取值范围为 $(8,12)$ ；\n\n【小问 3 详解】\n\n若 $a = \\sqrt{5}$ ，则 $\\Gamma : \\frac{x^2}{5} + y^2 = 1$ ， $F_1(-2,0), F_2(2,0)$ ，\n\n由椭圆的定义可知， $\\left|AF_{1}\\right|+\\left|AF_{2}\\right|=\\left|BF_{1}\\right|+\\left|BF_{2}\\right|=2\\sqrt{5}$\n\n则 $C = \\left|AF_{1}\\right| + \\left|BF_{1}\\right| + \\left|AB\\right| = 4\\sqrt{5} +\\left|AB\\right| - \\left(\\left|AF_{2}\\right| + \\left|BF_{2}\\right|\\right)\\leq 4\\sqrt{5},$\n\n等号成立时 $A, B, F_{2}$ 三点共线，\n\n故当 $A, B, F_{2}$ 三点共线时， $C$ 取得最大值；\n\n因直线 AB 的斜率不为 0，则可设直线 $AB: x = my + n, n \\neq -2, A(x_{1}, y_{1}), B(x_{2}, y_{2})$ ,\n\n联立 $\\left\\{\\begin{aligned}x&=my+n\\\\ x^{2}&+5y^{2}=5\\end{aligned}\\right.$ ，得 $(m^{2}+5)y^{2}+2mny+n^{2}-5=0$ ，\n\n则 $\\Delta = 4m^2 n^2 - 4(m^2 + 5)(n^2 - 5) = 20(m^2 - n^2 + 5) > 0$ ，得 $m^2 - n^2 + 5 > 0$\n\n由韦达定理可知， $y_{1} + y_{2} = -\\frac{2mn}{m^{2} + 5}, y_{1}y_{2} = \\frac{n^{2} - 5}{m^{2} + 5}$\n\n$$\n\\left| y _ {1} - y _ {2} \\right| = \\sqrt {\\left(- \\frac {2 m n}{m ^ {2} + 5}\\right) ^ {2} - 4 \\cdot \\frac {n ^ {2} - 5}{m ^ {2} + 5}} = \\frac {2 \\sqrt {5} \\cdot \\sqrt {m ^ {2} - n ^ {2} + 5}}{m ^ {2} + 5},\n$$\n\n$$\nS = \\frac {1}{2} \\left| F _ {1} H \\right| \\left| y _ {1} - y _ {2} \\right| = \\frac {1}{2} \\times | n + 2 | \\times \\frac {2 \\sqrt {5} \\cdot \\sqrt {m ^ {2} - n ^ {2} + 5}}{m ^ {2} + 5} = \\frac {\\sqrt {5} \\cdot | n + 2 | \\cdot \\sqrt {m ^ {2} - n ^ {2} + 5}}{m ^ {2} + 5},\n$$\n\n令 $t = \\sqrt{m^2 - n^2 + 5} > 0$ ，则 $S = \\frac{\\sqrt{5} \\cdot |n + 2| \\cdot t}{t^2 + n^2} = \\frac{\\sqrt{5} \\cdot |n + 2|}{t + \\frac{n^2}{t}}$\n\n若 $n = 2$ ，则 $t = \\sqrt{m^2 + 1}\\geq 1$ ，则 $S = \\frac{4\\sqrt{5}}{t + \\frac{4}{t}}\\leq \\frac{4\\sqrt{5}}{4} = \\sqrt{5}$ ，等号成立时 $t = 2$\n\n若 $n = \\sqrt{3}$ ，则 $t = \\sqrt{m^2 + 2} \\geq \\sqrt{2}$\n\n则 $S = \\frac{\\sqrt{5} \\cdot (\\sqrt{3} + 2)}{t + \\frac{3}{t}} \\leq \\frac{\\sqrt{5} \\cdot (\\sqrt{3} + 2)}{2\\sqrt{3}} = \\sqrt{5}\\left(\\frac{1}{2} + \\frac{1}{\\sqrt{3}}\\right)$ ，等号成立时 $t = \\sqrt{3}$ ；\n\n因 $\\sqrt{5}\\left(\\frac{1}{2} +\\frac{1}{\\sqrt{3}}\\right) > \\sqrt{5}$\n\n则不存在点 A, B 使得 C 和 S 同时取到最大值."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》解析几何教师版（2026届上海青浦区高三一模第 20 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市青浦区高三一模数学第20题（解析几何）",
+  "question_no": 20,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-4221418269e0",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市青浦区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y = f(x)$ 定义域为 R，对于实数 a，定义集合 $R_{a} = \\left\\{ x \\mid x \\geq a, f(x) \\geq f(a) \\right\\}$ ， $L_{a}=\\left\\{x\\mid x\\leq a,f(x)\\geq f(a)\\right\\}$ .\n\n(1) 若 $f(x)=x^{2}$ ，求 $R_{1}$ 和 $L_{1}$ ;\n\n（2）给定实数 $a$ ，若 $f(x) = x^{2}(x - 3)$ 满足对任意 $b > a$ ，均有 $R_{b} \\subseteq R_{a}$ ，求 $a$ 的取值范围；\n\n（3）若集合 A、B 满足： $x \\in A \\Leftrightarrow -x \\in B$ ，则称 A 和 B 互为对称集。证明：“函数 $y = f(x)$ 为偶函数”的充要条件是“对任意实数 a, $R_{a}$ 与 $L_{-a}$ 互为对称集”。",
+  "options": [],
+  "answer": "（1） $R_{1} = \\{x|x\\geq 1\\}$ ， $L_{1} = \\{x|x\\leq -1$ 或 $x = 1\\}$\n\n(2) $\\left(-\\infty, -1\\right] \\cup [2, +\\infty)$\n\n（3）证明见解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据题设定义求解即可；\n\n（2）根据题设定义得到对于任意 $b > a$ ，都有 $f(b) \\geq f(a)$ ，分析函数 $f(x)$ 的单调性，结合图象求解即可；\n\n（3）根据偶函数的定义和对称集的定义即可证明必要性和充分性.\n\n【小问 1 详解】\n\n由 $f(x) = x^2$ 在 $(- \\infty, 0]$ 上单调递减，在 $[0, +\\infty)$ 上单调递增，\n\n则 $x \\geq 1$ 时， $f(x) \\geq f(1) = 1$ ，即 $R_{1} = \\{x | x \\geq 1, f(x) \\geq f(1)\\} = \\{x | x \\geq 1\\}$ ，\n\n而 $L_{1} = \\left\\{x\\mid x\\leq 1,f(x)\\geq 1\\right\\} = \\left\\{x\\mid x\\leq 1,x^{2}\\geq 1\\right\\} = \\left\\{x\\mid x\\leq -1\\text{或} x = 1\\right\\}.$\n\n【小问 2 详解】\n\n因为对于任意 b > a ，均有 $R_{b} \\subseteq R_{a}$ ，\n\n若 $x \\in R_b$ ，则 $x \\in R_a$ ，即若 $f(x) \\geq f(b)$ ，则 $f(x) \\geq f(a)$ ，所以 $f(b) \\geq f(a)$ ，\n\n由 $f(x) = x^{2}(x - 3) = x^{3} - 3x^{2}$ ，则 $f'(x) = 3x^{2} - 6x = 3x(x - 2)$ ，\n\n令 $f'(x) < 0$ ，得 $0 < x < 2$ ，令 $f'(x) > 0$ ，得 $x < 0$ 或 $x > 2$ ，\n\n所以函数 $f(x)$ 在 $(0,2)$ 上单调递减，在 $(-∞,0)$ 和 $(2,+∞)$ 上单调递增，\n\n又 $f(0)=0,f(-1)=f(2)=-4$ ,\n\n作出函数 $f(x)$ 的图象，\n\n由于对于任意 $b > a$ ，都有 $f(b)\\geq f(a)$ ，则 $a\\leq -1$ 或 $a\\geq 2$\n\n所以 a 的取值范围为 $(-∞, -1] ∪ [2, +∞)$ .\n\n【小问 3 详解】\n\n若函数 $y = f(x)$ 是偶函数，\n\n则对任意 $x \\in R$ ， $f(x) = f(-x)$ ，\n\n对任意 $a \\in \\mathbb{R}$ ，若 $x \\in R_{a}$ ，即 $x \\geq a$ 且 $f(x) \\geq f(a)$ ，\n\n则 $f(-x) = f(x)\\geq f(a) = f(-a)$\n\n由 $x \\geq a$ ，得 $-x \\leq -a$ ，而 $L_{-a} = \\left\\{ x \\mid x \\leq -a, f(x) \\geq f(-a) \\right\\}$ ，则 $-x \\in L_{-a}$ ；\n\n若 $-x\\in L_{-a}$ ，则 $-x\\leq -a$ 且 $f(-x)\\geq f(-a)$\n\n则 $f(x) = f(-x)\\geq f(-a) = f(a)$\n\n由 $-x\\leq -a$ ，得 $x\\geq a$ ，而 $R_{a} = \\left\\{x\\mid x\\geq a,f(x)\\geq f(a)\\right\\}$ ，则 $x\\in R_a$\n\n所以对任意实数 $a, R_{a}$ 与 $L_{-a}$ 互为对称集，充分性成立；\n\n若对任意实数 $a, R_{a}$ 与 $L_{-a}$ 互为对称集，则 $x \\in R_{a} \\Leftrightarrow -x \\in L_{-a}$ ，\n\n而 $R_{a} = \\left\\{x\\mid x\\geq a,f(x)\\geq f(a)\\right\\} ,L_{-a} = \\left\\{x\\mid x\\leq -a,f(x)\\geq f(-a)\\right\\} ,$\n\n由 $x \\geq a$ ，等价于 $-x \\leq -a$ ，\n\n对任意 $x \\in R$ ， $x \\in R_{a}$ ，则 $-x \\in L_{-a}$ ，则 $f(a) \\geq f(-a)$ ，\n\n对任意 $x \\in R$ ， $-x \\in L_{-a}$ ，则 $x \\in R_{a}$ ，则 $f(-a) \\geq f(a)$ ，\n\n所以 $f(a)=f(-a)$ ，则函数 $y=f(x)$ 是偶函数，必要性成立.\n\n综上所述，“函数 $y = f(x)$ 为偶函数”的充要条件是“对任意实数 a, $R_{a}$ 与 $L_{-a}$ 互为对称集”."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海青浦区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市青浦区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-6cb7a3877996",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市静安区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y = f(x)$ （ $x \\in \\mathbb{R}$ ）的图象关于点 $(m, n)$ 成中心对称的充要条件是 $g(x) = f(x + m) - n$ （ $x \\in \\mathbb{R}$ ）是奇函数；如果一个函数 $y = f(x)$ 的图象关于点 $(m, n)$ 成中心对称，则称这个函数是点 $(m, n)$ 奇函数，其中点 $(m, n)$ 为对称中心；设函数\n\n$f(x) = x(x - 1)(x - a), x\\in \\mathbb{R}.$\n\n（1）若函数 $y = f(x)$ 是点 $(1,0)$ 奇函数，求实数 a 的值；\n\n（2）证明：对于任意给定的实数 $a$ ，函数 $y = f(x)$ 存在两个极值点；若 $x = a$ 是 $y = f(x)$ 的极小值点，求出 $y = f(x)$ 的所有极值点；\n\n（3）若 $x = a$ 是 $y = f(x)$ 的极大值点，函数 $y = f(x)$ 是否是点 $(m, n)$ 奇函数？若是，求出对称中心 $(m, n)$ ；若不是，请说明理由.",
+  "options": [],
+  "answer": "(1) a = 2;\n\n(2) 证明见解析, 极小值点 1, 极大值点 $\\frac{1}{3}$ ;\n\n（3）是， $\\left(\\frac{1}{3},-\\frac{2}{27}\\right)$ .",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）法一：由题意可得 $y = f(x + 1)$ 是奇函数，由此计算可求得 a；法二：由题意可得 $f(x) + f(2 - x) = 0$ 对任意实数 x 恒成立，据此计算可求得 a；\n\n（2）求导可得 $f'(x)$ ，可得 $f'(x)=0$ 有两个不等的解，进而可得有两个极值点，由题意可得 $f'(a)=0$ ，求得 a 的值，验证即可；\n\n（3）法一：当 $a = 0$ 时，由题意有 $f(x + m) - n = -\\left[f(-x + m) - n\\right]$ ，可得 $6m - 2 = 0$ 求解即可. 法二：由题意可得 $2x^{2}(3m - 1) - 4m(3m - 1)x + 4m^{2}(2m - 1) = 2n$ 恒成立，求解即可.\n\n【小问 1 详解】\n\n法一：若函数 $y = f(x)$ 是点 $(1,0)$ 奇函数，则 $g(x) = f(x+1) - 0$ 是奇函数，得 $y=f(x+1)$ 是奇函数，\n\n即 $f(x + 1) = -f(-x + 1)$ ，因为 $f(x + 1) = x(x + 1)(x + 1 - a)$ ，\n\n$f(-x+1)=-x(-x+1)(-x+1-a)$ ，比较两式右边，由 $f(x+1)=-f(-x+1)$\n\n所以 $1 - a = -1$ ，解得 $a = 2$\n\n法二：若函数 $y = f(x)$ 是点 $(1,0)$ 奇函数，则 $y = f(x)$ 的图像关于点 $(1,0)$ 对称，\n\n则 $f(x) + f(2 - x) = 0$ 对任意实数 $x$ 恒成立，\n\n即 $x(x-1)(x-a)+(2-x)(2-x-1)(2-x-a)=0$ ，化简得 $(x-1)(2a-4)(1-x)=0$\n\n所以 $2a - 4 = 0$ ，解得 $a = 2$ ：\n\n【小问 2 详解】\n\n$f(x) = x^3 - (a + 1)x^2 + ax$ ，从而 $f'(x) = 3x^2 - (2 + 2a)x + a$ ，其中\n\n$$\n\\Delta = 4 \\left(a - \\frac {1}{2}\\right) ^ {2} + 3 > 0,\n$$\n\n所以 $f'(x)=0$ 恰有两解，即函数 $y=f(x)$ 恰有两个驻点，设为 $x_{1}$ ， $x_{2}$ ， $x_{1}<x_{2}$ ，\n\n则 $f'(x)=0$ 就是一元二次方程 $3(x-x_{1})(x-x_{2})=0$ ;\n\n当 $x < x_{1}$ 时， $f'(x) > 0$ ，当 $x_{1} < x < x_{2}$ 时， $f'(x) < 0$ ，当 $x > x_{2}$ 时 $f'(x) > 0$\n\n从而 $x = x_{1}$ 是 $f(x)$ 的极大值点， $x = x_{2}$ 是 $f(x)$ 的极小值点，所以函数 $y = f(x)$ 存在两个极值点，此外再无极值点.\n\n因为 x = a 是 $f(x)$ 的极小值点，所以 $f'(a) = 0$ ，即 $3a^{2} - 2(1 + a)a + a = 0$ ，解得 a = 0 或 1.\n\n当 $a = 0$ 时， $f'(x) = x(3x - 2)$ ，\n\n当 $x \\in (-\\infty, 0)$ 时 $f'(x) > 0$ ， $f(x)$ 单调递增，\n\n当 $x \\in \\left(0, \\frac{2}{3}\\right)$ 时 $f'(x) < 0$ ， $f(x)$ 单调递减，\n\n因此 x=0 是 $f(x)$ 的极大值点(舍去);\n\n当 $a = 1$ 时， $f'(x) = (3x - 1)(x - 1)$ ，\n\n当 $x \\in \\left(\\frac{1}{3}, 1\\right)$ 时 $f'(x) < 0$ ， $f(x)$ 单调递减，\n\n当 $x \\in (1, +\\infty)$ 时 $f'(x) > 0$ ， $f(x)$ 单调递增，\n\n因此 x=1 是 $f(x)$ 的极小值点.\n\n综上，可得 $a = 1$ ，极小值点 $x = 1$ ，极大值点 $x = \\frac{1}{3}$\n\n所以 $y = f(x)$ 的所有极值点为 x = 1 和 $x = \\frac{1}{3}$ .\n\n【小问 3 详解】\n\n法一：由（2）可知，当 $a = 0$ 时， $x = 0$ 是 $f(x)$ 的极大值点，\n\n$f(x) = x^{2}(x - 1), f'(x) = x(3x - 2)$ 极大值点 $x = 0$ ，极小值点 $x = \\frac{2}{3}$\n\n假设 $f(x) = x^{2}(x - 1)$ 是点 $(m, n)$ 奇函数，则满足： $f(x + m) - n = -\\left[f(-x + m) - n\\right]$ ，\n\n即 $f(x + m) + f(-x + m) = 2n$\n\n等式左边展开计算： $f(x + m) + f(-x + m) = 2m^3 - 2m^2 + (6m - 2)x^2$ ，\n\n要求与 x 无关，所以 $x^{2}$ 的系数必须为 0，所以 6m - 2 = 0，解得 $m = \\frac{1}{3}$ .\n\n$$\nn = \\frac {f (x + m) + f (- x + m)}{2} = \\frac {2 m ^ {3} - 2 m ^ {2}}{2} = - \\frac {2}{2 7}.\n$$\n\n即函数的对称中心是 $\\left(\\frac{1}{3}, -\\frac{2}{27}\\right)$ ，函数 $y = f(x)$ 是点 $\\left(\\frac{1}{3}, -\\frac{2}{27}\\right)$ 奇函数.\n\n法二：由（2）可知，当 $a = 0$ 时， $x = 0$ 是 $f(x)$ 的极大值点， $f(x) = x^2 (x - 1)$ ，\n\n此时 $f'(x)=x(3x-2)$ 极大值点 x=0 ，极小值点 $x=\\frac{2}{3}$ . 符合题意；\n\n假设 $f(x) = x^{2}(x - 1)$ 存在对称中心 $(m, n)$ ，则满足 $f(x) + f(2m - x) = 2n$ 恒成立，\n\n即 $x^{2}(x-1)+(2m-x)^{2}(2m-x-1)=2n$\n\n化简得 $2x^{2}(3m - 1) - 4m(3m - 1)x + 4m^{2}(2m - 1) = 2n$ 恒成立，\n\n所以 $\\left\\{ \\begin{array}{l} 3m - 1 = 0 \\\\ 4m^2(2m - 1) = 2n \\end{array} \\right.$ ，解得 $m = \\frac{1}{3}, n = -\\frac{2}{27}$\n\n所以函数 $y = f(x)$ 存在唯一的对称中心 $\\left(\\frac{1}{3}, -\\frac{2}{27}\\right)$ ,\n\n所以函数 $y = f(x)$ 是点 $\\left(\\frac{1}{3}, -\\frac{2}{27}\\right)$ 奇函数."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海静安区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市静安区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
+ },
+ {
+  "id": "sh2026-1mo-d4a4f9081e33",
+  "year": 2026,
+  "region": "上海",
+  "exam": "2026届上海市黄浦区高三一模数学",
+  "number": 21,
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数",
+   "新定义与综合"
+  ],
+  "stem": "已知函数 $y = f(x)$ 的定义域为 $D$ ，对于给定实数 $t$ ，定义集合 $V_{f(t)} = \\{x | f(x + t) \\geq f(x)\\}$ .\n\n（1）若 $f(x) = x^3 - 13x$ ，求 $V_{f(2)}$\n\n（2）若 D = R ，求证：“ $y = f(x)$ 为周期函数”的充要条件是“存在非零常数 t ，使得 $V_{f(t)} = V_{f(-t)} = D$ ”.\n\n（3）若 $f(x) = \\frac{1}{2} a\\left(x - \\frac{\\mathrm{e}}{\\mathrm{e} - 1}\\right)^2 - x\\left(\\ln x - \\frac{\\mathrm{e}}{\\mathrm{e} - 1}\\right), D = (0, +\\infty)$ ，且对于任意的 $t \\in D$ ，都有 $V_{f(t)} = D$ ，求实数 $a$ 的取值范围.",
+  "options": [],
+  "answer": "（1） $V_{f(2)}=\\left(-\\infty,-3\\right]\\cup\\left[1,+\\infty\\right)$ ;\n\n(2) 证明见解析; (3) $a \\in [\\frac{1}{e},1]$ .",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【分析】（1）根据函数新定义结合一元二次不等式计算求解；\n\n（2）应用函数新定义结合周期定义及充要条件定义证明；\n\n（3）根据 $\\forall x, t > 0$ ， $f(x + t) \\geq f(x)$ ，得出函数单调递增，再分 $a \\leq 0$ 和 $a > 0$ 分类讨论单调性及值域计算求参.\n\n【小问 1 详解】\n\n$$\nV _ {f (2)} = \\left\\{x \\mid f (x + 2) \\geq f (x) \\right\\},\n$$\n\n若 $f(x + 2) \\geq f(x)$ ，则 $(x + 2)^{3} - 13(x + 2) \\geq x^{3} - 13x$\n\n所以 $6x^{2}+12x-18=6(x+3)(x-1)\\geq0$\n\n所以 $V_{f(2)} = (-\\infty, - 3]\\cup [1, + \\infty)$\n\n【小问 2 详解】\n\n充分性：因为 $V_{f(t)} = V_{f(-t)} = \\mathbf{R}$ ， $\\forall x\\in \\mathbb{R},f(x + t)\\geq f(x),f(x - t)\\geq f(x)$\n\n所以 $f(x) \\geq f(x + t)$ ，所以 $f(x) = f(x + t)$ ，因为 $t \\neq 0$ ，所以 $f(x)$ 是周期函数；\n\n必要性：若 $f(x)$ 是周期函数，设 T 是 $f(x)$ 的周期，则 $f(x)=f(x\\pm T)$ ,\n\n所以 $V_{f(T)} = \\{x | f(x + T) \\geq f(x)\\} = R$ ， $V_{f(-T)} = \\{x | f(x - T) \\geq f(x)\\} = R$ ，\n\n所以存在 $t = T \\neq 0$ ，使 $V_{f(t)} = V_{f(-t)} = R$ ."
+    ]
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/tree/main/2026%E4%B8%80%E6%A8%A1-%E5%85%A8%E5%8D%B7%E5%88%86%E7%B1%BB%E6%B1%87%E7%BC%96-%E8%BF%9B%E8%A1%8C%E4%B8%AD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2026一模-全卷分类汇编》函数与导数教师版（2026届上海黄浦区高三一模第 21 题；公开 Markdown+LaTeX 整理稿，非 AI 生成）。答案与解析沿用源稿，未逐题独立重算。",
+  "answer_source": "公开整理版参考解析（Markdown+LaTeX）",
+  "source_title": "2026届上海市黄浦区高三一模数学第21题（函数与导数）",
+  "question_no": 21,
+  "exam_date": "2026届高三一模",
+  "quality_flag": "mock_exam"
  }
 ]

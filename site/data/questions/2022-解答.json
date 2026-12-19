@@ -2053,6 +2053,120 @@
   "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
  },
  {
+  "id": "mock-2022-dwAZmJgv-20",
+  "year": 2022,
+  "region": "其他",
+  "exam": "2022届喀什高三11月全真模拟考",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "线段 $QR$的长等于3，两端点$Q$、$R$分别在$x$轴和$y$轴上滑动，点$S$在线段$QR$上，且 $RS=2SQ$ ，点$S$的轨迹为曲线$C$.\n\n(1) 求曲线$C$的方程\n\n(2) 曲线$C$与$x$轴相交于$A$、$B$两点，$P$为曲线$C$上一动点，$PA$，$PB$与直线 $x=3$交于 $M$，$N$两点，$VPMN$与 $\\triangle P A B$的外接圆的周长分别为 $L_{1} L_{2}$ ，求 $\\frac{(L_{1})}{(L_{2})}$的最小值.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) 设 $S ( x, y )$ 、 $Q ( x_{0}, 0 )$ 、 $R ( 0, y_{0} )$ ，由 $| Q R | = 3$ ，则 $x_{0}+y_{0}^{2}=9$ ①，$\\because RS=2SQ$ ， $\\therefore ( x, y-y_{0} )=2 ( x_{0}-x,-y )$ ，可得到 $x_{0}=\\frac{3}{2} x$ $y_{0}=-3 y$代入 ①式得点 $S$的轨迹曲线 $C$的方程为 $\\frac{(x^{2})}{(4)}+y^{2}=1$；\n\n(2) 由己知得 $A(-2,0), B(2,0)$，设椭圆$C$上动点 $P(x,y)$，\n\n则利用两点连线的斜率公式可知 $k_{PA}=\\frac{y-0}{x+2}, k_{PB}=\\frac{y-0}{x-2}$,$\\therefore k_{PA}\\cdot k_{PB}=\\frac{y-0}{x+2}\\cdot \\frac{y-0}{x-2}=(y^{2})/((x+2)(x-2))=\\frac{(y^{2})}{(x^{2}-4)}=(1-\\frac{(x^{2})}{(4)})/(x^{2}-4)=-\\frac{1}{4}$,设直线$PA$方程为： $y=k(x+2)$ ，则直线$PB$方程为： $y=-\\frac{1}{4k}(x-2)$ ，根据对称性设 $k>0$，令 $x=3$ ，得 $y_{M}=5k$ ， $y_{N}=-\\frac{1}{4k}$ ，即 $M(3,5k)$ ， $N( 3,-\\frac{1}{4k} )$ ，则 $|MN|=5k+\\frac{1}{4k}$设$VPMN$与 $\\triangle PAB$的外接圆的半径分别为 $r_{1}, r_{2}$，\n\n由正弦定理得： $2r_{1}=\\frac{|MN|}{\\sin \\angle MPN}, 2r_{2}=\\frac{|AB|}{\\sin \\angle APB}$,\n\n又 $\\because \\angle MPN+\\angle APB=180^{\\circ} \\therefore \\sin \\angle MPN=\\sin \\angle APB$,$\\therefore \\frac{(L_{1})}{(L_{2})}=\\frac{(2\\pi r_{1})}{(2\\pi r_{2})}=\\frac{(r_{1})}{(r_{2})}=\\frac{|MN|}{|AB|}=(5k+\\frac{1}{4k})/(4) \\ge (2(5k\\cdot \\frac{1}{4k}))/(4)=\\frac{(\\sqrt{5})}{(4)}$,当且仅当 $5k=\\frac{1}{4k}$ ，即 $k=\\frac{(\\sqrt{5})}{(10)}$时，等号成立，即 $\\frac{(L_{1})}{(L_{2})}$的最小值为 $\\frac{(\\sqrt{5})}{(4)}$."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dwAZmJgv",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2022喀什高三11月全真模拟考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/dwAZmJgv）中的第 20 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2022喀什高三11月全真模拟考数学试题及参考答案-高考直通车",
+  "question_no": "20",
+  "exam_date": "2021-11-15"
+ },
+ {
+  "id": "mock-2022-dwAZmJgv-21",
+  "year": 2022,
+  "region": "其他",
+  "exam": "2022届喀什高三11月全真模拟考",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=(x+1)\\ln x$,\n\n(1) 当 $x\\ge 1$时，证明： $f(x)\\ge 2x-2$\n\n(2) 已知 $b>a>0$ ，证明： $\\frac{b-a}{\\ln b-\\ln a}<\\frac{a+b}{2}$ 22. 在平面直角坐标系 $xOy$中，曲线 $C_{1}$的参数方程为 $y=\\frac{t}{2}$ $y=\\frac{t}{2} (t$为参数)，以坐标原点 $O$为极点，$x$轴的正半轴为极轴建立极坐标系，曲线 $C_{2}$的极坐标方程为 $\\rho^{2}-4 \\rho \\sin \\theta =2$.\n\n$\\int_{t} x = 1 + \\frac{(\\sqrt{3} t)}{(2)}$,\n\n(1) 求曲线 $C_{1}$的普通方程和曲线 $C_{2}$的直角坐标方程：\n\n(2) 已知 $P(1$，0)，曲线 $C1$与曲线 $C2$相交于 $A$，$B$两点，求 $| P A | \\cdot | P B |$ 23. 已知 $a,b,c$都是正数，且 $a^{2}+b^{2}+c^{2}=1$ ，用 $\\max a,b,c$ 表示$a,b,c$的最大值， $M=\\max a+\\frac{1}{b},b+\\frac{1}{c},c+\\frac{1}{a}$。\n\n(1) 证明 $\\frac{1}{(a^{2})}+\\frac{1}{(b^{2})}+\\frac{1}{(c^{2})}\\ge 9$;\n\n(2) 求 $M$的最小值.\n\n新疆维吾尔自治区喀什市2022届高三上学期全真模拟试题",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)当 $x \\ge 1$时，要证 $f(x)\\ge 2 x-2$，即证 $\\ln x\\ge (2(x-1))/(x+1)$，设 $g(x)=\\ln x-(2(x-1))/(x+1)$，其中 $x \\ge 1$，则 $g'(x)=\\frac{1}{x}-(4)/((x+1)^{2})=((x-1)^{2})/(x(x+1)^{2})\\ge 0$，\n\n所以函数 $g(x)$在 $[1,x+1]$上单调递增，故 $g(x)\\ge g(1)=0$，\n\n因此，当 $x \\ge 1$时， $f(x)\\ge 2 x-2$；\n\n(2)当 $b>a>0$时， $\\frac{b}{a}>1$，且 $\\ln b>\\ln a$，\n\n由(1)可知 $g(\\frac{b}{a})=\\ln \\frac{b}{a}-(2(\\frac{b}{a}-1))/(\\frac{b}{a}+1)=\\ln b-\\ln a-(2(b-a))/(b+a)>g(1)=0$，即 $\\ln b-\\ln a>(2(b-a))/(b+a)$，故 $\\frac{b-a}{\\ln b-\\ln a}<\\frac{a+b}{2}$.\n\n22. (1) 由 $x=1+\\sqrt{3} y$ $y=\\frac{t}{2}$,消去参数 $t$，得 $x=1+\\sqrt{3} y$即 $x-\\sqrt{3} y-1=0$所以曲线 $C_{1}$的普通方程为 $x-\\sqrt{3} y-1=0$由 $\\rho^{2}-4 \\rho \\sin \\theta =2$，得 $x^{2}+y^{2}-4 y=2$即 $x^{2}+(y-2)^{2}=6$所以曲线 $C_{2}$的直角坐标方程为 $x^{2}+(y-2)^{2}=6$\n\n(2) 将 $x=1+\\frac{(\\sqrt{3}t)}{(2)}$,$y=\\frac{t}{2}$,$y=1-\\sqrt{3}t t\\in \\mathbb{R} , t^{2}+(v-2)^{2}=6$ ，整理得 $t^{2}+(\\sqrt{3}-2)t-1=0$ ，则 $\\Delta =(\\sqrt{3}-2)^{2}+4>0$ ，令方程的两个根为 $t_{1}, t_{2}$\n\n由韦达定理， $t_{1}t_{2}=-1$\n\n所以 $| P A | \\cdot | P B | = | t_{1} t_{2} | = 1$.\n\n23. (1)证明： $Q a^{2}+b^{2} x=1$.\n\n$23. (1) Q a^{2}+b^{2}=1$,$\\therefore \\frac{1}{(a^{2})}+\\frac{1}{(b^{2})}+\\frac{1}{(c^{2})}=\\frac{(a^{2}+b^{2}+c^{2})}{(a^{2})}+\\frac{(a^{2}+b^{2}+c^{2})}{(b^{2})}+\\frac{(a^{2}+b^{2}+c^{2})}{(c^{2})}$ $= 3+\\frac{(b^{2})}{(a^{2})}+\\frac{(a^{2})}{(b^{2})}+\\frac{(c^{2})}{(a^{2})}+\\frac{(a^{2})}{(c^{2})}+\\frac{(c^{2})}{(b^{2})}+\\frac{(b^{2})}{(c^{2})}$ $\\ge 3+2 (\\frac{(b^{2})}{(a^{2})} \\cdot \\frac{(a^{2})}{(b^{2})})+2 (\\frac{(c^{2})}{(a^{2})} \\cdot \\frac{(a^{2})}{(c^{2})})+2 (\\frac{(c^{2})}{(b^{2})} \\cdot \\frac{(b^{2})}{(c^{2})})=9$,当且仅当 $a=b=c$时等号成立，\n\n故 $\\frac{1}{(a^{2})}+\\frac{1}{(b^{2})}+\\frac{1}{(c^{2})} \\ge 9$.\n\n(2) 解：由题意， $M\\ge a+\\frac{1}{b}, M\\ge b+\\frac{1}{c}, M\\ge c+\\frac{1}{a}$,$\\therefore 3 M^{2}\\ge (a+\\frac{1}{b})^{2}+(b+\\frac{1}{c})^{2}+(c+\\frac{1}{a})^{2}$ $=(a^{2}+b^{2}+c^{2})+(\\frac{1}{(a^{2})}+\\frac{1}{(b^{2})}+\\frac{1}{(c^{2})})+2(\\frac{a}{b}+\\frac{b}{c}+\\frac{c}{a})$ $\\ge 1+9+2\\times 3(\\frac{a}{b}\\cdot \\frac{b}{c}\\cdot \\frac{c}{a})=16$,当且仅当 $a=b=c = \\frac{(\\sqrt{3})}{(3)}$时上式等号成立.\n\n$\\therefore M \\ge \\frac{(4\\sqrt{3})}{(3)}$即$M$的最小值为 $\\frac{(4\\sqrt{3})}{(3)}$."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dwAZmJgv",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2022喀什高三11月全真模拟考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/dwAZmJgv）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2022喀什高三11月全真模拟考数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2021-11-15"
+ },
+ {
+  "id": "mock-2022-dgXmWrDA-22",
+  "year": 2022,
+  "region": "河北",
+  "exam": "2022届邯郸高三摸底考",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=ae^{x}-x^{2} （$其中 $e\\approx 2.71828$为自然对数的底数).\n\n(1) 当 $a=2$时，判断函数 $f(x)$的单调性；\n\n(2) 若 $a>1$，证明 $f(x) > \\cos x$对于任意的 $x \\in [0,+\\infty )$恒成立.\n\n邯郸市2022届高三年级摸底考试试卷数学 全解全析\n\n【命题双向细目表】\n\n题型题号分值试题难度考查的主要知识预期得分率易中难选择题$15$复数的概念、计算0.9选择题$25$集合交集的定义0.8选择题$35$三角函数二倍角计算0.8选择题$45$柱体体积问题0.7选择题$55$排列组合的应用0.7选择题$65$平面向量的运算0.65选择题$75$双曲线的实轴，涉及双曲线的渐近线以及离心率0.65选择题$85$直线与平面所成角的计算0.65选择题$95$正弦函数图象的对称性，单调性0.6选择题$105$二项式展开式中的系数0.6选择题$115$求直线被圆截得的弦长、圆上的点到直线距离的最值0.55选择题$125$抛物线定义的应用以及抛物线与直线的相关问题0.45填空题$135$导数几何意义的应用0.8填空题$145$函数的周期性，对数和指数的运算0.7填空题$155$数列的递推公式及周期数列0.65填空题$165$圆柱体积公式和不规则几何体体积0.5解答题$1710$等差等比数列的定义、通项公式、求和0.75解答题$1812$求概率分布列，求数学期望0.75解答题$1912$正弦定理、余弦定理应用0.65解答题$2012$椭圆定义轨迹的方程；直线与曲线的方程联立，根与系数的关系的应用0.6解答题$2112$线面垂直，已知几何体体积求二面角的平面角0.55解答题$2212$函数的导数，判断其符号可得函数的单调区间；构建新函数，利用导数求最值0.55 1. 【分析】利用复数的运算法则、纯虚数的定义即可得出.\n\n由 $z=a^{2}+i-(1-ai)-(a^{2}-1)+(1+a)i$为纯虚数，得到 $a^{2}-1-0, 1+a\\ne 0$，解得 $a-1$.\n\n【命题意图】本题考查复数的运算和纯虚数的概念.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)求出导函数 $f'(x)$ ，令 $g(x)=f'(x)$ ，再求导，求得 $g(x)$的最小值可证；\n\n(2)先证对任意 $x\\in [0,+\\infty ),e^{x}\\ge x^{2}+1$ ，然后利用不等式的性质证明 $a>1$时，不等式成立.\n\n【解析】(1)当 $a=2$时， $f(x)=2e^{x}-x^{2}, f'(x)=2e^{x}-2x$，设 $g(x)=f'(x)=2e^{x}-2x$ ，则 $g'(x)=2e^{x}-2$ ，令 $g'(x)=0$ ，得 $x=0$， 2分\n\n所以 $g(x)$在区间 $(-\\infty ,0)$上单调递减，在区间 $(0,+\\infty )$上单调递增，\n\n所以 $g(x)_{\\min }=g(0)=2-0=2$ ，即 $f'(x)\\ge 0$ 对任意 $x \\in \\mathbb{R}$恒成立，所以函数 $f(x)$为增函数； 4分\n\n(2)先证对任意 $x\\in [0,+\\infty ),e^{x}\\ge x^{2}+1$.\n\n令 $p(x)=e^{x}-x^{2}-1, p'(x)=e^{x}-2x=m(x), m'(x)=e^{x}-2. 6$分令 $m'(x)=0$ ，得 $x =\\ln 2$ ，所以 $m(x)$在区间 $(-\\infty ,\\ln 2)$上单调递减，在区间 $(\\ln 2,+\\infty )$上单调递增，\n\n所以 $m(x)\\ge m(\\ln 2)>0$ ， 8分\n\n所以 $p'(x)>0$ ，所以 $p(x)$在 $[0,+\\infty )$上单调递增，所以 $p(x)\\ge p(0)=0$ ，所以 $e^{x}\\ge x^{2}+1, x\\in [0,+\\infty ). 10$分当 $a>1$时， $f(x)-\\cos x=ae^{x}-x^{2}-\\cos x\\ge e^{x}-x^{2}-\\cos x\\ge x^{2}+1-x^{2}-\\cos x=1-\\cos x\\ge 0$,即 $f(x)\\ge \\cos x$ 对于任意的 $x \\in [0,+\\infty )$恒成立. 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dgXmWrDA",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2022邯郸高三摸底考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/dgXmWrDA）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2022邯郸高三摸底考数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2021-09-06"
+ },
+ {
   "id": "mock-2022-7w9mrow0-20",
   "year": 2022,
   "region": "湖北",
@@ -2089,5 +2203,43 @@
   "source_title": "2022全国T8新八校高三第一次联考（湖北卷）数学试题及参考答案-高考直通车",
   "question_no": "20",
   "exam_date": "2021-12-28"
+ },
+ {
+  "id": "mock-2022-Ew5Pl0Mz-22",
+  "year": 2022,
+  "region": "福建",
+  "exam": "2022届福州八县市区一中高三（上）期中考",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=\\ln x+m x-x e^{m x}$\n\n(1) 当 $n=0$时，讨论函数 $f(x)$在区间(0，3)的单调性\n\n(2) 当 $n=\\frac{1}{3}$时，若 $\\forall x\\in (0,+\\infty )$,都有 $f(x)\\le -1$成立，求$m$的取值范围。\n\n$2021-2022$学年度第一学期八县（市）一中期中试卷高中三年数学科试卷",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（本小题满分12分）\n\n解：(1) 当 $n=0$时，函数 $f ( x )=\\ln x+m x-x （00 \\therefore f ( x )$ 在(0,3)单调递增 2分当 $m<1$时，令 $f'(x)=0,x=\\frac{1}{1-m}$\n\n①当 $\\frac{1}{1-m}<3$时，即 $m< \\frac{2}{3}$时，由 00得：$0<x< \\frac{1}{1-m}$ $; \\frac{1}{1 - m} < x < 3$∴当 $m < \\frac{2}{3}$时，函数 $f(x)$在(0， $\\frac{1}{1-m})$单调递增，在$( \\frac{1}{1-m}3)$单调递减\n\n②当 $\\frac{1}{1-m}\\ge 3$时，即 $\\frac{2}{3}\\le m<1$时，由 00得： 00∴函数 $h(x)$在 $(0,+\\infty )$上单调递增， $h(\\frac{1}{e})<0, h(1)>0$ $\\therefore h(\\frac{1}{e})• h(1)<0, \\therefore h(x)$存在唯一零点 $x_{0}\\in (\\frac{1}{e},1)$，使得 $h(x_{0})=\\frac{1}{3}x_{0}^{2}e^(\\frac{(x_{0})}{(3)})+\\ln x_{0}=0$且当 $x\\in (0,x_{0})$时， $g'(x)<0, g(x)$单调递减且当 $x\\in (x_{0},+\\infty )$时， $g(x)>0, g(x)$单调递增$\\therefore g(x)_{\\min }=g(x_{0})=e^(\\frac{(x_{0})}{(3)})-\\frac{(\\ln x_{0}+1)}{(x_{0})}, \\because \\frac{1}{3}x_{0}^{2}e^(\\frac{(x_{0})}{(3)})+\\ln x_{0}=08$分$\\therefore \\frac{1}{3}x_{0}e^(\\frac{(x_{0})}{(3)})=\\frac{1}{(x_{0})}\\ln \\frac{1}{(x_{0})}=\\ln \\frac{1}{(x_{0})}e^(\\ln \\frac{1}{(x_{0})})$设函数 $m(t)=te^{t}(t>0) m'(t)=(t+1)e^{t}>0, \\therefore$函数 $m(t)$在 $(0,+\\infty )$上单调递增$\\therefore m(\\frac{1}{3}x_{0})=m(\\ln \\frac{1}{(x_{0})}), \\therefore \\frac{1}{3}x_{0}=\\ln \\frac{1}{(x_{0})} \\therefore e^(\\frac{(x_{0})}{(3)})=\\frac{1}{(x_{0})}, \\ln x_{0}=-\\frac{1}{3}x_{0}10$分$\\therefore g(x)_{\\min }=g(x_{0})=e^(\\frac{(x_{0})}{(3)})-\\frac{(\\ln x_{0}+1)}{(x_{0})}=\\frac{1}{(x_{0})}-\\frac{(\\ln x_{0}+1)}{(x_{0})}=-\\frac{(\\ln x_{0})}{(x_{0})}=-(-\\frac{1}{3}x_{0})/(x_{0})=\\frac{1}{3}$ $\\therefore m \\le \\frac{1}{3}12$分\n\n(2) 解法2：当 $n=\\frac{1}{3}$时，由题意可知： $\\ln x+mx-xe^(\\frac{x}{3})\\le -1$在(0，+∞)上恒成立等价于 $x e^(\\frac{x}{3})-\\ln x-mx-1\\ge 0$在(0，+ ∞)上恒成立.\n\n即 $( x e^(\\frac{x}{3})-\\ln x-mx-1)_{\\min }\\ge 0 6$分令 $h ( x ) = x e^(\\frac{x}{3}) - \\ln x - m x - 1$ $h' ( x ) = ( \\frac{1}{3} x + 1 ) e^(\\frac{x}{3}) - \\frac{1}{x} - m = (( \\frac{1}{3} x + 1 ) x e^(\\frac{x}{3}) - 1 - m x)/(x), h'' ( x ) = ( \\frac{1}{9} x + \\frac{2}{3} ) e^(\\frac{x}{3}) + \\frac{1}{(x^{2})} > 0$函数 $h' ( x )$在 $( 0, + \\infty )$上单调递增$\\because x \\to 0, h' ( x ) \\to - \\infty , x \\to + \\infty , h' ( x ) \\to + \\infty$ $\\therefore h' ( x )$存在唯一零点 $x_{0} \\in ( 0, + \\infty )$，使得 $h' ( x_{0})=0$即 $( \\frac{1}{3} x_{0}+1 ) e^(\\frac{(x_{0})}{(3)})-\\frac{1}{(x_{0})}-m=0$且当 $x \\in ( 0, x_{0} )$时， $h' ( x ) < 0, h ( x )$单调递减且当 $x \\in ( x_{0}, + \\infty )$时， $h' ( x ) > 0, h ( x )$单调递增$\\therefore h ( x )_{\\min }=h ( x_{0} )=x_{0} e^(\\frac{(x_{0})}{(3)})-\\ln x_{0}-m x_{0}-1 \\ge 0$ $\\therefore x_{0} e^(\\frac{(x_{0})}{(3)})-\\ln x_{0}-x_{0} e^(\\frac{(x_{0})}{(3)})-\\frac{1}{3} x_{0}^{2} e^(\\frac{(x_{0})}{(3)})+1-1 \\ge 0$ $\\ln x_{0}-\\frac{1}{3} x_{0}^{2} e^(\\frac{(x_{0})}{(3)}) \\ge 0$ $\\therefore \\frac{1}{3} x_{0} e^(\\frac{(x_{0})}{(3)}) \\le \\frac{1}{(x_{0})} \\ln \\frac{1}{(x_{0})}=\\ln \\frac{1}{(x_{0})} e^(\\ln \\frac{1}{(x_{0})}) ( \\ln \\frac{1}{(x_{0})}<0$,不合题意舍去）...9分设函数 $m ( t )=t e' ( t > 0 ) m' ( t )=(t+1) e' >0, \\therefore$ 函数 $m ( t )$在 $( 0,+\\infty )$上单调递增$\\therefore m (\\frac{1}{3} x_{0}) \\le m (\\ln \\frac{1}{(x_{0})}), \\therefore \\frac{1}{3} x_{0} \\le \\ln \\frac{1}{(x_{0})} \\therefore e^(\\frac{(x_{0})}{(3)}) \\le \\frac{1}{(x_{0})}$ $m=(\\frac{1}{3} x_{0}+1) e^(\\frac{(x_{0})}{(3)})-\\frac{1}{(x_{0})} \\le (\\frac{1}{3} x_{0}+1) \\frac{1}{(x_{0})}-\\frac{1}{(x_{0})}=\\frac{1}{3} 11$分当且仅当 $\\frac{1}{3} x_{0}=\\ln \\frac{1}{(x_{0})}$时， $\\ln x_{0}+\\frac{(x_{0})}{(3)}=0$即等号成立令 $m ( x )=\\ln x+\\frac{x}{3}, m' ( x )=\\frac{1}{x}+\\frac{1}{3}>0$∴ 函数 $m ( x )$在 $( 0,+\\infty )$上单调递增， $m (\\frac{1}{e})<0, m ( 1 )>0$ $\\therefore m (\\frac{1}{e})• m ( 1 )<0, \\therefore$ 由零点存在性定理可知存在唯一零点，$x_{0}\\in (\\frac{1}{e},1)$,使 $m ( x_{0} )=0$ 12分\n\n(2)解法3：\n\n当 $n=\\frac{1}{3}$时，由题意可知： $\\ln x+mx-xe^(\\frac{x}{3})\\le -1$在 $(0,+\\infty )$上恒成立等价于 $m\\le (xe^(\\frac{x}{3})-\\ln x+1)/(x)$在 $(0,+\\infty )$上恒成立. 即 $m\\le ((xe^(\\frac{x}{3})-\\ln x+1)/(x))_{\\min } 6$分令 $h(x)=e^{x}-x-1 h'(x)=e^{x}-1$，∴当 $x\\in (-\\infty ,0)$时， $h'(x)<0$函数 $h(x)$在 $(-\\infty ,0)$上单调递减，当 $x\\in (0,+\\infty )$时， $h'(x)<0$函数 $h(x)$在 $(0,+\\infty )$上单调递增$h(x)\\ge h(0), \\therefore e^{x}\\ge x+1（$当且仅当 $x=0$时取等号） 7分$\\because xe^(\\frac{x}{3})=e^(\\ln x+\\frac{x}{3})\\ge \\ln x+\\frac{x}{3}+1$令 $g(x)=(xe^(\\frac{x}{3})-\\ln x+1)/(x)=(e^(\\ln x+\\frac{x}{3})-\\ln x+1)/(x)\\ge (\\ln x+\\frac{x}{3}+1-\\ln x+1)/(x)=\\frac{x}{3}=\\frac{1}{3} 8$分当且仅当 $\\ln x+\\frac{x}{3}=0$时等号成立 9分令 $m(x)=\\ln x+\\frac{x}{3}, m'(x)=\\frac{1}{x}+\\frac{1}{3}>0$∴函数 $m(x)$在 $(0,+\\infty )$上单调递增， $m(\\frac{1}{e})<0, m(1)>0 10$分$\\therefore m(\\frac{1}{e})• m(1)<0, \\therefore$由零点存在性定理可知存在唯一零点，$x_{0}\\in (\\frac{1}{e},1)$,使 $m(x_{0})=0 11$分$\\therefore g(x)_{\\min }=\\frac{1}{3}, m\\le \\frac{1}{3} 12$分\n\n(2)解法4：当 $n=\\frac{1}{3}$时，由题意可知： $x e^(\\frac{x}{3})-\\ln x-mx-1\\ge 0$在 $(0,+\\infty )$上恒成立令 $x e^(\\frac{x}{3})=t ( t>0 )$即 $\\ln x+\\frac{x}{3}=\\ln t$则原不等式等价于 $t-\\ln t-1+\\frac{x}{3} m x\\ge 0$令 $h(t)=t-\\ln t-1 h'(x)=1-\\frac{1}{t}=\\frac{t-1}{t}$∴当 $t\\in (0,1)$时， $h'(t)<0$函数 $h(t)$在 (0,1)上单调递减，当 $t\\in (1,+\\infty )$时， $h'(x)<0$函数 $h(x)$在 $(1,+\\infty )$上单调递增$h(t)\\ge h(1), \\therefore t-\\ln t-1\\ge 0（$当且仅当 $t=1$时取等号）. 8分∵原不等式 $t-\\ln t-1+\\frac{x}{3}-m x\\ge 0$在 $(0,+\\infty )$恒成立，即 $t-\\ln t-1+(\\frac{1}{3}-m) x\\ge 0$在 $(0,+\\infty )$恒成立， 10分$\\because t-\\ln t-1\\ge 0$恒成立（当且仅当 $t=1$时取等号$） \\therefore \\frac{1}{3} m\\ge 0 \\therefore m\\le \\frac{1}{3} 12$分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Ew5Pl0Mz",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2022福州八县市区一中高三（上）期中考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Ew5Pl0Mz）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2022福州八县市区一中高三（上）期中考数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2021-11-23"
  }
 ]

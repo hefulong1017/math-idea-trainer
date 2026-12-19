@@ -608,6 +608,82 @@
   "exam_date": "2026-11-20"
  },
  {
+  "id": "mock-2027-Ew5LO9jM-18",
+  "year": 2027,
+  "region": "安徽",
+  "exam": "2027届安徽江淮十校高三11月月考",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "数列 $a_{n} b_{n}$都是等差数列，且 $a_{2}=b_{1}=3 a_{5}=b_{3} a_{8}+b_{5}=30$.\n\n(1) 求数列 $a_{n} b_{n}$的通项公式；\n\n(2) 设 $E_{n}=x\\in \\mathbb{R} |x\\le n,\\exists k\\in \\mathbb{N}^{*},x=a_{k}$ 或 $x=b_{k}$ ，记 $c_{n}$为 $E_{n}$中的元素个数.\n\n$(i)$求 $c_{6n}$；\n\n$(ii)$求 $\\Sigma_{i=1}^{2n}(-1)^{i} c_{3i-1} c_{3i+1}$.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)设等差数列 $a_{n}$， $b_{n}$的公差分别为 $d_{1},d_{2}$\n\n由 $a_{2}=b_{1}=3,a_{5}=b_{3}$得 $a_{1}+d_{1}=3$ $a_{1}+4d_{1}=3+2d_{2}$，解得 $3d_{1}=2d_{2} 2$分\n\n所以 $a_{8}=a_{1}+7d_{1}=3+6d_{1}=3+4d_{2}=b_{1}+4d_{2}=b_{5}$\n\n由 $a_{8}+b_{5}=30$得 $a_{8}=b_{5}=15$，所以 $4d_{2}=b_{5}-b_{1}=12$，解得 $d_{2}=3$，所以 $d_{1}=2,a$\n\n所以 $a_{n}=a_{1}+(n-1)a_{1}=2n-1, b_{n}=b_{1}+(n-1)a_{2}=3n$\n\n所以数列 $a_{n} b_{n}$的通项公式分别为 $a_{n}=2n-1, b_{n}=3n 5$分\n\n(2)方法一(容斥原理计数法)\n\n$( i )$由(1)知：数列 $a_{n} b_{n}$的公共项构成的数列 $d_{n}$的通项公式为 $d_{n}=6n-3 6$分\n\n由题意知： $E_{6n}$中元素由数列 $a_{n} b_{n}$中小于或等于$6n$的项组成令 $a_{k}=2k-1\\le 6n$，解得 $k\\le 3n+\\frac{1}{2}(k\\in N_{+})$ ，所以 $a_{n}$中小于或等于$6n$的项有$3n$项令 $b_{k}=3k\\le 6n$，解得 $k\\le 2n(k\\in N_{+})$ ，所以 $b_{n}$中小于等于$6n$的项有$2n$项令 $d_{k}=6k-3\\le 6n$，解得 $k\\le n+\\frac{1}{2}(k\\in N_{+})$ ，所以公共项数列 $d_{n}$中小于等于$6n$的项有$n$项\n\n所以 $E_{6n}$中元素个数为 $c_{6n}=3n+2n-n=4n 10$分$( ii )$同$( i )$先求 $E_{6n-1}$中元素 $c_{6n-1}$令 $a_{k}=2k-1\\le 6n-1$，解得 $k\\le 3n(k\\in N_{+})$ ，所以 $a_{n}$中小于等于$6n-1$的项有$3n$项令 $b_{k}=3k\\le 6i-1$，解得 $k\\le 2n-\\frac{1}{3}(k\\in N_{+})$ ，所以 $b_{n}$中小于等于$6n-1$的项有$2n-1$项令 $d_{k}=6k-3\\le 6i-1$，解得 $k\\le i+\\frac{1}{3}(k\\in N_{+})$ ，所以 $d_{n}$中小于等于$6n-1$的项有$n$项\n\n所以 $E_{6n-1}$中元素个数为 $c_{6n-1}=3n+(2n-1)-n=4n-1 12$分同理得： $c_{6n+1}=4n+1, C_{6n-4}=4n-3, C_{6n-2}=4n-2 13$分\n\n所以 $\\Sigma_{i=1}^{2n}(-1)^{i}c_{3i-1}c_{3i+1}=\\Sigma_{k=1}^{n}(-1)^{2k}c_{6k-1}c_{6k+1}+\\Sigma_{k=1}^{n}(-1)^{2k-1}c_{6k-4}c_{6k-2}$ $=\\Sigma_{k=1}^{n}(4k-1)(4k+1)-\\Sigma_{k=1}^{n}(4k-3)(4k-2)$ $=\\Sigma_{k=1}^{n}((4k-1)(4k+1)-(4k-3)(4k-2))$ $=\\Sigma_{k=1}^{n}(20k-7)=20\\times ((1+n)n)/(2)-7n=10n^{2}+3n$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Ew5LO9jM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027安徽江淮十校高三11月月考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Ew5LO9jM）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027安徽江淮十校高三11月月考数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2026-11-23"
+ },
+ {
+  "id": "mock-2027-Ew5LO9jM-19",
+  "year": 2027,
+  "region": "安徽",
+  "exam": "2027届安徽江淮十校高三11月月考",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)$在定义域 $D = (0$， + ∞ )上可导，记 $g ( x )=f ( x+a )-f ( x ), a > 0$.\n\n(1) 当 $f(x)=\\sqrt{x}, a=1$时，求函数 $g(x)$的解析式，并判断 $g(x)$的单调性；\n\n(2) 当 $f(x) = x^{3}-3 x$时，若 $g(x) > 0$恒成立，求实数 $a$的取值范围；\n\n(3) 对任意正数 $a,g(x)$在 $D$上是增函数$(i)$证明：任取 $x_{1}, x_{2}\\in D$且 $x_{1}\\ne x_{2}$ ，均有 $(f(x_{1})+f(x_{2}))/(2)>f(\\frac{(x_{1}+x_{2})}{(2)})$;\n\n$(ii)$若 $x_{1}, x_{2}, x_{3}, x_{4}\\in D$ ，满足 $x_{1}+x_{2}=x_{3}+x_{4}$且 $|x_{1}-x_{2}|>|x_{3}-x_{4}|$ ，试比较 $f(x_{1})+f(x_{2})$与 $f(x_{3})+ f(x_{4})$的大小关系，并说明理由.\n\n2027届江淮十校高三11月检测考试数学试题",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(2)方法二(分组计数法)\n\n$( i )$由(1)知：数列 $a_{n} b_{n}$的公共项构成的数列 $d_{n}$的通项公式为 $d_{k}=6k-3 6$分在数列 $a_{n}$中，令 $n=3k-2,n=3k-1,n=3k$ 得 $a_{n}= 6k-5,n=3k-2$ $6k-3,n=3k-1$ ①$6k-1,n=3k$ $(6k-3,n=2k-1$\n\n(2) 方法二（分组计数法）\n\n$( i )$ 由(1)知：数列 $a_{n} b_{n}$的公共项构成的数列 $d_{n}$的通项公式为 $d_{k}=6 k-3 6$分在数列 $a_{n}$中，令 $n=3 k-2,n=3 k-1,n=3 k$得 $a_{n}=6 k-5,n=3 k-2$ $6 k-3,n=3 k-1$①$6 k-1,n=3 k$在数列 $b_{n}$中，令 $n=2 k-1,n=2 k$得 $b_{n}=6 k-3,n=2 k-1$ $6 k,n=2 k$ ②记 $F_{6k}=x\\in \\mathbb{R} |6(k-1)0$，若 $g(x)>0$得 $3x^{2}+3ax+a^{2}-3>0 5$分考虑到 $y=3x^{2}+3ax+a^{2}-3$在 $(0,+\\infty )$上单增，则 $a^{2}-3\\ge 0$，解得 $a\\ge \\sqrt{3} 7$分\n\n(3)由 $g(x)$在 $(0,+\\infty )$上是增函数得 $g'(x)\\ge 0$即 $f'(x+a)\\ge f'(x)$考虑到 $a$与 $x$的任意性，得 $f'(x)$在 $(0,+\\infty )$上单增( ∗ ) 8分$( i )$不妨设 $x_{1}>x_{2}$，令 $h(x)=(f(x)+f(x_{2}))/(2)-f(\\frac{(x+x_{2})}{(2)}),x>x_{2}>0$对 $h(x)$求导得 $h'(x)=\\frac{1}{2}f'(x)-\\frac{1}{2}f'(\\frac{(x+x_{2})}{(2)})$\n\n因为 $x-\\frac{(x+x_{2})}{(2)}=\\frac{(x-x_{2})}{(2)}>0$，所以 $x>\\frac{(x+x_{2})}{(2)}>0$，由( ∗ )得 $f'(x)>f'(\\frac{(x+x_{2})}{(2)})$\n\n所以 $h'(x)>0,h(x)$在 $(0,+\\infty )$上单增，所以 $h(x)>h(x_{2})=(f(x_{2})+f(x_{2}))/(2)-f(\\frac{(x_{2}+x_{2})}{(2)})=0$\n\n所以 $h(x_{1})>0$，即 $(f(x_{1})+f(x_{2}))/(2)>f(\\frac{(x_{1}+x_{2})}{(2)})$ $( ii ) f (x_{1})+f (x_{2})>f (x_{3})+f (x_{4})$证明如下：\n\n不妨设 $x_{1}>x_{2}, x_{3}>x_{4}$ ，令 $x_{1}-x_{2}=d_{1}, x_{3}-x_{4}=d_{2}, x_{1}+x_{2}=x_{3}+x_{4}=s$联立得 $x_{1}=\\frac{(s+d_{1})}{(2)}$ $x_{2}=\\frac{(s-d_{1})}{(2)}$和 $x_{3}=\\frac{(s+d_{2})}{(2)}$ $x_{4}=\\frac{(s-d_{2})}{(2)}$，且 $0 < d_{2} < d_{1} < s$\n\n所以 $f (x_{1}) + f (x_{2}) = f (\\frac{(s + d_{1})}{(2)}) + f (\\frac{(s - d_{1})}{(2)})$和 $f (x_{3}) + f (x_{4}) = f (\\frac{(s + d_{2})}{(2)}) + f (\\frac{(s - d_{2})}{(2)})$构造函数 $\\varphi (d)=f(\\frac{s+d}{2})+f(\\frac{s-d}{2}),0\\frac{s-d}{2}>0$ ，由( ∗ )得 $f'(\\frac{s+d}{2})>f'(\\frac{s-d}{2})$\n\n所以 $\\varphi '(d) > 0$ ，所以 $\\varphi (d)$在$(0,s)$上单增，所以 $\\varphi (d_{1}) > \\varphi (d_{2})$ $f (x_{1}) + f (x_{2}) > f (x_{3}) + f (x_{4})$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Ew5LO9jM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027安徽江淮十校高三11月月考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Ew5LO9jM）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027安徽江淮十校高三11月月考数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-11-23"
+ },
+ {
   "id": "mock-2027-3gqVQNZD-18",
   "year": 2027,
   "region": "安徽",
@@ -758,6 +834,82 @@
   "source_title": "2027山东95高三12月联考数学试题及参考答案-高考直通车",
   "question_no": "19",
   "exam_date": "2026-12-17"
+ },
+ {
+  "id": "mock-2027-0wYr3W4g-18",
+  "year": 2027,
+  "region": "山东",
+  "exam": "2027届山东九五联考协作体高三11月学习质量检测",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=\\ln ( x+a)$ ， $a>0$.\n\n(1) 若 $a=1$，求曲线 $y=f(x)$在点（0，$f（0))$处的切线方程；\n\n(2) 若 $f(x)\\le ax$恒成立，求 $a$的最大值；\n\n(3) 是否存在实数 $k$，使得有且仅有一个实数 $a$，当 $x>0$时， $(f(x))/(a)\\le kx$恒成立？若存在，求出 $k$，$a$的值，若不存在，说明理由.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)当 $a=1$时， $f(x)=\\ln (x+1), f(0)=0$，$f'(x)=\\frac{1}{x+1}, f'(0)=1$ ， 2分\n\n所以切线方程为 $y=x . 3$分\n\n(2)因为 $f(x)=\\ln (x+a)\\le ax$，令 $g(x)=ax-\\ln (x+a)$ ，由于 $g(x)\\ge 0$ 恒成立，\n\n所以 $g(0)=-\\ln a\\ge 0\\Rightarrow 00, \\varphi (x)\\le \\varphi (0)=0$，\n\n所以 $\\forall x>0, h'(x)\\le 0$ ，则 $h(x)$在 $(0,+\\infty )$ 单调递减；\n\n由于 $\\lim_{x\\to 0}h(x)=+\\infty$ ，不符合题意. 12分$(ii)$若 $\\varphi (0)=-\\ln a>0$ ，即 00，\n\n由于 $\\lim_{x\\to +\\infty}\\varphi (x)=-\\infty$ ，所以 $\\exists x_{0}>0$ ，使得 $\\varphi (x_{0})=\\frac{(x_{0})}{(x_{0}+a)}-\\ln (x_{0}+a)=0$，\n\n所以 $h(x)$在 $(0,x_{0})$ 单调递增，在 $(x_{0},+\\infty )$ 单调递减；\n\n所以 $h(x)_{\\max }=h(x_{0})=(\\ln (x_{0}+a))/(ax_{0})=\\frac{1}{(ax_{0}+a^{2})}$ ； 14分令 $x_{0}+a=m$ ，由于 $\\varphi (x_{0})=\\frac{(x_{0})}{(x_{0}+a)}-\\ln (x_{0}+a)=0$得 $x_{0}=mln m$，\n\n所以 $h(x)_{\\max }=h(x_{0})=\\frac{1}{(m^{2}-m^{2}\\ln m)}$，令 $S(m)=m^{2}-m^{2}\\ln m$ ，令 $S'(m)=m(1-2\\ln m)=0$ ，则 $m=\\sqrt{e}$，\n\n所以 $S(m)$在 $(0,\\sqrt{e})$单调递增，在 $(\\sqrt{e},+\\infty )$单调递减，当且仅当 $m=\\sqrt{e}$时， $h(x_{0})_{\\min }=\\frac{2}{e}$；\n\n所以存在 $k=\\frac{2}{e}$ ，当且仅当 $a=\\frac{(\\sqrt{e})}{(2)}$时，当 $x>0$时，不等式 $(f(x))/(a)\\le kx$恒成立."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/0wYr3W4g",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027山东九五联考协作体高三11月学习质量检测数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/0wYr3W4g）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027山东九五联考协作体高三11月学习质量检测数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2026-11-23"
+ },
+ {
+  "id": "mock-2027-0wYr3W4g-19",
+  "year": 2027,
+  "region": "山东",
+  "exam": "2027届山东九五联考协作体高三11月学习质量检测",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "若无穷数列 $a_{n}$满足 ①任意 $i>j$，存在 $m$，使得 $a_{m}=2a_{i}-a_{j}$； ②任意 $n\\ge 3$，存在 $k>l$，使得 $a_{n}=2a_{k}-a_{l}$，则称 $a_{n}$为“$P$数列”.\n\n(1) 已知 $a_{n}$满足 $a_{1}=1,a_{2}=3,a_{3}=2,a_{n}=n(n\\ge 4)$ ，判断 $a_{n}$是否为“$P$数列”（给出判断即可，不必说明理由）；\n\n(2) 证明：若 $a_{n}$为等差数列，则 $a_{n}$是“$P$数列”；\n\n(3) 已知 $a_{n}$为“$P$数列”， $a_{1}=1,a_{2}=3$ ，且任意 $n\\in \\mathbb{N}^{*}$ ， $a_{n}<a_{n+1}$ ，求 $a_{n}$的通项公式.\n\n高三年级11月学习质量综合评估数学试题",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$a_{n}$\n\n(2)因为 $a_{n}$为等差数列，设公差为 $d$，则 $a_{n}=a_{1}+(n-1)d$.\n\n一方面，对任意 $i > j$， $2a_{i}-a_{j}=2a_{1}+2(i-1)d-a_{1}-(j-1)d=a_{1}+(2i-j-1)d$，取 $m=2i-j$，则 $a_{m}=2a_{i}-a_{j}$，数列 $a_{n}$满足 ①；5分另一方面，对任意 $n\\ge 3$， $a_{n}=a_{1}+(n-1)d$，取 $k=n-1$，$l=n-2$，则 $a_{n}=2a_{k}-a_{l}$，数列 $a_{n}$满足 ②，\n\n所以数列 $a_{n}$是“$P$数列”.8分\n\n(3)由 ② ，当 $n=3$时，存在 $k>l$，使得 $a_{3}=2 a_{k}-a_{l}=a_{k}+(a_{k}-a_{l})$，\n\n因为 $a_{n}a_{l}$ ， $a_{3}>a_{k}>a_{l}$ ，所以 $3>k>l$，所以 $k=2$，$l=1$；\n\n所以 $a_{3}=2 a_{2}-a_{1}=5$ ；所以 $a_{1},a_{2},a_{3}$ 成等差数列， $d=2$； 10分假设当 $n\\le r(r\\ge 3)$时， $a_{n}$ 为等差数列，即 $a_{n}=2 n-1$.\n\n由 ①可知，取 $i=r$，$j=r-1$，则存在 $m$，使得 $a_{m}=2 a_{r}-a_{r-1}=2 r+1$;\n\n因为 $a_{n}r$，若 $m\\ne r+1$，则必有 $m>r+1$，\n\n则 $a_{m}=2 a_{r}-a_{r-1}=2 r+1>a_{r+1}$,\n\n则必有 $2r-1=a_{r}<a_{r+1}<2r+1$成立， 13分\n\n由 ②可知，存在 $k > l$，使得 $a_{r+1}=2 a_{k}-a_{l}$ ，且 $a_{r+1}=a_{k}+(a_{k}-a_{l})>a_{k}$ ，则 $l < k \\le r$，\n\n所以 $a_{r+1}=4 k-2 l-1$ ，所以 $2 r-1<4 k-2 l-1<2 r+1$，\n\n所以 $r < 2k-l < r+1$，与 $2 k-l \\in \\mathbb{N}^{*}$ 矛盾，16分\n\n所以 $m = r+1$，所以 $a_{r+1}=2 r+1$，即当 $n \\le r+1$时， $a_{n}$ 也是等差数列，\n\n所以数列 $a_{n}$ 为等差数列，\n\n所以 $a_{n}=2 n-1 17$分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/0wYr3W4g",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027山东九五联考协作体高三11月学习质量检测数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/0wYr3W4g）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027山东九五联考协作体高三11月学习质量检测数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-11-23"
  },
  {
   "id": "mock-2027-dgXrjxrM-19",
@@ -1444,6 +1596,44 @@
   "exam_date": "2026-11-26"
  },
  {
+  "id": "mock-2027-aD3e2lyw-18",
+  "year": 2027,
+  "region": "河南",
+  "exam": "2027届河南百师联盟11月联考高三联考",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=x^{3}+a x^{2}+b$ ，曲线 $y=f(x)$在点（1，$f(1))$处的切线方程为 $y=7 x-4$.\n\n(1) 求实数 $a$，$b$的值；\n\n(2) 对任意的实数 $x$， $f ( x+m ) > f ( x )$恒成立，求实数 $m$的取值范围；\n\n(3) 对任意的实数 $x$， $f ( x+k )+f ( k-x)\\ge 2 f ( k )$恒成立，求实数 $k$的最小值.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "3.解：(1)因为 $f(x)=x^{3}+a x^{2}+b, x \\in \\mathbb{R}$ ，所以 $f'(x)=3 x^{2}+2 a x. 1$分\n\n由曲线 $y=f(x)$ 在点(1，$f(1))$处的切线方程为 $y=7 x-4$，得 $f'(1)=3+2 a=7, f(1)=1+a+b=3$ ， 3分解得 $a=2, b=0. 5$分\n\n(2)由(1)得， $f(x)=x^{3}+2 x^{2}$，\n\n所以 $f(x+m)>f(x)$ ，即 $(x+m)^{3}+2(x+m)^{2}>x^{3}+2 x^{2}$ ， 6分整理得 $3 m x^{2}+(3 m^{2}+4 m) x+m^{3}+2 m^{2}>0$ 恒成立. 8分当 $m=0$时，不等式不成立.\n\n当 $m \\ne 0$时，由 $3 m x^{2}+(3 m^{2}+4 m) x+m^{3}+2 m^{2}>0$ 恒成立，得 $m>0$，\n\n所以 $3 x^{2}+(3 m+4) x+m^{2}+2 m>0$ 恒成立. 10分\n\n所以 $( 3 m+4 )^{2}-1 2 ( m^{2}+2 m )<0 m>0$ ，解得 $m>\\frac{(4 \\sqrt{3})}{(3)}$即实数 $m$的取值范围是 $( \\frac{(4 \\sqrt{3})}{(3)},+\\infty ). 12$分(3)不等式 $f(x+k)+f(k-x)\\ge 2 f(k)$ ，即 $( x+k )^{3}+2 ( x+k )^{2}+( k-x )^{3}+2 ( k-x )^{2}\\ge 2 k^{3}+4 k^{2}$化简，得 $( 6 k+4 ) x^{2}\\ge 0. 15$分因为 $f(x+k)+f(k-x)\\ge 2 f(k)$恒成立，所以 $6 k+4\\ge 0$，解得 $k\\ge -\\frac{2}{3}$所以实数 $k$的最小值为 $-\\frac{2}{3}. 17$分9. 解：(1)如图，以点 $A$为坐标原点， $A B,A C$的方向分别为 $x$轴、$y$轴的正方向，建立空间直角坐标系由题意，得 $A ( 0,0,0 ) B ( 1,0,0 ) C ( 0,1,0 ) P ( 1,1, \\sqrt{3} ) 2$分\n\n①因为 $BP=(0,1,\\sqrt{3})$ ，所以 $|BP|=(0^{2}+1^{2}+(\\sqrt{3})^{2})=2$ ，即 $BP=2. 4$分\n\n②设球 $O$的球心为 $O(x,y,z)$，半径为 $r$，由 $OA=OB=OC=OP=r$，得6分$x^{2}+y^{2}+z^{2}=r^{2}$,$(x-1)^{2}+y^{2}+z^{2}=r^{2}$,$x^{2}+(y-1)^{2}+z^{2}=r^{2}$,$(x-1)^{2}+(y-1)^{2}+(z-\\sqrt{3})^{2}=r^{2}$.\n\n解得 $x=y=\\frac{1}{2}, z=\\frac{(\\sqrt{3})}{(2)}, r=\\frac{(\\sqrt{5})}{(2)}. 8$分\n\n(2)方法一：以点 $A$为坐标原点， $AB,AC$的方向分别为 $x$轴、$y$轴的正方向，建立空间直角坐标系.\n\n则由题意，得 $A(0,0,0), B(1,0,0), C(0,1,0)$.\n\n设二面角 $P-AC-B$的平面角的大小为 α ，则 $P(2\\cos \\alpha ,1,2\\sin \\alpha )$,\n\n所以 $CP=(2\\cos \\alpha ,0,2\\sin \\alpha ),AC=(0,1,0),BC=(-1,1,0). 10$分设 $m=(x,y,z)$是平面 $ACP$的法向量，则 $m\\cdot CP=0$,$m\\cdot AC=0$, 即 $2xcos \\alpha +2zsin \\alpha =0$,$y=0$,可取 $m=（ \\sin \\alpha ,0,-\\cos \\alpha ). 12$分设 $n=(a,b,c)$是平面 $BCP$的法向量，则 $n\\cdot CP=0$,$n\\cdot BC=0$, 即 $2acos \\alpha +2csin \\alpha =0$,$-a+b=0$,可取 $n=(\\sin \\alpha ,\\sin \\alpha ,-\\cos \\alpha ). 14$分二面角 $A-CP-B$ 的平面角为 θ ，则 $\\cos \\theta =\\cos \\langle m,n\\rangle =\\frac{m\\cdot n}{|m| \\cdot n|}=\\frac{1}{(1 \\times \\sqrt{1+\\sin^{2} \\alpha })}\\ge \\frac{(\\sqrt{2})}{(2)}$,当且仅当 $\\sin \\alpha =1$ ，即平面 $PAC\\perp$平面 $ABC$时，等号成立. 16分\n\n所以 θ的最大值为 $45^{\\circ}$."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/aD3e2lyw",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027河南百师联盟11月联考高三联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/aD3e2lyw）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027河南百师联盟11月联考高三联考数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2026-11-19"
+ },
+ {
   "id": "mock-2027-Pgv6vPxg-19",
   "year": 2027,
   "region": "河南",
@@ -1748,6 +1938,82 @@
   "exam_date": "2026-11-20"
  },
  {
+  "id": "mock-2027-dgXrjlzM-19",
+  "year": 2027,
+  "region": "湖南",
+  "exam": "2027届湖南省部分学校高三11月大联考",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x) = 2 \\cos x + ax^{2}$.\n\n(1) 当 $a=1$ 时, 求 $f(x)$ 的极值;\n\n(2) 若 $\\forall x>0, f(x) > 2$, 求 $a$ 的取值范围;\n\n(3) 函数 $g(x) = x \\ln x - e^{2x} + 2 \\sin 2x + \\frac{11}{4}$, 当 $a=1$ 时, 证明$: f(x) > g(x)$.\n\n高三数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)解:由 $a=1$,得 $f(x)=2\\cos x+x^{2}$,则 $f'(x)=-2\\sin x+2x$,则 $f''(x)=2-2\\cos x\\ge 0$恒成立,所以 $f'(x)$ 在 $R$ 上单调递增\n\n因为 $f'(0)=0$,所以当 $x\\in (-\\infty ,0)$时$,f'(x)<0,f(x)$单调递减,当 $x\\in (0,+\\infty )$时,$f'(x)>0,f(x)$单调递增,\n\n则 $f(x)$的极小值为 $f(0)=2$,无极大值\n\n(2)解:由 $f(x)=2\\cos x+ax^{2}$,得 $f'(x)=-2\\sin x+2ax$.令 $h(x)=-2\\sin x+2ax,x>$ 0,则 $h'(x)=-2\\cos x+2a$若 $a\\ge 1$,则 $h'(x)\\ge 0$ 在 $(0,+infty)$ 上恒成立,则 $h(x)$在 $(0,+infty)$ 上单调递增,则 $h(x)>$ $h(0)=0$,即 $f'(x)>0$ 在 $(0,+infty)$ 上恒成立,则 $f(x)$在 $(0,+infty)$ 上单调递增,从而 $f(x)>$ $f(0)=2$,符合题意若 $a\\le -1$,则 $h'(x)\\le 0$ 在 $(0,+infty)$ 上恒成立,则 $h(x)$在 $(0,+infty)$ 上单调递减,则 $h(x)<$ $h(0)=0$,即 $f'(x)<0$ 在 $(0,+infty)$ 上恒成立,则 $f(x)$在 $(0,+infty)$ 上单调递减,从而 $f(x)<$ $f(0)=2$,不符合题意若 $-1<a<1$,则 当 $x0 in (0,pi),h'(x0)=0$,则当 $x in (0,x0)$ 时$,h'(x)<0,h(x)$单调递减,\n\n则 $h(x)<h(0)=0$,即 $f'(x)<0$ 在 $(0,x0)$ 上恒成立,则 $f(x)$在 $(0,x0)$ 上单调递减,从而$f(x)<f(0)=2$,不符合题意\n\n综上所述$,a$ 的取值范围为 $[1,+infty)$\n\n(3)证明:要证 $f(x)>g(x)$,即证 $e^{2x}-xln x+2\\cos x+x^{2}-2-2\\sin 2x-\\frac{3}{4}>0,x>0$.\n\n由 (2) 可知,当 $a=1$ 且 $x in (0,+infty)$ 时$,f(x)>2,f'(x)>0$,即 $2\\cos x+x^{2}-2>0,x-$ $\\sin x>0$,则 $2\\sin 2x=4\\sin xcos x<4x$,故只需证 $e^{2x}-xln x-4x-\\frac{3}{4}>0$令 $F(x)=\\frac{e^{2x}}{x}-\\frac{3}{4x}-3x-2e+3,x>0$,则 $F'(x)=((2x-1)(4e^{2x}-6x-3))/(4x^{2})$令 $P(x)=4e^{2x}-6x-3,x>0$,则 $P'(x)=8e^{2x}-6$.当 $x in (0,+infty)$ 时$,P'(x)>0,P(x)$单调递增,故 $P(x)>P(0)=1>0$,即 $4e^{2x}-6x-3>0$当 $x in (0,\\frac{1}{2})$ 时$,F'(x)<0,F(x)$单调递减,当 $x in (\\frac{1}{2},+infty)$ 时$,F'(x)>0,F(x)$单调递增,则 $F(x)\\ge F(\\frac{1}{2})=0$,即 $\\frac{e^{2x}}{x}-\\frac{3}{4x}\\ge 3x+2e-3$令 $G(x)=\\ln x-3x-2e+7$,则 $G'(x)=\\frac{1-3x}{x}$当 $x in (0,\\frac{1}{3})$ 时$,G'(x)>0,G(x)$单调递增,当 $x in (\\frac{1}{3},+infty)$ 时$,G'(x)<0,G(x)$单调递减,则 $G(x)\\le G(\\frac{1}{3})=-\\ln 3-2e+6<0$,则 $\\ln x+4<3x+2e-3$,从而 $\\frac{e^{2x}}{x}-\\frac{3}{4x}>\\ln x+4$,即 $e^{2x}-xln x-4x-\\frac{3}{4}>0$,证毕"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/dgXrjlzM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027湖南省部分学校高三11月大联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/dgXrjlzM）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027湖南省部分学校高三11月大联考数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-11-30"
+ },
+ {
+  "id": "mock-2027-Awom52QD-19",
+  "year": 2027,
+  "region": "福建",
+  "exam": "2027届福建九师联盟11月联考",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)$的定义域为 $D$，若 $\\exists x_{0}\\in D$ ，使得曲线 $y=f(x)$在点 $(x_{0},f(x_{0}))$处的切线 $l$与曲线 $y=f(x)$仅有一个公共点，则称切线 $l$是曲线 $y=f(x)$的一条“纯切线”.\n\n(1) 证明：曲线 $y=\\ln x-x$上的任意一点处的切线都是该曲线的一条“纯切线”；\n\n(2) 已知 $f ( x )=x^{3}-2 a x^{2}+3, x \\in (0, b)$,对 $\\forall b > 0$及 $\\forall x_{0}\\in (0,b)$曲线 $y=f(x)$在点 $(x_{0}, f (x_{0}))$处的切线都为“纯切线”，求实数 $a$的取值范围；\n\n(3) 已知 $f ( x )=e^{2 x}+2 c e^{x}+3 x ( c<0 )$ ，证明：曲线 $y=f(x)$存在无数条“纯切线”.\n\n高三数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "9. (1)证明：设 $(m,n)$为曲线 $y=\\ln x-x$上的任意一点， $y'=\\frac{1}{x}-1$ ，1分\n\n所以 $y'|_{x=m}=\\frac{1}{m}-1$ ，又 $n=\\ln m-m$，\n\n所以曲线 $y=\\ln x-x$在点 $(m,n)$处的切线方程为 $y-\\ln m+m=(\\frac{1}{m}-1)(x-m)$，化简得 $y=(\\frac{1}{m}-1)x+\\ln m-1．3$分令 $g(x)=\\ln x-x-[(\\frac{1}{m}-1)x+\\ln m-1]=\\ln x-\\frac{1}{m}x-\\ln m+1$，\n\n则 $g'(x)=\\frac{1}{x}-\\frac{1}{m}$ ，当 $x \\in (0,m)$时， $g'(x)>0$ ；当 $x \\in (m,+\\infty )$时， $g'(x)<0$，\n\n所以 $g ( x )$在$(0,m)$上单调递增，在$( m,+\\infty )$上单调递减，\n\n所以 $g ( x )_{\\max }=g ( m )=\\ln m-1-\\ln m+1=0$，\n\n所以 $g ( x )$有唯一零点$m$，\n\n所以 $\\forall m>0$ ，曲线 $y=\\ln x-x$在点$( m,\\ln m-m )$处的切线$l$与曲线 $y=\\ln x-x$仅有一个公共点，\n\n故曲线 $y=\\ln x-x$上任意一点处的切线都是该曲线的一条“纯切线”. 5分\n\n(2)解：设$( x_{0},y_{0} )$为曲线 $y=f ( x )=x^{3}-2 a x^{2}+3$上一点， $x_{0} \\in (0,b),(b>0)$.\n\n所以 $y_{0}=f ( x_{0} )=x_{0}^{3}-2 a x_{0}^{2}+3$，\n\n又 $f' ( x )=3 x^{2}-4 a x$ ，所以 $f' ( x_{0} )=3 x_{0}^{2}-4 a x_{0}$，曲线 $y=f ( x )$在点$( x_{0},y_{0} )$处的切线$l$的方程为 $y-y_{0}=( 3 x_{0}^{2}-4 a x_{0} ) ( x-x_{0} )$，\n\n所以 $y=( 3 x_{0}^{2}-4 a x_{0} ) ( x-x_{0} )+y_{0}. 6$分令 $h ( x )=f ( x )-[ ( 3 x_{0}^{2}-4 a x_{0} ) ( x-x_{0} )+y_{0} ]$ $=x^{3}-2 a x^{2}+3-( x_{0}^{3}-2 a x_{0}^{2}+3 )-( 3 x_{0}^{2}-4 a x_{0} ) ( x-x_{0} )$ $=( x-x_{0} )[ x^{2}+x_{0} x+x_{0}^{2}-2 a ( x+x_{0} )-( 3 x_{0}^{2}-4 a x_{0} ) ]$ $=( x-x_{0} )^{2} ( x+2 x_{0}-2 a ), 7$分令 $h ( x )=0$ ，得 $x=x_{0}$ ，或 $x=2 a-2 x_{0}$，当 $a=0$时， $x=x_{0}>0$， $x=-2 x_{0}<0$，满足题意；\n\n若 $l$为曲线 $y=f ( x )$的一条“纯切线”，等价于 $x_{0} \\in (0,+\\infty )$,$x_{0}=2 a-2 x_{0}$,或 $x_{0} \\in (0,+\\infty )$,$2 a-2 x_{0} \\notin (0,+\\infty ), 8$分当 $a<0$时， $x_{0}=\\frac{2 a}{3}$,$x_{0} \\in (0,+\\infty )$无解，或 $x_{0} \\in (0,+\\infty )$,$2 a-2 x_{0} \\notin (0,+\\infty )$,即 $x_{0}$为 $h ( x )$在$(0,+\\infty )$上的唯一零点，此时$l$为曲线 $y=f ( x )$的一条“纯切线”（切点横坐标为$(0,+\\infty )$内的任意数）； 9分当 $a>0$时，取 $b=\\frac{3}{2} a$， $x_{0}=\\frac{a}{2} \\in (0,b)$， $2 a-2 x_{0}=2 a-a=a \\in (0,b)$，所以在$(0,b)$上存在两个不同的解，不合题意.\n\n综上， $a \\in (-\\infty ,0] . 11$分\n\n(3)证明：设$( x_{0},y_{0} )$为曲线 $y=f ( x )$上一点， $f' ( x )=2 e^{2 x}+2 c e^{x}+3$，$f' ( x_{0} )=2 e^{2 x_{0}}+2 c e^{x_{0}}+3$， $y_{0}=f ( x_{0} )=e^{2 x_{0}}+2 c e^{x_{0}}+3 x_{0}$，\n\n故点$( x_{0},y_{0} )$处的切线方程为 $y-y_{0}=f' ( x_{0} )( x-x_{0} )$，即 $y=f' ( x_{0} )( x-x_{0} )+y_{0}$， 13分令 $k ( x )=f ( x )-[ f' ( x_{0} )( x-x_{0} )+y_{0} ]=f ( x )-y_{0}-f' ( x_{0} )( x-x_{0} )$，14分$k' ( x )=f' ( x )-f' ( x_{0} )=2 e^{2 x}+2 c e^{x}+3-(2 e^{2 x_{0}}+2 c e^{x_{0}}+3)=2 ( e^{x}-e^{x_{0}} )( e^{x}+e^{x_{0}}+c )$，当 $e^{x_{0}}+c \\ge 0$，即 $x_{0} \\ge \\ln (-c)$时， $e^{x}+e^{x_{0}}+c>0$恒成立， 15分此时当 $xx_{0}$时， $k' ( x )>0$，\n\n所以 $k ( x )$在$( -\\infty , x_{0} )$上单调递减，在$( x_{0},+\\infty )$上单调递增，\n\n所以 $k ( x )_{\\min }=k ( x_{0} )=0$，所以$k(x)$有唯一零点$x0$.\n\n故切线 $y=f' ( x_{0} )( x-x_{0} )+y_{0}$为曲线 $y=f ( x )$的一条“纯切线”，\n\n所以对 $\\forall c<0$，满足 $x_{0} \\ge \\ln (-c)$的$x0$有无穷多个，故曲线 $y=f ( x )$存在无数条“纯切线”. 17分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Awom52QD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027福建九师联盟11月联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Awom52QD）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027福建九师联盟11月联考数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-11-19"
+ },
+ {
   "id": "mock-2027-7w9ykbOw-18",
   "year": 2027,
   "region": "贵州",
@@ -1822,6 +2088,44 @@
   "source_title": "2027贵州高三11月大联考数学试题及参考答案-高考直通车",
   "question_no": "19",
   "exam_date": "2026-11-24"
+ },
+ {
+  "id": "mock-2027-7DR8E4lw-19",
+  "year": 2027,
+  "region": "辽宁",
+  "exam": "2027届辽宁协作校高三上11月期中",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=\\frac{\\cos x}{(x^{2}+2 x)}$.\n\n(1) 证明： $\\forall x\\in (0,+\\infty ), f(x) < \\frac{1}{x}$.\n\n(2) 证明： $f ( x )$在 $(n \\pi -\\frac{\\pi }{2}, n \\pi ) (n \\in \\mathbb{N}^{*})$上存在唯一的极值点 $x_{n}$.\n\n(3) 设点 $A_{n}(x_{n},0)$ ，其中 $x_{n}$为(2)中的 $x_{n}$ ，证明：存在定点$B$，使得 $|f(x_{n})| \\cdot |A_{n}B|^{2}$为定值.\n\n2026一2027学年上学期高三期中考试数学试题",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "证明：(1)要证 $\\forall x \\in (0,+\\infty ), f(x) < \\frac{1}{x}$ ，只需证 $\\forall x \\in (0,+\\infty ), x+2-\\cos x>0$. ……1分\n\n因为 $\\cos x \\in [ -1,1 ]$ ，所以 $2-\\cos x>0$, ……2分\n\n所以 $\\forall x \\in (0,+\\infty ), x+2-\\cos x>0$ ，从而原命题得证. ……3分\n\n(2)设 $h(x)=-(x^{2}+2 x)\\sin x-(2 x+2)\\cos x$,\n\n则 $h'(x)=-(x^{2}+2 x+2)\\cos x$.\n\n当 $x \\in (n \\pi -\\frac{\\pi }{2}, n \\pi )$时，若 $n$为偶数，则 $\\cos x>0, h'(x)<0, h(x)$单调递减； ……4分若 $n$为奇数，则 $\\cos x<0, h'(x)>0, h(x)$单调递增. ……5分\n\n所以 $h(n \\pi -\\frac{\\pi }{2})=(-1)^{n}[ (n \\pi -\\frac{\\pi }{2})^{2}+2(n \\pi -\\frac{\\pi }{2})], h(n \\pi )=(-1)^{n+1}(2 n \\pi +2)$.\n\n6分\n\n因为对任意 $n \\in \\mathbb{N}^{*}$ ， $(n \\pi -\\frac{\\pi }{2})^{2}+2(n \\pi -\\frac{\\pi }{2})>0$ ，且 $2 n \\pi +2>0$ ，所以 $h(n \\pi -\\frac{\\pi }{2})h(n \\pi )<$ 0. 因为 $h ( x )$的图象是连续不断的，所以结合 $h ( x )$在 $(n \\pi -\\frac{\\pi }{2}, n \\pi )$上的单调性可知，存在唯一的 $x_{n}\\in (n \\pi -\\frac{\\pi }{2}, n \\pi )$，使得 $h (x_{n})=0. 8$分又 $f'(x)=(h(x))/((x^{2}+2 x)^{2})$，且 $(x^{2}+2 x)^{2}>0$对 $x>0$恒成立，所以当 $x\\in (n \\pi -\\frac{\\pi }{2}, n \\pi )$时，$h(x)$与 $f'(x)$同号，零点相同，即 $f'(x)$在 $x_{n}$左、右两侧的符号相反，且 $f'(x_{n})=0$.\n\n故 $f(x)$在 $(n \\pi -\\frac{\\pi }{2}, n \\pi ) (n \\in \\mathbb{N}^{*})$上存在唯一的极值点 $x_{n}. 10$分(3)由 $f'(x_{n})=0$，得 $(x_{n}^{2}+2 x_{n}) \\sin x_{n}+(2 x_{n}+2) \\cos x_{n}=0$.令 $t_{n}=x_{n}+1$，由 $x_{n}\\in (n \\pi -\\frac{\\pi }{2}, n \\pi )$，得 $\\cos x_{n}\\ne 0, t_{n}>1$.将 $x_{n}=t_{n}-1$代入上式，得 $(t_{n}^{2}-1) \\sin x_{n}+2 t_{n} \\cos x_{n}=0$，得 $\\tan x_{n}=-\\frac{(2 t_{n})}{(t_{n}^{2}-1)}, 11$分所以 $\\cos^{2} x_{n}=\\frac{1}{(1+\\tan^{2} x_{n})}=(1)/(1+(-\\frac{(2 t_{n})}{(t_{n}^{2}-1)})^{2})=((t_{n}^{2}-1)^{2})/((t_{n}^{2}-1)^{2}+4 t_{n}^{2})=((t_{n}^{2}-1)^{2})/((t_{n}^{2}+1)^{2})$.因为 $t_{n}>1$，所以 $|\\cos x_{n}|=|\\frac{(t_{n}^{2}-1)}{(t_{n}^{2}+1)}|. 12$分因为 $f(x_{n})=\\frac{(\\cos x_{n})}{(x_{n}^{2}+2 x_{n})}=\\frac{(\\cos x_{n})}{(t_{n}^{2}-1)}$，所以 $|f(x_{n})|=|\\frac{(\\cos x_{n})}{(t_{n}^{2}-1)}|=\\frac{1}{(t_{n}^{2}+1)}. 13$分由 $x_{n}=t_{n}-1$，得 $A_{n}(t_{n}-1,0)$，设定点 $B(x_{0}, y_{0})$，则 $|A_{n}B|^{2}=(t_{n}-1-x_{0})^{2}+y_{0}^{2}, 14$分得 $|f(x_{n})| \\cdot |A_{n}B|^{2}=((t_{n}-1-x_{0})^{2}+y_{0}^{2})/(t_{n}^{2}+1)=(t_{n}^{2}-2(x_{0}+1)t_{n}+(x_{0}+1)^{2}+y_{0}^{2})/(t_{n}^{2}+1). 15$分要使得 $|f(x_{n})| \\cdot |A_{n}B|^{2}$为定值，则 $x_{0}+1=0, y_{0}^{2}=1$，得 $x_{0}=-1, y_{0}=\\pm 1. 16$分故存在定点 $B(-1,1)$或 $B(-1,-1)$，使得 $|f(x_{n})| \\cdot |A_{n}B|^{2}$为定值1. 17分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/7DR8E4lw",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027辽宁协作校高三上11月期中数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/7DR8E4lw）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027辽宁协作校高三上11月期中数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-11-25"
  },
  {
   "id": "mock-2027-QMmzQ0lw-19",
@@ -2278,5 +2582,157 @@
   "source_title": "2027重庆市部分学校高三上学期模拟调研数学试题及参考答案-高考直通车",
   "question_no": "19",
   "exam_date": "2026-12-09"
+ },
+ {
+  "id": "mock-2027-Pgv6v32g-18",
+  "year": 2027,
+  "region": "陕西",
+  "exam": "2027届陕西汉中市高三第一次教学质量检测考试",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知 $O$ 为坐标原点$, F1 (-1, 0), F2 (1, 0)$ 分别为椭圆 $C$ 的左、右焦点, 且 $C$ 的短轴长为 $2 \\sqrt{3}$.\n\n(1)求 $C$ 的方程.\n\n(2)若点 $A$ 为 $C$ 上任意一点$, B(-\\frac{1}{4}, 0), D$ 为 $AB$ 的中点, 求$|OD|$ 的最小值.\n\n(3)设点 $M$ 在 $C$ 上, 且位于 $x$ 轴上方, 直线 $MF$; 与 $C$ 的另一个交点为 $H$. 若 $|MF| = lambda |HF|$, 其中 $lambda \\in [\\frac{3}{2}, \\frac{5}{2}]$, 求直线 $MF$; 斜率的取值范围.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解: (1) 设 $C$ 的方程为 $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1 (a > b > 0)$.\n\n因为 $C$ 的短轴长为 $2\\sqrt{3}$, 所以 $2b = 2\\sqrt{3}$, 解得 $b = \\sqrt{3}$根据 $C$ 的焦点坐标可得 $c = 1$,\n\n所以 $a^{2} = b^{2} + c^{2} = 3 + 1 = 4$,\n\n故 $C$ 的方程为 $\\frac{x^{2}}{4} + \\frac{y^{2}}{3} = 1$\n\n(2) 设 $E(\\frac{1}{4}, 0)$. 因为 $A$ 为 $C$ 上任意一点$, D$ 为 $AB$ 的中点, 所以 $|OD| = \\frac{1}{2} |AE|$设 $A(x0, y0)$, 则 $\\frac{x0^{2}}{4} + \\frac{y0^{2}}{3} = 1$, 即 $y0^{2} = 3 - \\frac{3x0^{2}}{4}, x0 \\in [-2, 2]$,\n\n所以 $|AE| = ((x0 - \\frac{1}{4})^{2} + y0^{2}) = \\sqrt{x0^{2} - \\frac{1}{2} x0 + \\frac{1}{16} + 3 - \\frac{3x0^{2}}{4}} = \\sqrt{\\frac{x0^{2}}{4} - \\frac{1}{2} x0 + \\frac{49}{16}} =$ $(\\frac{1}{4} (x0 - 1)^{2} + \\frac{45}{16})$,当 $x0 = 1$ 时$, |AE|$ 取得最小值, 最小值为 $3\\frac{\\sqrt{5}}{4}$,\n\n所以 $|OD|$ 的最小值为 $3\\frac{\\sqrt{5}}{8}$\n\n(3) 依题意, 可设直线 $MF1$ 的方程为 $x = ty - 1 (t > 0), M(x1, y1), N(-x1, -y1), H(x2$,$y2)$, 其中 $y1 > 0$.\n\n由 $\\frac{x^{2}}{4} + \\frac{y^{2}}{3} = 1$, 得 $(3t^{2} + 4)y^{2} - 6ty - 9 = 0, \\Delta > 0, y1 + y2 = \\frac{6t}{(3t^{2} + 4)}, y1y2 = -\\frac{9}{(3t^{2} + 4)}$\n\n因为 $|MF1| = \\lambda |HF1|$, 所以 $y1 = -\\lambda y2$,\n\n所以 $y1 + y2 = (1 - \\lambda )y2 = \\frac{6t}{(3t^{2} + 4)}, y2 = 6t/((1 - \\lambda )(3t^{2} + 4))$,$y1y2 = -\\lambda y2^{2} = -\\frac{9}{(3t^{2} + 4)}, y2^{2} = 9/((3t^{2} + 4)\\lambda )$,\n\n所以 $[6t/((3t^{2} + 4)(1 - \\lambda ))]^{2} = 9/((3t^{2} + 4)\\lambda )$, 得 $t^{2} = 4(\\lambda - 1)^{2} / ((3 - \\lambda )(3\\lambda - 1))$设 $\\omega (x) = -\\frac{2x}{e^{x}}, 0 < x < \\ln \\sqrt{3}$, 则 $\\omega '(x) = -2\\frac{1-x}{e^{x}} < 0$, 所以 $\\omega (x)$ 在 $(0, \\ln \\sqrt{3})$ 上单调递减， 15 分\n\n则 $\\omega (x) > \\omega (\\ln \\sqrt{3}) = -2\\ln \\frac{\\sqrt{3}}{\\sqrt{3}} = -\\frac{\\sqrt{3}}{3} \\ln 3$, 所以 $m > -\\frac{\\sqrt{3}}{3} \\ln 3, 16$ 分\n\n因为 $-\\frac{2}{e} < m < 0, -\\frac{\\sqrt{3}}{3} \\ln 3 > -\\frac{2}{e}$, 所以 $m$ 的取值范围为 $(-\\frac{\\sqrt{3}}{3} \\ln 3, 0)$."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Pgv6v32g",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027陕西汉中市高三第一次教学质量检测考试数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Pgv6v32g）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027陕西汉中市高三第一次教学质量检测考试数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2026-12-09"
+ },
+ {
+  "id": "mock-2027-Pgv6v32g-19",
+  "year": 2027,
+  "region": "陕西",
+  "exam": "2027届陕西汉中市高三第一次教学质量检测考试",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $f(x)=2x^{3} + 3m(x-1)e^{x} - 2$.\n\n(1)若 $m=1$, 求函数 $g(x) = f(x) - 2x^{3}$ 在$[-1, 1]$上的最小值.\n\n(2)已知 $f(x)$ 恰有 3 个极值点 $x1, x2, x3 (x1 < x2 < x3)$.\n\n$(I)$证明$: -\\frac{2}{e} < m < 0$.\n\n$(II)$若 $3x2 < x3$, 求 $m$ 的取值范围.\n\n汉中市2027届高三年级第一次教学质量检测考试数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【备注】\n\n第(2)问还可以这样证明与解答：\n\n$(2)(i)$ 证明$: f'(x) = 3x(2x + me^{x})$, 因为 $f(x)$ 恰有 3 个极值点 $x1, x2, x3$, 所以关于 $x$ 的方程 $3x(2x + me^{x}) = 0$ 恰有 3 个不同实数根, 其中有一个根为 0, 则关于 $x$ 的方程 $2x + me^{x} = 0$ 恰有 2 个不为 0 的不同实数根。 5 分\n\n由 $2x + me^{x} = 0$, 得 $m = -\\frac{2x}{e^{x}}$, 设函数 $k(x) = -\\frac{2x}{e^{x}}$, 则 $k'(x) = 2\\frac{x-1}{e^{x}}. 6$ 分当 $x \\in (-\\infty , 1)$ 时$, k'(x) < 0, k(x)$ 单调递减, 当 $x \\in (1, +\\infty )$ 时$, k'(x) > 0, k(x)$ 单调递增, 8 分\n\n所以 $k(x)$ 在 $x=1$ 处取得极小值, 也就是最小值$, k(1) = -\\frac{2}{e}. 9$ 分\n\n因为当 $x \\in (-\\infty , 0)$ 时$, k(x) > 0$, 当 $x \\in (0, +\\infty )$ 时$, k(x) < 0$, 所以 $-\\frac{2}{e} < m < 0. 10$ 分$(ii)$ 解: 由 $(i)$ 得 $2x = -me^{x} > 0$, 所以 $x1 = 0 < x2 < x3, m = -\\frac{2x2}{e^{x}}2 = -\\frac{2x3}{e^{x}}3. 11$ 分$k(x)$ 在 $(x2, 1)$ 上单调递减, 在 $(1, x3)$ 上单调递增, 12 分\n\n由 $3x2 < x3$, 得 $x2 < 3x2 < x3$, 则 $k(3x2) < k(x2)$, 即 $-\\frac{6x2}{e^{2x2}} < -\\frac{2x2}{e^{x}}2. 13$ 分\n\n因为 $e^{x2} > 0$, 所以 $e^{2x2} < 3$, 解得 $0 < e^{x2} < \\sqrt{3}$, 所以 $0 < x2 < \\ln \\sqrt{3}. 14$ 分\n\n因为 $0 < \\ln \\sqrt{3} < 1$, 所以 $k(x) = -\\frac{2x}{e^{x}}$ 在 $(0, \\ln \\sqrt{3})$ 上单调递减, 15 分\n\n则 $k(x2) > k(\\ln \\sqrt{3}) = -2\\ln \\frac{\\sqrt{3}}{\\sqrt{3}} = -\\frac{\\sqrt{3}}{3} \\ln 3$, 所以 $m > -\\frac{\\sqrt{3}}{3} \\ln 3, 16$ 分\n\n因为 $-\\frac{2}{e} < m < 0, -\\frac{\\sqrt{3}}{3} \\ln 3 > -\\frac{2}{e}$, 所以 $m$ 的取值范围为 $(-\\frac{\\sqrt{3}}{3} \\ln 3, 0). 17$ 分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Pgv6v32g",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027陕西汉中市高三第一次教学质量检测考试数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Pgv6v32g）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027陕西汉中市高三第一次教学质量检测考试数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-12-09"
+ },
+ {
+  "id": "mock-2027-PMEvYPLw-18",
+  "year": 2027,
+  "region": "陕西",
+  "exam": "2027届陕西省商洛市部分学校高三11月联考",
+  "number": "18",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "若数列$\\{a_{n}\\}$的各项均不相等，且从$\\{a_{n}\\}$中任取一项，都能从其余各项中找到另外两项，使这三项能构成等差数列，则称$\\{a_{n}\\}$为类等差数列。从类等差数列$\\{a_{n}\\}$中任取能构成等差数列的三项，将这三项按从小到大排列，记排列后的等差数列的公差组成的集合为$D$.\n\n(1)若类等差数列$\\{a_{n}\\}$只有3项，且$a_{1}=1$，$a_{2}=2$，求$D$；\n\n(2)若数列$\\{a_{n}\\}$的各项为1，3，5，8，9，10，12，13，判断$\\{a_{n}\\}$是否为类等差数列，说明你的理由；\n\n(3)若类等差数列$\\{a_{n}\\}$只有4项，且$D=\\{p$，$q\\}$，$p<q$，证明：$q=2p$.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "本题考查数列的新定义，考查逻辑推理与数学抽象的核心素养、创新意识.\n\n(1)解：设第三项为$x$，将这3项按从小到大的顺序排列后构成等差数列.\n\n当$x<1$时，$x,1,2$构成等差数列，则$1-x=2-1$，得$x=0$，此时$\\{an\\}$的公差为1当$1<x<2$时，$1,x,2$构成等差数列，则$x-1=2-x$，得$x=\\frac{3}{2}$，此时$\\{an\\}$的公差为$\\frac{1}{2}$当$x>2$时，$1,2,x$构成等差数列，则$2-1=x-2$，得$x=3$，此时$\\{an\\}$的公差为1得$[f(e^{y})+3][g(x)+1]=[f(e^{x})+3][g(y)+1]$，得$(e^{3y}-3e^{y}+3)[g(x)+1]=(e^{3x}-3e^{x}+3)[g(y)+1]$\n\n由①可得$e^{3x}-3e^{x}+2\\ge 0$，所以$e^{3x}-3e^{x}+3\\ge 1$，所以$g(x)+\\frac{1}{e^{3x}}-3e^{x}+3 = g(y)+\\frac{1}{e^{3y}}-3e^{y}+3$令$g(x)+\\frac{1}{e^{3x}}-3e^{x}+3 = g(y)+\\frac{1}{e^{3y}}-3e^{y}+3 =t(t$为常数)，由$g(x)\\ne -1$，得$t\\ne 0$，\n\n所以$g(x)=t[f(e^{x})+3]-1=t(e^{3x}-3e^{x}+3)-1$，$t\\ne 0$\n\n由$h(x)=t(e^{3x}-3e^{x}+3)-1-x$，得$h'(x)=3t(e^{3x}-e^{x})-1$\n\n因为函数$y=e^{x}$，$y=e^{2x}-1$在$[\\ln 2,\\ln 3]$上单调递增，所以$e^{x}\\ge e^{\\ln 2}=2$，$e^{2x}-1\\ge e^{2\\ln 2}-1=3$，\n\n所以$e^{3x}-e^{x}=e^{x}(e^{2x}-1)\\ge 6$\n\n由$h(x)$在$[\\ln 2,\\ln 3]$上单调递增，得$h'(x)\\ge 0$对$x\\in [\\ln 2,\\ln 3]$恒成立，则$3t\\ge \\frac{1}{e^{3x}}-e^{x}$\n\n又$e^{3x}-e^{x}\\ge 6$，所以$\\frac{1}{e^{3x}}-e^{x}\\le \\frac{1}{6}$，所以$3t\\ge \\frac{1}{6}$，得$t\\ge \\frac{1}{18}$\n\n因为$g(x)+\\frac{1}{e^{3x}}-3e^{x}+3 =t\\ge \\frac{1}{18}$，且$e^{3x}-3e^{x}+3>0$，所以$18g(x)\\ge e^{3x}-3e^{x}-15$. ……"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/PMEvYPLw",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027陕西省商洛市部分学校高三11月联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/PMEvYPLw）中的第 18 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027陕西省商洛市部分学校高三11月联考数学试题及参考答案-高考直通车",
+  "question_no": "18",
+  "exam_date": "2026-12-01"
+ },
+ {
+  "id": "mock-2027-PMEvYPLw-19",
+  "year": 2027,
+  "region": "陕西",
+  "exam": "2027届陕西省商洛市部分学校高三11月联考",
+  "number": "19",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数$f(x)=x^{3}-3x$.\n\n(1)求曲线$y=f(x)$在点(0，$f(0))$处的切线方程.\n\n(2)已知函数$g(x)$的定义域为$R$，$g(x)\\ne -1$，且$\\forall x$，$y\\in \\mathbb{R}$，$[f(e^{y})+3]g(x)-[f(e^{x})+3]g(y)=f(e^{x})-f(e^{y})$.\n\n①若$g(0)=0$，求$g(x)$的解析式及$g(x)$的最小值；\n\n②若函数$h(x)=g(x)-x$在$[\\ln 2$，$\\ln 3]$上单调递增，证明：$18g(x)\\ge e^{3x}-3e^{x}-15$.\n\n高三数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "【评分细则】\n\n第(2)①问还可以这样解答：\n\n令$y=0$，得$[f(1)+3]g(x)-0=e^{3x}-3e^{x}-f(1)$，得$g(x)=e^{3x}-3e^{x}+2$令$t=e^{x}$，则$t>0$. 设函数$G(t)=t^{3}-3t+2$，$t>0$，则$G'(t)=3t^{2}-3=3(t-1)(t+1)$令$G'(t)>0$，得$t>1$，则$G(t)$在$(1,+\\infty )$上单调递增，令$G'(t)<0$，得$t<1$，则$G(t)$在(0,1)上单调递减，\n\n所以$G(t)$的最小值为$G(1)=0$. 故$g(x)$的最小值为0"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/PMEvYPLw",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2027陕西省商洛市部分学校高三11月联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/PMEvYPLw）中的第 19 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2027陕西省商洛市部分学校高三11月联考数学试题及参考答案-高考直通车",
+  "question_no": "19",
+  "exam_date": "2026-12-01"
  }
 ]

@@ -1205,5 +1205,1193 @@
   "source_title": "2024安徽淮北二模数学试题及参考答案-高考直通车",
   "question_no": "19",
   "exam_date": "2026-11-20"
+ },
+ {
+  "id": "mock-2024-KwWQWd3D-21",
+  "year": 2024,
+  "region": "山东",
+  "exam": "2024届山东中学联盟高三12月全省大联考",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "集合与逻辑"
+  ],
+  "stem": "已知圆 $C$： $x^{2}+y^{2}+2\\sqrt{2} x-1 0=0$ ，点 $P$是圆 $C$上的动点，点 $F (\\sqrt{2},0)$是圆 $C$内一点，线段 $PF$的垂直平分线交 $CP$于点 $Q$，当点 $P$在圆 $C$上运动时点 $Q$的轨迹为 $E$.\n\n(1) 求 $E$的方程； 定义 适量 饱满\n\n(2) 设 $M$，$N$是曲线 $E$上的两点，直线 $MN$与曲线 $x^{2}+y^{2}=4 ( x>0 )$相切.证明：当 $|MN|⊧\\sqrt{3}$时，$M$，$N$，$F$三点共线。",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(1)由 $x^{2}+y^{2}+2\\sqrt{2}x-10=0$，得 $(x+\\sqrt{2})^{2}+y^{2}=12$，\n\n故 $C(-\\sqrt{2}, 0)$，半径 $QC=2\\sqrt{3} 2$分\n\n由题意知， $|QP|=|QF|$ $\\therefore |QC|+|QF|=|QC|+|QP|=2\\sqrt{3}>2\\sqrt{2}$∴ 对 $Q$的轨迹是以 $C$、$F$为焦点的椭圆。 3分设椭圆方程为 $\\frac{(x^{2})}{(a^{2})}+\\frac{(y^{2})}{(b^{2})}=1(a>b>0)$\n\n则 $a=\\sqrt{3}, c=\\sqrt{2}, b=1$\n\n所以椭圆方程为 $\\frac{(x^{2})}{(3)}+y^{2}=1$； 4分\n\n(2)由(1)得，曲线为 $x^{2}+y^{2}=1(x>0)$，\n\n由题意可知直线 $MN$的斜率存在且不为 0，\n\n由对称性可设直线 $MN:y=kx+m,(km<0)$\n\n由直线 $MN$与曲线 $x^{2}+y^{2}=1(x>0)$相切可得 $\\frac{|m|}{(\\sqrt{k^{2}+1})}=1$，所以 $m^{2}=k^{2}+1$， 6分联立 $y=kx+m$ $\\frac{(x^{2})}{(3)}+y^{2}=1$ 可得 $(1+3k^{2})x^{2}+6kmx+3m^{2}-3=0$，\n\n所以 $x_{1}+x_{2}=-\\frac{6km}{3}, x_{1}\\cdot x_{2}=\\frac{(3m^{2}-3)}{(3)}$， 7分\n\n所以 $| M N |=\\sqrt{1+k^{2}}\\cdot ((x_{1}+x_{2})^{2}-4 x_{1}\\cdot x_{2})=\\sqrt{1+k^{2}}((-\\frac{6 k m}{(1+3 k^{2})})^{2}-4\\cdot \\frac{(3 m^{2}-3)}{(1+3 k^{2})})$ $=\\sqrt{1+k^{2}}\\cdot \\frac{(\\sqrt{2 4 k^{2}})}{(1+3 k^{2})}=\\sqrt{3}$,化简得 $3(k^{2}-1)^{2}=0$ ，所以 $k=\\pm 1$， 9分\n\n所以 $k=1$ $m=-\\sqrt{2}$或 $k=-1$ $m=\\sqrt{2}$ ，所以直线 $MN$：$y=x -\\sqrt{2}$或 $y=-x +\\sqrt{2}$，\n\n所以直线 $MN$过点 $F (\\sqrt{2},0)$ ， 11分\n\n所以 $M$，$N$，$F$三点共线。 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/KwWQWd3D",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024山东中学联盟高三12月全省大联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/KwWQWd3D）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024山东中学联盟高三12月全省大联考数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2023-12-29"
+ },
+ {
+  "id": "mock-2024-KwWQWd3D-22",
+  "year": 2024,
+  "region": "山东",
+  "exam": "2024届山东中学联盟高三12月全省大联考",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x）=x+ \\frac{2 a \\ln x}{x}, a \\in \\mathbb{R}$.\n\n(1) 当 $a=- \\frac{1}{2}$时，求函数 $f(x)$的极值；\n\n(2) 若 $f(x)$有两个极值点 $x_{1}, x_{2}$ ，证明： $f(x_{1})+f(x_{2})>4(x_{1}+x_{2})$山东中学联盟2021级高三12月全省大联考",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(1)当 $a=- \\frac{1}{2}$时，函数 $f(x)=x-\\frac{\\ln x}{x} (x>0)\\Rightarrow f'(x)=\\frac{(x^{2}+\\ln x-1)}{(x^{2})}, 1$分易知 $g(x)=x^{2}+\\ln x-1$在定义域上单调递增，且 $g(1)=0$,\n\n所以当 $x \\in (0,1)$时， $g(x)<0\\Rightarrow f'(x)<0$，即此时 $f(x)$单调递减，当 $x \\in (1,+\\infty )$时， $g(x)>0\\Rightarrow f'(x)>0$，即此时 $f(x)$单调递增，\n\n故 $f(x)$在 $x=1$时取得极小值， $f(1)=1; 4$分\n\n(2) 由 $f ( x )=x+\\frac{2 a \\ln x}{x} \\Rightarrow f' ( x )=\\frac{(x^{2}-2 a \\ln x+2 a)}{(x^{2})}$,令 $f'(x)=0$即 $x^{2}-2 a \\ln x+2 a=0$,由题意可知 $x_{1} x_{2}$是方程 $x^{2}-2 a \\ln x+2 a=0$的两个根，\n\n则 $x_{1}^{2}-2 a \\ln x_{1}+2 a=0$ $x_{2}^{2}-2 a \\ln x_{2}+2 a=0$欲证 $f (x_{1}) + f (x_{2}) > 4 (x_{1} + x_{2})$\n\n由于 $x_{1} > 0, x_{2} > 0$只需证 $(f(x_{1})+f(x_{2}))/(x_{1}+x_{2}) > 4$,即证，$(x_{1}+\\frac{(2 a \\ln x_{1})}{(x_{1})}+x_{2}+\\frac{(2 a \\ln x_{2})}{(x_{2})})/(x_{1}+x_{2})=(x_{1}+\\frac{(x_{1}^{2}+2 a)}{(x_{1})}+x_{2}+\\frac{(x_{2}^{2}+2 a)}{(x_{2})})/(x_{1}+x_{2})=2+\\frac{2 a}{(x_{1} x_{2})}>4$即证 $a>x_{1} x_{2} 8$分令 $h(x)=x^{2}-2 a \\ln x+2 a(x>0)\\Rightarrow h'(x)=\\frac{(2 x^{2}-2 a)}{(x)}$,若 $a\\le 0$ ， $h'(x)>0\\Rightarrow h(x)$定义域上单调递增，不存在两个零点，舍去；\n\n则 $a>0$ ，可知在 $x\\in (0,\\sqrt{a})$时， $h'(x)<0\\Rightarrow h(x)$单调递减，在 $x\\in (\\sqrt{a},+\\infty )$时， $h'(x)>0\\Rightarrow h(x)$单调递增，要符合题意则需 $h(\\sqrt{a})=3 a-a \\ln a<0\\Rightarrow a\\in (e^{3},+\\infty )$，\n\n又 $x\\to 0$时， $h(x)>0$ ， $x\\to +\\infty$时， $h(x)>0 10$分此时不妨令 $0<x_{1}<\\sqrt{a}<x_{2}$，构造函数 $H(x)=h(x)-h(\\frac{a}{x})(0<x<\\sqrt{a})$ $\\Rightarrow H ' (x) = \\frac{(2 x^{2} - 2 a)}{(x)} + (2 (\\frac{a}{x})^{2} - 2 a)/(\\frac{a}{x}) \\frac{a}{(x^{2})} = (2 (x^{2} - a)^{2})/(x^{3}) \\ge 0$,即 $H ( x )$在定义域内单调递增，即 $H ( x ) < H ( \\sqrt{a} )=0 \\Rightarrow h ( x ) < h ( \\frac{a}{x} )$,\n\n所以 $h ( x_{1} )=h ( x_{2} ) \\sqrt{a}$，且在 $x \\in ( \\sqrt{a}, + \\infty )$时， $h ( x )$单调递增，故 $x_{2} < \\frac{a}{x} \\Rightarrow x_{1} x_{2} < a$ ，得证."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/KwWQWd3D",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024山东中学联盟高三12月全省大联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/KwWQWd3D）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024山东中学联盟高三12月全省大联考数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2023-12-29"
+ },
+ {
+  "id": "mock-2024-aD49pKXM-22",
+  "year": 2024,
+  "region": "浙江",
+  "exam": "2024届浙江湖州高三期末考",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "（本题满分12分）已知函数 $f ( x )=\\ln a x+( a x-a-1 ) e^{x-1}-a x ( a >0 )$.\n\n(1) 是否存在实数 $a$，使得函数 $f(x)$在定义域内单调递增；\n\n(2) 若函数 $f(x)$存在极大值 $M$，极小值 $N$，证明： $M+N<-4 .（$其中 $e\\approx 2. 7 1 8 2 8$是自然对数的底数）\n\n湖州市2023学年第一学期高三期末教学测试数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（本题满分12分）已知函数 $f ( x )=\\ln a x+( a x-a-1 ) e^{x-1}-a x ( a >0 )$.\n\n(1) 是否存在实数 $a$，使得函数 $f(x)$在定义域内单调递增；\n\n(2) 若函数 $f(x)$存在极大值 $M$，极小值 $N$，证明： $M+N<-4 .（$其中 $e\\approx 2. 7 1 8 2 8$是自然对数的底数）\n\n解：(1)因为 $a > 0$ ，则 $f ( x )$的定义域为 $x\\in (0,+\\infty )$ $f'(x)=\\frac{1}{x}+a e^{x-1}+( a x-a-1 ) e^{x-1}-a=\\frac{1}{x}-a+( a x-1 ) e^{x-1} 1$分进一步化简得： $f'(x)=( a x-1 )(e^{x-1}-\\frac{1}{x}) 3$分令 $g ( x )=e^{x-1}-\\frac{1}{x}, g'(x)=e^{x-1}+\\frac{1}{(x^{2})}>0$ ，则 $g ( x )$在 $x \\in (0,+\\infty )$上单调递增，且 $g ( 1 )=0$ ，所以 $x \\in (0,1)$时， $g ( x )<0$ ， $x \\in (1,+\\infty )$时， $g ( x )>0$要使得 $f ( x )$单调递增，则 $f'(x)\\ge 0$在 $x \\in (0,+\\infty )$上恒成立当 $a=1$时， $f'(x)=(x-1)(e^{x-1}-\\frac{1}{x})\\ge 0$恒成立当 $0 < a < 1$时， $1 < \\frac{1}{a}$，当 $x \\in (1,\\frac{1}{a})$时， $f'(x)<0$，不合题意当 $a > 1$时， $\\frac{1}{a} < 1$ ，当 $x \\in (\\frac{1}{a},1)$时， $f'(x)<0$ ，不合题意综上： $a=1. 5$分\n\n(2) 由(1)可得 $a > 0$且 $a \\ne 1$ ，极值点为 $\\frac{1}{a}$与1，\n\n所以 $M+N=f(1)+f(\\frac{1}{a})=\\ln a-1-a+(-a)e^(\\frac{1}{a}-1)-1=\\ln a-a-ae^(\\frac{1}{a}-1)-2 ---7$分令 $h ( a )=\\ln a-a-a e^(\\frac{1}{a}-1)-2 h' ( a )=\\frac{1}{a}-1-e^(\\frac{1}{a}-1)-a e^(\\frac{1}{a}-1)(-\\frac{1}{(a^{2})})=(\\frac{1}{a}-1)(e^(\\frac{1}{a}-1)+1) 9$分当 $0 < a < 1$时， $h'(a) > 0$ ，$h(a）$单调递增当 $a\\ge 1$时， $h'(a)\\ge 0$ ，$h(a)$单调递减， 11分\n\n所以 $h ( a ) \\le h ( 1 )=-4$ ，即 $M+N<-4$成立. 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/aD49pKXM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024浙江湖州高三期末考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/aD49pKXM）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024浙江湖州高三期末考数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2024-02-05"
+ },
+ {
+  "id": "mock-2024-bwKlanOg-21",
+  "year": 2024,
+  "region": "海南",
+  "exam": "2024届海南高三12月高考全真模拟卷（四）",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知抛物线 $C$： $y^{2}=4 x$的焦点为 $F$，直线 $l_{1}$： $y=k_{1}(x+2)$与直线 $l_{2}$： $y=k_{2}(x+2)$与抛物线 $C$分别交于点 $P,Q$和点 $R,S$.\n\n(1) 若 $k_{1}=\\frac{1}{2}$ ，求 $\\triangle PQF$的面积；\n\n(2) 若直线 $PS$与 $RQ$交于点 $A$，证明：点 $A$在定直线上.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(1)依题意， $F(1,0)$联立 $y^{2}=4x$,$y=\\frac{1}{2}(x+2)$,得 $y^{2}-8 y+8=0$.\n\n设 $P(x_{P},y_{P}),Q(x_{Q},y_{Q})$,\n\n故 $y_{P}+y_{Q}=8,y_{P}y_{Q}=8$\n\n故 $| P Q |=(1+\\frac{1}{(k^{2})})| y_{P}-y_{Q}|$ $= \\sqrt{1+4}\\times \\sqrt{64-32}=4\\sqrt{10}$,点 $F(1,0)$到直线 $l_{1}$的距离 $d=\\frac{3}{(\\sqrt{5})}$故 $S_{\\triangle PQF}=\\frac{1}{2}\\times 4\\sqrt{10}\\times \\frac{3}{(\\sqrt{5})}=6\\sqrt{2}$.\n\n(2)设 $P(\\frac{(y_{1}^{2})}{(4)},y_{1}),Q(\\frac{(y_{2}^{2})}{(4)},y_{2}),R(\\frac{(y_{3}^{2})}{(4)},y_{3})$,$S(\\frac{(y_{4}^{2})}{(4)},y_{4})$,联立 $y=k_{1}(x+2)$,$y^{2}=4x$,得 $k_{1}y^{2}-4y+8k_{1}=0$，\n\n则 $y_{1}y_{2}=8$.\n\n同理可得， $y_{3}y_{4}=8$.\n\n则直线 $P S:y-y_{1}=(y_{4}-y_{1})/(\\frac{(y_{4}^{2})}{(4)}-\\frac{(y_{1}^{2})}{(4)})(x-\\frac{(y_{1}^{2})}{(4)})$,化简得， $4 x-(y_{1}+y_{4}) y+y_{1} y_{4}=0$ ①同理可得，直线 $R Q: 4 x-(y_{2}+y_{3}) y+y_{2} y_{3}=0$ ②联立 ① ②消去 $y$ 可得，$x = (y_{2} y_{3} (y_{1} + y_{4}) - y_{1} y_{4} (y_{2} + y_{3}))/(4 [ (y_{2} + y_{3}) - (y_{1} + y_{4}) ])$ $= (y_{1} y_{2} y_{3} + y_{2} y_{3} y_{4} - y_{1} y_{2} y_{4} - y_{1} y_{3} y_{4})/(4 [ (y_{2} + y_{3}) - (y_{1} + y_{4}) ])$ $= (8 y_{3} + 8 y_{2} - 8 y_{4} - 8 y_{1})/(4 [ (y_{2} + y_{3}) - (y_{1} + y_{4}) ]) = 2$,\n\n故点 $A$在直线 $x=2$上."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/bwKlanOg",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024海南高三12月高考全真模拟卷（四）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/bwKlanOg）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024海南高三12月高考全真模拟卷（四）数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2023-12-12"
+ },
+ {
+  "id": "mock-2024-bwKlanOg-22",
+  "year": 2024,
+  "region": "海南",
+  "exam": "2024届海南高三12月高考全真模拟卷（四）",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f(x)=xln x-ax^{2}$.\n\n(1) 当 $a=1$时，讨论函数 $f(x)$的单调性；\n\n(2) 若不等式 $f(x) > ae^{x}+(1-a)x^{2}-x$恒成立，求实数 $a$的取值范围.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(1)当 $a=1$时， $f(x)=xln x-x^{2},x>0$,\n\n所以 $f'(x) = \\ln x + 1 - 2x$,令 $m ( x ) = f' ( x ) = \\ln x + 1 - 2 x, x > 0$可得 $m'(x) = \\frac{1}{x} -2 = \\frac{1 - 2x}{x}$,当 $x\\in (0,\\frac{1}{2})$时， $m'(x) > 0,m(x)$单调递增；\n\n当 $x\\in (\\frac{1}{2},+\\infty )$时， $m'(x) < 0,m(x)$单调递减，\n\n所以当 $x=\\frac{1}{2}$时， $m(x)$取得极大值，也为最大值，且 $m(\\frac{1}{2})=\\ln \\frac{1}{2}+1-1=\\ln \\frac{1}{2}<0$,\n\n所以 $f'(x) < 0$ ，所以 $f(x)$在 $(0, + \\infty )$上单调递减.\n\n(2) 由 $f(x) > ae^{x}+(1-a)x^{2}-x$得 $ae^{x} < xln x - x^{2} + x$即 $a < \\frac{(xln x - x^{2} + x)}{(e^{x})}$在(0， +∞)上恒成立.\n\n令 $h ( x )=\\frac{(x \\ln x-x^{2}+x)}{(e^{x})}, x \\in (0,+\\infty )$可得 $h'(x) = ((x - 1)(x - 2 - \\ln x))/(e^{x})$,令 $\\varphi ( x )=x-2-\\ln x$可得 $\\varphi '(x)=1-\\frac{1}{x}=\\frac{x-1}{x}$,令 $\\varphi '(x) > 0$ ，可得 $x > 1$ ；\n\n令 $\\varphi '(x) < 0$ ，可得 $0 < x < 1$\n\n所以 $\\varphi (x)$在(0,1)单调递减，在(1， +∞)单调递增，\n\n又 $\\varphi (e^{-3})=e^{-3}-2-\\ln e^{-3}=e^{-3}+1>0$ $\\varphi (1) = 1 - 2 - \\ln 1 = - 1 < 0$,$\\varphi (4) = 4 - 2 - \\ln 4 = 2 - 2 \\ln 2 > 0$,\n\n所以在 $(e^{-3},1)$ 中存在唯一的 $x_{1}$ 使得 $\\varphi (x_{1}) = 0$在(1，4)中存在唯一的 $x_{2}$使得 $\\varphi (x_{2})=0$即有 $x_{1} - 2 - \\ln x_{1} = 0, x_{2} - 2 - \\ln x_{2} = 0$.\n\n因为 $\\varphi (x)$在(0,1)单调递减，在(1， +∞)单调递增，\n\n所以当 $0 < x < x_{1}$ 时， $\\varphi (x) > 0$ ；\n\n当 $x_{1} < x < 1$ 时， $\\varphi (x) < 0$ ；\n\n当 $1 < x < x_{2}$ 时， $\\varphi (x) < 0$ ；\n\n当 $x > x_{2}$时， $\\varphi ( x ) > 0$.\n\n又 $h ' (x) = ((x - 1) (x - 2 - \\ln x))/(e^{x})$ $= ((x - 1) \\varphi (x))/(e^{x}), x > 0 '$\n\n所以当 $0 < x < x_{1}$ 时， $h'(x) < 0$ ；\n\n当 $x_{1} < x < 1$ 时， $h'(x) > 0$ ；\n\n当 $1 < x < x_{2}$ 时， $h'(x) < 0$ ；\n\n当 $x > x_{2}$时， $h'(x) > 0$\n\n所以 $h ( x )$在 $( 0,x_{1} )$单调递减，在 $( x_{1},1 )$单调递增，在 $( 1,x_{2})$单调递减，在 $(x_{2},+\\infty )$单调递增，\n\n所以 $x\\in (0,1)$时， $h(x)$的极小值为$h (x_{1}) = \\frac{(x_{1} \\ln x_{1} - x_{1}^{2} + x_{1})}{(e^{x_{1}})}$,$x\\in ( 1,+\\infty )$时，$h(x)$的极小值为$h (x_{2}) = \\frac{(x_{2} \\ln x_{2} - x_{2}^{2} + x_{2})}{(e^{x_{2}})}$.\n\n因为 $x_{1}-2-\\ln x_{1}=0, x_{2}-2-\\ln x_{2}=0$可得 $x_{1}-\\ln x_{1}=2, x_{2}-\\ln x_{2}=2$\n\n所以 $e^{x_{1}-\\ln x_{1}}=e^{2},e^{x_{2}-\\ln x_{2}}=e^{2}$,即 $\\frac{(e^{x_{1}})}{(x_{1})} = \\frac{(e^{x_{2}})}{(x_{2})} = e^{2}$\n\n所以 $\\frac{(x_{1})}{(e^{x_{1}})} = \\frac{(x_{2})}{(e^{x_{2}})} = e^{-2}$.\n\n代入 $\\ln x_{1} = x_{1} - 2$ 和 $\\ln x_{2} = x_{2} - 2$\n\n则有 $h (x_{1})=(x_{1}(x_{1}-2)-x_{1}^{2}+x_{1})/(e^{x_{1}})=-\\frac{(x_{1})}{(e^{x_{1}})}=-e^{-2}$,同理可得 $h (x_{2})=-e^{-2}$,\n\n所以 $h(x_{1}) = h(x_{2})$\n\n所以 $h ( x )_{\\min }=-e^{-2}=-\\frac{1}{(e^{2})}$,\n\n所以 $a < -\\frac{1}{(e^{2})}$即实数$a$的取值范围为 $(-\\infty ,-\\frac{1}{(e^{2})})$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/bwKlanOg",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024海南高三12月高考全真模拟卷（四）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/bwKlanOg）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024海南高三12月高考全真模拟卷（四）数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2023-12-12"
+ },
+ {
+  "id": "mock-2024-3wG3n8Qw-22",
+  "year": 2024,
+  "region": "湖南",
+  "exam": "2024届湖南长沙一中全国统一招生考试高三适应性考试",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x ) = ( 1 - x ) e^{m x}$.\n\n(1) 讨论 $f(x)$在区间 $(0, +\\infty )$上的单调性；\n\n(2) 当 $m=1$时，若存在 $a < b$满足 $a+\\ln (1-a)=b+\\ln (1-b)$ ，证明： $\\frac{1}{a}+\\frac{1}{b}>0$.\n\n一、二、选择题",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)当 $m=0$， $f(x)=1-x$在(0， +∞)单调递减；\n\n当 $m\\ne 0$ 时， $f'(x) = -m(x - 1 + \\frac{1}{m})e^{mx}$\n\n①当 $m>1$时， $0 < x < 1 - \\frac{1}{m} f^\\Phi (x) > 0 x > 1 - \\frac{1}{m} f'(x) < 0$\n\n②当 $0 < m\\le 1$时， $f'(x)<0$在 $(0,+\\infty )$恒成立；\n\n③当 $m < 0$时， $0 < x < 1-\\frac{1}{m} f'(x)<0 x > 1-\\frac{1}{m} f^\\Phi (x)>0$;\n\n综上所述，当 $m > 1$时， $f(x)$在 $( 0,1-\\frac{1}{m} )$单调递增，在 $( 1-\\frac{1}{m},+\\infty )$单调递减；\n\n当 $0\\le m\\le 1$时， $f(x)$在(0， +∞)单调递减；\n\n当 $m < 0$时， $f(x)$在 $( 0,1-\\frac{1}{m} )$单调递减，在 $( 1-\\frac{1}{m},+\\infty )$单调递增.\n\n(2) 由 $a+\\ln (1-a)=b+\\ln (1-b)$ ，得 $\\ln [ ( 1-a ) e^{a} ]=\\ln [ ( 1-b ) e^{b} ]$ ，即 $( 1-a ) e^{a}=(1-b) e^{b}$\n\n由(1)可知，当 $m = 1$ 时， $f(x) = (1 - x)e^{x}$ ， $f'(x) = (1 - x - 1)e^{-x} = -xe^{x}$当 $x\\in (-\\infty ,0)$ 时， $f^\\Phi (x) > 0$ ；当 $x\\in (0, + \\infty )$ 时， $f'(x) < 0$ ，$f(x)$在 $(-\\infty , 0)$单调递增，在（0， +∞)单调递减，\n\n又当 $x\\in (-\\infty ,1)$ ， $f(x) > 0$ ，当 $m\\in (1, + \\infty )$ 时， $f(x) < 0$ ，\n\n故 $a < 0 < b < 1$ ，即 $a b < 0$.欲证 $\\frac{1}{a} +\\frac{1}{b} > 0$ ，即证 $a + b < 0$.\n\n设 $g ( x ) = f ( x ) - f (- x )$ ， $0 < x < 1$\n\n则 $g'(x) = f'(x) + f'(-x) = x(e^{-x} - e^{x}) < 0$即 $g(x)$在(0,1)单调递减，\n\n又 $g (0) = 0$ ，所以 $g (x) < 0$ ，即 $f (b) < f (-b)$\n\n又 $f ( a ) = f ( b )$ ，所以 $f ( a ) < f (- b )$\n\n又因为 $f ( x )$ 在 $(-\\infty , 0)$单调递增， $a < 0$ ， $-b < 0$\n\n所以 $a < -b$ ，即 $a + b < 0$ 得证."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/3wG3n8Qw",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2024湖南长沙一中全国统一招生考试高三适应性考试数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/3wG3n8Qw）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2024湖南长沙一中全国统一招生考试高三适应性考试数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2023-08-01"
+ },
+ {
+  "id": "sh-mock-2024-一模-奉贤-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市奉贤区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 ${ \\frac { x ^ { 2 } } { a ^ { 2 } } } + { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1 ( a > b > 0 )$ 的焦距为 ${ \\mathrm { 2 } } { \\sqrt { 3 } } ,$ 离心率为 $\\frac { \\sqrt { 3 } } { 2 }$ ，椭圆的左右焦点分别为 $F _ { \\mathrm { 1 } } , \\ F _ { \\mathrm { 2 } }$ 直角坐标原点记为O．设点 $P \\left( 0 , t \\right)$ ，过点P作倾斜角为锐角的直线l与椭圆交于不同的两点B、C\n\n求椭圆的方程；\n\n(2) 设椭圆上有一动点T，求− $\\overrightarrow { P T } \\cdot \\left( \\overrightarrow { T F _ { 1 } } - \\overrightarrow { T F _ { 2 } } \\right)$ 的取值范围；\n\n(3) 设线段BC的中点为M，当 $t \\geq \\sqrt { 2 }$ 时，判别椭圆上是否存在点 $Q$ ，使得非零向量 $\\overrightarrow { O M }$ 与向量 $\\overrightarrow { P Q }$ 平行，请说明理由",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "由题意，得 $\\cdot c = { \\sqrt { 3 } } , a = 2$ ，所 $\\mathbb { \\backslash } b = \\sqrt { a ^ { 2 } - c ^ { 2 } } = 1$ 则椭圆的标准方程为 ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$\n\n(2) 设动点 $T ( x , y ) , \\overrightarrow { F _ { 1 } F _ { 2 } } = \\Big ( 2 \\sqrt { 3 } , 0 \\Big ) , \\overrightarrow { P T } = ( x , y - t )$\n\n$\\overrightarrow {P T} \\cdot \\left(\\overrightarrow {T F _ {1}} - \\overrightarrow {T F _ {2}}\\right) = - \\overrightarrow {P T} \\cdot \\overrightarrow {F _ {1} F _ {2}} = - 2 \\sqrt {3} x,$\n\n$\\because x \\in [ - 2 , 2 ]$ ，所以 $\\overrightarrow { P T } \\cdot \\left( \\overrightarrow { T F _ { 1 } } - \\overrightarrow { T F _ { 2 } } \\right)$ 的取值范围为 $\\left[ - 4 \\sqrt { 3 } , 4 \\sqrt { 3 } \\right]$ ；\n\n显然直线的斜率存在，故可设直线l: $y = k x + t , B \\left( x _ { 1 } , y _ { 1 } \\right) , C \\left( x _ { 2 } , y _ { 2 } \\right)$\n\n联立 ${ \\left\\{ \\begin{array} { l l } { y = k x + t } \\\\ { { \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1 } \\end{array} \\right. } ,$ 消去 $y \\tilde { \\mathbb { H } } \\big ( 1 + 4 k ^ { 2 } \\big ) x ^ { 2 } + 8 k t x + 4 t ^ { 2 } - 4 = 0 ,$\n\n$\\Delta = - 1 6 t ^ { 2 } + 6 4 k ^ { 2 } + 1 6 > 0$ ，即 $k ^ { 2 } > \\frac { t ^ { 2 } - 1 } { 4 } \\textcircled { 1 }$\n\n$\\left| x _ {1} + x _ {2} = - \\frac {8 k t}{1 + 4 k ^ {2}}, x _ {1} x _ {2} = \\frac {4 t ^ {2} - 4}{1 + 4 k ^ {2}} \\right.$\n\n$\\frac {x _ {1} + x _ {2}}{2} = - \\frac {4 k t}{1 + 4 k ^ {2}}, \\frac {y _ {1} + y _ {2}}{2} = \\frac {k (x _ {1} + x _ {2}) + 2 t}{2} = - \\frac {4 k ^ {2} t}{1 + 4 k ^ {2}} + t = \\frac {t}{1 + 4 k ^ {2}}.$\n\n则 $x _ { M } = \\left( - \\frac { 4 k t } { 1 + 4 k ^ { 2 } } , \\frac { t } { 1 + 4 k ^ { 2 } } \\right)$\n\n故 $k _ { O M } = - \\frac { 1 } { 4 k }$\n\n若 $\\overrightarrow { O M } / / \\overrightarrow { P Q }$ ，则有 $k _ { P Q } = k _ { O M } = - \\frac { 1 } { 4 k }$ ，\n\n设直线PQ为 $y = - { \\frac { 1 } { 4 k } } x + t ,$\n\n联立 $\\left\\{ { \\begin{array} { l } { \\displaystyle y = - { \\frac { 1 } { 4 k } } x + t } \\\\ { \\displaystyle { \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1 } \\end{array} } \\right.$ ，消去y有 $\\bigg ( 1 + \\frac { 1 } { 4 k ^ { 2 } } \\bigg ) x ^ { 2 } - \\frac { 2 t } { k } x + 4 t ^ { 2 } - 4 = 0 ,$\n\n要使得存在点Q，则 $\\Delta _ { 2 } = \\frac { 4 t ^ { 2 } } { k ^ { 2 } } - 4 \\left( 1 + \\frac { 1 } { 4 k ^ { 2 } } \\right) \\left( 4 t ^ { 2 } - 4 \\right) \\geq 0 ,$ ，\n\n整理得 $1 6 + \\frac { 4 } { k ^ { 2 } } - 1 6 t ^ { 2 } \\geq 0 .$\n\n故 $\\therefore k ^ { 2 } \\leq { \\frac { 1 } { 4 t ^ { 2 } - 4 } } { \\mathcal { Q } } .$\n\n由①②式得， $\\frac { t ^ { 2 } - 1 } { 4 } 则 $\\frac { t ^ { 2 } - 1 } { 4 } 所以当 $t \\geq \\sqrt { 2 } \\mathbb { H }$ 时，不存在点Q，使得 $\\overrightarrow { O M } / / \\overrightarrow { P Q }$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/奉贤/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/奉贤/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海奉贤区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海奉贤区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-奉贤-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市奉贤区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知曲线 $C: \\frac{x^2}{4} + \\frac{y^2}{2} = 1$ ， $O$ 是坐标原点，过点 $T(1,0)$ 的直线 $l_1$ 与曲线 $C$ 交于 $P$ ， $Q$ 两点.\n\n（1）当 $l_{1}$ 与x轴垂直时，求△OPQ的面积；\n\n（2）过圆 $x^{2} + y^{2} = 6$ 上任意一点 $M$ 作直线 $MA$ ，MB，分别与曲线 $C$ 切于 $A$ ， $B$ 两点，求证： $MA \\perp MB$ ；\n\n（3）过点 $N(n,0)(n > 2)$ 的直线 $l_{2}$ 与双曲线 $\\frac{x^2}{4} -y^2 = 1$ 交于 $R$ ， $S$ 两点（ $l_{1}, l_{2}$ 不与 $x$ 轴重合）. 记直线 $TR$ 的斜率为 $k_{TR}$ ，直线 $TS$ 斜率为 $k_{TS}$ ，当 $\\angle ONP = \\angle ONQ$ 时，求证： $n$ 与 $k_{TR} + k_{TS}$ 都是定值.\n\n第20题（2）图\n\n第20题（3）图",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）由题可知，直线为 $x = 1$ ，1分\n\n代入椭圆方程 $\\frac{x^2}{4} + \\frac{y^2}{2} = 1$ ，得 $y = \\pm \\frac{\\sqrt{6}}{2}$ ，3分\n\n所以 $S = \\frac{1}{2} \\times \\sqrt{6} \\times 1 = \\frac{\\sqrt{6}}{2}$ 5分\n\n（2）设 $M(x_0, y_0)$ ，当 $x_0 = \\pm 2$ 时， $y_0 = \\pm \\sqrt{2}$ MA $\\perp MB$ ，成立。6分\n\n当 $x_0 \\neq \\pm 2$ 时，设 $MA$ ，MB 的斜率分别为 $k_1, k_2$ ，直线 $MA: y - y_0 = k(x - x_0)$ 由 $\\left\\{ \\begin{array}{l} y - y_0 = k(x - x_0) \\\\ \\frac{x^2}{4} + \\frac{y^2}{2} = 1 \\end{array} \\right. \\Rightarrow (2k^2 + 1)x^2 + 4k(y_0 - kx_0)x + 2(kx_0 - y_0)^2 - 4 = 0$ ，7分\n\n因为直线 $MA$ 与椭圆相切，所以 $\\Delta = 0$ ，即 $16k^2(kx_0 - y_0)^2 - 4(2k^2 + 1)[2(kx_0 - y_0)^2 - 4] = 0$ ，化简可得 $(kx_0 - y_0)^2 - 2(2k^2 + 1) = 0$ ，化为关于 $k$ 的一元二次方程为 $\\left(x_0^2 - 4\\right)k^2 - 2x_0y_0k + y_0^2 - 2 = 0$ ，所以 $k_1 \\cdot k_2 = \\frac{y_0^2 - 2}{x_0^2 - 4}$ 。9分\n\n因为 $M(x_0, y_0)$ 在圆上，所以 $x_0^2 + y_0^2 = 6$ ，\n\n代入上式可得， $k_{1}\\cdot k_{2} = \\frac{6 - x_{0}^{2} - 2}{x_{0}^{2} - 4} = -1.$ 所以 $MA\\perp MB$\n\n设 $P(x_{1},y_{1})$ 、 $Q(x_{2},y_{2})$ 、 $R(x_{3},y_{4})$ 、 $S(x_{4},y_{4})$ ， 直线 PN、QN 的斜率分别为 $k_{PN}$ 、 $k_{QN}$ 设直线 $l_{1}: x = ky + 1$ ，与椭圆联立得 $(k^{2} + 2)y^{2} + 2ky - 3 = 0$ $\\Delta > 0, y_{1} + y_{2} = -\\frac{2k}{k^{2} + 2}, y_{1}y_{2} = -\\frac{3}{k^{2} + 2}$ 由 $\\angle ONP = \\angle ONQ$ 得 $k_{PN} + k_{QN} = 0$ 即 $\\frac{y_{1}}{x_{1}-n} + \\frac{y_{2}}{x_{2}-n} = \\frac{y_{1}(ky_{2}+1-n) + y_{2}(ky_{1}+1-n)}{(ky_{1}+1-n)(ky_{2}+1-n)}$ 计算分子部分： $y_{1}(ky_{2}+1-n)+y_{2}(ky_{1}+1-n)=2ky_{1}y_{2}+(1-n)(y_{1}+y_{2})$ $=2k\\cdot\\left(-\\frac{3}{k^{2}+2}\\right)+(1-n)\\cdot\\frac{-2k}{k^{2}+2}=\\frac{-8k+2kn}{k^{2}+2}=0$ ，所以 n=4， 设直线 $l_{2}: x = py + 4$ ，与双曲线联立得 $(p^{2}-4)y^{2}+8py+12=0$ $p^{2}-4\\neq0,\\quad\\Delta>0,\\quad y_{3}+y_{4}=-\\frac{8p}{p^{2}-4},\\quad y_{3}y_{4}=\\frac{12}{p^{2}-4},$ $k_{TR} + k_{TS} = \\frac{y_3}{x_3-1} + \\frac{y_4}{x_4-1} = \\frac{y_3(x_4-1) + y_4(x_3-1)}{(x_3-1)(x_4-1)},$ 计算分子部分 $y_{3}(x_{4}-1)+y_{4}(x_{3}-1)=y_{3}(py_{4}+3)+y_{4}(py_{3}+3)=2py_{3}y_{4}+3(y_{3}+y_{4})$ $=2p\\cdot\\frac{12}{p^{2}-4}+3\\cdot\\frac{-8p}{p^{2}-4}=0=0,$ 因为 n=4，所以 $k_{TR} + k_{TS} = 0$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/奉贤/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/奉贤/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海奉贤区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海奉贤区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-奉贤-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市奉贤区二模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知定义域为 $\\mathbf{R}$ 的函数 $y = f(x)$ ，其图像是连续的曲线，且存在定义域也为 $\\mathbf{R}$ 的导函数 $y = f'(x)$ .\n\n（1）求函数 $f(x) = \\mathrm{e}^{x} + \\mathrm{e}^{-x}$ 在点 $(0, f(0))$ 的切线方程；\n\n（2）已知 $f(x) = a\\cos x + b\\sin x$ ，当 $a$ 与 $b$ 满足什么条件时，存在非零实数 $k$ ，对任意的实数 $x$ 使得 $f(-x) = -kf'(x)$ 恒成立？\n\n（3）若函数 $y = f(x)$ 是奇函数，且满足 $f(x) + f(2 - x) = 3$ .\n\n试判断 $f'(x+2)=f'(2-x)$ 对任意的实数 x 是否恒成立，请说明理由.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）由题可知， $f'(x)=e^{x}-e^{-x}$ ，1分\n\n所以切线的斜率为 $f'(0) = 0$ ，2分\n\n$f (0) = 2$\n\n所以函数在点 $\\left(0, f(0)\\right)$ 的切线方程为 $y - 2 = 0(x - 0)$ ，即 $y = 2$ 。4分\n\n$f ^ {\\prime} (x) = - a \\sin x + b \\cos x$\n\n$f (- x) = - k f ^ {\\prime} (x)$\n\n所以 $a\\cos x - b\\sin x = ak\\sin x - bk\\cos x$ ，即 $\\left\\{ \\begin{array}{l} -b = ak\\\\ a = -bk \\end{array} \\right.$ 8分\n\n当 $k \\in R$ 且 $k \\neq 0$ 时， $a = b = 0$ . 9分\n\n当 $k = 1$ 时， $a + b = 0$ ； 10分\n\n$a - b = 0$\n\n（3）因为函数 $y = f(x)$ 在定义域 R 上是奇函数，所以 $f(-x) = -f(x)$ ，所以\n\n$f ^ {\\prime} (- x) \\cdot (- x) ^ {\\prime} = - f ^ {\\prime} (x)$\n\n$f ^ {\\prime} (- x) = f ^ {\\prime} (x)$\n\n$f (x) + f (2 - x) = 3$\n\n$f ^ {\\prime} (x) + f ^ {\\prime} (2 - x) \\cdot (2 - x) ^ {\\prime} = (3) ^ {\\prime}$\n\n$f ^ {\\prime} (x) - f ^ {\\prime} (2 - x) = 0$\n\n$f ^ {\\prime} (x) = f ^ {\\prime} (2 - x)$\n\n因为 $f'(-x)=f'(x)$ ，所以 $f'(-x)=f'(2-x)$ ，即 $f'(t)=f'(2+t)$ ，所以 $y=f'(x)$ 是周期为 2 的函数. 17 分\n\n$f ^ {\\prime} (x) = f ^ {\\prime} (x + 2) = f ^ {\\prime} (x - 2)$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/奉贤/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/奉贤/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海奉贤区二模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海奉贤区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-宝山-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市宝山区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "以坐标原点为对称中心，焦点在x轴上的椭圆Γ过点A(−2,0)，且离心率为 $\\frac { \\sqrt { 3 } } { 2 }$\n\n求椭圆Γ的方程；\n\n若点B (1, 0)，动点M满足 $| M A | = 2 \\left| M B \\right|$ ，求动点M的轨迹所围成的图形的面积；\n\n过圆 $x ^ { 2 } + y ^ { 2 } = 4 \\pm -$ 点P（不在坐标轴上）作椭圆Γ的两条切线l1、 $l _ { 2 } . \\mathrm { i } \\mathrm { { } Z } O P , l _ { 1 } , l _ { 2 }$ 的斜率分别为 $k _ { 0 } , \\ k _ { 1 } , \\ k _ { 2 }$ ，求证： $k _ { 0 } \\left( k _ { 1 } + k _ { 2 } \\right) = - 2$",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "由题设知椭圆Γ中， $a = 2 , e = \\frac { c } { a } = \\frac { \\sqrt { 3 } } { 2 } \\langle _ { \\mp c } ^ { \\boxplus } c = \\sqrt { 3 }$ 由 $\\begin{array} { r } { \\left[ a ^ { 2 } = b ^ { 2 } + \\right. } \\end{array}$ c2得b = 1所以椭圆Γ的方程为 ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$\n\n设 $M \\left( x , y \\right)$ ，由 $| M A | = 2 \\left| M B \\right|$ 得 $\\left( x + 2 \\right) ^ { 2 } + y ^ { 2 } = 4 \\left[ \\left( x - 1 \\right) ^ { 2 } + y ^ { 2 } \\right]$ 化简得 $\\left( x - 2 \\right) ^ { 2 } + y ^ { 2 } = 4$\n\n表示的是以(2,0)为圆心，2为半径的圆，其面积为4π.\n\n设 $P ( x _ { 0 } , y _ { 0 } ) , ( x _ { 0 } , y _ { 0 } \\neq 0 )$ ，且 $x _ { 0 } ^ { 2 } + y _ { 0 } ^ { 2 } = 4$\n\n设过点P的直线 $\\mathbf { \\dot { y } } = k x + m ^ { \\underline { { E } } } .$ 椭圆相切，联立$\\left\\{ { \\begin{array} { l } { y = k x + m } \\\\ { x ^ { 2 } + 4 y ^ { 2 } = 4 } \\end{array} } \\right.$ 化简得 $\\left( 1 + 4 k ^ { 2 } \\right) x ^ { 2 } + 8 k m x + 4 \\left( m ^ { 2 } - 1 \\right) = 0$ $\\Delta = 6 4 k ^ { 2 } m ^ { 2 } - 1 6 \\left( m ^ { 2 } - 1 \\right) \\left( 4 k ^ { 2 } + 1 \\right) = 0 / { \\sharp } m ^ { 2 } = 4 k ^ { 2 } + 1$ $P \\left( x _ { 0 } , y _ { 0 } \\right)$ 在直线 $y = k x + m$ 上，得 $m = y _ { 0 } - k x _ { 0 }$ 代入上式$( y _ { 0 } - k x _ { 0 } ) ^ { 2 } = 4 k ^ { 2 } + 1$\n\n化简得 $\\big ( 4 - x _ { 0 } ^ { 2 } \\big ) k ^ { 2 } + 2 x _ { 0 } y _ { 0 } k + 1 - y _ { 0 } ^ { 2 } = 0$\n\n因为 $\\ u _ { l _ { 1 } , \\ u _ { 2 } }$ 是椭圆的两条切线，所以 $\\ u _ { \\mathrm { ~ \\tiny ~ \\mathscr ~ { ~ k ~ 1 ~ , ~ } ~ } k _ { 2 } }$ 是上面方程的两根由韦达定理得 $k _ { 1 } + k _ { 2 } = { \\frac { 2 x _ { 0 } y _ { 0 } } { x _ { 0 } ^ { 2 } - 4 } }$ 由 $| x _ { 0 } ^ { 2 } + y _ { 0 } ^ { 2 } = 4 / { \\Xi } x _ { 0 } ^ { 2 } - 4 = - y _ { 0 } ^ { 2 }$ 所以 $k _ { 1 } + k _ { 2 } = { \\frac { 2 x _ { 0 } y _ { 0 } } { - y _ { 0 } ^ { 2 } } } = { \\frac { 2 x _ { 0 } } { - y _ { 0 } } }$ 又 $k _ { 0 } = \\frac { y _ { 0 } } { x _ { 0 } }$ 所以 $k _ { 0 } \\left( k _ { 1 } + k _ { 2 } \\right) = { \\frac { 2 x _ { 0 } } { - y _ { 0 } } } \\cdot { \\frac { y _ { 0 } } { x _ { 0 } } } = - 2 .$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/宝山/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/宝山/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海宝山区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海宝山区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-宝山-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市宝山区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $x^{2} - \\frac{y^{2}}{2} = 1$ 的左、右顶点分别为 $A$ 、 $B$ ，设点 $P$ 在第一象限且在双曲线上， $O$ 为坐标原点.\n\n（1）求双曲线的两条渐近线夹角的余弦值；\n\n若 $\\overrightarrow{PA} \\cdot \\overrightarrow{PB} \\leq 9$ , 求 $\\left|\\overrightarrow{OP}\\right|$ 的取值范围;\n\n椭圆 $C$ 的长轴长为 $2 \\sqrt{2}$ , 且短轴的端点恰好是 $A 、 B$ 两点, 直线 $AP$ 与椭圆的另一个交点为 $Q$ . 记 $\\Delta POA$ 、 $\\Delta QAB$ 的面积分别为 $S_{1} 、 S_{2}$ . 求 $S_{1}^{2} - S_{2}^{2}$ 的最小值, 并写出取最小值时点 $P$ 的坐标.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）两条渐近线方程为 $\\sqrt{2}x\\pm y=0$ ……1 分 $\\overrightarrow{n_{1}}=(\\sqrt{2},1),\\overrightarrow{n_{2}}=(\\sqrt{2},-1)$ 设两条直线夹角为 $\\theta$ ，则 $\\cos\\theta=\\left|\\frac{2-1}{\\sqrt{3}\\cdot\\sqrt{3}}\\right|=\\frac{1}{3}$ ……2 分\n\n所以双曲线的两条渐近线夹角的余弦值为 $\\frac{1}{3}$ ……3 分\n\n（2）设 $P(x_{1},y_{1}),(x_{1}>1,y_{1}>0)$ ，由已知得 $A(-1,0)$ 、 $B(1,0)$ ……4 分 $\\overrightarrow{PA}=(-1-x_{1},-y_{1})$ ， $\\overrightarrow{PB}=(1-x_{1},-y_{1})$ ，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=x_{1}^{2}-1+y_{1}^{2}\\leq9$\n\n得 $x_{1}^{2} + y_{1}^{2}\\leq 10$ …6分又点 $P$ 在双曲线上，有 $x_{1}^{2} - \\frac{y_{1}^{2}}{2} = 1$ 即 $y_{1}^{2} = 2(x_{1}^{2} - 1)$ 从而 $x_{1}^{2} + 2(x_{1}^{2} - 1)\\leq 10$ 得 $x_{1}^{2}\\leq 4$ 又点 $P$ 是双曲线在第一象限的点，所以 $x_{1}^{2}\\in (1,4]$ $\\left|\\overrightarrow{OP}\\right|^{2} = x_{1}^{2} + y_{1}^{2} = x_{1}^{2} + 2\\left(x_{1}^{2} - 1\\right) = 3x_{1}^{2} - 2\\in (1,10]$ 所以 $\\left|\\overrightarrow{OP}\\right|\\in (1,\\sqrt{10} ]$ …9分\n\n（3）椭圆 C 中 $a=\\sqrt{2}, b=1$ ，焦点在 y 轴上，标准方程为 $\\frac{y^{2}}{2}+x^{2}=1$ ……10 分\n\n设 $Q(x_{2}, y_{2}), (x_{2}>0, y_{2}>0)$ ，直线 AP 的斜率为 $k, (k>0)$\n\n$y = k (x + 1)$\n\n联立方程组 $\\left\\{ \\begin{array}{l} y = k(x + 1) \\\\ \\frac{y^2}{2} + x^2 = 1 \\end{array} \\right.$ 得\n\n$\\left(2 + k ^ {2}\\right) x ^ {2} + 2 k ^ {2} x + k ^ {2} - 2 = 0$\n\n该方程的两根分别为-1和 $x_{2}=\\frac{2-k^{2}}{2+k^{2}}$ 同理可得 $x_{1}=\\frac{2+k^{2}}{2-k^{2}}$\n\n所以 $x_{1}\\cdot x_{2} = 1$ ……12分记 $S_{1} = S_{\\Delta POA} = \\frac{1}{2}\\times 1\\times y_{1} = \\frac{y_{1}}{2}$ $S_{2} = S_{\\Delta QAB} = \\frac{1}{2}\\times 2\\times y_{2} = y_{2}$ ……13分则 $S_{1}^{2} - S_{2}^{2} = \\frac{y_{1}^{2}}{4} -y_{2}^{2} = \\frac{1}{4}\\times 2(x_{1}^{2} - 1) - 2(1 - x_{2}^{2}) = \\frac{1}{2} x_{1}^{2} + 2x_{2}^{2} - \\frac{5}{2}$ $= \\left(\\frac{x_1^2}{2} +\\frac{2}{x_1^2}\\right) - \\frac{5}{2}\\geq 2\\sqrt{1} -\\frac{5}{2} = -\\frac{1}{2}$\n\n当且仅当 $\\frac{x_{1}^{2}}{2}=\\frac{2}{x_{1}^{2}}$ 即 $x_{1}^{2}=2$ 时取等号，……15分 所以 $S_{1}^{2}-S_{2}^{2}$ 的最小值为 $-\\frac{1}{2}$ ，此时点P的坐标为 $(\\sqrt{2},\\sqrt{2})$ ……16分 另解： $k_{AP}=\\frac{y_{1}}{x_{1}+1},k_{AQ}=\\frac{y_{2}}{x_{2}+1}$ 因为 $k_{AP}=k_{AQ}$ ，所以 $\\frac{y_{1}}{x_{1}+1}=\\frac{y_{2}}{x_{2}+1}$ 即 $\\left(\\frac{y_{1}}{x_{1}+1}\\right)^{2}=\\left(\\frac{y_{2}}{x_{2}+1}\\right)^{2}$ 又 $y_{1}^{2}=2(x_{1}^{2}-1),y_{2}^{2}=2(1-x_{2}^{2})$ ，代入上式化简得 $\\frac{x_{1}-1}{x_{1}+1}=\\frac{1-x_{2}}{x_{2}+1}$ ，整理得 $x_{1}\\cdot x_{2}=1$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/宝山/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/宝山/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海宝山区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海宝山区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-崇明-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市崇明区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\Gamma:\\frac{x^{2}}{2}+y^{2}=1$ ，A 为 $\\Gamma$ 的上顶点，P、Q 是 $\\Gamma$ 上不同于点 A 的两点.\n\n（1）求椭圆 $\\Gamma$ 的离心率；\n\n若 $F$ 是椭圆 $\\Gamma$ 的右焦点, $B$ 是椭圆下顶点, $R$ 是直线 $AF$ 上一点. 若 $\\triangle ABR$ 有一个内角为 $\\frac{\\pi}{3}$ , 求点 $R$ 的坐标;\n\n（3）作 $AH \\perp PQ$ ，垂足为 $H$ 。若直线 $AP$ 与直线 $AQ$ 的斜率之和为 2，是否存在 $x$ 轴上的点 $M$ ，使得 $\\left|\\overrightarrow{MH}\\right|$ 为定值？若存在，请求出点 $M$ 的坐标，若不存在，请说明理由。",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解 （1）由题意， $a=\\sqrt{2},c=\\sqrt{a^{2}-b^{2}}=1$ ，所以离心率 $e=\\frac{c}{a}=\\frac{\\sqrt{2}}{2}$ .....4 分 （2）由题意， $F(1,0)$ ， $A(0,1)$ ，所以直线 AF 的方程为： $y=-x+1$ ，设 $R(x_{0},-x_{0}+1)$ 显然 $\\angle BAR = \\frac{\\pi}{4}$ .....2 分 ①当 $\\angle ABR = \\frac{\\pi}{3}$ 时， $\\overrightarrow{BA} = (0,2),\\overrightarrow{BR} = (x_{0},-x_{0}+2)$ , 由 $\\cos\\angle ABR=\\frac{\\overrightarrow{BA}\\cdot\\overrightarrow{BR}}{|\\overrightarrow{BA}\\parallel\\overrightarrow{BR}|}=\\frac{1}{2}$ ，得： $x_{0}^{2}-6x_{0}+6=0$ 解得 $x_{0}=3+\\sqrt{3}$ （舍去）或 $x_{0}=3-\\sqrt{3}$ .....4 分 ②当 $\\angle ARB = \\frac{\\pi}{3}$ 时， $\\overrightarrow{RA} = (-x_{0}, x_{0}), \\overrightarrow{RB} = (-x_{0}, x_{0}-2)$ 由 $\\cos\\angle ABR=\\frac{\\overrightarrow{BA}\\cdot\\overrightarrow{BR}}{|\\overrightarrow{BA}\\parallel\\overrightarrow{BR}|}=\\frac{1}{2}$ ，得： $3x_{0}^{2}-6x_{0}+2=0$ 解得 $x_{0}=1-\\frac{\\sqrt{3}}{3}$ （舍去）或 $x_{0}=1+\\frac{\\sqrt{3}}{3}$ 综上所述，点 R 的坐标是 $(3-\\sqrt{3},-2+\\sqrt{3})$ 或 $(1+\\frac{\\sqrt{3}}{3},-\\frac{\\sqrt{3}}{3})$ .....6 分 （3）假设存在定点 M(m,0) 满足题意， 当 PQ 的斜率存在时，设直线 PQ 的方程为 $y=kx+b$ ， $P(x_{1},y_{1}),Q(x_{2},y_{2})$ 由 $\\left\\{\\begin{aligned}&\\frac{x^{2}}{2}+y^{2}=1\\\\&y=kx+b\\end{aligned}\\right.$ 得 $(1+2k^{2})x^{2}+4kbx+2b^{2}-2=0$ 由题意， $\\Delta=16k^{2}b^{2}-4(1+2k^{2})(2b^{2}-2)>0$ ，即 $2k^{2}-b^{2}+1>0$ ①. $x_{1} + x_{2} = -\\frac{4kb}{1 + 2k^{2}}, x_{1}x_{2} = \\frac{2b^{2}-2}{1 + 2k^{2}},$ $k_{AP} + k_{AQ} = \\frac{y_{1}-1}{x_{1}} + \\frac{y_{2}-1}{x_{2}} = \\frac{x_{2}(kx_{1}+b)-x_{2}+x_{1}(kx_{2}+b)-x_{1}}{x_{1}x_{2}} = 2k + \\frac{(b-1)(x_{1}+x_{2})}{x_{1}x_{2}}$ $= 2k - \\frac{(b-1)\\cdot 2kb}{2(b^{2}-1)} = \\frac{2k}{b+1} = 2$ 所以 $k=b+1$ ，代入①，得： $b^{2}+4b+3>0$ ，所以 b<-3 或 b>-1，即存在直线 PQ 使得直线 AQ 的斜率之和为 2.....3 分 直线 PQ 的方程为 y = kx + k - 1，直线 AH 的方程为 $y = -\\frac{1}{k}x + 1$ 由 $\\left\\{\\begin{aligned}y=kx+k-1\\\\y=-\\frac{1}{k}x+1\\end{aligned}\\right.$ ，得： $\\left\\{\\begin{aligned}x &= \\frac{2k-k^{2}}{k^{2}+1}\\\\y &= \\frac{k-2}{k^{2}+1}\\end{aligned}\\right.$ ，即 $H(\\frac{2k-k^{2}}{k^{2}+1},\\frac{k-2}{k^{2}+1}) + 1)$ .....5 分 所以 $\\left|\\overline{MH}\\right|^{2}=(m-\\frac{2k-k^{2}}{k^{2}+1})^{2}+(\\frac{k-2}{k^{2}+1})^{2}=m^{2}+1+\\frac{(k-2)(2m+1)k}{k^{2}+1}$\n\n$A P$\n\n所以当 $m = -\\frac{1}{2}$ 时， $\\left|\\overrightarrow{MH}\\right|$ 为定值 $\\frac{\\sqrt{5}}{2}$ ，……7分\n\n当直线 $PQ$ 斜率不存在时，设 $P(x_0, y_0)$ ， $Q(x_0, -y_0)$ ，则 $k_{AP} + k_{AQ} = \\frac{y_0 - 1}{x_0} + \\frac{-y_0 - 1}{x_0} = 2$ ， $x_0 = -1$ ，此时 $H(-1, 1)$ ， $\\left|\\overrightarrow{MH}\\right| = \\frac{\\sqrt{5}}{2}$ 满足题意。所以存在定点 $P(-\\frac{1}{2}, 0)$ ，使得 $\\left|\\overrightarrow{MH}\\right|$ 为定值且定值为 $\\frac{\\sqrt{5}}{2}$ 。……8分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/崇明/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/崇明/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海崇明区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海崇明区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-崇明-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市崇明区二模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知 $f(x) = 2\\sqrt{x} - a\\ln x - ax - 1$\n\n（1）若 a = -1 ，求曲线 $y = f(x)$ 在点 $P(1, 2)$ 处的切线方程；\n\n（2）若函数 $y = f(x)$ 存在两个不同的极值点 $x_{1}, x_{2}$ ，求证： $f(x_{1}) + f(x_{2}) > 0$ ;\n\n（3）若 $a = 1$ ， $g(x) = f(x) + x$ ，数列 $\\{a_{n}\\}$ 满足 $a_1\\in (0,1)$ ， $a_{n + 1} = g(a_n)$\n\n求证：当 $n \\geqslant 2$ 时， $a_{n} + a_{n+2} > 2a_{n+1}$ .",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解（1）当 $a = -1$ 时， $f'(x) = \\frac{1}{\\sqrt{x}} + \\frac{1}{x} + 1, f'(1) = 3$ 所以曲线 $y = f(x)$ 在点 $P(1, 2)$ 处的切线方程为 $y = 3x - 1$ ……4分（2）由 $f'(x) = 0$ ，得： $\\frac{1}{\\sqrt{x}} - \\frac{a}{x} - a = 0$ ，令 $t = \\sqrt{x}$ ，则 $t > 0$ 原方程可化为： $at^2 - t + a = 0$ ①，则 $t_1 = \\sqrt{x_1}, t_2 = \\sqrt{x_2}$ 是方程①的两个不同的根所以 $\\begin{cases} \\Delta = 1 - 4a^2 > 0 \\\\ \\frac{1}{a} > 0 \\end{cases}$ ，解得 $0 2\\sqrt{2} - 2 > 0$ ，所以 $f(x_1) + f(x_2) > 0$ ……6分（3）由题意， $g(x) = 2\\sqrt{x} - \\ln x - 1$ ，所以 $g'(x) = \\frac{\\sqrt{x} - 1}{x}$ 当 $x \\in (0, 1)$ 时， $g'(x) 0$ ，所以函数 $y = g(x)$ 在区间 $(1, +\\infty)$ 上严格增，……3分因为 $0 g(1) = 1$ ， $a_3 = g(a_2) > g(1) = 1$ ，以此类推，当 $n \\geq 2$ 时， $a_{n+1} = g(a_n) > g(1) = 1$ ，……4分\n\n又 $f'(x) = 2 \\times \\frac{1}{2} \\cdot \\frac{1}{\\sqrt{x}} - 1 - \\frac{1}{x} = \\frac{-\\left(\\sqrt{x} - \\frac{1}{2}\\right)^2 - \\frac{3}{4}}{x} f(a_n)$ ，即 $a_{n+2} - a_{n+1} > a_{n+1} - a_n$ ，故 $a_n + a_{n+2} > 2a_{n+1}$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/崇明/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/崇明/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海崇明区二模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海崇明区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-徐汇-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市徐汇区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知双曲线 $E \\colon \\frac { x ^ { 2 } } { a ^ { 2 } } - \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 \\left( a > 0 , b > 0 \\right)$ 的离心率为e\n\n若 ${ \\dot { \\boldsymbol { e } } } = { \\sqrt { 2 } } ,$ ，且双曲线E经过点 $\\left( { \\sqrt { 2 } } , 1 \\right)$ ，求双曲线E的方程；\n\n若a = 2，双曲线E的左、右焦点分别为 $F _ { 1 } , \\ F _ { 2 }$ ，焦点到双曲线E的渐近线的距离为 $\\sqrt { 3 }$ ，点M在第一象限且在双曲线E上，若 $M F _ { 1 } | { = } 8$ ，求 ${ \\cos \\angle F _ { 1 } M F _ { 2 } }$ 的值；\n\n设圆 $O \\colon x ^ { 2 } + y ^ { 2 } = 4$ ，k , $m \\in \\mathbf { R }$ ． 若动直线l: $y = k x + m$ 与圆O相切，且l与双曲线E交 于A, B时，总有 $\\angle A O B = { \\frac { \\pi } { 2 } }$ ，求双曲线E离心率e的取值范围",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "由 $e = { \\sqrt { 2 } } ,$ ，得 $c = \\sqrt { 2 } a$\n\n又 $c ^ { 2 } = a ^ { 2 } + b ^ { 2 } \\Im a ^ { 2 } = b ^ { 2 }$\n\n因为双曲线E经过点 $\\left( { \\sqrt { 2 } } , 1 \\right)$ ，有 ${ \\frac { 2 } { a ^ { 2 } } } - { \\frac { 1 } { b ^ { 2 } } } = 1$ ，所以 $\\boldsymbol { a } ^ { 2 } = 1$ 所以，双曲线方程为 $x ^ { 2 } - y ^ { 2 } = 1$\n\n(2) 由已知得 ${ \\frac { x ^ { 2 } } { 4 } } - { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1$ ，渐近线方程为 $\\ : 1 6 x \\pm 2 y = 0 \\ :$ ，焦点坐标为 $\\left( \\pm { \\sqrt { 4 + b ^ { 2 } } } , 0 \\right)$ 因为焦点到双曲线 的渐近线的距离为 ${ \\sqrt { 3 } } .$\n\n所以 ${ \\sqrt { 3 } } = { \\frac { b { \\sqrt { 4 + b ^ { 2 } } } } { \\sqrt { 4 + b ^ { 2 } } } }$ ，所以 $b = { \\sqrt { 3 } } , \\ c = { \\sqrt { a ^ { 2 } + b ^ { 2 } } } = { \\sqrt { 7 } }$\n\n由双曲线定义知， $| M F _ { 2 } | = | M F _ { 1 } | - 2 a = 8 - 4 = 4$\n\n所以， $\\cos \\angle F _ { 1 } M F _ { 2 } = \\frac { \\left| M F _ { 1 } \\right| ^ { 2 } + \\left| M F _ { 2 } \\right| ^ { 2 } - \\left| F _ { 1 } F _ { 2 } \\right| ^ { 2 } } { 2 \\left| M F _ { 1 } \\right| \\cdot \\left| M F _ { 2 } \\right| } = \\frac { 8 ^ { 2 } + 4 ^ { 2 } - \\left( 2 \\sqrt { 7 } \\right) ^ { 2 } } { 2 \\times 8 \\times 4 } = \\frac { 1 3 } { 1 6 } .$\n\n因为直线l: $y = k x + m \\stackrel { E } { }$ 圆O相切，圆心为(0,0)，半径为2，\n\n则圆心到直线的距离为 $\\frac { | m | } { \\sqrt { k ^ { 2 } + 1 } } = 2$ ，化简得 $m ^ { 2 } = 4 k ^ { 2 } + 4$\n\n又 $\\angle A O B = \\frac { \\pi } { 2 }$ ， 设 $A ( x _ { 1 } , y _ { 1 } ) , B ( x _ { 2 } , y _ { 2 } )$ ，则 $\\stackrel { \\longrightarrow } { O A } \\cdot \\stackrel { \\longrightarrow } { O B } = 0$ ，即 $x _ { 1 } x _ { 2 } + y _ { 1 } y _ { 2 } = 0$\n\n则 $x _ { 1 } x _ { 2 } + ( k x _ { 1 } + m ) ( k x _ { 2 } + m ) = ( k ^ { 2 } + 1 ) x _ { 1 } x _ { 2 } + k m ( x _ { 1 } + x _ { 2 } ) + m ^ { 2 } = 0$ ，（*）\n\n联立 $\\left\\{ { \\begin{array} { l } { y = k x + m } \\\\ { { \\frac { x ^ { 2 } } { a ^ { 2 } } } - { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1 } \\end{array} } \\right.$ 得 $\\ ( b ^ { 2 } - a ^ { 2 } k ^ { 2 } ) x ^ { 2 } - 2 a ^ { 2 } k m x - a ^ { 2 } m ^ { 2 } - a ^ { 2 } b ^ { 2 } = 0 ,$\n\n$\\left\\{ \\begin{array}{l} \\Delta = (- 2 a ^ {2} k m) ^ {2} + 4 (b ^ {2} - a ^ {2} k ^ {2}) (a ^ {2} m ^ {2} + a ^ {2} b ^ {2}) = 4 a ^ {2} b ^ {2} (m ^ {2} + b ^ {2} - a ^ {2} k ^ {2}) > 0 \\\\ b ^ {2} - a ^ {2} k ^ {2} \\neq 0 \\end{array} , \\right.$\n\n$x _ { 1 } + x _ { 2 } = \\frac { 2 a ^ { 2 } m k } { b ^ { 2 } - a ^ { 2 } k ^ { 2 } } , x _ { 1 } x _ { 2 } = \\frac { - a ^ { 2 } ( m ^ { 2 } + b ^ { 2 } ) } { b ^ { 2 } - a ^ { 2 } k ^ { 2 } } \\nmid \\nmid \\nmid \\nonumber$ （*），\n\n−a2(m2 + b2) 2a2mk 得(k2 + 1) × b2 − a2k2 + km × b2 − a2k2 + m2 = 0\n\n整理得 $\\ ( k ^ { 2 } + 1 ) a ^ { 2 } b ^ { 2 } - m ^ { 2 } ( b ^ { 2 } - a ^ { 2 } ) = 0$\n\n将 $m ^ { 2 } = 4 k ^ { 2 } + 4$ 代入，\n\n化简得 $( k ^ { 2 } + 1 ) ( 4 a ^ { 2 } + a ^ { 2 } b ^ { 2 } - 4 b ^ { 2 } ) = 0 , \\ \\iiint \\pm a ^ { 2 } + a ^ { 2 } b ^ { 2 } - 4 b ^ { 2 } = 0 ,$\n\n$c ^ { 2 } = a ^ { 2 } + b ^ { 2 }$ ，由 ${ \\frac { 4 a ^ { 2 } + a ^ { 2 } ( c ^ { 2 } - a ^ { 2 } ) - 4 ( c ^ { 2 } - a ^ { 2 } ) } { a ^ { 2 } } } = 0$ ，得 ${ \\frac { c ^ { 2 } } { a ^ { 2 } } } = { \\frac { 8 + b ^ { 2 } } { 4 } } > 2$ $| e = \\frac { c } { a } > \\sqrt { 2 }$ ，所以，离心率e的取值范围 $\\left( { \\sqrt { 2 } } , + \\infty \\right)$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/徐汇/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/徐汇/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海徐汇区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海徐汇区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-徐汇-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市徐汇区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C : \\frac { x ^ { 2 } } { 4 } + \\frac { y ^ { 2 } } { 3 } = 1$ ，$A_1$、$A_2$ 分别为椭圆 $C$ 的左、右顶点，$F_1$、$F_2$ 分别为左、右焦点，直线 $l$ 交椭圆 $C$ 于 $M$、$N$ 两点（$l$ 不过点 $A_2$）。\n\n（1）若Q为椭圆C 上（除 $A _ { 1 } , \\ A _ { 2 }$ 外）任意一点，求直线 $\\mathcal { Q } A _ { 1 }$ 和 $\\mathcal { Q } A _ { 2 }$ 的斜率之积；\n\n（2）若 $\\overrightarrow { N F _ { 1 } } = 2 \\overrightarrow { F _ { 1 } M }$ ，求直线l的方程；\n\n（3）若直线 $M A _ { 2 }$ 与直线 $N A _ { 2 }$ 的斜率分别是 $k _ { 1 } , ~ k _ { 2 }$ ，且 $k _ { 1 } k _ { 2 } = - \\frac { 9 } { 4 }$ ，求证：直线l过定点",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$C : \\frac { x ^ { 2 } } { 4 } + \\frac { y ^ { 2 } } { 3 } = 1$ 中，左、右顶点分别为 $A _ { 1 } ( - 2 , 0 ) , \\ A _ { 2 } ( 2 , 0 )$\n\n设点 $Q \\big ( x _ { 0 } , y _ { 0 } \\big ) ( x _ { 0 } \\neq \\pm 2 )$ ，则 $k _ { \\varrho A _ { 1 } } \\cdot k _ { \\varrho A _ { 2 } } = \\frac { y _ { 0 } } { x _ { 0 } + 2 } \\cdot \\frac { y _ { 0 } } { x _ { 0 } - 2 } = \\frac { y _ { 0 } ^ { 2 } } { x _ { 0 } ^ { 2 } - 4 } = \\frac { 3 \\left( 1 - \\frac { x _ { 0 } ^ { 2 } } { 4 } \\right) } { x _ { 0 } ^ { 2 } - 4 } = - \\frac { 3 } { 4 }$\n\n（2）设 $M \\left( x _ { 1 } , y _ { 1 } \\right) , N \\left( x _ { 2 } , y _ { 2 } \\right)$ ，由已知可得 $F _ { 1 } ( - 1 , 0 )$ $\\overrightarrow { N F _ { 1 } } = ( - 1 - x _ { 2 } , - y _ { 2 } ) , \\overrightarrow { F _ { 1 } M } = ( x _ { 1 } + 1 , y _ { 1 } )$\n\n由 $\\overrightarrow { N F _ { 1 } } = 2 \\overrightarrow { F _ { 1 } M }$ 得 $( - 1 - x _ { 2 } , - y _ { 2 } ) = 2 ( x _ { 1 } { + } 1 , y _ { 1 } )$ ，化简得 $\\left\\{ \\begin{array} { c } { x _ { 2 } = - 3 - 2 x _ { 1 } } \\\\ { y _ { 2 } = - 2 y _ { 1 } } \\end{array} \\right.$\n\n代入 $\\frac { { x _ { 2 } } ^ { 2 } } { 4 } + \\frac { { y _ { 2 } } ^ { 2 } } { 3 } = 1$ 可得 $\\frac { ( - 3 - 2 x _ { 1 } ) ^ { 2 } } { 4 } + \\frac { ( - 2 y _ { 1 } ) ^ { 2 } } { 3 } = 1$\n\n联立 $\\frac { { x _ { 1 } } ^ { 2 } } { 4 } + \\frac { { y _ { 1 } } ^ { 2 } } { 3 } = 1$ 解得 $\\left\\{ \\begin{array} { l } { \\displaystyle x _ { 1 } = - \\frac { 7 } { 4 } } \\\\ { \\displaystyle y _ { 1 } = \\pm \\frac { 3 \\sqrt { 5 } } { 8 } } \\end{array} \\right.$\n\n由 $\\overrightarrow { N F _ { 1 } } = 2 \\overrightarrow { F _ { 1 } M }$ 得直线l 过点 F ( 1,0)− ， $N ( - { \\frac { 7 } { 4 } } , \\pm { \\frac { 3 } { 8 } } { \\sqrt { 5 } } )$\n\n所以，所求直线方程为 $y = \\pm { \\frac { \\sqrt { 5 } } { 2 } } ( x + 1 )$\n\n（3）设 $M \\left( x _ { 3 } , y _ { 3 } \\right) , N \\left( x _ { 4 } , y _ { 4 } \\right)$ ，易知直线l的斜率不为0，设其方程为 $x = m y + t ( t \\neq 2 )$ ），联立 $\\left\\{ { \\begin{array} { l } { x = m y + t } \\\\ { { \\frac { x ^ { 2 } } { 4 } } + { \\frac { y ^ { 2 } } { 3 } } = 1 } \\end{array} } \\right.$ ，可得 $\\left( 3 m ^ { 2 } + 4 \\right) y ^ { 2 } + 6 m t y + 3 t ^ { 2 } - 1 2 = 0$ 由 $\\Delta = 3 6 m ^ { 2 } t ^ { 2 } - 4 ( 3 m ^ { 2 } + 4 ) ( 3 t ^ { 2 } - 1 2 ) > 0$ ，得 $t ^ { 2 } < 3 m ^ { 2 } + 4$ 由韦达定理，得 $y _ { 3 } + y _ { 4 } = - { \\frac { 6 m t } { 3 { m } ^ { 2 } + 4 } } , y _ { 3 } y _ { 4 } = { \\frac { 3 t ^ { 2 } - 1 2 } { 3 { m } ^ { 2 } + 4 } } . \\ddots k _ { 1 } k _ { 2 } = - { \\frac { 9 } { 4 } } , \\ddots { \\frac { y _ { 3 } } { x _ { 3 } - 2 } } . { \\frac { y _ { 4 } } { x _ { 4 } - 2 } } = - { \\frac { 9 } { 4 } } .$ 可化为4 $\\cdot y _ { 3 } y _ { 4 } + 9 \\big ( m y _ { 3 } + t - 2 \\big ) \\big ( m y _ { 4 } + t - 2 \\big ) = 0$ 整理即得 $\\left( 4 + 9 m ^ { 2 } \\right) y _ { 3 } y _ { 4 } + 9 m ( t - 2 ) { \\bigl ( } y _ { 3 } + y _ { 4 } { \\bigr ) } + 9 ( t - 2 ) ^ { 2 } = 0$ $\\therefore \\left( 4 + 9 m ^ { 2 } \\right) \\times \\frac { 3 t ^ { 2 } - 1 2 } { 3 m ^ { 2 } + 4 } + 9 m ( t - 2 ) \\Biggl ( - \\frac { 6 m t } { 3 m ^ { 2 } + 4 } \\Biggr ) + 9 ( t - 2 ) ^ { 2 } = 0$ ，由 $t - 2 \\neq 0$ 进一步得 $\\frac { ( 4 + 9 m ^ { 2 } ) ( t + 2 ) } { 3 m ^ { 2 } + 4 } - \\frac { 1 8 m ^ { 2 } t } { 3 m ^ { 2 } + 4 } + 3 ( t - 2 ) = 0$ ，化简可得 $1 6 t - 1 6 = 0$ ，解得t =1，直线MN的方程为 $x = m y + 1$ ，恒过定点(1,0)"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/徐汇/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/徐汇/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海徐汇区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海徐汇区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-徐汇-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市徐汇区二模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知各项均不为 0 的数列 $\\left\\{ a _ { n } \\right\\}$ 满足 $a _ { n + 2 } a _ { n } = a _ { n + 1 } a _ { n } + a ^ { 2 } { } _ { n + 1 }$ （n是正整数）， $a _ { 1 } = a _ { 2 } = 1$，\n\n定义函数 $y = f _ { n } ( x ) = 1 + \\sum _ { k = 1 } ^ { n } { \\frac { 1 } { k ! } } x ^ { k } \\left( x \\geq 0 \\right)$ ，e 是自然对数的底数\n\n（1）求证：数列 $\\left\\{ { \\frac { a _ { n + 1 } } { a _ { n } } } \\right\\}$ 是等差数列，并求数列 $\\left\\{ a _ { n } \\right\\}$ 的通项公式；\n\n（2）记函数 $y = g _ { n } ( x )$ ，其中 $g _ { n } ( x ) = 1 - e ^ { - x } f _ { n } ( x )$\n\n（i）证明：对任意 $x \\ge 0$，$0 \\leq g _ { 3 } ( x ) \\leq f _ { 4 } ( x ) - f _ { 3 } ( x )$ ；\n\n（ii）数列 $\\left\\{ b _ { n } \\right\\}$ 满足 $b _ { n } = { \\frac { 2 ^ { n - 1 } } { a _ { n } } }$ ，设 $T _ { n }$ 为数列 $\\left\\{ b _ { n } \\right\\}$ 的前n 项和．数列 $\\left\\{ T _ { n } \\right\\}$ 的极限的严格定义为：若存在一个常数T ，使得对任意给定的正实数u（不论它多么小），总存在正整数m满足：当 $n \\geq m$ 时，恒有$\\left| T _ { n } - T \\right| < u$ 成立，则称T 为数列 $\\left\\{ T _ { n } \\right\\}$ 的极限．试根据以上定义求出数列 $\\left\\{ T _ { n } \\right\\}$ 的极限T",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$\\left\\{ a _ { n } \\right\\}$ 的各项均不为0，\n\n所以， $a _ { n + 2 } a _ { n } = a _ { n + 1 } a _ { n } + a ^ { 2 } { } _ { n + 1 }$ 可变形为 $\\frac { a _ { n + 2 } } { a _ { n + 1 } } - \\frac { a _ { n + 1 } } { a _ { n } } = 1 ( n$ 是正整数），\n\n所以，数列 $\\left\\{ { \\frac { a _ { n + 1 } } { a _ { n } } } \\right\\}$ 是首项为 $\\displaystyle \\frac { a _ { 2 } } { a _ { 1 } } = 1$ ，公差为1的等差数列，所以 $\\frac { a _ { n + 1 } } { a _ { n } } = 1 + n - 1 = n$\n\n又 $a _ { n } = { \\frac { a _ { n } } { a _ { n - 1 } } } \\cdot { \\frac { a _ { n - 1 } } { a _ { n - 2 } } } \\cdot \\cdots \\cdot { \\frac { a _ { 3 } } { a _ { 2 } } } \\cdot { \\frac { a _ { 2 } } { a _ { 1 } } } \\cdot a _ { 1 } = { \\big ( } n - 1 { \\big ) } !$ !， $a _ { \\scriptscriptstyle 1 } = 1$ 也符合上式，所以 $a _ { n } = \\left( n - 1 \\right) !$ !.\n\n（2）（i）先证： $g _ { 3 } \\left( x \\right) \\geq 0$ 根据已知 $g _ { 3 } ( x ) = 1 - e ^ { - x } ( 1 + \\frac { x } { 1 ! } + \\frac { x ^ { 2 } } { 2 ! } + \\frac { x ^ { 3 } } { 3 ! } ) ( x \\geq 0 )$ ，得 $g _ { 3 } ^ { \\prime } \\left( x \\right) = \\mathrm { e } ^ { - x } \\frac { x ^ { 3 } } { 3 ! }$ 由 $x \\geq 0 , g _ { 3 } ^ { \\prime } \\left( x \\right) = \\mathrm { e } ^ { - x } \\frac { x ^ { 3 } } { 3 ! } \\geq 0 .$ ,当且仅当x=0时等号成立，于是 $g _ { 3 } \\left( x \\right)$ 在[0,+∞)上是严格增函数，故 $g _ { 3 } \\left( x \\right) \\geq g _ { 3 } \\left( 0 \\right) = 0$ 成立.再证： $g _ { 3 } ( x ) \\leq f _ { 4 } ( x ) - f _ { 3 } ( x )$\n\n又 $f _ { 4 } ( x ) - f _ { 3 } ( x ) = \\frac { x ^ { 4 } } { 4 ! }$ ，记 $h _ { 3 } ( x ) = g _ { 3 } ( x ) - \\frac { x ^ { 4 } } { 4 ! }$ ，则 $h _ { 3 } ^ { \\prime } \\left( x \\right) = g _ { 3 } ^ { \\prime } \\left( x \\right) - \\frac { x ^ { 3 } } { 3 ! } = \\frac { x ^ { 3 } } { 3 ! } \\Bigl ( \\mathrm { e } ^ { - x } - 1 \\Bigr )$\n\n由 $x \\geq 0 , \\mathsf { e } ^ { - x } - 1 \\leq 0$ ，故 $h _ { 3 } ^ { \\prime } \\left( x \\right) \\leq 0$ 且仅当x=0时等号成立，\n\n于是 $h _ { 3 } \\left( x \\right)$ 在[0,+∞)上是严格减函数，\n\n故 $h _ { 3 } \\left( x \\right) \\leq h _ { 3 } \\left( 0 \\right) = 0$ ，于是 $0 \\leq g _ { 3 } \\left( x \\right) \\leq \\frac { x ^ { 4 } } { 4 ! }$ ，证毕\n\n（ii）由题意知， $T _ { n } = 1 + { \\frac { 2 } { 1 ! } } + { \\frac { 2 ^ { 2 } } { 2 ! } } + \\cdots + { \\frac { 2 ^ { n - 1 } } { ( n - 1 ) ! } } = f _ { n - 1 } ( 2 )$ ，下面研究 $y = f _ { n } ( x )$\n\n将（i）推广至一般情形.\n\n$g _ {n} ^ {\\prime} (x) = \\mathrm{e} ^ {- x} \\left[ \\left(1 + \\sum_ {k = 1} ^ {n} \\frac {1}{k !} x ^ {k}\\right) - \\left(1 + \\sum_ {k = 1} ^ {n - 1} \\frac {1}{k !} x ^ {k}\\right) \\right] = \\mathrm{e} ^ {- x} \\frac {x ^ {n}}{n !},$\n\n由 $x \\geq 0 , n \\in \\mathbf { N } ^ { * } , g _ { n } ^ { \\prime } \\left( x \\right) = \\mathbf { e } ^ { - x } \\frac { x ^ { n } } { n ! } { \\geq 0 }$ ,当且仅当x=0时等号成立，\n\n于是 $g _ { n } \\left( x \\right) \\# \\left[ 0 , + \\infty \\right)$ 上是严格增函数，故 $g _ { n } \\left( x \\right) \\geq g _ { n } \\left( 0 \\right) = 0$ 成立.①\n\n再证： $g _ { n } ( x ) \\leq f _ { n + 1 } ( x ) - f _ { n } ( x ) . f _ { n + 1 } ( x ) - f _ { n } ( x ) = { \\frac { x ^ { n + 1 } } { ( n + 1 ) ! } } ,$\n\n记 $h _ { n } ( x ) = g _ { n } ( x ) - { \\frac { x ^ { n + 1 } } { \\left( n + 1 \\right) ! } }$ ，则 $h _ { n } ^ { \\prime } \\left( x \\right) = g _ { n } ^ { \\prime } \\left( x \\right) - { \\frac { x ^ { n } } { n ! } } = { \\frac { x ^ { n } } { n ! } } { \\Big ( } { \\mathrm { e } } ^ { - x } - 1 { \\Big ) }$\n\n由 $x \\geq 0 , n \\in \\mathrm { N } ^ { ^ { \\ast } } , \\mathrm { e } ^ { - x } - 1 \\leq 0$ ，故 $h _ { n } ^ { \\prime } \\left( x \\right) \\leq 0$ 当且仅当x=0时等号成立，\n\n于是 $h _ { n } \\left( x \\right) \\# \\left[ 0 , + \\infty \\right)$ 上是严格减函数，\n\n故 $h _ { n } \\left( x \\right) \\leq h _ { n } \\left( 0 \\right) = 0$ ，于是 $0 \\leq g _ { n } \\left( x \\right) \\leq \\frac { x ^ { n + 1 } } { \\left( n + 1 \\right) ! }$\n\n所以， $0 \\leq 1 - e ^ { - x } ( 1 + \\sum _ { k = 1 } ^ { n } { \\frac { 1 } { k ! } } x ^ { k } ) \\leq { \\frac { x ^ { n + 1 } } { { \\big ( } n + 1 { \\big ) } ! } }$ ，即对任意x≥0， $0 \\leq g _ { n } ( x ) \\leq f _ { n + 1 } ( x ) - f _ { n } ( x )$\n\n于是对n≥2， $0 \\leq g _ { n - 1 } ( x ) \\leq f _ { n } ( x ) - f _ { n - 1 } ( x )$ ，整理得 $0 \\leq { \\mathrm { e } } ^ { x } - f _ { n - 1 } ( x ) \\leq { \\frac { x ^ { n } } { n ! } } { \\mathrm { e } } ^ { x }$\n\n$x = 2$ ，得 $0 \\leq { \\bf e } ^ { x } - f _ { n - 1 } ( 2 ) \\leq \\frac { 2 ^ { n } } { n ! } { \\bf e } ^ { 2 }$ ，即 $0 \\leq \\mathbf { e } ^ { 2 } - T _ { n } \\leq { \\frac { \\mathbf { e } ^ { 2 } \\cdot 2 ^ { n } } { n ! } }$ ，故 $\\left| T _ { n } - \\mathbf { e } ^ { 2 } \\right| \\leq { \\frac { \\mathbf { e } ^ { 2 } \\cdot 2 ^ { n } } { n ! } }$\n\n（方法一）当 $n \\geq 6$ 时， $( n - 1 ) ( n - 2 ) \\geq 5 \\times 4 > 1 6$\n\n故 $2 ^ { n } = 2 ^ { 4 } \\times 2 ^ { n - 4 } 从而 $\\left| T _ { n } - \\mathbf { e } ^ { 2 } \\right| \\leq { \\frac { \\mathbf { e } ^ { 2 } \\cdot 2 ^ { n } } { n \\cdot ( n - 1 ) ! } } （方法二）而对于任意 $u > 0$ ，只需 $n > \\frac { 2 e ^ { 2 } } { u }$ 且 $n > 4$ 时，可得 $\\frac { e ^ { 2 } \\cdot 2 ^ { n } } { n ! } = e ^ { 2 } \\frac { \\overbrace { 2 \\cdot 2 \\cdots \\cdot 2 } ^ { n \\uparrow \\cdot 2 } } { 1 \\cdot 2 \\cdot 3 \\cdots \\cdot n } 故存在 $m = \\operatorname* { m a x } \\left\\{ \\frac { 2 e ^ { 2 } } { u } , { 5 } \\right\\}$ ，当 $n \\geq m$ 时，恒有 $\\left| T _ { n } - T \\right| 校注（方法二）：原印给出的 $m$ 不一定是正整数，也不一定严格大于 $2e^2/u$。可取 $m=\\max\\{5,\\lfloor 2e^2/u\\rfloor+1\\}$。这样 $n\\ge m$ 就同时保证 $n>4$ 和 $n>2e^2/u$，原结论不变。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/徐汇/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/徐汇/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海徐汇区二模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海徐汇区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届二模",
+  "quality_flag": "source_annotated"
+ },
+ {
+  "id": "sh-mock-2024-一模-普陀-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市普陀区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "设双曲线Γ： ${ \\frac { x ^ { 2 } } { t ^ { 2 } } } - y ^ { 2 } = 1 \\ ( t > 0 )$ ），点 $F _ { 1 }$ 是Γ的左焦点，点O为坐标原点.\n\n(1) 若Γ的离心率为 $\\frac { \\sqrt { 1 0 } } { 3 }$ ，求双曲线Γ的焦距；\n\n(6分)过点 $F _ { 1 }$ 且一个法向量为 $\\vec { n } = ( t , - 1 )$ 的直线与Γ的一条渐近线相交于点M，若 $S _ { \\Delta M O F _ { 1 } } = \\frac { 1 } { 2 }$ ，求双曲线Γ的方程；\n\n若 $\\dot { \\boldsymbol { t } } = \\sqrt { 2 }$ ，直线l： $k x - y + m = 0 ( k > 0 , m \\in \\mathbb { R } )$ 与Γ交于 $P , \\ Q \\overrightarrow { \\sf M } \\breve { \\sf M }$\n\n$\\left| { \\overrightarrow { O P } } + { \\overrightarrow { O Q } } \\right| = 4$ ，求直线l的斜率k的取值范围.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "由题意得： $a = t , b = 1 , e = { \\frac { c } { a } } = { \\sqrt { \\frac { c ^ { 2 } } { a ^ { 2 } } } } = { \\sqrt { \\frac { a ^ { 2 } + b ^ { 2 } } { a ^ { 2 } } } } = { \\sqrt { \\frac { t ^ { 2 } + 1 } { t ^ { 2 } } } } = { \\frac { \\sqrt { 1 0 } } { 3 } }$ 解得 $\\cdot t = 3$ $c = { \\sqrt { 1 0 } }$ 所以曲线Γ的焦距为： $2 { \\sqrt { 1 0 } } .$\n\n由题意可得 $c = \\sqrt { t ^ { 2 } + 1 }$ ，所以 $F _ { 1 } \\left( - \\sqrt { t ^ { 2 } + 1 } , 0 \\right)$ ，且渐近线为 $\\ y = \\pm { \\frac { 1 } { t } } x$\n\n由过点 $F _ { 1 }$ 的直线的一个法向量 $\\stackrel { \\triangledown } { \\vec { n } } = ( t , - 1 ) = t \\left( 1 , - \\frac { 1 } { t } \\right)$ ，则得直线的斜率为 $k = t ,$\n\n所以直线的方程为 $y = t \\left( x + { \\sqrt { t ^ { 2 } + 1 } } \\right) = t x + t { \\sqrt { t ^ { 2 } + 1 } }$\n\n当直线与渐近线 $y = - { \\frac { 1 } { t } }$ x交于点M，即 $\\left\\{ \\begin{array} { l l } { { y = t x + t \\sqrt { t ^ { 2 } + 1 } } } \\\\ { { \\displaystyle y = - { \\frac { 1 } { t } } x } } \\end{array} \\right.$ ，解得\n\nM $\\left( - \\frac { t ^ { 2 } \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } + 1 } , \\frac { t \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } + 1 } \\right)$\n\n因为 $S _ { \\triangle M O F _ { 1 } } = \\frac { 1 } { 2 } \\times | O F _ { 1 } | \\times \\frac { t \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } + 1 } = \\frac { 1 } { 2 } \\times \\sqrt { t ^ { 2 } + 1 } \\times \\frac { t \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } + 1 } = \\frac { 1 } { 2 }$ ，解得 $\\mathbf { \\boldsymbol { \\cdot } } t = 1$ 所以曲线Γ的方程为 $| x ^ { 2 } - y ^ { 2 } = 1 ;$\n\n当直线与渐近线 $y = \\frac { 1 } { t } \\overset { } { \\underset { t } { } }$ x交于点M，即 ${ \\left\\{ \\begin{array} { l l } { y = t x + t { \\sqrt { t ^ { 2 } + 1 } } } \\\\ { y = { \\frac { 1 } { t } } x } \\end{array} \\right. } ,$\n\n解得M $\\left( - \\frac { t ^ { 2 } \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } - 1 } , - \\frac { t \\sqrt { t ^ { 2 } + 1 } } { t ^ { 2 } - 1 } \\right)$\n\n$S _ { \\triangle M O F _ { 1 } } = \\frac { 1 } { 2 } \\times | O F _ { 1 } | \\times \\frac { t \\sqrt { t ^ { 2 } + 1 } } { | t ^ { 2 } - 1 | } = \\frac { 1 } { 2 } \\times \\sqrt { t ^ { 2 } + 1 } \\times \\frac { t \\sqrt { t ^ { 2 } + 1 } } { | t ^ { 2 } - 1 | } = \\frac { 1 } { 2 }$ ，所以 ${ \\frac { t \\left( t ^ { 2 } + 1 \\right) } { \\left| t ^ { 2 } - 1 \\right| } } = 1$\n\n利用计算器可得t的近似值为0.54.\n\n(3) 由t $t = { \\sqrt { 2 } } ,$ 得曲线Γ的方程为 ${ \\frac { x ^ { 2 } } { 2 } } - y ^ { 2 } = 1$ ，将直线 $l { : } k x - y + m = 0 { : }$ 与曲线Γ联立得：\n\n$\\left\\{ { \\begin{array} { l } { k x - y + m = 0 } \\\\ { { \\frac { x ^ { 2 } } { 2 } } - y ^ { 2 } = 1 } \\end{array} } \\right.$ ，化简得 $\\big ( 1 - 2 k ^ { 2 } \\big ) x ^ { 2 } - 4 k m x - \\big ( 2 m ^ { 2 } + 2 \\big ) = 0 ,$\n\n由题意知直线与曲线Γ交于两点，设 $P \\left( x _ { 1 } , y _ { 1 } \\right) , Q \\left( x _ { 2 } , y _ { 2 } \\right)$\n\n则 $\\left\\{ \\begin{array} { l l } { \\Delta = \\left( 4 k m \\right) ^ { 2 } + 4 \\left( 1 - 2 k ^ { 2 } \\right) \\left( 2 m ^ { 2 } + 2 \\right) > 0 } \\\\ { 1 - 2 k ^ { 2 } \\neq 0 } \\\\ { k > 0 } \\end{array} \\right.$ ，解得： $m ^ { 2 } - 2 k ^ { 2 } + 1 > 0$ ，且k $\\neq { \\frac { \\sqrt { 2 } } { 2 } }$ ,\n\n由根与系数关系得： $x _ { 1 } + x _ { 2 } = { \\frac { 4 k m } { 1 - 2 k ^ { 2 } } } , x _ { 1 } x _ { 2 } = - { \\frac { 2 m ^ { 2 } + 2 } { 1 - 2 k ^ { 2 } } }$\n\n设线段PQ中点为 $N = \\left( { \\frac { x _ { 1 } + x _ { 2 } } { 2 } } , { \\frac { y _ { 1 } + y _ { 2 } } { 2 } } \\right) = \\left( { \\frac { 2 k m } { 1 - 2 k ^ { 2 } } } , { \\frac { m } { 1 - 2 k ^ { 2 } } } \\right)$\n\n由 $\\left| { \\overrightarrow { O P } } + { \\overrightarrow { O Q } } \\right| = 4$ 因为 $\\overrightarrow { O P } + \\overrightarrow { O Q } = 2 \\overrightarrow { O N }$ ，所以 $\\left| { \\overrightarrow { O P } } + { \\overrightarrow { O Q } } \\right| = \\left| 2 { \\overrightarrow { O N } } \\right| = 4 ;$ ，得$\\left| { \\stackrel { \\cdot \\cdot } { O N } } \\right| = 2 ,$\n\n所以得 $\\left( { \\frac { 2 k m } { 1 - 2 k ^ { 2 } } } - 0 \\right) ^ { 2 } + \\left( { \\frac { m } { 1 - 2 k ^ { 2 } } } - 0 \\right) ^ { 2 } = 4$ 即 $4 k ^ { 2 } m ^ { 2 } + m ^ { 2 } = 4 { \\left( 1 - 2 k ^ { 2 } \\right) } ^ { 2 }$\n\n化简得 $\\cdot m ^ { 2 } = { \\frac { 4 { { \\left( 1 - 2 k ^ { 2 } \\right) } ^ { 2 } } } { 4 k ^ { 2 } + 1 } }$ ，所以 $\\frac { 4 { { \\left( 1 - 2 k ^ { 2 } \\right) } ^ { 2 } } } { 4 { { k } ^ { 2 } } + 1 } - 2 { { k } ^ { 2 } } + 1 > 0$\n\n整理得 $\\left( 4 k ^ { 2 } - 5 \\right) \\left( 2 k ^ { 2 } - 1 \\right) > 0$ ，所以 $k ^ { 2 } > \\frac { 5 } { 4 }$ 或 $k ^ { 2 } 所以得k $> \\frac { \\sqrt { 5 } } { 2 }$ 或 $) 故k的取值范围为 $\\left( 0 , { \\frac { \\sqrt { 2 } } { 2 } } \\right) \\cup \\left( { \\frac { \\sqrt { 5 } } { 2 } } , + \\infty \\right)$ ."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/普陀/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/普陀/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海普陀区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海普陀区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-普陀-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市普陀区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "设椭圆Γ $: \\frac { x ^ { 2 } } { a ^ { 2 } } + y ^ { 2 } = 1 ( a > 1 )$ ，Γ的离心率是短轴长的 $\\frac { \\sqrt { 2 } } { 4 }$ 倍，直线l交Γ于A、B两点，C是Γ上异于A、B的一点，O是坐标原点.\n\n（1）求椭圆Γ的方程；\n\n（2）若直线l过Γ的右焦点F ，且 ${ \\overrightarrow { C O } } = { \\overrightarrow { O B } }$ ${ \\overrightarrow { C F } } \\cdot { \\overrightarrow { A B } } = 0$ ，求 $S _ { \\Delta C B F }$ 的值；\n\n（3）设直线l的方程为 $y = k x + m ( k , m \\in \\mathbf { R } )$ ，且 $\\overrightarrow { O A } + \\overrightarrow { O B } = \\overrightarrow { C O }$ ，求 $| \\overrightarrow { A B }$ |的取值范围.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）由Γ的离心率是短轴的长的 $\\frac { \\sqrt { 2 } } { 4 }$ 倍，得\n\n${ \\frac { \\sqrt { a ^ { 2 } - 1 } } { a } } = { \\frac { \\sqrt { 2 } } { 2 } }$ ，即 ${ \\sqrt { 2 ( a ^ { 2 } - 1 ) } } = a$ ，………2分\n\n又 $a > 1$ ，则 $a = { \\sqrt { 2 } }$\n\n故椭圆Γ的方程为 ${ \\frac { x ^ { 2 } } { 2 } } + y ^ { 2 } = 1$ ………4 分\n\n（2）设Γ的左焦点为 $F _ { 1 }$ ，连接 $C F _ { 1 }$ ，\n\n因为 ${ \\overrightarrow { C O } } = { \\overrightarrow { O B } }$ ，所以点B、C关于点O对称，\n\n又 ${ \\overrightarrow { C F } } \\cdot { \\overrightarrow { A B } } = 0$ ，则 $C F \\perp A B$\n\n由椭圆Γ的对称性可得，\n\n$C F \\bot C F _ { 1 }$ ，且三角形 $O C F _ { 1 }$ 与三角形OBF全等，………2分\n\n则 $S _ { \\_ C B F } = S _ { \\_ C F _ { 1 } F } = { \\frac { 1 } { 2 } } { \\left| C F _ { 1 } \\right| } \\cdot { \\left| C F \\right| }$ ， ………4分\n\n又 $\\begin{array} { l } { \\displaystyle { \\int \\left. C F _ { 1 } \\right. + \\left. C F \\right. = 2 \\sqrt 2 } } \\\\ { \\displaystyle { \\left. C F _ { 1 } \\right. ^ { 2 } + \\left. C F \\right. ^ { 2 } = \\left. F _ { 1 } F \\right. ^ { 2 } = 4 } } \\end{array}$ ，化简整理得，\n\n$\\left| C F _ { 1 } \\right| \\cdot \\left| C F \\right| = 2$ ，则 $\\boldsymbol { S } _ { \\triangle C B F } = 1$ ………6 分\n\n（3）设 $A ( x _ { 1 } , y _ { 1 } ) , B ( x _ { 1 } , y _ { 1 } ) , C ( x _ { 0 } , y _ { 0 } )$\n\n又 $\\overrightarrow { O A } + \\overrightarrow { O B } = \\overrightarrow { C O }$ ，则 $x _ { 0 } = - ( x _ { 1 } + x _ { 2 } ) \\ : , y _ { 0 } = - ( y _ { 1 } + y _ { 2 } )$\n\n由 $\\left\\{ { \\frac { x ^ { 2 } } { 2 } } + y ^ { 2 } = 1 \\right.$ 得， $( 1 + 2 k ^ { 2 } ) x ^ { 2 } + 4 m k x + 2 m ^ { 2 } - 2 = 0$\n\n$\\Delta = 1 6 m ^ {2} k ^ {2} - 8 \\left(1 + 2 k ^ {2}\\right) \\left(m ^ {2} - 1\\right) = 8 \\left(2 k ^ {2} - m ^ {2} + 1\\right),$\n\n由韦达定理得， $x _ { 1 } + x _ { 2 } = \\frac { - 4 m k } { 1 + 2 k ^ { 2 } } , x _ { 1 } x _ { 2 } = \\frac { 2 m ^ { 2 } - 2 } { 1 + 2 k ^ { 2 } }$ ， ………2 分\n\n$y _ {1} + y _ {2} = k \\left(x _ {1} + x _ {2}\\right) + 2 m = \\frac {2 m}{1 + 2 k ^ {2}},$\n\n则 $x _ { 0 } = \\frac { 4 m k } { 1 + 2 k ^ { 2 } } , y _ { 0 } = \\frac { - 2 m } { 1 + 2 k ^ { 2 } }$\n\n因为点C在椭圆Γ上，所以 $( \\frac { 4 m k } { 1 + 2 k ^ { 2 } } ) ^ { 2 } + 2 ( \\frac { - 2 m } { 1 + 2 k ^ { 2 } } ) ^ { 2 } = 2$\n\n化简整理得， $4 m ^ { 2 } = 1 + 2 k ^ { 2 }$ ………4 分\n\n此时， $\\Delta = 8 ( 2 k ^ { 2 } - m ^ { 2 } + 1 ) = 8 ( 2 k ^ { 2 } + 1 - \\frac { 2 k ^ { 2 } + 1 } { 4 } ) = 6 ( 2 k ^ { 2 } + 1 ) > 0 ,$ 则 2 2 2 22 1 2 1 2 1AB x x y y k x x = − + − = + − ( ) ( ) (1 )( ) 21 k= + ⋅ 2 1 2k+ 224 2 2 ) 4( )mk m − − − 21 2k+ 22 6(2 1) 1 k k += + ⋅ 21 2k+ $= { \\sqrt { \\frac { 6 + 6 k ^ { 2 } } { 1 + 2 k ^ { 2 } } } } ,$ ………6分\n\n令 $t = 1 + 2 k ^ { 2 }$ ，即 $t \\geq 1$\n\n则 ${ \\frac { 6 + 6 k ^ { 2 } } { 1 + 2 k ^ { 2 } } } = { \\frac { 3 t + 3 } { t } } = 3 + { \\frac { 3 } { t } } \\in \\left( 3 , 6 \\right]$\n\n则 $\\left| { \\overrightarrow { A B } } \\right|$ 的取值范围是 $\\left( { \\sqrt { 3 } } , { \\sqrt { 6 } } \\right]$ ………8分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/普陀/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/普陀/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海普陀区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海普陀区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-杨浦-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市杨浦区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "三角与解三角形"
+  ],
+  "stem": "已知椭圆 $\\Gamma : \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 (a > b > 0)$ 的上顶点为 $A(0,1)$ ，离心率 $e = \\frac{\\sqrt{3}}{2}$ ，过点 $P(-2,1)$ 的直线 $l$ 与椭圆 $\\Gamma$ 交于 $B$ ， $C$ 两点，直线 $AB$ 、 $AC$ 分别与 $x$ 轴交于点 $M$ 、 $N$ .\n\n（1）求椭圆 $\\Gamma$ 的方程；\n\n（2）已知命题“对任意直线 l，线段 MN 的中点为定点”为真命题，求 $\\triangle AMN$ 的重心坐标；\n\n（3）是否存在直线 l，使得 $S_{\\triangle AMN} = 2S_{\\triangle ABC}$ ？若存在，求出所有满足条件的直线 l 的方程；若不存在，请说明理由。（其中 $S_{\\triangle AMN}$ 、 $S_{\\triangle ABC}$ 分别表示 $\\triangle AMN$ 、 $\\triangle ABC$ 的面积）",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1） $b = 1$ ， $e = \\frac{\\sqrt{3}}{2}$ ，所以椭圆 $\\Gamma$ 的方程为 $\\frac{x^2}{4} +y^2 = 1$\n\n因为命题“对任意直线 l，线段 MN 的中点为定点”为真命题，可以取直线 l 为 y = -x - 1，与 $\\frac{x^{2}}{4} + y^{2} = 1$ 联立得 $B\\left(-\\frac{8}{5}, \\frac{3}{5}\\right)$ ， $C(0, -1)$ ，则 $l_{AB}: y = \\frac{1}{4}x + 1$ ，得 $M(-4, 0)$ ， $N(0, 0)$ ，故重心 G 坐标为 $x = \\frac{1}{3}(-4 + 0 + 0) = -\\frac{4}{3}$ ， $y = \\frac{1}{3}(0 + 0 + 1) = \\frac{1}{3}$ ，即 $G\\left(-\\frac{4}{3}, \\frac{1}{3}\\right)$\n\n设 $l: y - 1 = k(x + 2)$ , $B(x_{1}, y_{1})$ , $C(x_{2}, y_{2})$ ，则直线 AB: $y - 1 = \\frac{y_{1} - 1}{x_{1}} x$ ，令 y = 0，得 $x_{M} = \\frac{-x_{1}}{y_{1} - 1}$ ;\n\n同理得： $x_{N} = \\frac{-x_{2}}{y_{2} - 1}, x_{N} - x_{M} = \\frac{-x_{2}}{y_{2} - 1} -\\frac{-x_{1}}{y_{1} - 1} = \\frac{x_{1}}{k(x_{1} + 2)} -\\frac{x_{2}}{k(x_{2} + 2)} = \\frac{2}{k}\\cdot \\frac{x_{1} - x_{2}}{(x_{1} + 2)(x_{2} + 2)}$ 设直线 $l$ 与 $y$ 轴交于 $Q$ 点， $Q(0,2k + 1)$ ， $\\left|AQ\\right| = -2k$ ， $S_{\\triangle AMN} = \\frac{1}{2}\\bigl |MN\\bigr | = \\frac{1}{k}\\cdot \\frac{x_1 - x_2}{(x_1 + 2)(x_2 + 2)}$ ， $S_{\\triangle ABC} = \\frac{1}{2}\\bigl |AQ\\bigr (x_2 - x_1)$ ，因为 $S_{\\triangle AMN} = 2S_{\\triangle ABC}$ ，故得 $(x_{1} + 2)(x_{2} + 2) = x_{1}x_{2} + 2(x_{1} + x_{2}) + 4 = \\frac{1}{2k^{2}}$ $\\left\\{ \\begin{array}{l}y = kx + 2k + 1\\\\ \\frac{x^2}{4} +y^2 = 1 \\end{array} \\right.\\Rightarrow (1 + 4k^2)x^2 +(16k^2 +8k)x + 16k^2 +16k = 0,$ 则 $x_{1} + x_{2} = -\\frac{16k^{2} + 8k}{1 + 4k^{2}}, x_{1}x_{2} = \\frac{16k^{2} + 16k}{1 + 4k^{2}},$ 代入得 $\\frac{16k^2 + 16k}{1 + 4k^2} -\\frac{32k^2 + 16k}{1 + 4k^2} +4 = \\frac{1}{2k^2}$ ，解得 $k = \\pm \\frac{1}{2}$ ，由图知道 $k = -\\frac{1}{2}$ ，故直线 $l$ 的方程为： $x + 2y = 0$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/杨浦/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/杨浦/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海杨浦区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海杨浦区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-杨浦-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市杨浦区二模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "函数 $y = f(x)$ 、 $y = g(x)$ 的定义域均为 $R$ ，若对任意两个不同的实数 $a$ ， $b$ ，均有 $f(a) + g(b) > 0$ 或 $f(b) + g(a) > 0$ 成立，则称 $y = f(x)$ 与 $y = g(x)$ 为相关函数对.\n\n（1）判断函数 $f(x)=x+1$ 与 $g(x)=-x+1$ 是否为相关函数对，并说明理由；\n\n（2）已知 $f(x)=\\mathrm{e}^{x}$ 与 $g(x)=-x+k$ 为相关函数对，求实数 k 的取值范围；\n\n(3)已知函数 $y = f(x)$ 与 $y = g(x)$ 为相关函数对，且存在正实数 M，对任意实数 $x \\in R$ ，均有 $\\left|f(x)\\right| \\leq M$ . 求证：存在实数 $m, n(m < n)$ ，使得对任意 $x \\in (m, n)$ ，均有 $f(x) + g(x) \\geq -\\frac{1}{2024}$ .",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）若 $y = f(x)$ 与 $y = g(x)$ 不为相关函数对，则 $f(a) + g(b) \\leq 0$ 且 $f(b) + g(a) \\leq 0$ ，则 $f(a)+g(b)+f(b)+g(a)\\leq0$ ，所以只要 $f(a)+g(b)+f(b)+g(a)>0$ 即可 当 $f(x)=x+1,\\quad g(x)=-x+1$ 时， $f(a)+g(b)+f(b)+g(a)=a+1-b+1+b+1-a+1=4>0$ 所以函数 $f(x)=x+1$ 与 $g(x)=-x+1$ 是相关函数对； （2）因为 $f(x)=\\mathrm{e}^{x}$ 与 $g(x)=-x+k$ 为相关函数对，所以 $e^{a}-a+e^{b}-b+2k>0$\n\n令 $t(x) = e^{x} - x$ ， $t^{\\prime}(x) = e^{x} - 1$ ，当 $x > 0$ 时， $t'(x) > 0$ ；当 $x 2 + 2k\\geq 0$ ，所以 $k\\geq -1$\n\n（3）假设对任意 $m, n (m 0$ ，则 $f(x_i) + g(x_j) > f(x_j) - f(x_j) \\Rightarrow f(x_i) - f(x_j) > -g(x_j) - f(x_j) > \\frac{1}{2024}$ ；②若 $f(x_j) + g(x_i) > 0$ ，则 $f(x_j) + g(x_i) > f(x_i) - f(x_i) \\Rightarrow f(x_i) - f(x_j) \\frac{1}{2024}$ ，由 $f(x) \\in [-M, M]$ ，将其分为很多个子区间，如 $\\left[-M, -M + \\frac{1}{2024}\\right)$ ， $\\left[-M + \\frac{1}{2024}, -M + \\frac{2}{2024}\\right)$ ， $\\left[-M + \\frac{2}{2024}, -M + \\frac{3}{2024}\\right)$ ，……则以上每个区间至多包含一个 $f(x_n)$ ，矛盾"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/杨浦/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/杨浦/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海杨浦区二模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海杨浦区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-松江-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市松江区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆Γ: ${ \\frac { y ^ { 2 } } { a ^ { 2 } } } + { \\frac { x ^ { 2 } } { b ^ { 2 } } } = 1 ( a > b > 0 )$ 的离心率为 $\\frac { \\sqrt { 2 } } { 2 }$ ，其上焦点F与抛物线K: $x ^ { 2 } = 4 y$ 的焦点重合．\n\n图1\n\n图2\n\n求椭圆Γ的方程；\n\n若过点F的直线交椭圆Γ于点A, B，同时交抛物线K于点 $\\mathbf { \\delta } _ { C , D }$ （如图1所示，点C在椭圆与抛物线第一象限交点上方），试比较线段AC与BD长度的大小，并说明理由；\n\n若过点F的直线交椭圆Γ于点A,B，过点F与直线AB垂直的直线EG交抛物线K于点 $E , G$ （如图2所示），试求四边形AEBG面积的最小值",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "由题意得F(0,1)，即： $c = 1$ ，又 ${ \\frac { c } { a } } = { \\frac { \\sqrt { 2 } } { 2 } }$ ，所 $\\therefore a = { \\sqrt { 2 } }$ 由 $a ^ { 2 } - b ^ { 2 } = c ^ { 2 } .$ ，得 $b ^ { 2 } = 1$ ，所以椭圆的方程为 ${ \\frac { y ^ { 2 } } { 2 } } + x ^ { 2 } = 1$\n\n由题意得过点F的直线AB的斜率存在，设直线AB方程为 $\\textstyle | y = k x + 1$ -，\n\n设 $A ( x _ { 1 } , y _ { 1 } ) , B ( x _ { 2 } , y _ { 2 } ) , C ( x _ { 3 } , y _ { 3 } ) , D ( x _ { 4 } , y _ { 4 } )$\n\n联立 $\\left\\{ { \\begin{array} { l } { y = k x + 1 } \\\\ { { \\frac { y ^ { 2 } } { 2 } } + x ^ { 2 } = 1 } \\end{array} } , \\right.$ 消去y得： $\\big ( 2 + k ^ { 2 } \\big ) x ^ { 2 } + 2 k x - 1 = 0$\n\n则 $x _ { 1 } + x _ { 2 } = - \\frac { 2 k } { 2 + k ^ { 2 } } , x _ { 1 } x _ { 2 } = - \\frac { 1 } { 2 + k ^ { 2 } } ,$\n\n所以 $\\left| A B \\right| = { \\sqrt { \\left( 1 + k ^ { 2 } \\right) \\left[ \\left( - { \\frac { 2 k } { 2 + k ^ { 2 } } } \\right) ^ { 2 } - 4 \\left( - { \\frac { 1 } { 2 + k ^ { 2 } } } \\right) \\right] } } = { \\frac { 2 { \\sqrt { 2 } } \\left( 1 + k ^ { 2 } \\right) } { 2 + k ^ { 2 } } } .$\n\n抛物线K的方程为： $x ^ { 2 } = 4 y .$\n\n联立 $\\left\\{ { \\begin{array} { l l } { y = k x + 1 } \\\\ { x ^ { 2 } = 4 y } \\end{array} } \\right.$ ，消去y得： $x ^ { 2 } - 4 k x - 4 = 0$\n\n则 $| x _ { 3 } + x _ { 4 } = 4 k , x _ { 3 } x _ { 4 } = - 4 ,$\n\n所以 $\\left| C D \\right| = \\sqrt { \\left( 1 + k ^ { 2 } \\right) \\left( 1 6 k ^ { 2 } + 1 6 \\right) } = 4 \\left( 1 + k ^ { 2 } \\right)$\n\n所以 $| A C | - | B D | = \\left( | A C | + | A D | \\right) - \\left( | B D | + | A D | \\right) = | C D | - | A B |$\n\n2√2 (1 + k2) 2 (1 + k2) (2k2 + 4 − √2) = 4 (1 + k2) − 2 + k2 2 + k2 > 0，\n\n即 $A C | > | B D |$\n\n设 $A ( x _ { 1 } , y _ { 1 } ) , B ( x _ { 2 } , y _ { 2 } ) , E ( x _ { 5 } , y _ { 5 } ) , G ( x _ { 6 } , y _ { 6 } )$\n\n当直线AB的斜率存在且不为零时，\n\n设直线AB方程为 $\\mathinner { | { y = k x + 1 ( k \\neq 0 } \\rangle }$ J\n\n则直线EG方程为 $\\lvert y = - \\frac { 1 } { k } x + 1$\n\n由（2）的过程可知： $| A B | = \\frac { 2 \\sqrt { 2 } \\left( 1 + k ^ { 2 } \\right) } { 2 + k ^ { 2 } }$ ，\n\n由 $| C D | = 4 \\left( 1 + k ^ { 2 } \\right)$ ，以 $- { \\frac { 1 } { k } }$ 替换k，可得 $| E G | = 4 \\left( 1 + { \\frac { 1 } { k ^ { 2 } } } \\right)$ ，\n\n$S _ {A E B G} = \\frac {1}{2} | A B | \\cdot | E G | = \\frac {1}{2} \\times \\frac {2 \\sqrt {2} (1 + k ^ {2})}{2 + k ^ {2}} \\times \\left[ 4 \\left(1 + \\frac {1}{k ^ {2}}\\right) \\right] = \\frac {4 \\sqrt {2} (1 + k ^ {2}) ^ {2}}{k ^ {2} (2 + k ^ {2})}$\n\n$= \\frac {4 \\sqrt {2} (1 + k ^ {2}) ^ {2}}{(1 + k ^ {2}) ^ {2} - 1} = \\frac {4 \\sqrt {2}}{1 - \\frac {1}{(1 + k ^ {2}) ^ {2}}},$\n\n因为 $1 + k ^ { 2 } > 1$ ，所以 $\\frac { 1 } { ( 1 + k ^ { 2 } ) ^ { 2 } } \\in ( 0 , 1 ) , 1 - \\frac { 1 } { ( 1 + k ^ { 2 } ) ^ { 2 } } \\in ( 0 , 1 )$\n\n$S _ {A E B G} = \\frac {4 \\sqrt {2}}{1 - \\frac {1}{\\left(1 + k ^ {2}\\right) ^ {2}}} > 4 \\sqrt {2};$\n\n当直线AB的斜率不存在时， $| A B | = 2 { \\sqrt { 2 } } , | E G | = 4$ ，\n\n所以 $S _ { A E B G } = { \\frac { 1 } { 2 } } | A B | \\cdot | E G | = { \\frac { 1 } { 2 } } \\times 2 { \\sqrt { 2 } } \\times 4 = 4 { \\sqrt { 2 } } ;$\n\n综上所述： $S _ { A E B G } \\geq 4 \\sqrt { 2 }$ ，所以四边形 $A E B G$ 面积的最小值为 $_ { 1 4 } \\sqrt { 2 }$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/松江/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/松江/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海松江区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海松江区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-浦东-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市浦东区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C : \\frac { x ^ { 2 } } { 2 } + y ^ { 2 } = 1$ ，点 $F _ { 1 } \\setminus \\ F _ { 2 }$ 分别为椭圆的左、右焦点\n\n（1）若椭圆上点 满足 $P F _ { 2 } \\perp F _ { 1 } F _ { 2 }$ ，求 $\\left| P F _ { 1 } \\right|$ 的值；\n\n（2）点 为椭圆的右顶点，定点 $T ( t , 0 )$ 在 轴上，若点 为椭圆上一动点，当 $\\vert S T \\vert$ 取得最小值时点 恰与点 重合，求实数 的取值范围；\n\n（3）已知 为常数，过点 $F _ { 2 }$ 且法向量为 $\\left( 1 , - m \\right)$ 的直线 交椭圆于 、N 两点，若椭圆 上存在点 满足 $\\overrightarrow { O R } = \\lambda \\overrightarrow { O M } + \\mu \\overrightarrow { O N } ( \\lambda , \\mu \\in { \\bf R \\mu } )$ ，求 $\\lambda \\mu$ 的最大值",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）由题得， $F _ { 2 } ( 1 , 0 )$ ，设点 $P ( 1 , y _ { P } )$ ，代入椭圆方程，得 $y _ { P } ^ { 2 } = \\frac { 1 } { 2 }$\n\n因而 $\\left| P F _ { 2 } \\right| = \\frac { \\sqrt { 2 } } { 2 }$\n\n由 $\\left| P F _ { 1 } \\right| + \\left| P F _ { 2 } \\right| = 2 \\sqrt { 2 }$ ，得 $\\left| P F _ { 1 } \\right| = \\frac { 3 \\sqrt { 2 } } { 2 }$\n\n（2）设动点 ，\n\n$\\left| S T \\right| ^ {2} = (x - t) ^ {2} + y ^ {2} = x ^ {2} - 2 t x + t ^ {2} + 1 - \\frac {x ^ {2}}{2} = \\frac {x ^ {2}}{2} - 2 t x + t ^ {2} + 1 = \\frac {1}{2} (x - 2 t) ^ {2} + 1 - t ^ {2}$\n\n由题， ST 取得最小值时点 恰与点 重合，\n\n即函数 $y = \\frac { 1 } { 2 } \\left( x - 2 t \\right) ^ { 2 } + 1 - t ^ { 2 }$ 在 $x = { \\sqrt { 2 } }$ 处取得最小值，\n\n又 $x \\in [ - { \\sqrt { 2 } } , { \\sqrt { 2 } } ]$ ，因而 $2 t \\geq \\sqrt { 2 }$ ，得 $t \\geq \\frac { \\sqrt { 2 } } { 2 }$\n\n因此，实数 的取值范围为 $[ \\frac { \\sqrt { 2 } } { 2 } , + \\infty )$\n\n（3）设 $M ( x _ { 1 } , y _ { 1 } )$ $N ( x _ { 2 } , y _ { 2 } )$ ， R x y ( , )\n\n由 $\\overrightarrow { O R } = \\lambda \\overrightarrow { O M } + \\mu \\overrightarrow { O N }$ ,得 $\\left\\{ { \\begin{array} { l } { x = \\lambda x _ { 1 } + \\mu x _ { 2 } } \\\\ { y = \\lambda y _ { 1 } + \\mu y _ { 2 } } \\end{array} } \\right.$\n\n又点 在椭圆上，代入得 $( \\lambda x _ { 1 } + \\mu x _ { 2 } ) ^ { 2 } + 2 ( \\lambda y _ { 1 } + \\mu y _ { 2 } ) ^ { 2 } = 2$\n\n化简得 $\\lambda ^ { 2 } ( x _ { 1 } ^ { 2 } + 2 y _ { 1 } ^ { 2 } ) + \\mu ^ { 2 } ( x _ { 2 } ^ { 2 } + 2 y _ { 2 } ^ { 2 } ) + 2 \\lambda \\mu ( x _ { 1 } x _ { 2 } + 2 y _ { 1 } y _ { 2 } ) = 2$\n\n又点 、 在椭圆上，得 $2 \\lambda ^ { 2 } + 2 \\mu ^ { 2 } + 2 \\lambda \\mu ( x _ { 1 } x _ { 2 } + 2 y _ { 1 } y _ { 2 } ) = 2 ( * )$\n\n由题，可设直线 $l : ( x - 1 ) - m y = 0$\n\n联列直线与椭圆方程，得 $\\left\\{ { \\begin{array} { l } { x = m y + 1 } \\\\ { x ^ { 2 } + 2 y ^ { 2 } = 2 } \\end{array} } \\right.$ ，得 $( m ^ { 2 } + 2 ) y ^ { 2 } + 2 m y - 1 = 0$\n\n故 $y _ { 1 } + y _ { 2 } = { \\frac { - 2 m } { m ^ { 2 } + 2 } } , \\quad y _ { 1 } \\cdot y _ { 2 } = - { \\frac { 1 } { m ^ { 2 } + 2 } }$\n\n$x _ {1} x _ {2} + 2 y _ {1} y _ {2} = \\left(m y _ {1} + 1\\right) \\left(m y _ {2} + 1\\right) + 2 y _ {1} y _ {2} = \\left(m ^ {2} + 2\\right) \\frac {- 1}{m ^ {2} + 2} + m \\frac {- 2 m}{m ^ {2} + 2} + 1 = \\frac {- 2 m ^ {2}}{m ^ {2} + 2}.$\n\n代入（*）式，得 $2 \\lambda ^ { 2 } + 2 \\mu ^ { 2 } - 4 \\lambda \\mu \\cdot \\frac { m ^ { 2 } } { m ^ { 2 } + 2 } = 2$\n\n因而 $\\lambda ^ { 2 } + \\mu ^ { 2 } = 1 - 2 \\lambda \\mu \\cdot \\frac { m ^ { 2 } } { m ^ { 2 } + 2 } \\geq 2 \\lambda \\mu$ ，（等号当且仅当 $\\lambda = \\mu$ 时成立）\n\n即 $\\lambda \\mu \\leq \\frac { m ^ { 2 } + 2 } { 4 }$ （等号当且仅当 $\\lambda = \\mu$ 时成立）.\n\n所以， $\\lambda \\mu$ 的最大值为 $\\frac { m ^ { 2 } + 2 } { 4 }$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/浦东/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/浦东/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海浦东区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海浦东区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-虹口-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市虹口区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆Γ $: \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 )$ 的焦距为 $2 { \\sqrt { 3 } } ,$ , 点 $P ( 0 , 1 )$ 在椭圆Γ上，动直线�与椭圆Γ相交于不同的两点A, B, 且直线PA, PB的斜率之积为1.\n\n(1)求椭圆Γ的标准方程；\n\n(2)若直线PA的法向量为 $\\stackrel { } { n } = ( 1 , - 2 )$ ,求直线l的方程；\n\n(3)是否存在直线�,使得 $\\triangle P A B$ 为直角三角形？若存在，求出直线 l的斜率；若不存在，请说明理由.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$c = { \\sqrt { 3 } } .$\n\n分\n\n所以 $a ^ { 2 } = b ^ { 2 } + c ^ { 2 } = 4 .$ , 于是椭圆Γ的方程为 ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ ………4 分\n\n（2）由条件知：直线PA的斜率为 $\\frac { 1 } { 2 }$ ，方程为 $y = { \\frac { 1 } { 2 } } x + 1$\n\n则由 $\\left\\{ \\begin{array} { l l } { \\displaystyle y = \\frac { 1 } { 2 } x + 1 , } \\\\ { \\displaystyle \\frac { x ^ { 2 } } { 4 } + y ^ { 2 } = 1 } \\end{array} \\right.$ 得， $x ^ { 2 } + 2 x = 0$ , 所以 $x _ { \\scriptscriptstyle A } = - 2$ . 从而 A( 2, 0). − ………6 分\n\n由于 $k _ { P A } \\cdot k _ { P B } = 1$ ，所以直线PB的方程为 $y = 2 x + 1$ , 同理可得 $B ( - \\frac { 1 6 } { 1 7 } , - \\frac { 1 5 } { 1 7 } )$\n\n所以直线l的斜率为 $k _ { _ { A B } } = \\frac { 0 - ( - \\frac { 1 5 } { 1 7 } ) } { - 2 - ( - \\frac { 1 6 } { 1 7 } ) } = - \\frac { 5 } { 6 }$\n\n从而直线 l的方程为 $y - 0 = - \\frac { 5 } { 6 } ( x + 2 )$ , 即 $y = - \\frac { 5 } { 6 } x - \\frac { 5 } { 3 }$ (或 $5 x + 6 y + 1 0 = 0 )$ ……10分\n\n（3）假设存在满足条件的直线 l，并设直线 PA 的方程为 $y = m x + 1 ( m \\neq 0 )$ , 则由$\\left\\{ \\begin{array} { l l } { y = m x + 1 , } \\\\ { { \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1 } \\end{array} \\right.$ 得 2 2 (4 1) 8 0,m x mx+ + = 所 以\n\n$x _ {A} = - \\frac {8 m}{4 m ^ {2} + 1}.$\n\n由 于 $k _ { P A } \\cdot k _ { P B } = 1$ ， 所 以 直 线 PB 的 方 程 为 $y = { \\frac { 1 } { m } } x + 1$ , 同 理 可 得8⋅ 1m 8mBx 2 4m +m\n\n故直线l的斜率为 $k = \\frac { y _ { A } - y _ { B } } { x _ { A } - x _ { B } } = \\frac { ( m x _ { A } + 1 ) - ( \\cfrac { 1 } { m } x _ { B } + 1 ) } { x _ { A } - x _ { B } } = \\cfrac { m x _ { A } - \\cfrac { 1 } { m } x _ { B } } { x _ { A } - x _ { B } }$ $\\begin{array} { l } { { \\displaystyle = \\frac { m ( - \\frac { 8 m } { 4 m ^ { 2 } + 1 } ) - \\frac { 1 } { m } ( - \\frac { 8 m } { m ^ { 2 } + 4 } ) } { ( - \\frac { 8 m } { 4 m ^ { 2 } + 1 } ) - ( - \\frac { 8 m } { m ^ { 2 } + 4 } ) } = \\frac { - \\frac { m ^ { 2 } } { 4 m ^ { 2 } + 1 } + \\frac { 1 } { m ^ { 2 } + 4 } } { - \\frac { m } { 4 m ^ { 2 } + 1 } + \\frac { m } { m ^ { 2 } + 4 } } = \\frac { 4 m ^ { 2 } + 1 - m ^ { 2 } ( m ^ { 2 } + 4 ) } { m \\displaystyle \\int ( 4 m ^ { 2 } + 1 ) - ( m ^ { 2 } + 4 ) \\displaystyle \\int } } } \\\\ { { \\displaystyle = - \\frac { m ^ { 4 } - 1 } { 3 m ( m ^ { 2 } - 1 ) } = - \\frac { m ^ { 2 } + 1 } { 3 m } = - \\frac { 1 } { 3 } ( m + \\frac { 1 } { m } ) } } \\end{array}$\n\n当 ∆PAB 为 直 角 三 角 形 时 ， 只 有 可 能 $\\angle P A B = 9 0 ^ { \\circ }$ , 或 $\\angle P B A = 9 0 ^ { \\circ } .$ , 于 是$k = - { \\frac { 1 } { m } }$ k m , . = − 或\n\n若 $k = - \\frac { 1 } { m }$ ，由 $- \\frac { 1 } { m } = - \\frac { 1 } { 3 } ( m + \\frac { 1 } { m } )$ , 可得 $m = \\pm { \\sqrt { 2 } }$ ;从而 $k = \\mp \\frac { \\sqrt { 2 } } { 2 }$ ;\n\n若k m= − ，由 $- m = - \\frac { 1 } { 3 } ( m + \\frac { 1 } { m } )$ , 可得 $m = \\pm \\frac { \\sqrt { 2 } } { 2 }$ ;也有 $k = \\pm \\frac { \\sqrt { 2 } } { 2 }$\n\n因此，直线l的斜率为 $\\pm { \\frac { \\sqrt { 2 } } { 2 } }$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/虹口/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/虹口/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海虹口区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海虹口区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-金山-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市金山区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $\\Gamma : \\frac{x^2}{4} + \\frac{y^2}{3} = 1$ 的右焦点为 $F$ ，直线 $l$ 与椭圆 $\\Gamma$ 交于不同的两点 $M(x_1, y_1)$ 、 $N(x_2, y_2)$ .\n\n证明：点 M 到右焦点 F 的距离为 $2 - \\frac{x_{1}}{2}$ ;\n\n设点 $Q(0, \\frac{1}{2})$ ，当直线 $l$ 的斜率为 $\\frac{1}{2}$ ，且 $\\overrightarrow{QF}$ 与 $\\overrightarrow{QM} + \\overrightarrow{QN}$ 平行时，求直线 $l$ 的方程；\n\n当直线 $l$ 与 $x$ 轴不垂直, 且 $\\triangle MNF$ 的周长为 4 时, 试判断直线 $l$ 与圆 $C: x^2 + y^2 = 3$ 的位置关系, 并证明你的结论.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1）由 $F(1,0)$ ，得 …… 2 分 $|MF|=\\sqrt{(x_{1}-1)^{2}+y_{1}^{2}}=\\sqrt{x_{1}^{2}-2x_{1}+1+3\\left(1-\\frac{x^{2}}{4}\\right)}=\\sqrt{\\frac{x_{1}^{2}}{4}-2x+4}=\\left|\\frac{x_{1}}{2}-2\\right|=2-\\frac{x_{1}}{2}$ …… 4 分 （2）设直线 l 的方程为 $y=\\frac{1}{2}x+m$ , 联立 $\\left\\{\\begin{aligned}&\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1,\\\\&y=\\frac{1}{2}x+m,\\end{aligned}\\right.$ 消去 y，得 $x^{2}+mx+m^{2}-3=0$ . 由 $\\Delta=m^{2}-4(m^{2}-3)>0$ ，得-2<m<2. 从而 $x_{1}+x_{2}=-m,\\quad y_{1}+y_{2}=\\frac{1}{2}(x_{1}+x_{2})+2m=\\frac{3m}{2}.$ …… 6 分 又 $\\overrightarrow{QF}=(1,-\\frac{1}{2}),\\quad\\overrightarrow{QM}+\\overrightarrow{QN}=(x_{1}+x_{2},y_{1}+y_{2}-1)=(-m,\\frac{3m}{2}-1).$ 由 $\\overrightarrow{QF}$ 与 $\\overrightarrow{QM}+\\overrightarrow{QN}$ 平行，得 $1\\times(\\frac{3m}{2}-1)=-\\frac{1}{2}\\times(-m)$ ，……8 分 解得 m=1， 故直线 l 的方程为 $y=\\frac{1}{2}x+1.$ …… 10 分 （3）设直线 l 的方程为 y=kx+m， 联立 $\\left\\{\\begin{aligned}\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1,\\\\y=kx+m,\\end{aligned}\\right.$ 消去 y，得 $(3+4k^{2})x^{2}+8kmx+4m^{2}-12=0$ 从而 $\\left\\{\\begin{aligned}x_{1}+x_{2}&=-\\frac{8km}{3+4k^{2}},\\\\x_{1}x_{2}&=\\frac{4m^{2}-12}{3+4k^{2}}.\\end{aligned}\\right.$ 由 $|MF|+|NF|+|MN|=4$\n\n$x _ {2}$\n\n得 $\\left(2-\\frac{x_{1}}{2}\\right)+\\left(2-\\frac{x_{2}}{2}\\right)+|MN|=4$ ，即 $|MN|=\\frac{x_{1}+x_{2}}{2}$ ，……12分\n\n亦即 $\\sqrt{1+k^{2}}\\cdot\\sqrt{\\left(-\\frac{8km}{3+4k^{2}}\\right)^{2}-4\\cdot\\frac{4m^{2}-12}{3+4k^{2}}}=\\frac{1}{2}\\cdot\\left(-\\frac{8km}{3+4k^{2}}\\right)$ ，\n\n化简，整理得 $12k^{4}+21k^{2}+9-3m^{2}-4k^{2}m^{2}=0$ ，\n\n即 $(3+4k^{2})(3k^{2}+3-m^{2})=0$ ，从而 $m^{2}=3(1+k^{2})$ 。\n\n……15分\n\n又圆心C到直线l的距离 $d=\\frac{|m|}{\\sqrt{1+k^{2}}}=\\frac{\\sqrt{3(1+k^{2})}}{\\sqrt{1+k^{2}}}=\\sqrt{3}=r$ ，\n\n故直线l与圆C相切。\n\n……18分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/金山/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/金山/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海金山区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海金山区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-金山-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市金山区二模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $y = f(x)$ 与 $y = g(x)$ 有相同的定义域 $D$ 。若存在常数 $a (a \\in \\mathbf{R})$ ，使得对于任意的 $x_1 \\in D$ ，都存在 $x_2 \\in D$ ，满足 $f(x_1) + g(x_2) = a$ ，则称函数 $y = g(x)$ 是函数 $y = f(x)$ 关于 $a$ 的“ $S$ 函数”。\n\n若 $f(x) = \\ln x$ , $g(x) = \\mathrm{e}^x$ ，试判断函数 $y = g(x)$ 是否是 $y = f(x)$ 关于 0 的“ $S$ 函数”，并说明理由；\n\n若函数 $y = f(x)$ 与 $y = g(x)$ 均存在最大值与最小值，且函数 $y = g(x)$ 是 $y = f(x)$ 关于 $a$ 的“ $S$ 函数”， $y = f(x)$ 又是 $y = g(x)$ 关于 $a$ 的“ $S$ 函数”，证明： $[f(x)]_{\\min} + [g(x)]_{\\max} = a$ ；\n\n已知 $f(x) = |x - 1|$ ， $g(x) = \\sqrt{x}$ ，其定义域均为 $[0, t]$ 。给定正实数 $t$ ，若存在唯一的 $a$ ，使得 $y = g(x)$ 是 $y = f(x)$ 关于 $a$ 的“ $S$ 函数”，求 $t$ 的所有可能值。",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "（1） $y=g(x)$ 不是 $y=f(x)$ 关于0的“S函数”。\n\n……2分\n\n解法一：当 $x_{1}>1$ 时， $\\ln x_{1}+e^{x_{2}}>0$ ，所以不存在 $x_{2}$ ，使得 $f(x_{1})+g(x_{2})=0$ ……4分\n\n解法二：因为函数 $g(x)=e^{x}(x>0)$ 的值域为 $(1,+\\infty)$ ，比如取 $x_{1}=e$ ，则 $f(x_{1})=1$ ，不存在使得 $1+e^{x_{2}}=0$ 。\n\n……4分\n\n（2）设 $f(x_{1})=[f(x)]_{\\min}$ 。\n\n由题意，存在 $x_{1}\\in D$ ，使得 $f(x_{1})=[f(x)]_{\\min}$ 。\n\n因为函数 $y=g(x)$ 是 $y=f(x)$ 关于a的“S函数”，\n\n所以存在 $x_{2}\\in D$ ，满足 $[f(x)]_{\\min}+g(x_{2})=a$ ，\n\n从而 $[f(x)]_{\\min}+[g(x)]_{\\max}\\geqslant[f(x)]_{\\min}+g(x_{2})=a$ 。\n\n……6分\n\n同理，由 $y=f(x)$ 是 $y=g(x)$ 关于a的“S函数”，\n\n可得 $[g(x)]_{\\max}+[f(x)]_{\\min}\\leqslant a$ 。\n\n……8分\n\n综上， $[f(x)]_{\\min}+[g(x)]_{\\max}=a$ 。\n\n……10分\n\n（3）记集合 $A=\\{y|y=f(x),x\\in[0,t]\\}$ ， $B=\\{y|y=a-g(x),x\\in[0,t]\\}$ 。\n\n由 $y=g(x)$ 是 $y=f(x)$ 关于a的“S函数”，得 $A\\subseteq B$ 。\n\n①当0<t<1时， $A=[1-t,1]$ ， $B=[a-\\sqrt{t},a]$ ，\n\n从而 $\\begin{cases}1-t\\geqslant a-\\sqrt{t},\\\\1\\leqslant a,\\end{cases}$ 解得 $1\\leqslant a\\leqslant1-t+\\sqrt{t}$ 。\n\n因a唯一，令 $1-t+\\sqrt{t}=1$ ，解得t=0（舍）或t=1（舍）。……12分\n\n②当 $1\\leqslant t\\leqslant2$ 时，A=[0,1]，B=[a-\\sqrt{t},a]， 从而 $\\begin{cases}a-\\sqrt{t}\\leqslant0,\\\\a\\geqslant1,\\end{cases}$ 解得 $1\\leqslant a\\leqslant\\sqrt{t}$ 。\n\n因a唯一，令 $\\sqrt{t}=1$ ，解得t=1，符合题意。……14分\n\n③当t>2时，A=[0,t-1]，B=[a-\\sqrt{t},a]，\n\n从而 $\\left\\{\\begin{aligned}a-\\sqrt{t}\\leqslant0,\\\\ a\\geqslant t-1,\\end{aligned}\\right.$ 解得 $t-1\\leqslant a\\leqslant\\sqrt{t}$ . 因 a 唯一，令 $\\sqrt{t}=t-1$ ，解得 $t=\\frac{3+\\sqrt{5}}{2}$ ，符合题意. …… 16 分 综上，t 的所有可能值为 1 或 $\\frac{3+\\sqrt{5}}{2}$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/金山/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/金山/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海金山区二模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海金山区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-长宁-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市长宁区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆Γ: $\\frac { \\overline { { x ^ { 2 } } } } { 4 } + \\frac { y ^ { 2 } } { 2 } = 1 , F _ { 1 } \\ l , F _ { 2 }$ 为Γ的左､右焦点，点A在Γ上，直线l与圆 $C : x ^ { 2 } + y ^ { 2 } = 2$ 相切.\n\n求 $\\triangle A F _ { 1 } F _ { 2 }$ 的周长；\n\n若直线l经过Γ的右顶点，求直线l的方程；\n\n设点D在直线 ${ \\dot { \\boldsymbol { y } } } = 2 .$ 上，O为原点，若 $O A \\bot O D$ ，求证：直线 $A D .$ 与圆C相切.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "设椭圆Γ的半长轴为 $a > 0$ ，半短轴为 $b > 0$ ，半焦距为 $\\boldsymbol c > 0$\n\n$| a = 2, b = \\sqrt {2}, c = \\sqrt {a ^ {2} - b ^ {2}} = \\sqrt {2},$\n\n所以 $\\triangle A F _ { 1 } F _ { 2 }$ 的周长为 $| A F _ { 1 } | + | A F _ { 2 } | + | F _ { 1 } F _ { 2 } | = 2 a + 2 c = 4 + 2 { \\sqrt { 2 } } .$\n\n由题意可知：直线l经过Γ的右顶点(2,0)，圆C的圆心为 $O \\left( 0 , 0 \\right)$ ，半径 $\\cdot r = { \\sqrt { 2 } }$ 4 若直线l与圆C相切，显然直线l的斜率存在，设直线l: $y = k \\left( x - 2 \\right)$ ，即 $k x - y - 2 k = 0$ 则 ${ \\frac { | 0 - 0 - 2 k | } { \\sqrt { 1 + k ^ { 2 } } } } = { \\sqrt { 2 } }$ ，解得 $k = \\pm 1$\n\n所以直线l的方程为 $x - y - 2 = 0 \\not \\Xi \\hat { \\chi } x + y - 2 = 0$\n\n(3) 设 $D \\left( m , 2 \\right) , A \\left( 2 \\cos \\theta , \\sqrt { 2 } \\sin \\theta \\right)$ ，则 $\\overrightarrow { \\vert O D } = ( m , 2 ) , \\overrightarrow { O A } = \\left( 2 \\cos \\theta , \\sqrt { 2 } \\sin \\theta \\right)$\n\n若 $O A \\bot O D$ ，则 $\\overrightarrow { { O D } } \\cdot \\overrightarrow { { O A } } = 2 m \\cos \\theta + 2 \\sqrt { 2 } \\sin \\theta = 0$ ，即sin $\\theta = - \\frac { \\sqrt { 2 } } { 2 } m \\cos \\theta ,$\n\n又因为 $\\overrightarrow { D A } = \\left( 2 \\cos \\theta - m , \\sqrt { 2 } \\sin \\theta - 2 \\right) = \\left( 2 \\cos \\theta - m , - m \\cos \\theta - 2 \\right)$\n\n设直线 $A D$ 上任一点 $P \\left( x , y \\right)$ ，则 $\\overrightarrow { D P } = ( x - m , y - 2 )$ ，\n\n因为 $\\overrightarrow { D A } / / \\overrightarrow { D P } ;$ ，则 $( 2 \\cos \\theta - m ) ( y - 2 ) = ( - m \\cos \\theta - 2 ) ( x - m )$\n\n整理得 $\\begin{array} { r } { ( m \\cos \\theta + 2 ) x + ( 2 \\cos \\theta - m ) y - ( m ^ { 2 } + 4 ) \\cos \\theta = 0 , } \\end{array}$\n\n即直线l的方程为 $( m \\cos \\theta + 2 ) x + ( 2 \\cos \\theta - m ) y - ( m ^ { 2 } + 4 ) \\cos \\theta = 0 ,$\n\n圆心 $\\therefore O \\left( 0 , 0 \\right)$ 到直线AD的距离 $d = { \\frac { \\left| \\left( m ^ { 2 } + 4 \\right) \\cos \\theta \\right| } { \\sqrt { \\left( m \\cos \\theta + 2 \\right) ^ { 2 } + \\left( 2 \\cos \\theta - m \\right) ^ { 2 } } } } = { \\frac { \\sqrt { m ^ { 2 } + 4 } \\left| \\cos \\theta \\right| } { \\sqrt { 1 + \\cos ^ { 2 } \\theta } } }$\n\n$= \\frac {\\sqrt {m ^ {2} + 4} | \\cos \\theta |}{\\sqrt {2 \\cos^ {2} \\theta + \\sin^ {2} \\theta}} = \\frac {\\sqrt {m ^ {2} + 4} | \\cos \\theta |}{\\sqrt {2 \\cos^ {2} \\theta + \\frac {1}{2} m ^ {2} \\cos^ {2} \\theta}} = \\sqrt {2},$\n\n所以直线AD与圆C相切."
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/长宁/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/长宁/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海长宁区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海长宁区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-二模-长宁-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市长宁区二模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 :Γ $\\frac { x ^ { 2 } } { 6 } + \\frac { y ^ { 2 } } { 3 } = 1$ ，O为坐标原点.\n\n（1）求Γ的离心率e；\n\n（2）设点 N (1,0)，点 M 在Γ 上，求 MN 的最大值和最小值；\n\n（3）点T(2,1)，点P 在直线 $x + y = 3$ 上，过点P且 $\\ 5 O T$ 平行的直线l与Γ交于A、B两点. 试探究：是否为存在常数λ，使得 $\\left| { \\overrightarrow { P A } } \\cdot { \\overrightarrow { P B } } \\right| = \\lambda \\left| { \\overrightarrow { P T } } \\right| ^ { 2 }$ 恒成立，若存在，求出该常数的值；若不存在，说明理由.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：（1）设Γ的半长轴长为a，半焦距为c，则 $a = { \\sqrt { 6 } } \\ , c = { \\sqrt { 3 } }$ ………2 分所以 $e = { \\frac { c } { a } } = { \\frac { \\sqrt { 2 } } { 2 } }$ ……..4 分\n\n（2）设 $M \\left( x , y \\right)$ $\\big | M N \\big | = \\sqrt { \\big ( x - 1 \\big ) ^ { 2 } + y ^ { 2 } } = \\sqrt { \\frac { 1 } { 2 } \\big ( x - 2 \\big ) ^ { 2 } + 2 }$ ……2 分因为 $- { \\sqrt { 6 } } \\leq x \\leq { \\sqrt { 6 } }$ ……3分\n\n所以当x=2时， MN 取得最小值为 $\\sqrt { 2 }$ ， ……..4 分\n\n当 $x = - { \\sqrt { 6 } }$ 时， MN 取得最大值为 $1 + { \\sqrt { 6 } }$ …….6分\n\n（3）设 $P \\left( a , 3 - a \\right) , A \\left( x _ { 1 } , y _ { 1 } \\right) , B \\left( x _ { 2 } , y _ { 2 } \\right)$ 则直线 $l : y = \\frac { 1 } { 2 } x + 3 - \\frac { 3 } { 2 } a$ ………2 分$\\left| \\overrightarrow { P T } \\right| ^ { 2 } = 2 \\left( a - 2 \\right) ^ { 2 }$ ………3分${ \\overrightarrow { P A } } = \\left( x _ { 1 } - a , y _ { 1 } - 3 + a \\right) = \\left( x _ { 1 } - a , { \\frac { 1 } { 2 } } x _ { 1 } - { \\frac { a } { 2 } } \\right) ,$ ${ \\overrightarrow { P B } } = \\left( x _ { 2 } - a , y _ { 2 } - 3 + a \\right) = \\left( x _ { 2 } - a , { \\frac { 1 } { 2 } } x _ { 2 } - { \\frac { a } { 2 } } \\right)$ ………4分\n\n将直线l方程代入椭圆方程得 $x ^ { 2 } + 2 { \\bigl ( } 2 - a { \\bigr ) } x + { \\bigl ( } 2 - a { \\bigr ) } ^ { 2 } - 4 = 0$\n\n所以 $x _ { 1 } + x _ { 2 } = - 2 { \\left( 2 - a \\right) } , x _ { 1 } x _ { 2 } = { \\left( 2 - a \\right) } ^ { 2 } - 4$ ， ……..5 分\n\n$\\Big | \\overrightarrow { P A } \\cdot \\overrightarrow { P B } \\Big | = \\frac { 5 } { 4 } \\Big | { \\big ( } x _ { 1 } - a { \\big ) } { \\big ( } x _ { 2 } - a { \\big ) } { \\Big | } = \\frac { 5 } { 4 } { \\Big | } x _ { 1 } x _ { 2 } - a { \\big ( } x _ { 1 } + x _ { 2 } { \\big ) } + a ^ { 2 } { \\Big | } = \\frac { 5 } { 4 } { \\Big | } 2 { \\big ( } 2 - a { \\big ) } ^ { 2 } { \\Big | }$ ……..6 分\n\n$\\left| \\overrightarrow {P A} \\cdot \\overrightarrow {P B} \\right| = \\frac {5}{4} \\left| \\overrightarrow {P T} \\right| ^ {2}$\n\n所以存在 $\\lambda = \\frac { 5 } { 4 }$ ，使得 $\\left| { \\overrightarrow { P A } } \\cdot { \\overrightarrow { P B } } \\right| = \\lambda \\left| { \\overrightarrow { P T } } \\right| ^ { 2 }$ 恒成立. ……..8 分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/二模/长宁/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/二模/长宁/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海长宁区二模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024二模 上海长宁区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届二模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-青浦-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市青浦区一模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "数列"
+  ],
+  "stem": "已知有穷等差数列 $\\{ a _ { n } \\} \\colon a _ { 1 } , a _ { 2 } , \\cdot \\cdot \\cdot , a _ { m } ( m \\geq 3 , m \\in \\mathbf { N } ^ { * } )$ 的公差d大于零\n\n证明： $\\left\\{ a _ { n } \\right\\}$ 不是等比数列；\n\n是否存在指数函数 $\\{ y = f ( x )$ 满足： $y = f ( x ) \\# \\# \\# = a _ { 1 }$ 处的切线的交x轴 $\\mathbb { F } ( a _ { 2 } , 0 )$ ) $y = f ( x )$ 在 $x = a _ { 2 }$ 处的切线的交x轴于 $( a _ { 3 } , 0 ) , . . . , y = f ( x )$ 在 $x = a _ { m - 1 }$ 处的切线的交x轴于 $( a _ { m } , 0 ) ?$ 若存在，请写出函数 $y = f ( x )$ 的表达式，并说明理由；若不存在，也请说明理由；\n\n若数列 $\\{ a _ { n } \\}$ }中所有项按照某种顺序排列后可以构成等比数列 $\\left\\{ b _ { n } \\right\\}$ ，求出所有可能的m的取值",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$a _ { 2 } ^ { 2 } - a _ { 1 } a _ { 3 } = a _ { 2 } ^ { 2 } - ( a _ { 2 } - d ) ( a _ { 2 } + d ) = d ^ { 2 } > 0$ ，故 $\\left\\{ a _ { n } \\right\\}$ 不是等比数列.\n\n$f ( x )$ 在 $x = a _ { i }$ i处的切线方程为 $y - f ( a _ { i } ) = f ^ { \\prime } ( a _ { i } ) ( x - a _ { i } )$ ，\n\n令y = 0得 $x = a _ { i } - { \\frac { f ( a _ { i } ) } { f ^ { \\prime } ( a _ { i } ) } }$ ，因此，欲使 $f ( x )$ 满足条件，只需使 ${ \\frac { f ( x ) } { f ^ { \\prime } ( x ) } } = - d ,$\n\n令 $\\mathbf { \\partial } \\cdot f \\left( x \\right) = { \\mathrm { e } } ^ { - { \\frac { x } { d } } }$ ，则 $f ^ { \\prime } \\left( x \\right) = - \\frac { 1 } { d } \\mathrm { e } ^ { - \\displaystyle \\frac { x } { d } }$ ，满足条件， 故存在指数函数 $f \\left( x \\right) = \\mathrm { e } ^ { - { \\frac { x } { d } } }$ 满足条件\n\n取 $\\{ a _ { n } \\} : - 2 , 1 , 4$ ，则1,−2,4成等比数列，故 $m = 3$ 满足条件\n\n考虑 $m \\geq 4 .$\n\n首先， $\\{ a _ { n } \\}$ 不可能所有项均为正数或均为负数，\n\n否则，对应的等比数列 $\\{ b _ { n } \\}$ 的公比为正，等比数列严格增或严格减，\n\n从而 $\\left\\{ a _ { n } \\right\\}$ 即为等比数列，不可能\n\n其次，因为 $\\left\\{ b _ { n } \\right\\}$ 是等比数列，所以 $\\left\\{ \\left| b _ { n } \\right| \\right\\}$ 也是等比数列，不妨设 $\\{ | b _ { n } | \\} \\bar { \\mathnormal { p } } ^ { \\mathrm { v e } }$ 格增，\n\n则 $\\left\\{ \\left| b _ { n } \\right| \\right\\}$ 的前三项即为 $| a _ { n } | \\nVDash$ 最小的三项，\n\n则一定对应于 $\\{ a _ { n } \\} ^ { \\sharp }$ 中的连续三 $\\widehat { \\mathbb { N } } a _ { k , } a _ { k + 1 } , a _ { k + 2 } ( a _ { k } 0 )$\n\n不妨设 $a _ { k + 1 } > 0$ ，则 $| a _ { k + 2 } | - | a _ { k } | = a _ { k + 2 } + a _ { k } = 2 a _ { k + 1 } > 0 .$\n\n①若 $\\vert a _ { k } \\vert ②若 $\\left| a _ { k } \\right| > \\left| a _ { k + 1 } \\right|$ ，则 $| a _ { k + 1 } | $a _ { k } ^ { 2 } = a _ { k + 1 } a _ { k + 2 }$ ，即 $a _ { k } ^ { 2 } = ( a _ { k } + d ) ( a _ { k } + 2 d )$ ，得 $\\cdot a _ { k } = - \\frac { 2 } { 3 } c$ d， $a _ { k + 1 } = { \\frac { 1 } { 3 } } d$ $a _ { k + 2 } = \\frac 4 3 d ,$\n\n而除了这三项外， $\\left| a _ { n } \\right.$ |最小值为 $| a _ { k - 1 } | = \\frac { 5 } { 3 }$ d或 $\\left| a _ { k + 3 } \\right| = \\frac { 7 } { 3 } d ,$\n\n$\\{ \\boxplus a _ { k - 1 }$ 和 $\\lceil a _ { k + 3 }$ 均无法 $\\varXi { { a } _ { k + 1 } } , { { a } _ { k } } , { { a } _ { k + 2 } }$ 构成等比数列，因此不符合条件\n\n综上所述：所有可能的m的值是3"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/青浦/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/青浦/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海青浦区一模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海青浦区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-静安-20",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市静安区一模数学卷",
+  "number": "20",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "立体几何"
+  ],
+  "stem": "如下图，某公园东北角处有一座小山，山顶有一根垂直于水平地平面的钢制笔直旗杆AB，公园内的小山下是一个水平广场（虚线部分）．某高三班级数学老师留给同学们的周末作业是：进入该公园，提出与测量有关的问题，在广场上实施测量，并运用数学知识解决问题．老师提供给同学们的条件是：已知AB = 10米，规定使用的测量工具只有一只小小的手持激光测距仪 （如下图，该测距仪能准确测量它到它发出的激光投射在物体表面上的光点之间的距离）\n\n甲同学来到通往山脚下的笔直小路l上，他提出的问题是：如何测量小山的高度？于是，他站在点C处，独立的实施了测量，并运用数学知识解决了问题．请写出甲同学的解决问题方案，并用假设的测量数据（字母表示）表示出小山的高度H；\n\n乙同学是在一阵大风过后进入公园的，广场上的人纷纷议论：旗杆AB似乎是由于在根部A处松动产生了倾斜．她提出的问题是：如何检验旗杆AB是否还垂直于地面？并且设计了一个不用计算就能解决问题的独立测量方案．请你写出她的方案，并说明理由；\n\n已知（1）中的小路l是东西方向，且与点A所确定的平面垂直于地平面．又已知在（2）中的乙同学已经断定旗杆AB大致向广场方向倾斜．如果你是该班级的同学，你会提出怎样的有实际意义的问题？请写出实施测量与解决问题的方案，并说明理由 （如果需要，可通过假设的测量数据或运算结果列式说明，不必计算）",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解一：(1) 如图1，设点A在水平面的投影点为O\n\n用测距仪测得 $C A = m , \\ C B = n$\n\n在 $\\triangle A B C$ 中， $\\cos \\angle B A C = { \\frac { 1 0 0 + m ^ { 2 } - n ^ { 2 } } { 2 0 m } }$ ，\n\n在△ $A O C |$ C中， $\\cos \\angle O A C = - { \\frac { 1 0 0 ^ { - \\cdots } + m ^ { 2 } - n ^ { 2 } } { \\ ? \\cap m } }$\n\n所以 $H = m \\cos \\angle O A C = { \\frac { n ^ { 2 } - m ^ { 2 } - 1 0 0 } { 2 0 } }$\n\n图1\n\n解二：如图2，在平面 $ABC$ 上，以点 $C$ 为原点，取向量 $\\overrightarrow{CO}$ 的方向为 $x$ 轴正方向，建立平面直角坐标系 $xCy$。设点 $A(x,H)$，则 $B(x,H+10)$。\n\n用测距仪测得 $C A = m , \\ C B = n$ ，则 $\\left\\{ \\begin{array} { l l } { { x ^ { 2 } + H ^ { 2 } = m ^ { 2 } } } \\\\ { { x ^ { 2 } + ( H + 1 0 ) ^ { 2 } = n ^ { 2 } } } \\end{array} \\right.$\n\n解得 $H = \\frac { n ^ { 2 } - m ^ { 2 } - 1 0 0 } { 2 0 }$\n\n如图，用电子尺测得 ${ \\cal C A } = m , { \\cal C B } = n$\n\n在广场上从点C移动至点 $D ,$ ，使得 $D B = n .$\n\n再移至点 $E ,$ ，使得 $E A = n ,$ ，此时再测量 $D A , \\ E A$\n\n若 $C A = D A = E A$ ，则可知旗杆 $A B$ 垂直于地面，否则就是倾斜了\n\n理由如下：\n\n已知 $\\begin{array} { r } { { 1 } C B = D B , C A = D A } \\end{array}$ ，设点M是 $C D$ 的中点，\n\n则在等腰 $\\triangle C B D$ 中， $B M \\bot C D$\n\n同理 $A M \\bot C D$ ，又 $A M , B M \\subset$ 平面 $A B M$ ，所以 $A M \\bot$ 平面 $A B M$ ；\n\n又因为 $A B \\subset { \\overline { { 4 } } }$ 面 $A B M$ ，故 $A B \\bot C D$\n\n同理可证 $A B \\bot D E$\n\n综上所述，旗杆AB垂直于地面\n\n提问：旗杆AB向哪个方向倾斜多少角度？\n\n说明：用 $A B$ 在地平面上的投影来刻画 $A B$ 的倾斜方向是合理的，也可以采用在广场上确定一个位于在地平面上投影上的点来刻画用 $A B \\cdot$ 与小路l的夹角刻画扣1分．关于如何刻画AB倾斜多少角度的问题，既可以用AB与垂直于地面的直线所成角的大小，也可以用 $A B \\cdot$ 与地平面所成角的大小来刻画\n\n解答方案1：\n\n如图，\n\n图3\n\n在地面画出离点A距离相等的点的轨迹圆O，\n\n再在圆O上找到离点B距离最近的点D，\n\n作 $B H$ 垂直于地面，垂足为H，\n\n则 $\\angle A B H$ 的大小就是旗杆AB倾斜角度\n\n理由如下： 先证明OH与圆O的交点既是点D\n\n只需证明：对于圆O上任意一点M， $M B > D B$\n\n因为在 $\\triangle M H D$ 中， $\\angle O D M > \\angle O M D$\n\n所以 $M H > D H$\n\n故 $M B > D B .$\n\n如图5，从图4中的点D向点A的方向走到点P，\n\n图5\n\n放置一个物体，测得PD、PA、DA的长，\n\n利用余弦定理可得 $\\angle A D O$ 的大小\n\n同理可得 $\\angle B D O$ 的大小\n\n因此，可以求得图4中的BH、AO、DH、DO的长\n\n在 $\\triangle C O D ^ { \\scriptscriptstyle | }$ 中，三边已知，利用余弦定理可求得 $\\angle C O D$\n\n即旗杆AB向西偏南∠COD的方向倾斜\n\n又由于DH、DO已求得，\n\n故AB倾斜角度为 $\\operatorname { a r c c o s } { \\frac { D O - D H } { 1 0 } }$\n\n测量倾斜角的大小方案2：\n\n如图5，从点D向点A的方向走到点P，测得PD、PA、DA的长，\n\n利用余弦定理可得 $\\angle A D O$ 的大小，从而求得A点的高度 $h _ { 1 }$ 1\n\n同理可求得 $B \\}$ 点的高度 $h _ { 2 }$\n\n如图， $h _ { 1 } + 1 0 - h _ { 2 }$ 即是由于旗杆倾斜旗杆顶点所下降的高度 $B _ { 1 } G$\n\n所以 $A G = h _ { 2 } - h _ { 1 }$ ，\n\n在Rt $\\triangle A B G \\sharp$ ， $\\angle B A G = \\operatorname { a r c c o s } { \\frac { h _ { 2 } - h _ { 1 } } { 1 0 } }$ 即为所求，\n\n测量倾斜角的大小方案3：\n\n在图5中，以点O为原点，以OA为y轴建立平面直角坐标系 $x O y$\n\n则容易求出点A与点B的坐标 $( x _ { A } , y _ { A } ) { \\overset { } { \\to } } ( x _ { B } , y _ { B } )$\n\n故AB的倾斜角为 $\\tan { \\frac { y _ { B } - y _ { A } } { x _ { B } - x _ { A } } }$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/静安/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/静安/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海静安区一模数学卷·教师版》第 20 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海静安区数学卷（教师版）",
+  "question_no": "20",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
+ },
+ {
+  "id": "sh-mock-2024-一模-黄浦-21",
+  "year": 2024,
+  "region": "上海",
+  "exam": "2024届上海市黄浦区一模数学卷",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $f(x)$ 与 $g(x)$ 的定义域均为 $D$，若存在 $x_0\\in D$，满足 $f(x_0)=g(x_0)$ 且 $f'(x_0)=g'(x_0)$，则称函数 $f(x)$ 与 $g(x)$ “局部趋同”。\n\n判断函数 $f_1(x)=5x+1$ 与 $f_2(x)=x^3+2x$ 是否“局部趋同”，并说明理由；\n\n已知函数 $g_1(x)=-x^2+ax\\;(x>0)$，$g_2(x)=b\\mathrm e^x\\;(x>0)$。求证：对任意的正数 $a$，都存在正数 $b$，使得函数 $g_1(x)$ 与 $g_2(x)$ “局部趋同”；\n\n对于给定的实数 $m$，若存在实数 $n$，使得函数 $h_1(x)=mx+\\frac nx\\;(x>0)$ 与 $h_2(x)=\\ln x$ “局部趋同”，求实数 $m$ 的取值范围。",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考解析（整理版）",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$f_1'(x)=5$，$f_2'(x)=3x^2+2$。令 $f_1'(x)=f_2'(x)$，得 $x=\\pm1$。而 $f_1(1)=6\\ne f_2(1)=3$，$f_1(-1)=-4\\ne f_2(-1)=-3$，故两函数不“局部趋同”。\n\n要使 $g_1$ 与 $g_2$ “局部趋同”，需存在 $x_0>0$，使\n\n$\\begin{cases}-x_0^2+ax_0=b\\mathrm e^{x_0},\\\\ -2x_0+a=b\\mathrm e^{x_0}.\\end{cases}$\n\n消去 $b\\mathrm e^{x_0}$，得 $x_0^2-(a+2)x_0+a=0$。其判别式为 $a^2+4>0$，设两个实根为 $x_1,x_2$。\n\n记较小的根为 $x_1$。由 $x_1+x_2=a+2>0$、$x_1x_2=a>0$，可知两根均为正数，且 $x_1=\\dfrac{a+2-\\sqrt{a^2+4}}{2}$。\n\n取 $b=\\frac{a-2x_1}{\\mathrm e^{x_1}}=\\frac{\\sqrt{a^2+4}-2}{\\mathrm e^{x_1}}>0$。由于 $x_1$ 满足上述二次方程，$-x_1^2+ax_1=a-2x_1=b\\mathrm e^{x_1}$，函数值与导数分别相等。因此对任意正数 $a$，均存在这样的正数 $b$。\n\n“局部趋同”等价于存在 $x_0>0$ 及实数 $n$，使\n\n$\\begin{cases}mx_0+\\dfrac{n}{x_0}=\\ln x_0,\\\\ m-\\dfrac{n}{x_0^2}=\\dfrac1{x_0}.\\end{cases}$\n\n第二式给出 $n=mx_0^2-x_0$。代入第一式得到 $2m=\\frac{\\ln x_0+1}{x_0}$。反过来，只要该式有正根，取上述 $n$ 即满足两式。\n\n令 $d(x)=\\frac{\\ln x+1}{x}\\;(x>0)$，则 $d'(x)=-\\frac{\\ln x}{x^2}$。因此 $d$ 在 $(0,1)$ 上递增，在 $(1,+\\infty)$ 上递减，最大值为 $d(1)=1$。当 $x\\to0^+$ 时 $d(x)\\to-\\infty$，故值域为 $(-\\infty,1]$。\n\n于是 $2m\\in(-\\infty,1]$，即 $m\\in\\left(-\\infty,\\frac12\\right]$。"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "2026-shanghai-math-first-mock 公开整理仓库"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://github.com/cheng-bai/2026-shanghai-math-first-mock/blob/main/2024届模卷/一模/黄浦/教师版.html",
+  "repo_raw_url": "https://raw.githubusercontent.com/cheng-bai/2026-shanghai-math-first-mock/main/2024届模卷/一模/黄浦/教师版.html",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的《2024届上海黄浦区一模数学卷·教师版》第 21 题（公开 HTML 内嵌 KaTeX TeX 整理稿，原卷为上海新高考 21 题制，非 AI 生成）；题干与参考解析由 KaTeX annotation 还原为 Markdown+LaTeX，原整理稿若有校注一并保留。",
+  "answer_source": "公开整理版参考解析（HTML 内嵌 TeX）",
+  "source_title": "2024一模 上海黄浦区数学卷（教师版）",
+  "question_no": "21",
+  "exam_date": "2024届一模",
+  "quality_flag": "ok"
  }
 ]

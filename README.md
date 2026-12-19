@@ -11,7 +11,7 @@
 - 默认 AI：**火山方舟（豆包）API**（OpenAI 兼容 Chat Completions，`https://ark.cn-beijing.volces.com/api/v3` / `deepseek-v4-1-flash-261214`），模型为 **DeepSeek V4.1 Flash**，默认最高思考强度 `reasoning_effort=max`，请求超时 180 秒
 - 数据：JSON 分片题库（按「年份-题型」拆分），首页只读索引，按需加载分片
 
-> 真实性声明（2026-12 最新口径）：已**删除全部 AI 生成题（原 9070 道）**，当前题库共 **1097 道，全部为公开来源可追溯的真实试题**：**930 道高考真题**（2016–2026，整理自开源项目 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex)，CC BY 4.0，附原文链接与「解析为开源作者独立推导、非官方标准答案」说明）+ **167 道各地新高考模拟卷压轴题**（2022–2027 届，取一模/二模/联考/调研/质检等试卷末两题；其中 81 道整理自高考直通车公开文章 OCR 文本并全部转为 Markdown+LaTeX，86 道取自开源整理仓库 cheng-bai/2026-shanghai-math-first-mock 的上海新高考模拟卷教师版 Markdown+LaTeX）。不编造来源、不冒充真题；全部题干与解析由内置 KaTeX 以 TeX 排版并通过逐题 KaTeX 校验（0 错误）。明细见 `data/questions/mock_import_report.json` 与 `docs/模拟压轴题导入说明.md`。下文历史章节中提到的旧「10000 题 / AI 生成题」口径为上一版记录，已作废，以本声明为准。
+> 真实性声明（2026-12 最新口径）：已**删除全部 AI 生成题（原 9070 道）**，当前题库共 **1198 道，全部为公开来源可追溯的真实试题**：**930 道高考真题**（2016–2026，整理自开源项目 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex)，CC BY 4.0，附原文链接与「解析为开源作者独立推导、非官方标准答案」说明）+ **268 道各地新高考模拟卷压轴题**（2021–2027 届，取一模/二模/联考/调研/质检等试卷末两题；其中 118 道整理自高考直通车公开文章 OCR 文本并全部转为 Markdown+LaTeX；150 道取自开源整理仓库 cheng-bai 的上海模拟卷与上海高三校测题 Markdown+LaTeX，含 2024 一模/二模 24 道、2025 一模/二模与 2026 二模 86 道、2026 一模汇编 23 道、2025–2026 学年校测汇编 17 道）。不编造来源、不冒充真题；全部题干与解析由内置 KaTeX 以 TeX 排版并通过逐题 KaTeX 校验（0 错误）。明细见 `data/questions/mock_import_report.json` 与 `docs/模拟压轴题导入说明.md`。下文历史章节中提到的旧「10000 题 / AI 生成题」口径为上一版记录，已作废，以本声明为准。
 
 ---
 

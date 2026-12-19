@@ -1703,6 +1703,82 @@
   "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
  },
  {
+  "id": "mock-2023-Eg6LGlvM-21",
+  "year": 2023,
+  "region": "安徽",
+  "exam": "2023届皖江名校联盟全国卷高三大联考（D-023）",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=\\frac{x}{(e^{x})}+a x-a \\ln x$.\n\n(1) 若 $a=1$，求函数 $f(x)$的单调区间；\n\n(2) 若函数 $f(x)$存在唯一的极值点，求实数 $a$的取值范围.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "$f ( x )$的定义域是 $( 0,+\\infty ) f'(x)=((x-1)(a e^{x}-x))/(x e^{x}) 1$分\n\n(1)当 $a=1$时， $f'(x)=((x-1)(e^{x}-x))/(x e^{x})$ ，令 $f'(x)=0$得 $x-1=0$或者 $e^{x}-x=0$令 $g ( x )=e^{x}-x ( x > 0 ) g'(x)=e^{x}-1>0 g ( x )>g ( 0 )=e-1>0$，\n\n所以 $f'(x)=0$只有一个实根 $x=1$。 3分当 $x<1$时， $f'(x)<0 f ( x )$单调递减；当 $x>1$时， $f'(x)>0 f ( x )$单调递增。\n\n综上所述， $f ( x )$的单调递减区间是(0,1)，单调递增区间是$(1,+\\infty )$。 5分\n\n(2) 函数有唯一的极值点时，导数 $f'(x)=((x-1)(a e^{x}-x))/(x e^{x})$有唯一的正实根 $x=1$，...6分且在两边取值正负号相反。所以 $a e^{x}-x\\ge 0$或者 $a e^{x}-x\\le 0$在 $(0,+\\infty )$上恒成立 显然 $a\\le 0$时， $a e^{x}-x\\le 0$符合要求 当 $a>0$时， $a e^{x}-x\\ge 0$，等价于 $a\\ge \\frac{x}{(e^{x})}$，令 $g(x)=\\frac{x}{(e^{x})} g'(x)=\\frac{1-x}{(e^{x})} g(x)$在(0,1)上单调递减，在 $(1,+\\infty )$单调递增， $x=1$时取最大值 $\\frac{1}{e}$\n\n因此 $a \\ge g ( x )_{\\max }=\\frac{1}{e}$。 11分\n\n综上所述，实数 $a$的取值范围是 $(-\\infty ,0]⋃[\\frac{1}{e},+\\infty )$ 。 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Eg6LGlvM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023皖江名校联盟全国卷高三大联考（D-023）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Eg6LGlvM）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023皖江名校联盟全国卷高三大联考（D-023）数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2022-12-12"
+ },
+ {
+  "id": "mock-2023-Eg6LGlvM-22",
+  "year": 2023,
+  "region": "安徽",
+  "exam": "2023届皖江名校联盟全国卷高三大联考（D-023）",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "设函数 $f ( x )=( x+a ) e^{x}-1$ ，已知直线 $y=2x$是曲线 $y=f(x)$的一条切线.\n\n(1) 求实数 $a$的值；\n\n(2) 若不等式 $f ( x ) \\ge t [ x+\\ln ( x+1 ) ]$对任意 $x \\in (-1, +\\infty )$恒成立，求实数 $t$的取值范围.\n\n数学",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)设直线 $y=2x$与曲线 $y=f(x)$相切于点 $x=x0$处，\n\n因为 $f'(x)=(x+a+1)e^{x}$ ，则 $f'(x_{0})=(x_{0}+a+1)e^{x_{0}}=2$ 即 $(x_{0}+a)e^{x_{0}}+e^{x_{0}}=2 2$分而 $f(x_{0})=(x_{0}+a)e^{x_{0}}-1=2x_{0}$ ，所以 $2x_{0}+1+e^{x_{0}}=2$ ，即 $e^{x_{0}}+2x_{0}-1=0 3$分设函数 $g(x)= e^{x}+2x-1$ ，$x \\in \\mathbb{R}$ ，显然在 $R$上单调递增，且 $g(0)=0$， $g(x)$有唯一零点 $x=0$。\n\n所以 $x_{0}=0,a=1$ ，即实数 $a$的值等于1。 4分\n\n(2) 由(1)知 $f ( x )=(x+1)e^{x}-1, f' ( x )=(x+2)e^{x}$.\n\n$f ( x )$在区间 $(-\\infty ,-2)$上单调递减，在区间 $(-2,+\\infty )$上单调递增\n\n所以 $x \\in (-1,0)$时， $f ( x ) 0$进行讨论，令 $h ( x ) = ( x + 1 ) e^{x} - 1 - t [ x + \\ln ( x + 1 ) ]$ ，则$h' ( x ) = ( x + 2 ) e^{x} - t ( 1 + \\frac{1}{x + 1} ) = \\frac{x + 2}{x + 1} [ ( x + 1 ) e^{x} - t ]$ ，注意到 $x \\in (-1,+\\infty )$ ， $\\frac{x+2}{x+1}>0$令 $h' ( x )=0$ ，得 $( x+1 ) e^{x}-t=0$ ，注意到 $q ( x )=( x+1 ) e^{x}$ 在 $(-1,+\\infty )$ 上单调递增，且 $q (-1)=0$\n\n所以在 $t > 0$时，有唯一的实数 $x_{0} \\in (-1,+\\infty )$使得 $( x_{0}+1 ) e^{x_{0}}=t$ ， $h' ( x_{0})=0$当 $x \\in (-1, x_{0})$时， $h' ( x )<0$ ， $h ( x )$单调递减，在 $x \\in ( x_{0},+\\infty )$时， $h' ( x )>0$ ， $h ( x )$单调递增。\n\n所以 $h ( x )_{\\min }=h ( x_{0})=( x_{0}+1 ) e^{x_{0}}-1-t ( x_{0}+\\ln ( x_{0}+1 ) )$ ，...8分注意到 $( x_{0}+1 ) e^{x_{0}}=t$ ， $\\ln ( x_{0}+1 )+x_{0}=\\ln t$ ，所以 $h ( x )_{\\min }=t-1-t \\ln t \\ge 0$ ，...9分再设 $s ( t )=t-1-t \\ln t, s' ( t )=-\\ln t$ ，当 $0 < t < 1$时， $s' ( t )>0$ ， $s ( t )$单调递增，当 $t > 1$时， $s' ( t )<0$ ， $s ( t )$单调递减，所以 $s ( t )=t-1-t \\ln t \\le s ( 1 )=0$\n\n因为 $h ( x )_{\\min }=t-1-t \\ln t \\ge 0$ ， $s ( t )=t-1-t \\ln t \\le s ( 1 )=0$ ，只能 $t=1$"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/Eg6LGlvM",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023皖江名校联盟全国卷高三大联考（D-023）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/Eg6LGlvM）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023皖江名校联盟全国卷高三大联考（D-023）数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2022-12-12"
+ },
+ {
   "id": "mock-2023-dgX16vnD-21",
   "year": 2023,
   "region": "山东",
@@ -1779,6 +1855,82 @@
   "exam_date": "2022-10-10"
  },
  {
+  "id": "mock-2023-KwWQBaXD-21",
+  "year": 2023,
+  "region": "海南",
+  "exam": "2023届海南高三高考全真模拟卷（八）",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知椭圆 $C$： $\\frac{(x^{2})}{(a^{2})}+\\frac{(y^{2})}{(b^{2})}=1 ( a>b>0 )$过点 $(-1, \\frac{(\\sqrt{6})}{(3)}), (\\sqrt{2}, -\\frac{(\\sqrt{3})}{(3)})$.\n\n(1) 求椭圆 $C$的标准方程；\n\n(2) 若斜率为 $-\\frac{(\\sqrt{2})}{(2)}$的直线 $l$与椭圆 $C$交于 $A$，$B$两点，且 $AD=DB$ ， $| OD| =| AD|$ ，求直线 $l$的方程.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：$( I )$依题意得 $\\frac{1}{(a^{2})}+\\frac{2}{(3 b^{2})}=1$,$\\frac{2}{(a^{2})}+\\frac{1}{(3 b^{2})}=1, （1$分）\n\n解得 $a=3$,$b^{2}=1, (3$分)\n\n故椭圆 $C$的标准方程为 $\\frac{(x^{2})}{(3)}+y^{2}=1$.\n\n(4分)\n\n(Ⅱ)设直线 $l$的方程为 $y=-\\frac{(\\sqrt{2})}{(2)}x+m$,(5分)\n\n代入 $\\frac{(x^{2})}{(3)}+y^{2}=1$ ，整理得 $\\frac{5}{6}x^{2}-\\sqrt{2}mx+m^{2}-1=0$.\n\n(6分)\n\n由 $\\Delta =(-\\sqrt{2}m)^{2}-4\\times \\frac{5}{6}(m^{2}-1)>0$ ，得 $m^{2}<\\frac{5}{2}. (7$分)\n\n设 $A(x_{1},-\\frac{(\\sqrt{2})}{(2)}x_{1}+m),B(x_{2},-\\frac{(\\sqrt{2})}{(2)}x_{2}+m)$,\n\n则 $x_{1}+x_{2}=\\frac{(6\\sqrt{2}m)}{(5)},x_{1}x_{2}=(6(m^{2}-1))/(5)$.\n\n(8分)\n\n而 $AD=DB,|OD|=|AD|$ ，故 $OA \\perp OB$，即 $OA\\cdot OB=0$,即 $x_{1}x_{2}+(-\\frac{(\\sqrt{2})}{(2)}x_{1}+m)(-\\frac{(\\sqrt{2})}{(2)}x_{2}+m)=0$,整理得 $\\frac{3}{2}x_{1}x_{2}-\\frac{(\\sqrt{2})}{(2)}m(x_{1}+x_{2})+m^{2}=0$,\n\n所以 $\\frac{3}{2}\\times (6(m^{2}-1))/(5)-\\frac{(\\sqrt{2})}{(2)}m\\times \\frac{(6\\sqrt{2}m)}{(5)}+m^{2}=0$,得 $m^{2}=\\frac{9}{8}$,\n\n因为 $\\frac{9}{8}<\\frac{5}{2}$ ，所以 $m= \\pm \\frac{(3\\sqrt{2})}{(4)}, (11$分)\n\n故直线 $l$的方程为 $y=-\\frac{(\\sqrt{2})}{(2)} x+\\frac{(3\\sqrt{2})}{(4)}$或 $y= -\\frac{(\\sqrt{2})}{(2)} x-\\frac{(3\\sqrt{2})}{(4)}. （12$分）"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/KwWQBaXD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023海南高三高考全真模拟卷（八）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/KwWQBaXD）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023海南高三高考全真模拟卷（八）数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2023-06-02"
+ },
+ {
+  "id": "mock-2023-KwWQBaXD-22",
+  "year": 2023,
+  "region": "海南",
+  "exam": "2023届海南高三高考全真模拟卷（八）",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知 $f(x) \\frac{In x}{(x^{2})}$.\n\n(1) 求 $f(x)$在 $[ \\frac{1}{e},e]$上的最值；\n\n(2) 若 $4 f ( x ) \\le \\frac{2 a+2}{x}-\\frac{1}{2} a$恒成立，求 $a$的取值范围.\n\n2022—2023学年海南省高考全真模拟卷（八）",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "解：(Ⅰ)由题意知 $f'(x)=\\frac{1-2\\ln x}{(x^{3})}$，令 $f'(x)>0$ ，得 $\\frac{1}{e} 0. (6$分)\n\n①当 $a > 0$时，取 $x=\\frac{4}{a}+4>4$,\n\n则 $g(\\frac{4}{a}+4)$ $= (\\frac{4}{a}+4)(2a+2-(4\\ln (\\frac{4}{a}+4))/(\\frac{4}{a}+4)-2a-2)$ $= (\\frac{4}{a}+4)\\cdot (-(\\ln (\\frac{4}{a}+4))/(\\frac{1}{a}+1))<0$,\n\n所以当 $a > 0$时， $g(x)\\ge 0$不恒成立.\n\n(8分)\n\n②当 $a\\le 0$时，$g(x)$在(0，2)上单调递减，在 (2，+ ∞)上单调递增，\n\n所以要使 $g(x)\\ge 0$，只需 $g(2)\\ge 0$，即 $2(2a+2)-4\\ln 2-2a\\ge 0$ ，解得 $a \\ge 2\\ln 2-2$，\n\n所以 $2\\ln 2-2\\le a\\le 0$.\n\n综上，实数 $a$的取值范围是 $[2\\ln 2-2,0]$.\n\n（12分）"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/KwWQBaXD",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023海南高三高考全真模拟卷（八）数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/KwWQBaXD）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023海南高三高考全真模拟卷（八）数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2023-06-02"
+ },
+ {
   "id": "mock-2023-dgX1KBND-21",
   "year": 2023,
   "region": "湖北",
@@ -1853,5 +2005,81 @@
   "source_title": "2023湖北高三4月调考（全省地市联考）数学试题及参考答案-高考直通车",
   "question_no": "22",
   "exam_date": "2023-04-18"
+ },
+ {
+  "id": "mock-2023-RMedB83D-21",
+  "year": 2023,
+  "region": "湖南",
+  "exam": "2023届全国T8暨湖南九校联盟高三第一次联考",
+  "number": "21",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "解析几何"
+  ],
+  "stem": "已知抛物线 $C$： $y^{2}=2 p x(p>0)$的准线与 $x$轴的交点为 $H$，直线过抛物线 $C$的焦点 $F$且与 $C$交于 $A$，$B$两点， $\\triangle H A B$的面积的最小值为4.\n\n(1) 求抛物线 $C$的方程；\n\n(2) 若过点 $Q(\\frac{1 7}{4},1)$的动直线 $l$交 $C$于 $M$，$N$两点，试问抛物线 $C$上是否存在定点 $E$，使得对任意的直线 $l$，都有 $EM\\perp EN$，若存在，求出点 $E$的坐标；若不存在，则说明理由.",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1)由题意，$AB$斜率不为零，设$AB$： $x=\\lambda y +\\frac{p}{2}$代入 $y^{2}=2 p x(p>0), \\therefore y^{2}-2 p \\lambda y-p^{2}=0$设 $A (x_{1},y_{1}), B (x_{2},y_{2})$ ，则 $y_{1}+y_{2}= 2 p \\lambda , y_{1} y_{2}=-p^{2}, \\therefore S_{\\triangle H A B}=\\frac{1}{2}\\cdot p|y_{1}-y_{2}|$ $= \\frac{1}{2} \\cdot p \\cdot ((y_{1}+y_{2})^{2}-4 y_{1} y_{2})$ $= \\frac{1}{2} p \\cdot \\sqrt{4 p^{2} \\lambda^{2}+4 p^{2}}=p^{2} \\sqrt{\\lambda^{2}+1}$,∴当 $\\lambda =0$时， $S_{\\triangle HAB}$取最小值 $p^{2}, \\therefore p^{2}=4, \\therefore p=2$抛物线 $C$的方程为： $y^{2}=4 x. 5$分\n\n(2)假设存在 $E (x_{0}, y_{0})$，设 $M (x_{3}, y_{3}), N (x_{4}, y_{4})$，由题意，$MN$斜率不为零，设 $MN$的方程为 $x=t(y-1)+\\frac{1 7}{4}$代入 $y^{2}=4 x$,可得 $y^{2}-4 t y+4 t-1 7=0, \\therefore y_{3}+y_{4}=4 t$,$y_{3} \\cdot y_{4}=4 t-1 7$,$\\therefore \\frac{(y_{0}-y_{3})}{(x_{0}-x_{3})} \\cdot \\frac{(y_{0}-y_{4})}{(x_{0}-x_{4})}=-1$,$\\therefore (4)/((y_{0}+y_{3})) \\cdot (4)/((y_{0}+y_{4}))=-1$,$\\therefore y_{0}^{2}+(y_{3}+y_{4}) y_{0}+y_{3} y_{4}+1 6=0$,$\\therefore y_{0}^{2}+4 t y_{0}+4 t-1=0$,即 $4 t (y_{0}+1)+y_{0}^{2}-1=0, \\therefore y_{0}+1=0$,$y_{0}^{2}-1=0$,解得 $y_{0}=-1$，故存在定点 $E (\\frac{1}{4},-1)$满足题意. 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/RMedB83D",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023全国T8暨湖南九校联盟高三第一次联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/RMedB83D）中的第 21 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023全国T8暨湖南九校联盟高三第一次联考数学试题及参考答案-高考直通车",
+  "question_no": "21",
+  "exam_date": "2022-12-16"
+ },
+ {
+  "id": "mock-2023-RMedB83D-22",
+  "year": 2023,
+  "region": "湖南",
+  "exam": "2023届全国T8暨湖南九校联盟高三第一次联考",
+  "number": "22",
+  "type": "解答",
+  "difficulty": "压轴",
+  "difficulty_stars": 5,
+  "time_limit": null,
+  "knowledge": [
+   "函数与导数"
+  ],
+  "stem": "已知函数 $f ( x )=e^{x}-x+e^{3} a$ ，其中 $-\\frac{6}{5}\\le a<\\frac{3}{(e^{3})}-1$ ，函数 $f(x)$在(0， +∞ )上的零点为 $x_{0}$ ，函数 $g(x) x+a-\\frac{x-a}{(e^{x})},0\\le x\\le x_{0}$,$(1-x)\\ln x-a(x+1),x>x_{0}$.\n\n(1) 证明：\n\n① $3e^(\\frac{(x_{1}+x_{2})}{(2)})$.\n\n（参考数据： $e\\approx 2.72 e^{2}\\approx 7.39 e^{3}\\approx 20.09 \\ln 2\\approx 0.69 \\ln 3\\approx 1.1$",
+  "options": [],
+  "answer": "见参考解析",
+  "methods": [
+   {
+    "name": "公开参考答案与解析",
+    "idea": "按题目小问顺序逐步推理；完整解答见步骤。",
+    "steps": [
+     "(1) ① $\\because f'(x)=e^{x}-1$ ，当 $x>0$时， $e^{x} > 1$，$\\therefore f'(x)>0 \\therefore f(x)$ 在(0， +∞ )单调递增，$\\because -\\frac{6}{5}\\le a<\\frac{3}{(e^{3})}-1 \\therefore f(3)=e^{3}-3+ae^{3}0$，$\\therefore f(x)$存在唯一的零点 $x_{0}$ ，且 $30 a<0 \\therefore e^{x}-1>0 x-a>0 \\therefore g'(x)>0$，$\\therefore g(x)$在(0， $x_{0} )$单调递增， $\\because 3g(3)=3+a-\\frac{3-a}{(e^{3})}\\ge 3-\\frac{6}{5}-(3+\\frac{6}{5})/(e^{3}) =\\frac{(9e^{3}-21)}{(5e^{3})}\\approx \\frac{9\\times 20.09-21}{5\\times 20.09}>0$，\n\n又 $\\because g(1)=1+a-\\frac{1-a}{e}=1-\\frac{1}{e}+a(1+\\frac{1}{e})< 1-\\frac{1}{e}+(\\frac{3}{(e^{3})}-1)(1+\\frac{1}{e})=\\frac{(3+3e-2e^{3})}{(e^{4})}\\approx \\frac{3+3\\times 2.72-2\\times 20.09}{(e^{4})}<0$，$\\therefore g(x)$在 $[1,x_{0} ]$有唯一的零点，（注：取 $g(0)<$（0也可以）；\n\n当 $x > x_{0}$时， $g'(x)=-\\ln x+\\frac{1}{x}-1-a<-\\ln x_{0} +\\frac{1}{(x_{0})}-1-a<-\\ln 3+\\frac{1}{3}-1+\\frac{6}{5}=\\frac{8}{15}-\\ln 3\\approx \\frac{8}{15}-1.1<0, \\therefore g(x)$在 $(x_{0},+\\infty )$单调递减， $\\therefore g(4)=-3\\ln 4-5a>-3\\ln 4-5(\\frac{3}{(e^{3})}-1)=5 -3\\ln 4-\\frac{15}{(e^{3})}\\approx 0.11>0, g(e^{2})=2(1-e^{2})-a(e^{2}+1)\\le 2(1-e^{2})+ \\frac{6}{5}(e^{2}+1)=\\frac{(16-4e^{2})}{(5)}\\approx \\frac{16-4\\times 7.39}{5}<0, \\therefore g(x)$在 $(x_{0},+\\infty )$有唯一的零点，\n\n综上，函数 $g(x)$有两个零点. 6分 (2)由(1)可知 $g ( x_{1} )=g ( x_{2} )=0$ ，其中 $1 e, x_{2}>x_{0}>e$，而 $x>e$时， $h' ( x )=\\frac{1}{x}-a-\\ln x-1<\\frac{1}{e}-a-2 \\le \\frac{1}{e}+\\frac{6}{5}-2=\\frac{1}{e}-\\frac{4}{5}<0$，$\\therefore h ( x )$在$(e$， +∞)单调递减， $\\therefore x_{2}=e^{x_{1}}$，要证 $\\frac{(e^{x_{2}}-x_{2})}{(e^{x_{1}}-x_{1})}>e^(\\frac{(x_{1}+x_{2})}{(2)})$ ，即证 $\\frac{(e^{x_{2}}-e^{x_{1}})}{(x_{2}-x_{1})}>e^(\\frac{(x_{1}+x_{2})}{(2)})$ ，即证 $(e^{x_{2}}-e^{x_{1}})/(e^(\\frac{(x_{1}+x_{2})}{(2)}))>x_{2}-x_{1}$ ，即证 $e^(\\frac{(x_{2}-x_{1})}{(2)})-e^(\\frac{(x_{1}-x_{2})}{(2)})>x_{2}- x_{1}$ ，设 $\\frac{(x_{2}-x_{1})}{(2)}=t$ ，则即证 $e^{t}-e^{-t}>2 t$，设 $h(t) = e^{t}-e^{-t}-2 t, t>0$ ，则 $h' ( t )=e^{t}+e^{-t}- 2>2-2=0$，∴当 $t>0$时，$h(t)$单调递增，$\\therefore h ( t )>h ( 0 )=0$ ，即证. 12分"
+    ],
+    "pitfalls": [],
+    "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+    "source": "高考直通车公开试卷参考答案"
+   }
+  ],
+  "ai_generated": false,
+  "source_url": "https://app.gaokaozhitongche.com/newsexam/h/RMedB83D",
+  "methods_limited": true,
+  "origin": "mock_exam",
+  "curation_note": "取自高考直通车公开文章《2023全国T8暨湖南九校联盟高三第一次联考数学试题及参考答案-高考直通车》（https://app.gaokaozhitongche.com/newsexam/h/RMedB83D）中的第 22 题及参考答案；题干与解析据公开页面 OCR 文本整理为 TeX，未改动题意，非 AI 生成题。",
+  "answer_source": "公开试卷参考答案（高考直通车文章 OCR 整理）",
+  "source_title": "2023全国T8暨湖南九校联盟高三第一次联考数学试题及参考答案-高考直通车",
+  "question_no": "22",
+  "exam_date": "2022-12-16"
  }
 ]
