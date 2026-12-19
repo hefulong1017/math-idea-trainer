@@ -1,0 +1,837 @@
+[
+  {
+    "id": "gk-2020-js-12",
+    "year": 2020,
+    "region": "江苏",
+    "exam": "2020 年高考数学真题·江苏卷",
+    "number": "12",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "已知 $5x^2y^2+y^4=1$（$x,y\\in\\mathbf R$），则 $x^2+y^2$ 的最小值是______。",
+    "options": [],
+    "answer": "$\\dfrac45$。令 $v=y^2\\in(0,1]$，则 $x^2=\\dfrac{1-v^2}{5v}$，$x^2+y^2=\\dfrac1{5v}+\\dfrac{4v}5\\geqslant2\\sqrt{\\dfrac4{25}}=\\dfrac45$，$v=\\dfrac12$ 时取到。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $v=y^2$，则 $v\\geqslant0$。由 $5x^2y^2+y^4=1$ 得 $v^2+5x^2v=1$，即\n$$x^2=\\frac{1-v^2}{5v}.$$\n因为 $x^2\\geqslant0$ 且 $v>0$，所以 $0<v\\leqslant1$。于是\n$$x^2+y^2=\\frac{1-v^2}{5v}+v=\\frac{1+4v^2}{5v}=\\frac1{5v}+\\frac{4v}{5}.$$\n由均值不等式\n$$\\frac1{5v}+\\frac{4v}{5}\\geqslant2\\sqrt{\\frac1{5v}\\cdot\\frac{4v}{5}}=2\\sqrt{\\frac4{25}}=\\frac45,$$\n等号当 $\\dfrac1{5v}=\\dfrac{4v}5$，即 $v^2=\\dfrac14$、$v=\\dfrac12$ 时成立（此时 $x^2=\\dfrac3{10}$，检验 $5\\cdot\\dfrac3{10}\\cdot\\dfrac12+\\dfrac14=\\dfrac34+\\dfrac14=1$ ✓）。",
+          "故最小值为 $\\dfrac45$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-bj-13",
+    "year": 2020,
+    "region": "北京",
+    "exam": "2020 年高考数学真题·北京卷",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "已知正方形 $ABCD$ 的边长为 $2$，点 $P$ 满足 $\\overrightarrow{AP}=\\dfrac12\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$，则 $|\\overrightarrow{PD}|=$______；$\\overrightarrow{PB}\\cdot\\overrightarrow{PD}=$______。",
+    "options": [],
+    "answer": "$\\sqrt5$；$-1$。取 $A(0,0)$、$B(2,0)$、$C(2,2)$、$D(0,2)$，得 $P(2,1)$，故 $|\\overrightarrow{PD}|=\\sqrt{4+1}=\\sqrt5$，$\\overrightarrow{PB}\\cdot\\overrightarrow{PD}=(0,-1)\\cdot(-2,1)=-1$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "以 $A$ 为原点、$\\overrightarrow{AB}$、$\\overrightarrow{AD}$ 为 $x$、$y$ 轴正方向建系。边长为 $2$，则\n$$A(0,0),\\quad B(2,0),\\quad C(2,2),\\quad D(0,2).$$\n由 $\\overrightarrow{AP}=\\dfrac12\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$ 得\n$$\\overrightarrow{AP}=\\frac12\\bigl((2,0)+(2,2)\\bigr)=(2,1),$$\n故 $P(2,1)$。于是\n$$\\overrightarrow{PD}=D-P=(-2,1),\\qquad |\\overrightarrow{PD}|=\\sqrt{(-2)^2+1^2}=\\sqrt5 ;$$\n$$\\overrightarrow{PB}=B-P=(0,-1),\\qquad \\overrightarrow{PB}\\cdot\\overrightarrow{PD}=0\\times(-2)+(-1)\\times1=-1 .$$\n两空依次填 $\\sqrt5$、$-1$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-tj-13",
+    "year": 2020,
+    "region": "天津",
+    "exam": "2020 年高考数学真题·天津卷",
+    "number": "13",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "已知甲、乙两球落入盒子的概率分别为 $\\dfrac12$ 和 $\\dfrac13$。假定两球是否落入盒子互不影响，则甲、乙两球都落入盒子的概率为______；甲、乙两球至少有一个落入盒子的概率为______。",
+    "options": [],
+    "answer": "$\\dfrac16$；$\\dfrac23$。相互独立，都落入为 $\\dfrac12\\cdot\\dfrac13=\\dfrac16$，至少一个为 $1-\\dfrac12\\cdot\\dfrac23=\\dfrac23$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "记 $A$ 为「甲球落入盒子」，$B$ 为「乙球落入盒子」，则\n$$P(A)=\\frac12,\\qquad P(B)=\\frac13,$$\n且 $A$，$B$ 相互独立。",
+          "两球都落入盒子即 $A\\cap B$，由独立性\n$$P(A\\cap B)=P(A)P(B)=\\frac12\\times\\frac13=\\frac16 .$$",
+          "两球至少有一个落入盒子即 $A\\cup B$。用对立事件：两球都不落入的概率为\n$$P(\\bar A)P(\\bar B)=\\left(1-\\frac12\\right)\\left(1-\\frac13\\right)=\\frac12\\times\\frac23=\\frac13,$$\n故\n$$P(A\\cup B)=1-\\frac13=\\frac23 .$$\n也可直接相加验证：$\\dfrac12+\\dfrac13-\\dfrac16=\\dfrac{3+2-1}6=\\dfrac46=\\dfrac23$。",
+          "填 $\\dfrac16$；$\\dfrac23$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-bj-14",
+    "year": 2020,
+    "region": "北京",
+    "exam": "2020 年高考数学真题·北京卷",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "函数与导数"
+    ],
+    "stem": "若函数 $f(x)=\\sin(x+\\varphi)+\\cos x$ 的最大值为 $2$，则常数 $\\varphi$ 的一个取值为______。",
+    "options": [],
+    "answer": "$\\dfrac\\pi2$（答案不唯一，$\\varphi=2k\\pi+\\dfrac\\pi2$ 均可）。振幅平方为 $\\cos^2\\varphi+(1+\\sin\\varphi)^2=2+2\\sin\\varphi=4$，故 $\\sin\\varphi=1$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "展开并合并同类项：\n$$\\begin{aligned}\nf(x)&=\\sin(x+\\varphi)+\\cos x\\\\\n&=\\sin x\\cos\\varphi+\\cos x\\sin\\varphi+\\cos x\\\\\n&=\\cos\\varphi\\cdot\\sin x+(1+\\sin\\varphi)\\cos x .\n\\end{aligned}$$\n形如 $A\\sin x+B\\cos x$ 的函数最大值为 $\\sqrt{A^2+B^2}$，故\n$$\\sqrt{\\cos^2\\varphi+(1+\\sin\\varphi)^2}=2 .$$\n两边平方：\n$$\\cos^2\\varphi+1+2\\sin\\varphi+\\sin^2\\varphi=4\\Longrightarrow 2+2\\sin\\varphi=4\\Longrightarrow\\sin\\varphi=1 .$$\n故 $\\varphi=2k\\pi+\\dfrac\\pi2$（$k\\in\\mathbf Z$），取一个值即 $\\dfrac\\pi2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-js-14",
+    "year": 2020,
+    "region": "江苏",
+    "exam": "2020 年高考数学真题·江苏卷",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "在平面直角坐标系 $xOy$ 中，已知 $P\\left(\\dfrac{\\sqrt3}2,0\\right)$，$A$，$B$ 是圆 $C:x^2+\\left(y-\\dfrac12\\right)^2=36$ 上的两个动点，满足 $PA=PB$，则 $\\triangle PAB$ 面积的最大值是______。",
+    "options": [],
+    "answer": "$10\\sqrt5$。$PA=PB$ 使 $AB\\perp PC$ 且被 $PC$ 垂直平分，设圆心到 $AB$ 的距离为 $d$，则面积 $S=\\sqrt{36-d^2}\\,(d+1)$，$d=4$ 时取最大值 $10\\sqrt5$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "圆心 $C_0\\left(0,\\dfrac12\\right)$，半径 $6$，而\n$$|PC_0|=\\sqrt{\\left(\\frac{\\sqrt3}2\\right)^2+\\left(\\frac12\\right)^2}=1 .$$\n$PA=PB$ 说明 $P$ 在弦 $AB$ 的垂直平分线上，而弦的垂直平分线必过圆心，故 $AB\\perp PC_0$，且 $AB$ 被直线 $PC_0$ 垂直平分。",
+          "设圆心 $C_0$ 到直线 $AB$ 的距离为 $d$（$0\\leqslant d\\leqslant6$），则\n$$|AB|=2\\sqrt{36-d^2}.$$\n直线 $AB$ 有两条（关于 $C_0$ 对称），$P$ 到 $AB$ 的距离分别为 $|d-1|$ 与 $d+1$；取较大者 $d+1$，得\n$$S(d)=\\frac12\\cdot2\\sqrt{36-d^2}\\cdot(d+1)=\\sqrt{36-d^2}\\,(d+1).$$\n求导：\n$$S'(d)=\\sqrt{36-d^2}-\\frac{d(d+1)}{\\sqrt{36-d^2}}=\\frac{36-d-2d^2}{\\sqrt{36-d^2}},$$\n令 $S'(d)=0$ 得 $2d^2+d-36=0$，即 $d=4$（另一根 $d=-\\dfrac92$ 舍去）。比较\n$$S(4)=\\sqrt{20}\\times5=10\\sqrt5,\\qquad S(0)=6,\\qquad S(6)=0,$$\n故面积的最大值为 $10\\sqrt5$（此时 $|AB|=4\\sqrt5$，$P$ 到 $AB$ 的距离为 $5$）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B1%9F%E8%8B%8F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1l-14",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（理科）高考数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "设 $\\boldsymbol a$，$\\boldsymbol b$ 为单位向量，且 $|\\boldsymbol a+\\boldsymbol b|=1$，则 $|\\boldsymbol a-\\boldsymbol b|=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\sqrt3$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "通法：模先平方。",
+          "由 $|\\boldsymbol a|=|\\boldsymbol b|=1$：\n$$|\\boldsymbol a+\\boldsymbol b|^{2}=|\\boldsymbol a|^{2}+2\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol b|^{2}=2+2\\boldsymbol a\\cdot\\boldsymbol b=1$$",
+          "$$\\boldsymbol a\\cdot\\boldsymbol b=-\\frac12$$",
+          "于是\n$$|\\boldsymbol a-\\boldsymbol b|^{2}=|\\boldsymbol a|^{2}-2\\boldsymbol a\\cdot\\boldsymbol b+|\\boldsymbol b|^{2}=2-2\\times\\left(-\\frac12\\right)=3$$",
+          "$$|\\boldsymbol a-\\boldsymbol b|=\\sqrt3$$\n更快的路径（平行四边形恒等式）：\n$$|\\boldsymbol a+\\boldsymbol b|^{2}+|\\boldsymbol a-\\boldsymbol b|^{2}=2\\left(|\\boldsymbol a|^{2}+|\\boldsymbol b|^{2}\\right)=4$$\n代入 $|\\boldsymbol a+\\boldsymbol b|=1$ 直接得 $|\\boldsymbol a-\\boldsymbol b|^{2}=3$。对单位向量而言这个恒等式非常好用。\n几何意义：$\\boldsymbol a$、$\\boldsymbol b$ 夹角为 $120^\\circ$（因 $\\cos\\theta=\\boldsymbol a\\cdot\\boldsymbol b=-\\dfrac12$），两向量与它们的和构成边长 $1,1,1$ 的等边三角形，而差的长度是菱形的长对角线 $\\sqrt3$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-tj-14",
+    "year": 2020,
+    "region": "天津",
+    "exam": "2020 年高考数学真题·天津卷",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "已知 $a>0$，$b>0$，且 $ab=1$，则 $\\dfrac{1}{2a}+\\dfrac{1}{2b}+\\dfrac{8}{a+b}$ 的最小值为______。",
+    "options": [],
+    "answer": "$4$。由 $ab=1$ 得 $\\dfrac1{2a}+\\dfrac1{2b}=\\dfrac{a+b}2$，令 $t=a+b\\geqslant2$，则原式为 $\\dfrac t2+\\dfrac8t\\geqslant2\\sqrt4=4$，$t=4$ 时取等。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $ab=1$ 化简前两项：\n$$\\frac1{2a}+\\frac1{2b}=\\frac{a+b}{2ab}=\\frac{a+b}2 .$$\n令 $t=a+b$。由 $a>0$，$b>0$ 及 $ab=1$ 得\n$$t=a+b\\geqslant2\\sqrt{ab}=2,$$\n且等号可在 $a=b=1$ 时取到，故 $t$ 的取值范围是 $[2,+\\infty)$。原式化为\n$$\\frac t2+\\frac8t .$$\n由均值不等式，\n$$\\frac t2+\\frac8t\\geqslant2\\sqrt{\\frac t2\\cdot\\frac8t}=2\\sqrt4=4,$$\n等号当且仅当 $\\dfrac t2=\\dfrac8t$，即 $t^2=16$，$t=4$ 时成立。$t=4\\geqslant2$，且 $a+b=4$、$ab=1$ 对应二次方程 $u^2-4u+1=0$ 的两正根 $2\\pm\\sqrt3$，确实可取到。",
+          "故最小值为 $4$。",
+          "填 $4$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg2-14",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年新高考 Ⅱ 卷数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "斜率为 $\\sqrt3$ 的直线过抛物线 $C:y^{2}=4x$ 的焦点，且与 $C$ 交于 $A$，$B$ 两点，则 $|AB|=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\dfrac{16}3$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $y^{2}=4x$ 得 $2p=4$，即 $p=2$，焦点 $F(1,0)$，准线 $x=-1$。\n\n方法一（焦点弦公式，最快）\n\n抛物线焦点弦长公式：若焦点弦的倾斜角为 $\\theta$，则\n\n$$|AB|=\\frac{2p}{\\sin^{2}\\theta}$$",
+          "斜率 $\\sqrt3$ 对应 $\\theta=60^\\circ$，$\\sin^{2}\\theta=\\dfrac34$：\n\n$$|AB|=\\frac{4}{\\dfrac34}=\\frac{16}3$$\n\n方法二（联立 + 焦半径，用于验算）\n\n直线：$y=\\sqrt3(x-1)$。代入 $y^{2}=4x$：",
+          "$$3(x-1)^{2}=4x\\ \\Longrightarrow\\ 3x^{2}-10x+3=0$$\n\n由韦达定理\n\n$$x_1+x_2=\\frac{10}3$$\n\n由抛物线的焦半径公式（到焦点的距离 = 到准线的距离）：",
+          "$$|AB|=|AF|+|BF|=\\left(x_1+\\frac p2\\right)+\\left(x_2+\\frac p2\\right)=x_1+x_2+p=\\frac{10}3+2=\\frac{16}3\\quad\\checkmark$$",
+          "（顺带：$3x^{2}-10x+3=0$ 的两根为 $x=3$ 与 $x=\\dfrac13$，乘积 $=1=\\dfrac{p^{2}}4$，这正是焦点弦的固有性质，可作为再一次的自检。）\n方法总结：抛物线焦点弦有三个必备公式——\n① $|AB|=x_1+x_2+p$（对 $y^{2}=2px$）；\n② $|AB|=\\dfrac{2p}{\\sin^{2}\\theta}$；\n③ $x_1x_2=\\dfrac{p^{2}}4$，$y_1y_2=-p^{2}$。\n其中 ② 最快（不必联立），③ 最适合当验算。用 ② 出答案、用 ③ 检验，是这类题的最优组合。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1l-15",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（理科）高考数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知 $F$ 为双曲线 $C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1\\ (a>0,\\ b>0)$ 的右焦点，$A$ 为 $C$ 的右顶点，$B$ 为 $C$ 上的点，且 $BF$ 垂直于 $x$ 轴。若 $AB$ 的斜率为 $3$，则 $C$ 的离心率为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，写出三个点的坐标。",
+          "$F(c,\\ 0)$\n$A(a,\\ 0)$\n$B$：因 $BF\\perp x$ 轴，$B$ 的横坐标为 $c$。代入双曲线方程：\n$$\\frac{c^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1\\ \\Longrightarrow\\ y^{2}=b^{2}\\left(\\frac{c^{2}}{a^{2}}-1\\right)=b^{2}\\cdot\\frac{c^{2}-a^{2}}{a^{2}}=\\frac{b^{4}}{a^{2}}$$",
+          "故 $y=\\pm\\dfrac{b^{2}}a$（这就是半通径）。取 $B\\left(c,\\ \\dfrac{b^{2}}a\\right)$。",
+          "第二步，用斜率条件。\n$$k_{AB}=\\frac{\\dfrac{b^{2}}a-0}{c-a}=\\frac{b^{2}}{a(c-a)}=3$$",
+          "第三步（关键化简）：用 $b^{2}=c^{2}-a^{2}$ 分解。\n$$b^{2}=c^{2}-a^{2}=(c-a)(c+a)$$",
+          "代入上式，$(c-a)$ 恰好约去：\n$$\\frac{(c-a)(c+a)}{a(c-a)}=\\frac{c+a}a=3$$",
+          "第四步，解出离心率。\n$$c+a=3a\\ \\Longrightarrow\\ c=2a\\ \\Longrightarrow\\ e=\\frac ca=2$$\n方法总结：圆锥曲线求离心率的核心技巧是\"把所有条件化成只含 $a$、$c$ 的齐次式，再同除以 $a$\"。本题的关键一步是把 $b^{2}$ 写成 $(c-a)(c+a)$ 以约去分母中的 $(c-a)$——凡是分母出现 $c\\pm a$ 的情形，都应该想到这个分解。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1w-15",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（文科）高考数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "曲线 $y=\\ln x+x+1$ 的一条切线的斜率为 $2$，则该切线的方程为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$y=2x$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，由斜率求切点横坐标。\n$$y'=\\frac1x+1$$",
+          "令 $y'=2$：\n$$\\frac1x+1=2\\ \\Longrightarrow\\ \\frac1x=1\\ \\Longrightarrow\\ x=1$$",
+          "第二步，求切点纵坐标。\n$$y(1)=\\ln1+1+1=0+2=2$$",
+          "切点为 $(1,\\ 2)$。",
+          "第三步，写切线方程。\n$$y-2=2(x-1)\\ \\Longrightarrow\\ y=2x$$\n注：这条切线恰好过原点，是一个\"巧合\"，也是命题人让答案简洁的设计。检验：$2\\times1=2$ ✓ 切点确实在切线上。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n2l-15",
+    "year": 2020,
+    "region": "全国Ⅱ卷",
+    "exam": "2020 年高考数学真题·全国Ⅱ卷",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "复数"
+    ],
+    "stem": "设复数 $z_1$，$z_2$ 满足 $|z_1|=|z_2|=2$，$z_1+z_2=\\sqrt3+\\mathrm i$，则 $|z_1-z_2|=$______。",
+    "options": [],
+    "answer": "$2\\sqrt3$。由 $|z_1+z_2|^2+|z_1-z_2|^2=2(|z_1|^2+|z_2|^2)=16$ 得 $|z_1-z_2|^2=16-4=12$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "对复数 $z_1$，$z_2$ 用平行四边形（极化）恒等式：\n$$|z_1+z_2|^2+|z_1-z_2|^2=2\\left(|z_1|^2+|z_2|^2\\right).$$\n由 $|z_1|=|z_2|=2$ 得右端为 $2(4+4)=16$；又\n$$|z_1+z_2|^2=\\left(\\sqrt3\\right)^2+1^2=4,$$\n故\n$$|z_1-z_2|^2=16-4=12,\\qquad |z_1-z_2|=2\\sqrt3 .$$",
+          "填 $2\\sqrt3$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n2w-15",
+    "year": 2020,
+    "region": "全国Ⅱ卷",
+    "exam": "2020 年高考数学真题·全国Ⅱ卷",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "若 $x$，$y$ 满足约束条件 $\\begin{cases}x+y\\geqslant-1,\\\\x-y\\geqslant-1,\\\\2x-y\\leqslant1,\\end{cases}$ 则 $z=x+2y$ 的最大值是______。",
+    "options": [],
+    "answer": "$8$。可行域的三个顶点为 $(-1,0)$、$(0,-1)$、$(2,3)$，$z=x+2y$ 在 $(2,3)$ 处取最大值 $8$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "画出可行域：三条边界直线\n$$l_1:x+y=-1,\\qquad l_2:x-y=-1,\\qquad l_3:2x-y=1$$\n两两相交，交点为",
+          "$l_1$ 与 $l_2$：解得 $(-1,0)$；",
+          "$l_1$ 与 $l_3$：解得 $(0,-1)$；",
+          "$l_2$ 与 $l_3$：解得 $(2,3)$。",
+          "三点都满足全部约束，故可行域是以这三点为顶点的三角形。线性目标函数 $z=x+2y$ 在可行域的顶点处取到最值：\n$$z(-1,0)=-1,\\qquad z(0,-1)=-2,\\qquad z(2,3)=2+6=8 .$$\n故最大值为 $8$（此时 $x=2$，$y=3$）。",
+          "填 $8$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n3w-15",
+    "year": 2020,
+    "region": "全国Ⅲ卷",
+    "exam": "2020 年高考数学真题·全国Ⅲ卷",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设函数 $f(x)=\\dfrac{\\mathrm e^x}{x+a}$。若 $f'(1)=\\dfrac{\\mathrm e}4$，则 $a=$______。",
+    "options": [],
+    "answer": "$1$。$f'(x)=\\dfrac{\\mathrm e^x(x+a-1)}{(x+a)^2}$，由 $f'(1)=\\dfrac{\\mathrm e}4$ 得 $4a=(a+1)^2$，即 $(a-1)^2=0$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "按商法则求导：\n$$f'(x)=\\frac{\\mathrm e^x(x+a)-\\mathrm e^x\\cdot1}{(x+a)^2}=\\frac{\\mathrm e^x(x+a-1)}{(x+a)^2} .$$\n代入 $x=1$：\n$$f'(1)=\\frac{\\mathrm e\\,(1+a-1)}{(1+a)^2}=\\frac{\\mathrm e\\,a}{(1+a)^2} .$$\n由 $f'(1)=\\dfrac{\\mathrm e}4$ 得\n$$\\frac a{(1+a)^2}=\\frac14\\ \\Longrightarrow\\ 4a=(1+a)^2\\ \\Longrightarrow\\ a^2-2a+1=0\\ \\Longrightarrow\\ (a-1)^2=0,$$\n故 $a=1$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg2-15",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年新高考 Ⅱ 卷数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "将数列 $\\{2n-1\\}$ 与 $\\{3n-2\\}$ 的公共项从小到大排列得到数列 $\\left\\{a_n\\right\\}$，则 $\\left\\{a_n\\right\\}$ 的前 $n$ 项和为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$3n^{2}-2n$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，弄清两个数列各是什么数。\n\n$\\{2n-1\\}$：$1,3,5,7,9,11,13,\\cdots$——全体正奇数，即除以 $2$ 余 $1$ 的数；\n$\\{3n-2\\}$：$1,4,7,10,13,16,19,\\cdots$——除以 $3$ 余 $1$ 的正整数。\n\n第二步，求公共项。",
+          "一个数同时满足\"除以 $2$ 余 $1$\"和\"除以 $3$ 余 $1$\"，等价于它除以 $6$ 余 $1$（因为 $\\mathrm{lcm}(2,3)=6$）：\n\n$$1,\\ 7,\\ 13,\\ 19,\\ 25,\\ \\cdots$$\n\n这是首项 $1$、公差 $6$ 的等差数列：",
+          "$$a_n=1+6(n-1)=6n-5$$\n\n列举验证：$\\{2n-1\\}$ 与 $\\{3n-2\\}$ 的前若干项交集确为 $1,7,13,19,25,31,\\cdots$ ✓\n\n第三步，求和。",
+          "$$S_n=\\frac{n\\left(a_1+a_n\\right)}2=\\frac{n\\left[1+(6n-5)\\right]}2=\\frac{n(6n-4)}2=n(3n-2)=3n^{2}-2n$$\n\n验证：",
+          "$n=1$：$3-2=1=a_1$ ✓\n$n=2$：$12-4=8=1+7$ ✓\n$n=3$：$27-6=21=1+7+13$ ✓\n一般结论（务必记住）：两个等差数列的公共项仍构成等差数列，其公差是两者公差的最小公倍数；首项取两数列中最小的那个公共项。\n本题 $d_1=2$、$d_2=3$，故新公差 $=\\mathrm{lcm}(2,3)=6$；最小公共项是 $1$。不必逐项枚举很远，两条信息即可写出通项。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n1w-16",
+    "year": 2020,
+    "region": "全国Ⅰ卷",
+    "exam": "2020 年全国 I 卷（文科）高考数学真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "数列 $\\left\\{a_n\\right\\}$ 满足 $a_{n+2}+(-1)^{n}a_n=3n-1$，前 $16$ 项和为 $540$，则 $a_1=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$7$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步（关键）：按 $n$ 的奇偶把递推式拆成两个。\n\n$$(-1)^{n}=\\begin{cases}+1,&n\\ \\text{为偶数}\\\\ -1,&n\\ \\text{为奇数}\\end{cases}$$\n\n故\n$$\\begin{cases}a_{n+2}+a_n=3n-1,&n\\ \\text{为偶数}\\quad(\\text{相加型})\\\\[1mm] a_{n+2}-a_n=3n-1,&n\\ \\text{为奇数}\\quad(\\text{相减型})\\end{cases}$$",
+          "这两种类型的处理方式完全不同：相加型可以直接得到\"两项之和\"，相减型需要逐项累加。\n\n第二步，处理偶数项（相加型，直接求和）。\n\n取 $n=2,6,10,14$（注意跳着取，使每两项配成一组、不重不漏）：\n$$a_4+a_2=3\\times2-1=5$$\n$$a_8+a_6=3\\times6-1=17$$\n$$a_{12}+a_{10}=3\\times10-1=29$$\n$$a_{16}+a_{14}=3\\times14-1=41$$",
+          "偶数项之和：\n$$a_2+a_4+\\cdots+a_{16}=5+17+29+41=92$$\n\n第三步，处理奇数项（相减型，逐项累加）。\n\n取 $n=1,3,5,\\cdots,13$：\n$$a_3-a_1=2,\\quad a_5-a_3=8,\\quad a_7-a_5=14,\\quad a_9-a_7=20,$$\n$$a_{11}-a_9=26,\\quad a_{13}-a_{11}=32,\\quad a_{15}-a_{13}=38$$",
+          "逐个累加得到各项（都用 $a_1$ 表示）：\n$$a_3=a_1+2$$\n$$a_5=a_3+8=a_1+10$$\n$$a_7=a_5+14=a_1+24$$\n$$a_9=a_7+20=a_1+44$$\n$$a_{11}=a_9+26=a_1+70$$\n$$a_{13}=a_{11}+32=a_1+102$$\n$$a_{15}=a_{13}+38=a_1+140$$",
+          "奇数项之和（共 $8$ 项）：\n$$8a_1+(0+2+10+24+44+70+102+140)=8a_1+392$$\n\n第四步，联立求 $a_1$。\n$$\\underbrace{8a_1+392}_{\\text{奇数项}}+\\underbrace{92}_{\\text{偶数项}}=540$$",
+          "$$8a_1=540-484=56\\ \\Longrightarrow\\ a_1=7$$\n方法总结：含 $(-1)^{n}$ 的递推数列，第一步永远是按奇偶拆开。拆开后要认清两种类型：\n相加型（$a_{n+2}+a_n=f(n)$）：直接给出两项之和，适合分组求和，不必求通项\n相减型（$a_{n+2}-a_n=f(n)$）：是等差型递推，需要累加求出各项\n本题的巧妙之处在于：偶数项用相加型可以直接算出总和（不需要知道任何一项的具体值），而奇数项用相减型只能全部用 $a_1$ 表示——两部分性质不同，恰好让 $a_1$ 成为唯一未知数。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n2w-16",
+    "year": 2020,
+    "region": "全国Ⅱ卷",
+    "exam": "2020 年高考数学真题·全国Ⅱ卷",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "设有下列四个命题： $p_1$：两两相交且不过同一点的三条直线必在同一平面内； $p_2$：过空间中任意三点有且仅有一个平面； $p_3$：若空间两条直线不相交，则这两条直线平行； $p_4$：若直线 $l\\subset$ 平面 $\\alpha$，直线 $m\\perp$ 平面 $\\alpha$，则 $m\\perp l$。 则下述命题中所有真命题的序号是______。 ① $p_1\\wedge p_4$；② $p_1\\wedge p_2$；③ $\\neg p_2\\vee p_3$；④ $\\neg p_3\\vee\\neg p_4$。",
+    "options": [],
+    "answer": "①③④。$p_1$、$p_4$ 为真，$p_2$、$p_3$ 为假，代入四种复合形式即得。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "逐个判断四个命题：\n\n$p_1$：设三条直线两两相交且不共点，交点分别为 $A$，$B$，$C$。两条相交直线确定一个平面 $\\alpha$，第三条直线经过其中两个交点（都在 $\\alpha$ 内），故也在 $\\alpha$ 内。$p_1$ 为真。",
+          "$p_2$：三点共线时，过这三点的平面有无穷多个（或说不存在唯一的平面），故「有且仅有一个」不成立。$p_2$ 为假。\n\n$p_3$：空间中不相交的两条直线还可能异面，未必平行。$p_3$ 为假。",
+          "$p_4$：由线面垂直的定义，$m\\perp\\alpha$ 意味着 $m$ 垂直于 $\\alpha$ 内的每一条直线，而 $l\\subset\\alpha$，故 $m\\perp l$。$p_4$ 为真。",
+          "于是\n① $p_1\\wedge p_4$：真 $\\wedge$ 真，真；\n② $p_1\\wedge p_2$：真 $\\wedge$ 假，假；\n③ $\\neg p_2\\vee p_3$：真 $\\vee$ 假，真；\n④ $\\neg p_3\\vee\\neg p_4$：真 $\\vee$ 假，真。\n\n真命题的序号是 ①③④。",
+          "填 ①③④。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n3l-16",
+    "year": 2020,
+    "region": "全国Ⅲ卷",
+    "exam": "2020 年高考数学真题·全国Ⅲ卷",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "函数与导数"
+    ],
+    "stem": "关于函数 $f(x)=\\sin x+\\dfrac1{\\sin x}$ 有如下四个命题： ① $f(x)$ 的图象关于 $y$ 轴对称； ② $f(x)$ 的图象关于原点对称； ③ $f(x)$ 的图象关于直线 $x=\\dfrac\\pi2$ 对称； ④ $f(x)$ 的最小值为 $2$。 其中所有真命题的序号是______。",
+    "options": [],
+    "answer": "②③。$f$ 为奇函数，图象关于原点对称；又 $f(\\pi-x)=f(x)$，图象关于直线 $x=\\dfrac\\pi2$ 对称；而 $\\sin x<0$ 时 $f(x)$ 无下界，①④ 均假。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$f(x)=\\sin x+\\dfrac1{\\sin x}$ 的定义域为 $\\{x\\mid\\sin x\\neq0\\}$，关于原点对称。",
+          "① ②：由\n$$f(-x)=\\sin(-x)+\\frac1{\\sin(-x)}=-\\sin x-\\frac1{\\sin x}=-f(x),$$\n$f$ 是奇函数，图象关于原点对称，故 ② 真、① 假。",
+          "③：由 $\\sin(\\pi-x)=\\sin x$ 得\n$$f(\\pi-x)=\\sin x+\\frac1{\\sin x}=f(x),$$\n图象关于直线 $x=\\dfrac\\pi2$ 对称，故 ③ 真。",
+          "④：当 $\\sin x<0$ 时，$f(x)=\\sin x+\\dfrac1{\\sin x}\\leqslant-2$，且当 $\\sin x\\to0^-$ 时 $f(x)\\to-\\infty$，故 $f$ 没有最小值，④ 假。",
+          "所以真命题的序号是 ②③。",
+          "填 ②③。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-n3w-16",
+    "year": 2020,
+    "region": "全国Ⅲ卷",
+    "exam": "2020 年高考数学真题·全国Ⅲ卷",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知圆锥的底面半径为 $1$，母线长为 $3$，则该圆锥内半径最大的球的体积为______。",
+    "options": [],
+    "answer": "$\\dfrac{\\sqrt2}3\\pi$。圆锥高 $2\\sqrt2$，内切球半径 $\\rho=\\dfrac{1\\times2\\sqrt2}{1+3}=\\dfrac{\\sqrt2}2$，体积 $\\dfrac43\\pi\\rho^3=\\dfrac{\\sqrt2}3\\pi$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "圆锥的轴截面是底边为 $2$、腰为 $3$ 的等腰三角形，其高即圆锥的高：\n$$h=\\sqrt{3^2-1^2}=\\sqrt8=2\\sqrt2 .$$\n半径最大的球是圆锥的内切球，它在轴截面上的截口是该等腰三角形的内切圆。轴截面面积与半周长分别为\n$$S=\\frac12\\times2\\times2\\sqrt2=2\\sqrt2,\\qquad p=\\frac{2+3+3}2=4,$$\n故内切圆半径\n$$\\rho=\\frac Sp=\\frac{2\\sqrt2}4=\\frac{\\sqrt2}2 .$$\n球的体积为\n$$V=\\frac43\\pi\\rho^3=\\frac43\\pi\\left(\\frac{\\sqrt2}2\\right)^3=\\frac43\\pi\\cdot\\frac{2\\sqrt2}8=\\frac{\\sqrt2}3\\pi .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg1-16",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年高考数学真题·新高考Ⅰ卷",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 的棱长均为 $2$，$\\angle BAD=60^\\circ$。以 $D_1$ 为球心、$\\sqrt5$ 为半径的球面与侧面 $BCC_1B_1$ 的交线长为______。",
+    "options": [],
+    "answer": "$\\dfrac{\\sqrt2\\pi}2$。建系得 $D_1$ 到平面 $BCC_1B_1$ 的距离为 $\\sqrt3$，交线圆半径为 $\\sqrt{5-3}=\\sqrt2$，圆心为 $B_1C_1$ 的中点；该圆被侧面两条竖直棱截得圆心角 $90^\\circ$ 的弧，长为 $\\sqrt2\\cdot\\dfrac\\pi2=\\dfrac{\\sqrt2\\pi}2$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，建系。 以 $A$ 为原点，$AB$ 为 $x$ 轴，底面内与 $AB$ 垂直的方向为 $y$ 轴，侧棱方向为 $z$ 轴。底面是边长为 $2$、$\\angle BAD=60^\\circ$ 的菱形，故\n$$A(0,0,0),\\quad B(2,0,0),\\quad D(1,\\sqrt3,0),\\quad C(3,\\sqrt3,0),$$\n侧棱长为 $2$，\n$$D_1(1,\\sqrt3,2).$$",
+          "第二步，求 $D_1$ 到侧面 $BCC_1B_1$ 的距离。 该侧面含 $\\overrightarrow{BC}=(1,\\sqrt3,0)$ 与竖直方向 $(0,0,1)$，法向量取\n$$\\boldsymbol n=(\\sqrt3,-1,0),$$\n平面方程为 $\\sqrt3x-y-2\\sqrt3=0$。于是\n$$d=\\frac{|\\sqrt3\\times1-\\sqrt3-2\\sqrt3|}{\\sqrt{3+1}}=\\frac{2\\sqrt3}2=\\sqrt3 .$$",
+          "第三步，定交线圆。 球半径 $\\sqrt5$，故球面与侧面所在平面的交线是圆，其半径\n$$r=\\sqrt{5-3}=\\sqrt2,$$\n圆心为 $D_1$ 在平面上的射影 $E$。直接验证 $E$ 是 $B_1C_1$ 的中点：$B_1(2,0,2)$、$C_1(3,\\sqrt3,2)$ 的中点为 $\\left(\\dfrac52,\\dfrac{\\sqrt3}2,2\\right)$，而\n$$\\overrightarrow{D_1E}=\\left(\\frac32,-\\frac{\\sqrt3}2,0\\right),\\qquad |\\overrightarrow{D_1E}|=\\sqrt{\\frac94+\\frac34}=\\sqrt3,$$\n且 $\\overrightarrow{D_1E}\\cdot\\overrightarrow{BC}=\\dfrac32-\\dfrac32=0$，与竖直方向也垂直，故 $D_1E\\perp$ 侧面，$E$ 确为圆心。",
+          "第四步，截取侧面内的弧。 在侧面内以 $E$ 为原点、沿 $\\overrightarrow{BC}$ 方向为 $u$ 轴、沿 $\\overrightarrow{B_1B}$ 方向（向下）为 $v$ 轴建立平面直角坐标系，则交线圆为\n$$u^2+v^2=2,$$\n而侧面是矩形 $|u|\\leqslant1$（$|BC|=2$，$E$ 为中点）、$0\\leqslant v\\leqslant2$。圆与两条竖直棱 $u=\\pm1$ 交于 $v=\\sqrt{2-1}=1$；圆的 $v$ 坐标范围是 $\\left[-\\sqrt2,\\sqrt2\\right]$，与 $v=0$ 的交点在 $|u|=\\sqrt2>1$（落在矩形外），与 $v=2$ 则根本不相交。",
+          "故侧面内的交线是圆上从 $\\left(-1,1\\right)$ 经 $\\left(0,\\sqrt2\\right)$ 到 $\\left(1,1\\right)$ 的一段弧，其圆心角为\n$$2\\arctan\\frac{1}{1}=90^\\circ=\\frac\\pi2,$$\n弧长\n$$l=r\\cdot\\frac\\pi2=\\sqrt2\\cdot\\frac\\pi2=\\frac{\\sqrt2\\pi}2 .$$",
+          "填 $\\dfrac{\\sqrt2\\pi}2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%831_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-zj-16",
+    "year": 2020,
+    "region": "浙江",
+    "exam": "2020 年浙江高考数学",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "一个盒子里有 $1$ 个红、$1$ 个绿、$2$ 个黄四个相同的球，每次拿一个，不放回，拿出红球即停，设拿出黄球的个数为 $\\xi$，则 $P(\\xi=0)=$______；$E(\\xi)=$______。",
+    "options": [],
+    "answer": "$P(\\xi=0)=\\dfrac13$；$E(\\xi)=1$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "四个球中红球最先出现即 $\\xi=0$。在红、黄、黄三个球中红球排第一的概率为 $\\dfrac13$，绿球不影响先后，故\n$$P(\\xi=0)=\\frac13 .$$",
+          "对两个黄球，每一个在红球之前的概率均为 $\\dfrac12$，由期望的线性性\n$$E(\\xi)=2\\cdot\\frac12=1 .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-xg1-17",
+    "year": 2020,
+    "region": "新高考Ⅱ卷",
+    "exam": "2020 年高考数学真题·新高考Ⅰ卷",
+    "number": "17",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "在 ①$ac=\\sqrt3$、②$c\\sin A=3$、③$c=\\sqrt3b$ 这三个条件中任选一个，补充在下面问题中，若问题中的三角形存在，求 $c$ 的值；若问题中的三角形不存在，说明理由。 问题：是否存在 $\\triangle ABC$，它的内角 $A$，$B$，$C$ 的对边分别为 $a$，$b$，$c$，且 $\\sin A=\\sqrt3\\sin B$，$C=\\dfrac\\pi6$，______？",
+    "options": [],
+    "answer": "选① $c=1$；选② $c=2\\sqrt3$；选③ 三角形不存在。公共条件给出 $a=\\sqrt3b$、$c=b$：选①由 $ac=\\sqrt3$ 得 $b=1$、$c=1$；选②由 $c\\sin A=3$ 得 $a=6$、$b=c=2\\sqrt3$；选③要求 $c=\\sqrt3b$ 与 $c=b$ 同时成立，只能 $b=0$，矛盾。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "先处理公共条件。由正弦定理 $\\sin A=\\sqrt3\\sin B$ 得\n$$a=\\sqrt3\\,b .$$\n再由余弦定理与 $C=\\dfrac\\pi6$\n$$\\begin{aligned}\nc^2&=a^2+b^2-2ab\\cos C\\\\\n&=3b^2+b^2-2\\cdot\\sqrt3b\\cdot b\\cdot\\frac{\\sqrt3}2\\\\\n&=4b^2-3b^2=b^2,\n\\end{aligned}$$\n故\n$$c=b .$$\n（顺带可定出三角：由 $A+B=\\dfrac{5\\pi}6$ 与 $\\sin A=\\sqrt3\\sin B$ 解得 $A=\\dfrac{2\\pi}3$、$B=\\dfrac\\pi6$，三内角为 $\\dfrac{2\\pi}3,\\dfrac\\pi6,\\dfrac\\pi6$。）",
+          "以下分别补充三个条件。\n条件①：$ac=\\sqrt3$",
+          "把 $a=\\sqrt3b$、$c=b$ 代入：\n$$ac=\\sqrt3b\\cdot b=\\sqrt3b^2=\\sqrt3\\ \\Longrightarrow\\ b^2=1\\ \\Longrightarrow\\ b=1 .$$\n于是\n$$b=1,\\qquad c=1,\\qquad a=\\sqrt3 .$$\n验证：$1+1>\\sqrt3$，三边能构成三角形；又\n$$\\cos C=\\frac{a^2+b^2-c^2}{2ab}=\\frac{3+1-1}{2\\sqrt3}=\\frac{\\sqrt3}2\\ \\Longrightarrow\\ C=\\frac\\pi6,$$\n且 $a=\\sqrt3b$ 即正弦定理下的 $\\sin A=\\sqrt3\\sin B$，公共条件全部满足。",
+          "故三角形存在，$c=1$。\n条件②：$c\\sin A=3$\n\n由正弦定理 $\\dfrac a{\\sin A}=\\dfrac c{\\sin C}$ 得 $\\sin A=\\dfrac{a\\sin C}{c}=\\dfrac a{2c}$，于是\n$$c\\sin A=\\frac a2=3\\ \\Longrightarrow\\ a=6 .$$\n再由 $a=\\sqrt3b$ 得 $b=2\\sqrt3$，由 $c=b$ 得 $c=2\\sqrt3$。",
+          "验证：$b+c=4\\sqrt3\\approx6.93>6=a$，能构成三角形；且 $\\sin A=\\dfrac a{2c}=\\dfrac6{4\\sqrt3}=\\dfrac{\\sqrt3}2$，$c\\sin A=2\\sqrt3\\times\\dfrac{\\sqrt3}2=3$，与条件相符。\n\n故三角形存在，$c=2\\sqrt3$。\n条件③：$c=\\sqrt3b$",
+          "公共条件已给出 $c=b$，与 $c=\\sqrt3b$ 联立得\n$$b=\\sqrt3b\\ \\Longrightarrow\\ b=0,$$\n与 $b>0$ 矛盾；等价地，$c=b$ 与 $c=\\sqrt3b$ 要求 $\\sqrt3=1$，不可能。\n\n（也可用正弦定理看：$c=\\sqrt3b$ 即 $\\sin C=\\sqrt3\\sin B$，而 $\\sin C=\\dfrac12$，故 $\\sin B=\\dfrac1{2\\sqrt3}=\\dfrac{\\sqrt3}6\\ne\\dfrac12=\\sin B$，矛盾。）\n\n故这样的三角形不存在。",
+          "结论：选① $c=1$；选② $c=2\\sqrt3$；选③ 三角形不存在。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%831_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2020-zj-17",
+    "year": 2020,
+    "region": "浙江",
+    "exam": "2020 年浙江高考数学",
+    "number": "17",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形",
+      "平面向量"
+    ],
+    "stem": "设 $\\boldsymbol e_1$、$\\boldsymbol e_2$ 为单位向量，满足 $|2\\boldsymbol e_1-\\boldsymbol e_2|\\leqslant\\sqrt2$，$\\boldsymbol a=\\boldsymbol e_1+\\boldsymbol e_2$，$\\boldsymbol b=3\\boldsymbol e_1+\\boldsymbol e_2$，设 $\\boldsymbol a$、$\\boldsymbol b$ 的夹角为 $\\theta$，则 $\\cos^2\\theta$ 的最小值为______。",
+    "options": [],
+    "answer": "$\\dfrac{28}{29}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $\\boldsymbol e_1$、$\\boldsymbol e_2$ 的夹角为 $\\varphi$，$\\cos\\varphi=c$。由\n$$|2\\boldsymbol e_1-\\boldsymbol e_2|^2=4+1-4c\\leqslant2$$\n得 $c\\geqslant\\dfrac34$，且 $c\\leqslant1$。",
+          "又\n$$\\boldsymbol a\\cdot\\boldsymbol b=(\\boldsymbol e_1+\\boldsymbol e_2)\\cdot(3\\boldsymbol e_1+\\boldsymbol e_2)=4+4c,$$\n$$|\\boldsymbol a|^2=2+2c,\\qquad|\\boldsymbol b|^2=10+6c,$$\n故\n$$\\cos^2\\theta=\\frac{(4+4c)^2}{(2+2c)(10+6c)}=\\frac{4(1+c)}{5+3c}.$$\n该式关于 $c$ 单调递增，故在 $c=\\dfrac34$ 处取最小值\n$$\\cos^2\\theta_{\\min}=\\frac{4\\cdot\\frac74}{5+\\frac94}=\\frac{7}{\\frac{29}4}=\\frac{28}{29}.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2020/2020_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2020 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

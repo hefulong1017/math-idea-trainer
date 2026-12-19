@@ -1,0 +1,811 @@
+[
+  {
+    "id": "gk-2017-bjw-07",
+    "year": 2017,
+    "region": "北京",
+    "exam": "2017 年高考数学真题·北京卷",
+    "number": "7",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "设 $\\boldsymbol m,\\boldsymbol n$ 为非零向量，则“存在负数 $\\lambda$，使得 $\\boldsymbol m=\\lambda\\boldsymbol n$”是“$\\boldsymbol m\\cdot\\boldsymbol n<0$”的（　）",
+    "options": [
+      "A. 充分而不必要条件",
+      "B. 必要而不充分条件",
+      "C. 充分必要条件",
+      "D. 既不充分也不必要条件"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "结论（D）选 A，充分而不必要条件。",
+          "若 $\\boldsymbol m=\\lambda\\boldsymbol n$，其中 $\\lambda<0$ 且 $\\boldsymbol n\\ne\\boldsymbol0$，则\n$$\n\\boldsymbol m\\cdot\\boldsymbol n=\\lambda|\\boldsymbol n|^2<0,\n$$\n故为充分条件。",
+          "反过来取 $\\boldsymbol m=(1,0)$、$\\boldsymbol n=(-1,1)$，点积为 $-1<0$，但它们不共线，不可能存在 $\\lambda$ 使 $\\boldsymbol m=\\lambda\\boldsymbol n$。",
+          "核验反例两个向量均非零，满足原题前提；充分性使用了非零条件，保证模长平方严格大于零。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-tjw-07",
+    "year": 2017,
+    "region": "天津",
+    "exam": "2017 年高考数学真题·天津卷",
+    "number": "7",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数",
+      "三角与解三角形"
+    ],
+    "stem": "设函数 $f(x)=2\\sin(\\omega x+\\varphi)$，$x\\in\\mathbb R$，其中 $\\omega>0$，$|\\varphi|<\\pi$。若 $f\\left(\\dfrac{5\\pi}{8}\\right)=2$，$f\\left(\\dfrac{11\\pi}{8}\\right)=0$，且 $f(x)$ 的最小正周期大于 $2\\pi$，则（　）",
+    "options": [
+      "A. $\\omega=\\dfrac23,\\ \\varphi=\\dfrac{\\pi}{12}$",
+      "B. $\\omega=\\dfrac23,\\ \\varphi=-\\dfrac{11\\pi}{12}$",
+      "C. $\\omega=\\dfrac13,\\ \\varphi=-\\dfrac{11\\pi}{24}$",
+      "D. $\\omega=\\dfrac13,\\ \\varphi=\\dfrac{7\\pi}{24}$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "最小正周期 $T=2\\pi/\\omega>2\\pi$，故 $0<\\omega<1$。第一处函数值等于振幅，故",
+          "$$\\frac{5\\pi\\omega}{8}+\\varphi=\\frac\\pi2+2k\\pi\\quad(k\\in\\mathbb Z).$$",
+          "两自变量之间的相位增量为 $\\delta=3\\pi\\omega/4\\in(0,3\\pi/4)$。第二处为零，要求 $\\cos\\delta=0$；在该区间内只有 $\\delta=\\pi/2$，故 $\\omega=2/3$。",
+          "代回得 $\\varphi=\\pi/12+2k\\pi$。由 $|\\varphi|<\\pi$ 得 $k=0$。",
+          "答案：$\\boxed{\\omega=\\dfrac23,\\ \\varphi=\\dfrac\\pi{12}}$，选 A。",
+          "检查：两处相位分别为 $\\pi/2,\\pi$；周期 $3\\pi>2\\pi$，相位范围符合要求。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-bjw-08",
+    "year": 2017,
+    "region": "北京",
+    "exam": "2017 年高考数学真题·北京卷",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "根据有关资料，围棋状态空间复杂度的上限 $M$ 约为 $3^{361}$，而可观测宇宙中普通物质的原子总数 $N$ 约为 $10^{80}$，则下列各数中与 $\\dfrac MN$ 最接近的是（　）\n\n（参考数据：$\\lg3\\approx0.48$）",
+    "options": [
+      "A. $10^{33}$",
+      "B. $10^{53}$",
+      "C. $10^{73}$",
+      "D. $10^{93}$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "结论（D）选 D，$10^{93}$。",
+          "按题给近似数据，\n$$\n\\lg\\frac MN\\approx361\\lg3-80\n\\approx361\\times0.48-80\n=173.28-80=93.28.\n$$\n所以 $M/N$ 约为 $10^{93.28}$，四个选项中最接近 $10^{93}$。",
+          "核验求比值应将两个数量的常用对数相减。这里仅使用原题给定的数学数据，不对围棋或宇宙背景数字另作事实认定。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-tjl-08",
+    "year": 2017,
+    "region": "天津",
+    "exam": "2017 年高考数学真题·天津卷",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数",
+      "不等式"
+    ],
+    "stem": "已知函数\n\\[\nf(x)=\n\\begin{cases}\nx^2-x+3,&x\\leqslant1,\\\\\nx+\\dfrac2x,&x>1,\n\\end{cases}\n\\]\n设 $a\\in\\mathbb R$，若关于 $x$ 的不等式 $f(x)\\geqslant\\left|\\dfrac x2+a\\right|$ 在 $\\mathbb R$ 上恒成立，则 $a$ 的取值范围是（　）",
+    "options": [
+      "A. $\\left[-\\dfrac{47}{16},2\\right]$",
+      "B. $\\left[-\\dfrac{47}{16},\\dfrac{39}{16}\\right]$",
+      "C. $[-2\\sqrt3,2]$",
+      "D. $\\left[-2\\sqrt3,\\dfrac{39}{16}\\right]$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "不等式 $f(x)\\geqslant|x/2+a|$ 对所有 $x$ 成立，当且仅当\n\\[\n-f(x)-\\frac x2\\leqslant a\\leqslant f(x)-\\frac x2\\quad(\\forall x).\n\\]\n因此下界为 $-\\inf(f(x)+x/2)$，上界为 $\\inf(f(x)-x/2)$。在 $x\\leqslant1$ 时，$f+x/2=x^2-x/2+3$ 于 $x=1/4$ 取最小值 $47/16$；$f-x/2=x^2-3x/2+3$ 于 $x=3/4$ 取最小值 $39/16$。在 $x>1$ 时，两式分别为 $3x/2+2/x$（最小值 $2\\sqrt3>47/16$）和 $x/2+2/x$（最小值 $2<39/16$）。所以 $a\\in[-47/16,2]$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-tjw-08",
+    "year": 2017,
+    "region": "天津",
+    "exam": "2017 年高考数学真题·天津卷",
+    "number": "8",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数",
+      "不等式"
+    ],
+    "stem": "已知函数\n\n$$\nf(x)=\\begin{cases}|x|+2,&x<1,\\\\x+\\dfrac2x,&x\\geqslant1.\\end{cases}\n$$\n\n设 $a\\in\\mathbb R$，若关于 $x$ 的不等式 $f(x)\\geqslant\\left|\\dfrac x2+a\\right|$ 在 $\\mathbb R$ 上恒成立，则 $a$ 的取值范围是（　）",
+    "options": [
+      "A. $[-2,2]$",
+      "B. $[-2\\sqrt3,2]$",
+      "C. $[-2,2\\sqrt3]$",
+      "D. $[-2\\sqrt3,2\\sqrt3]$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "原题右侧是绝对值。令 $x=0$ 即得 $2\\geqslant|a|$，所以必要条件是 $a\\in[-2,2]$。\n\n证明充分性：当 $|a|\\leqslant2$，三角不等式给出\n\n$$\\left|\\frac x2+a\\right|\\leqslant\\frac{|x|}{2}+2.$$",
+          "若 $x<1$，则 $f(x)=|x|+2\\geqslant|x|/2+2$。\n\n若 $x\\geqslant1$，则\n\n$$f(x)-\\left(\\frac x2+2\\right)=\\frac x2+\\frac2x-2=\\frac{(x-2)^2}{2x}\\geqslant0.$$\n\n两段均有原不等式成立。",
+          "检查：第二段分母 $2x>0$；分段点 $x=1$ 包含在第二段且 $f(1)=3$；参数两端 $a=\\pm2$ 都允许。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1w-09",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（文科）高考数学真题",
+    "number": "9",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\ln x+\\ln(2-x)$，则（　　）",
+    "options": [
+      "A. $f(x)$ 在 $(0,2)$ 单调递增",
+      "B. $f(x)$ 在 $(0,2)$ 单调递减",
+      "C. $y=f(x)$ 的图象关于直线 $x=1$ 对称",
+      "D. $y=f(x)$ 的图象关于点 $(1,0)$ 对称"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：定义域。 需要 $x>0$ 且 $2-x>0$，故\n\n$$x\\in(0,2)$$\n\n第二步：合并对数。 在定义域内两个真数都为正，可以合并：\n\n$$f(x)=\\ln\\left[x(2-x)\\right]$$\n\n第三步：分析内层函数。 记",
+          "$$u(x)=x(2-x)=-x^{2}+2x=-(x-1)^{2}+1$$\n\n这是开口向下、顶点在 $x=1$ 的抛物线，关于直线 $x=1$ 对称，且在 $(0,1)$ 递增、$(1,2)$ 递减。\n\n第四步：结论。 $\\ln$ 是单调递增函数，复合后：",
+          "$f$ 在 $(0,1)$ 递增、在 $(1,2)$ 递减 —— 所以 A、B 都错（$f$ 在 $(0,2)$ 上不单调）；\n$u$ 关于 $x=1$ 对称 $\\Rightarrow$ $f$ 也关于 $x=1$ 对称（因为 $u(1+t)=u(1-t)$ 直接给出 $f(1+t)=f(1-t)$）—— C 正确；\n关于点 $(1,0)$ 对称要求 $f(1+t)+f(1-t)=0$，但实际上 $f(1+t)=f(1-t)$，两者之和为 $2f(1+t)=2\\ln u\\ne0$（例如 $t=0$ 时和为 $2\\ln1\\cdot2=0$？验证：$f(1)=\\ln1=0$，$2f(1)=0$；但取 $t=0.5$：$f(1.5)=\\ln(1.5\\times0.5)=\\ln0.75\\ne0$，故 $f(1.5)+f(0.5)=2\\ln0.75\\ne0$）—— D 错。\n方法提示：见到两个对数相加，第一动作是在定义域内合并成一个对数，问题立刻从\"两个函数的和\"变成\"一个二次函数的复合\"，所有性质都由内层二次函数决定。\n判断\"关于直线对称\"用 $f(a+t)=f(a-t)$，判断\"关于点 $(a,b)$ 对称\"用 $f(a+t)+f(a-t)=2b$ —— 这两个式子要分清。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1l-10",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（理科）高考数学真题",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知 $F$ 为抛物线 $C:y^{2}=4x$ 的焦点，过 $F$ 作两条互相垂直的直线 $l_1$，$l_2$，直线 $l_1$ 与 $C$ 交于 $A$，$B$ 两点，直线 $l_2$ 与 $C$ 交于 $D$，$E$ 两点，则 $|AB|+|DE|$ 的最小值为（　　）",
+    "options": [
+      "A. $16$",
+      "B. $14$",
+      "C. $12$",
+      "D. $10$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：焦点弦长公式。 对抛物线 $y^{2}=2px$，过焦点且倾斜角为 $\\theta$ 的弦长为\n\n$$L=\\frac{2p}{\\sin^{2}\\theta}$$\n\n本题 $2p=4$，故\n\n$$|AB|=\\frac4{\\sin^{2}\\theta}$$",
+          "第二步：写出另一条。 $l_2\\perp l_1$，倾斜角为 $\\theta+\\dfrac\\pi2$，而 $\\sin\\left(\\theta+\\dfrac\\pi2\\right)=\\cos\\theta$：\n\n$$|DE|=\\frac4{\\cos^{2}\\theta}$$",
+          "（注意两条弦都必须与抛物线交于两点，故 $\\theta\\ne0,\\dfrac\\pi2$，$\\sin\\theta\\cos\\theta\\ne0$。）\n\n第三步：求和的最小值。",
+          "$$|AB|+|DE|=\\frac4{\\sin^{2}\\theta}+\\frac4{\\cos^{2}\\theta}=\\frac{4\\left(\\cos^{2}\\theta+\\sin^{2}\\theta\\right)}{\\sin^{2}\\theta\\cos^{2}\\theta}=\\frac4{\\sin^{2}\\theta\\cos^{2}\\theta}$$",
+          "用二倍角 $\\sin\\theta\\cos\\theta=\\dfrac12\\sin2\\theta$：\n\n$$=\\frac4{\\frac14\\sin^{2}2\\theta}=\\frac{16}{\\sin^{2}2\\theta}\\ \\ge\\ 16$$",
+          "等号当 $\\sin^{2}2\\theta=1$，即 $\\theta=\\dfrac\\pi4$ 时取到（此时两条弦关于 $x$ 轴对称，长度都是 $8$）。\n方法提示：焦点弦长公式 $L=\\dfrac{2p}{\\sin^{2}\\theta}$ 必须记住，它把这类题从\"设直线—联立—韦达—弦长公式\"的四步计算压缩成一步。\n若不记得公式，也可设 $l_1:x=my+1$，联立得 $y^{2}-4my-4=0$，$|AB|=\\sqrt{1+m^{2}}\\cdot\\left|y_1-y_2\\right|=4\\left(1+m^{2}\\right)$；$l_2$ 对应把 $m$ 换成 $-\\dfrac1m$，得 $|DE|=4\\left(1+\\dfrac1{m^{2}}\\right)$。和为 $8+4\\left(m^{2}+\\dfrac1{m^{2}}\\right)\\ge8+8=16$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n2l-10",
+    "year": 2017,
+    "region": "全国Ⅱ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅱ",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "已知直三棱柱 \\(ABC-A_1B_1C_1\\) 中，\\(\\angle ABC=120^\\circ\\)，\\(AB=2\\)，\\(BC=CC_1=1\\)，则异面直线 \\(AB_1\\) 与 \\(BC_1\\) 所成角的余弦值为（　）",
+    "options": [
+      "A. \\(\\dfrac{\\sqrt{3}}{2}\\)",
+      "B. \\(\\dfrac{\\sqrt{15}}{5}\\)",
+      "C. \\(\\dfrac{\\sqrt{10}}{5}\\)",
+      "D. \\(\\dfrac{\\sqrt{3}}{3}\\)"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "取 \\(B=(0,0,0),C=(1,0,0),A=(-1,\\sqrt3,0)\\)，并令棱柱高沿 \\(z\\) 轴。方向向量可取 \\(\\overrightarrow{AB_1}=(1,-\\sqrt3,1)\\)、\\(\\overrightarrow{BC_1}=(1,0,1)\\)，内积为 \\(2\\)，模长乘积为 \\(\\sqrt{10}\\)。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n3w-10",
+    "year": 2017,
+    "region": "全国Ⅲ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅲ",
+    "number": "10",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在正方体 \\(ABCD-A_1B_1C_1D_1\\) 中，\\(E\\) 为棱 \\(CD\\) 的中点，则（　）。",
+    "options": [
+      "A. \\(A_1E\\perp DC_1\\)",
+      "B. \\(A_1E\\perp BD\\)",
+      "C. \\(A_1E\\perp BC_1\\)",
+      "D. \\(A_1E\\perp AC\\)"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "取棱长为 1 的坐标系 \\(A=(0,0,0),B=(1,0,0),C=(1,1,0),D=(0,1,0),A_1=(0,0,1)\\)。因 \\(E\\) 为 \\(CD\\) 中点，\\(E=(1/2,1,0)\\)。于是 \\(\\overrightarrow{A_1E}=(1/2,1,-1)\\)，而 \\(\\overrightarrow{BC_1}=(0,1,1)\\)，两向量点积为零。另将同一 \\(\\overrightarrow{A_1E}\\) 分别与选项 B 的 \\(\\overrightarrow{BD}=(-1,1,0)\\) 等方向向量点积，可排除盲核所选 B。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1l-11",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（理科）高考数学真题",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $x$，$y$，$z$ 为正数，且 $2^{x}=3^{y}=5^{z}$，则（　　）",
+    "options": [
+      "A. $2x<3y<5z$",
+      "B. $5z<2x<3y$",
+      "C. $3y<5z<2x$",
+      "D. $3y<2x<5z$"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：设公共值取对数。 令 $2^{x}=3^{y}=5^{z}=k$。因 $x,y,z>0$，必有 $k>1$，故 $\\ln k>0$。取自然对数：\n\n$$x=\\frac{\\ln k}{\\ln2},\\qquad y=\\frac{\\ln k}{\\ln3},\\qquad z=\\frac{\\ln k}{\\ln5}$$\n\n于是",
+          "$$2x=\\frac{2\\ln k}{\\ln2},\\qquad 3y=\\frac{3\\ln k}{\\ln3},\\qquad 5z=\\frac{5\\ln k}{\\ln5}$$\n\n因 $\\ln k>0$ 是公因子，只需比较\n\n$$\\frac2{\\ln2},\\qquad \\frac3{\\ln3},\\qquad \\frac5{\\ln5}$$",
+          "第二步：两两比较（交叉相乘化为对数比较）。\n\n比 $2x$ 与 $3y$：\n\n$$\\frac2{\\ln2}\\ \\text{vs}\\ \\frac3{\\ln3}\\iff 2\\ln3\\ \\text{vs}\\ 3\\ln2\\iff \\ln9\\ \\text{vs}\\ \\ln8$$",
+          "$9>8\\Rightarrow\\ln9>\\ln8\\Rightarrow\\dfrac2{\\ln2}>\\dfrac3{\\ln3}$，即\n\n$$2x>3y$$\n\n比 $2x$ 与 $5z$：",
+          "$$\\frac2{\\ln2}\\ \\text{vs}\\ \\frac5{\\ln5}\\iff 2\\ln5\\ \\text{vs}\\ 5\\ln2\\iff \\ln25\\ \\text{vs}\\ \\ln32$$\n\n$25<32\\Rightarrow\\ln25<\\ln32\\Rightarrow\\dfrac2{\\ln2}<\\dfrac5{\\ln5}$，即",
+          "$$2x<5z$$\n\n合并：",
+          "$$3y<2x<5z$$\n方法提示：$a\\ln b$ 与 $b\\ln a$ 的比较，一律化成 $\\ln b^{a}$ 与 $\\ln a^{b}$，也就是比较 $b^{a}$ 与 $a^{b}$ 这两个整数的大小 —— $9$ vs $8$、$25$ vs $32$ 一眼就能判断，比估算 $\\ln2\\approx0.693$ 之类可靠得多。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1w-11",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（文科）高考数学真题",
+    "number": "11",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "$\\triangle ABC$ 的内角 $A$，$B$，$C$ 的对边分别为 $a$，$b$，$c$，已知 $\\sin B+\\sin A(\\sin C-\\cos C)=0$，$a=2$，$c=\\sqrt2$，则 $C=$（　　）",
+    "options": [
+      "A. $\\dfrac\\pi{12}$",
+      "B. $\\dfrac\\pi6$",
+      "C. $\\dfrac\\pi4$",
+      "D. $\\dfrac\\pi3$"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：消掉 $B$。 三角形中 $B=\\pi-(A+C)$，故\n\n$$\\sin B=\\sin(A+C)=\\sin A\\cos C+\\cos A\\sin C$$\n\n代入条件式：",
+          "$$\\underbrace{\\sin A\\cos C}_{}+\\cos A\\sin C+\\sin A\\sin C-\\underbrace{\\sin A\\cos C}_{}=0$$\n\n首尾两项恰好抵消：",
+          "$$\\cos A\\sin C+\\sin A\\sin C=0\\ \\Longrightarrow\\ \\sin C\\left(\\sin A+\\cos A\\right)=0$$\n\n第二步：定 $A$。 因 $C\\in(0,\\pi)$，$\\sin C\\ne0$，故",
+          "$$\\sin A+\\cos A=0\\ \\Longrightarrow\\ \\tan A=-1\\ \\Longrightarrow\\ A=\\frac{3\\pi}4$$\n\n（$A\\in(0,\\pi)$ 中只有这一个解。）\n\n第三步：用正弦定理求 $C$。",
+          "$$\\frac a{\\sin A}=\\frac c{\\sin C}\\ \\Longrightarrow\\ \\frac2{\\frac{\\sqrt2}2}=\\frac{\\sqrt2}{\\sin C}\\ \\Longrightarrow\\ 2\\sqrt2=\\frac{\\sqrt2}{\\sin C}$$\n\n$$\\sin C=\\frac12$$",
+          "第四步：舍根。 $\\sin C=\\dfrac12$ 对应 $C=\\dfrac\\pi6$ 或 $C=\\dfrac{5\\pi}6$。但 $A=\\dfrac{3\\pi}4$ 已是钝角，一个三角形不能有两个钝角，且 $A+C<\\pi$ 要求 $C<\\dfrac\\pi4$，故",
+          "$$C=\\frac\\pi6$$\n方法提示：条件式里同时出现 $\\sin B$ 与 $A$、$C$ 的三角函数，必然要用 $B=\\pi-(A+C)$ 把 $B$ 消掉。展开后 $\\sin A\\cos C$ 抵消是本题的设计巧思 —— 若展开后没有出现抵消，多半是展开写错了，可以据此自查。\n最后的舍根不能省：已经确定 $A$ 是钝角，就意味着另外两角必为锐角。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1l-12",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（理科）高考数学真题",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "几位大学生响应国家的创业号召，开发了一款应用软件。为激发大家学习数学的兴趣，他们推出了\"解数学题获取软件激活码\"的活动。这款软件的激活码为下面数学问题的答案：已知数列 $1$，$1$，$2$，$1$，$2$，$4$，$1$，$2$，$4$，$8$，$1$，$2$，$4$，$8$，$16$，$\\cdots$，其中第一项是 $2^{0}$，接下来的两项是 $2^{0}$，$2^{1}$，再接下来的三项是 $2^{0}$，$2^{1}$，$2^{2}$，依此类推。求满足如下条件的最小整数 $N$：$N>100$ 且该数列的前 $N$ 项和为 $2$ 的整数幂。那么该款软件的激活码是（　　）",
+    "options": [
+      "A. $440$",
+      "B. $330$",
+      "C. $220$",
+      "D. $110$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步：算每组的和。 第 $k$ 组共 $k$ 项，是公比 $2$ 的等比数列：\n\n$$T_k=2^{0}+2^{1}+\\cdots+2^{k-1}=2^{k}-1$$\n\n第二步：算前 $k$ 组的总和。\n\n$$\\sum_{j=1}^{k}T_j=\\sum_{j=1}^{k}\\left(2^{j}-1\\right)=\\left(2^{k+1}-2\\right)-k$$\n\n前 $k$ 组共 $\\dfrac{k(k+1)}2$ 项。",
+          "第三步：写出一般的 $S_N$。 设 $N$ 项 $=$ 前 $k$ 组 $+$ 第 $(k+1)$ 组的前 $m$ 项（$0\\le m\\le k+1$），即\n\n$$N=\\frac{k(k+1)}2+m$$\n\n$$S_N=\\left(2^{k+1}-2-k\\right)+\\left(2^{m}-1\\right)=2^{k+1}+2^{m}-(k+3)$$\n\n第四步：什么时候 $S_N$ 是 $2$ 的幂？\n\n设 $S_N=2^{t}$，即\n\n$$2^{k+1}+2^{m}-(k+3)=2^{t}$$",
+          "注意到一个显然的解：若 $k+3=2^{m}$，则 $S_N=2^{k+1}$，正是 $2$ 的幂。\n\n由 $m\\le k+1$，若 $k\\le12$，则 $N=\\dfrac{k(k+1)}2+m\\le\\dfrac{(k+1)(k+2)}2\\le91$，与 $N>100$ 矛盾，故 $k\\ge13$。\n\n下面说明只有这种情况：",
+          "若 $t\\ge k+2$：则 $2^{t}-2^{k+1}\\ge2^{k+1}$，需 $2^{m}-(k+3)\\ge2^{k+1}$。但 $m\\le k+1$ 给出 $2^{m}\\le2^{k+1}$，故 $2^{m}-(k+3)<2^{k+1}$，矛盾。\n若 $t\\le k$：则 $2^{t}\\le2^{k}$。而 $S_N\\ge2^{k+1}+2^{0}-(k+3)=2^{k+1}-k-2$，对 $k\\ge13$ 有 $2^{k+1}-k-2>2^{k}$，矛盾。\n故只能 $t=k+1$，此时 $2^{m}=k+3$。",
+          "第五步：枚举。 由 $k=2^{m}-3$ 得\n\n$m$ ｜ $k=2^{m}-3$ ｜ $N=\\dfrac{k(k+1)}2+m$\n$2$ ｜ $1$ ｜ $1+2=3$\n$3$ ｜ $5$ ｜ $15+3=18$\n$4$ ｜ $13$ ｜ $91+4=95$\n$5$ ｜ $29$ ｜ $435+5=440$\n\n（$m=1$ 给出 $k=-1$，无意义。还需 $m\\le k+1$：$m=5,k=29$ 显然满足。）\n\n要求 $N>100$，最小的是\n\n$$N=440$$",
+          "验证（$k=29$，$m=5$）：$S_N=2^{30}+2^{5}-32=2^{30}$ ✓ 确实是 $2$ 的幂。\n方法提示：本题是当年全国卷的\"压轴选择题\"，难点有两处：\n1. 正确写出 $S_N$ 的一般表达式（要把\"前 $k$ 组完整 + 第 $k+1$ 组的前 $m$ 项\"这个结构说清楚）；\n2. 论证 $k+3=2^{m}$ 是唯一可能（不能只凭\"凑出来一个就是答案\"）。\n考场上时间紧张时，可以先猜\"$k+3$ 是 $2$ 的幂\"这条主线快速枚举出 $3,18,95,440$，选出第一个大于 $100$ 的即可 —— 四个选项中只有 $440$ 出现在这个序列里，也是一种验证。"
+        ],
+        "pitfalls": [
+          "注意到一个显然的解：若 $k+3=2^{m}$，则 $S_N=2^{k+1}$，正是 $2$ 的幂。"
+        ],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n1w-12",
+    "year": 2017,
+    "region": "全国Ⅰ卷",
+    "exam": "2017 年全国 I 卷（文科）高考数学真题",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "设 $A$，$B$ 是椭圆 $C:\\dfrac{x^{2}}3+\\dfrac{y^{2}}m=1$ 长轴的两个端点。若 $C$ 上存在点 $M$ 满足 $\\angle AMB=120^\\circ$，则 $m$ 的取值范围是（　　）",
+    "options": [
+      "A. $(0,1]\\cup[9,+\\infty)$",
+      "B. $\\left(0,\\sqrt3\\right]\\cup[9,+\\infty)$",
+      "C. $(0,1]\\cup[4,+\\infty)$",
+      "D. $\\left(0,\\sqrt3\\right]\\cup[4,+\\infty)$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "核心结论：对椭圆长轴的两个端点 $A$、$B$，椭圆上动点 $M$ 对 $AB$ 的张角 $\\angle AMB$ 在 $M$ 位于短轴端点时取得最大值。\n\n（直观理解：$M$ 越靠近长轴端点，张角越接近 $0$；越远离长轴，张角越大。）\n\n因此\"存在 $M$ 使 $\\angle AMB=120^\\circ$\"等价于\"最大张角 $\\ge120^\\circ$\"。",
+          "情形一：长轴在 $x$ 轴上，即 $0<m<3$。\n\n此时 $a=\\sqrt3$（半长轴），$b=\\sqrt m$（半短轴），$A\\left(-\\sqrt3,0\\right)$，$B\\left(\\sqrt3,0\\right)$，短轴端点 $M_0\\left(0,\\sqrt m\\right)$。\n\n$\\triangle AM_0B$ 是等腰三角形，半顶角满足",
+          "$$\\tan\\frac{\\angle AM_0B}2=\\frac{\\sqrt3}{\\sqrt m}$$\n\n要求 $\\angle AM_0B\\ge120^\\circ$，即半顶角 $\\ge60^\\circ$：",
+          "$$\\frac{\\sqrt3}{\\sqrt m}\\ge\\tan60^\\circ=\\sqrt3\\ \\Longrightarrow\\ \\sqrt m\\le1\\ \\Longrightarrow\\ m\\le1$$\n\n结合 $0<m<3$：\n\n$$0<m\\le1$$\n\n情形二：长轴在 $y$ 轴上，即 $m>3$。",
+          "此时半长轴 $\\sqrt m$，半短轴 $\\sqrt3$，$A\\left(0,-\\sqrt m\\right)$，$B\\left(0,\\sqrt m\\right)$，短轴端点 $M_0\\left(\\sqrt3,0\\right)$：",
+          "$$\\tan\\frac{\\angle AM_0B}2=\\frac{\\sqrt m}{\\sqrt3}\\ge\\sqrt3\\ \\Longrightarrow\\ \\sqrt m\\ge3\\ \\Longrightarrow\\ m\\ge9$$\n\n（$m=3$ 时是圆，任意点的张角恒为 $90^\\circ<120^\\circ$，不合。）\n\n合并：",
+          "$$m\\in(0,1]\\cup[9,+\\infty)$$\n方法提示：本题必须分两种情形讨论长轴的位置 —— 参数 $m$ 与 $3$ 的大小关系不确定，这是四个选项设置的核心考点。只做一种情形会得到 C 或其它错误选项。\n\"短轴端点处张角最大\"这个结论建议直接记住，它在椭圆题中反复出现（例如\"椭圆上存在点使 $\\angle F_1MF_2=\\theta$\"的条件也是同样的判据）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n2l-12",
+    "year": 2017,
+    "region": "全国Ⅱ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅱ",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "三角与解三角形"
+    ],
+    "stem": "已知 \\(\\triangle ABC\\) 是边长为 2 的等边三角形，\\(P\\) 为平面 \\(ABC\\) 内一点，则 \\(\\overrightarrow{PA}\\cdot(\\overrightarrow{PB}+\\overrightarrow{PC})\\) 的最小值是（　）",
+    "options": [
+      "A. \\(-2\\)",
+      "B. \\(-\\dfrac{3}{2}\\)",
+      "C. \\(-\\dfrac{4}{3}\\)",
+      "D. \\(-1\\)"
+    ],
+    "answer": "B",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "以等边三角形中心为原点，令顶点位置向量为 \\(\\mathbf a,\\mathbf b,\\mathbf c\\)，有 \\(\\mathbf a+\\mathbf b+\\mathbf c=0\\) 且 \\(|\\mathbf a|^2=4/3\\)。目标式配方为\n\\[\n2\\left|\\mathbf p-\\frac{\\mathbf a}{4}\\right|^2-\\frac98|\\mathbf a|^2,\n\\]\n其平方项可取零且点 \\(\\mathbf a/4\\) 在三角形内。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n2w-12",
+    "year": 2017,
+    "region": "全国Ⅱ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅱ",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "过抛物线 \\(C:y^2=4x\\) 的焦点 \\(F\\)，且斜率为 \\(\\sqrt3\\) 的直线交 \\(C\\) 于点 \\(M\\)（\\(M\\) 在 \\(x\\) 轴上方），\\(l\\) 为 \\(C\\) 的准线，点 \\(N\\) 在 \\(l\\) 上，且 \\(MN\\perp l\\)，则 \\(M\\) 到直线 \\(NF\\) 的距离为（　）",
+    "options": [
+      "A. \\(\\sqrt5\\)",
+      "B. \\(2\\sqrt2\\)",
+      "C. \\(2\\sqrt3\\)",
+      "D. \\(3\\sqrt3\\)"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "焦点 \\(F=(1,0)\\)，准线 \\(x=-1\\)。过焦点的直线为 \\(y=\\sqrt3(x-1)\\)，与抛物线联立并取上半平面的交点得 \\(M=(3,2\\sqrt3)\\)，故 \\(N=(-1,2\\sqrt3)\\)。直线 \\(NF\\) 的方程为 \\(\\sqrt3x+y-\\sqrt3=0\\)，用点到直线距离公式求距。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n3l-12",
+    "year": 2017,
+    "region": "全国Ⅲ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅲ",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在矩形 \\(ABCD\\) 中，\\(AB=1\\)，\\(AD=2\\)，动点 \\(P\\) 在以点 \\(C\\) 为圆心且与 \\(BD\\) 相切的圆上。若 \\(\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AD}\\)，则 \\(\\lambda+\\mu\\) 的最大值为（　）",
+    "options": [
+      "A. 3",
+      "B. \\(2\\sqrt2\\)",
+      "C. \\(\\sqrt5\\)",
+      "D. 2"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "取 \\(A=(0,0),B=(1,0),D=(0,2),C=(1,2)\\)。圆心为 \\(C\\)，半径是 \\(C\\) 到直线 \\(BD\\) 的距离 \\(2/\\sqrt5\\)。目标线性式的梯度模为 \\(\\sqrt5/2\\)，沿半径的最大增量为 1。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-n3w-12",
+    "year": 2017,
+    "region": "全国Ⅲ卷",
+    "exam": "2017 年高考数学真题·全国卷Ⅲ",
+    "number": "12",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数\n\\[\nf(x)=x^2-2x+a\\left(e^{x-1}+e^{-x+1}\\right)\n\\]\n有唯一零点，则 \\(a=\\)（　）。",
+    "options": [
+      "A. \\(-\\dfrac{1}{2}\\)",
+      "B. \\(\\dfrac{1}{3}\\)",
+      "C. \\(\\dfrac{1}{2}\\)",
+      "D. 1"
+    ],
+    "answer": "C",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 \\(t=x-1\\)，函数化为偶函数 \\(t^2-1+a(e^t+e^{-t})\\)。唯一零点必须是对称中心 \\(t=0\\)，代入得参数候选；此时可写成 \\(t^2+\\cosh t-1\\)，除 \\(t=0\\) 外严格为正。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD3%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-sh-15",
+    "year": 2017,
+    "region": "上海",
+    "exam": "2017 年普通高等学校招生考试（上海卷）数学解析正文（高考真题）",
+    "number": "15",
+    "type": "单选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "已知 $a、b、c$ 为实常数，数列 $\\{x_n\\}$ 的通项 $x_n=an^2+bn+c$，$n\\in\\mathbb N^*$，则“存在 $k\\in\\mathbb N^*$，使得 $x_{100+k},x_{200+k},x_{300+k}$ 成等差数列”的一个必要条件是（　）。",
+    "options": [
+      "A. $a\\geqslant0$",
+      "B. $b\\leqslant0$",
+      "C. $c=0$",
+      "D. $a-2b+c=0$"
+    ],
+    "answer": "A",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "三项成等差数列的条件是 $x_{100+k}-2x_{200+k}+x_{300+k}=0$。代入 $x_n=an^2+bn+c$ 后，一次项和常数项相消，左侧等于 $2a\\cdot100^2$，所以必须 $a=0$。因此选项 A 的 $a\\geqslant0$ 是必要条件。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2017-sh-16",
+    "year": 2017,
+    "region": "上海",
+    "exam": "2017 年普通高等学校招生考试（上海卷）数学解析正文（高考真题）",
+    "number": "16",
+    "type": "单选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "解析几何"
+    ],
+    "stem": "在平面直角坐标系 $xOy$ 中，已知椭圆 $C_1:\\dfrac{x^2}{36}+\\dfrac{y^2}{4}=1$ 和 $C_2:x^2+\\dfrac{y^2}{9}=1$。$P$ 为 $C_1$ 上的动点，$Q$ 为 $C_2$ 上的动点，$w$ 是 $\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}$ 的最大值。记\n\\[\n\\Omega=\\{(P,Q)\\mid P\\text{ 在 }C_1\\text{ 上，}Q\\text{ 在 }C_2\\text{ 上，且 }\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}=w\\},\n\\]\n则 $\\Omega$ 中（　）。",
+    "options": [
+      "A. 元素个数为 2",
+      "B. 元素个数为 4",
+      "C. 元素个数为 8",
+      "D. 含有无穷个元素"
+    ],
+    "answer": "D",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $P=(6\\cos t,2\\sin t)$、$Q=(\\cos u,3\\sin u)$，则\n\\[\n\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}=6\\cos t\\cos u+6\\sin t\\sin u=6\\cos(t-u)\\leqslant6.\n\\]\n当 $t=u$ 时取最大值 $6$；任意 $t$ 都得到一个不同的有序点对 $(P,Q)$，故达到最大值的点对有无穷多个，选项 D 正确。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2017/2017_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2017 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

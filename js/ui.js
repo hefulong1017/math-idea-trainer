@@ -167,6 +167,7 @@ export function fmtMath(text) {
 export function plainPreview(text, max = 90) {
   let t = String(text ?? '')
     .replace(/\$\$?/g, '')
+    .replace(/\\[()[\]]/g, ' ')
     .replace(/\\[a-zA-Z]+/g, ' ')
     .replace(/[{}]/g, '')
     .replace(/\s+/g, ' ')

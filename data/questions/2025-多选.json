@@ -1,0 +1,279 @@
+[
+  {
+    "id": "gk-2025-n2-09",
+    "year": 2025,
+    "region": "新高考Ⅱ卷",
+    "exam": "2025 年全国 2 卷高考数学真题",
+    "number": "9",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "记 $S_n$ 为等比数列 $\\{a_n\\}$ 的前 $n$ 项和，$q$ 为 $\\{a_n\\}$ 的公比，$q>0$．若 $S_3=7$，$a_3=1$，则（　　）",
+    "options": [
+      "A. $q=\\dfrac12$",
+      "B. $a_5=\\dfrac19$",
+      "C. $S_5=8$",
+      "D. $a_n+S_n=8$"
+    ],
+    "answer": "AD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，先把 $q$ 解出来（后面四项全靠它）。\n\n由 $a_3=a_1q^2=1$ 得 $a_1=\\dfrac1{q^2}$。代入 $S_3=a_1\\left(1+q+q^2\\right)=7$：\n$$\\frac{1+q+q^2}{q^2}=7\\ \\Longrightarrow\\ 1+q+q^2=7q^2\\ \\Longrightarrow\\ 6q^2-q-1=0$$",
+          "$$(3q+1)(2q-1)=0\\ \\Longrightarrow\\ q=-\\frac13\\ \\text{或}\\ q=\\frac12$$\n\n由 $q>0$ 得\n$$q=\\frac12,\\qquad a_1=\\frac1{q^2}=4$$",
+          "于是通项与前 $n$ 项和为\n$$a_n=4\\left(\\frac12\\right)^{n-1}=2^{\\,3-n},\\qquad S_n=\\frac{4\\left[1-\\left(\\frac12\\right)^n\\right]}{1-\\frac12}=8\\left(1-2^{-n}\\right)=8-2^{\\,3-n}$$",
+          "（顺手核对：$S_3=8-2^0=7$ ✓，$a_3=2^0=1$ ✓。）\n\nA 项：$q=\\dfrac12$，正是上面解出的值。✓ A 正确。\n\nB 项：$a_5=2^{\\,3-5}=2^{-2}=\\dfrac14\\ne\\dfrac19$。✗ B 错误。\n\n（$\\dfrac19$ 是「误取 $q=-\\dfrac13$ 分支」时会碰到的数字，属于典型干扰项。）",
+          "C 项：$S_5=8-2^{\\,3-5}=8-\\dfrac14=\\dfrac{31}{4}=7.75\\ne8$。✗ C 错误。\n\n（$8$ 是 $n\\to\\infty$ 时的无穷和 $\\dfrac{a_1}{1-q}=\\dfrac4{1/2}=8$，任何有限项和都达不到 $8$。）",
+          "D 项：把通项与和式相加：\n$$a_n+S_n=2^{\\,3-n}+\\left(8-2^{\\,3-n}\\right)=8$$",
+          "对一切 $n$ 恒成立。✓ D 正确。\n结构洞察：本题的漂亮之处在于 $S_n=8-a_n$——等比数列前 $n$ 项和「距离极限值的差」恰是当前项。C、D 两项互为镜像：$S_n$ 永远差一个 $a_n$ 才到 $8$，所以 C 错而 D 对。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-xg1-09",
+    "year": 2025,
+    "region": "新课标Ⅰ卷",
+    "exam": "2025 年全国 1 卷高考数学真题",
+    "number": "9",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "在正三棱柱 $ABC\\text{-}A_1B_1C_1$ 中，$D$ 为 $BC$ 的中点，则（　　）",
+    "options": [
+      "A. $AD\\perp A_1C$",
+      "B. $B_1C_1\\perp$ 平面 $AA_1D$",
+      "C. $AD\\parallel A_1B_1$",
+      "D. $CC_1\\parallel$ 平面 $AA_1D$"
+    ],
+    "answer": "BD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "建系：正三棱柱的底面是正三角形，侧棱垂直底面。设底面边长为 $2$，侧棱长为 $h$。",
+          "取 $D$（$BC$ 中点）为原点，$BC$ 所在直线为 $x$ 轴，$DA$ 方向为 $y$ 轴，竖直方向为 $z$ 轴：\n$$B(-1,0,0),\\quad C(1,0,0),\\quad A\\left(0,\\sqrt3,0\\right),\\quad D(0,0,0)$$\n$$B_1(-1,0,h),\\quad C_1(1,0,h),\\quad A_1\\left(0,\\sqrt3,h\\right)$$",
+          "（正三角形边长 $2$，则高 $=\\sqrt3$，故 $A$ 的纵坐标为 $\\sqrt3$。）\n\n注意一个关键事实：$A$、$A_1$、$D$ 三点的横坐标全为 $0$，因此\n$$\\text{平面 }AA_1D\\ \\text{就是平面 }x=0,\\qquad\\text{其法向量}\\ \\vec n=(1,0,0)$$",
+          "A 项：$\\overrightarrow{AD}=D-A=\\left(0,-\\sqrt3,0\\right)$，$\\overrightarrow{A_1C}=C-A_1=\\left(1,-\\sqrt3,-h\\right)$。\n$$\\overrightarrow{AD}\\cdot\\overrightarrow{A_1C}=0\\times1+\\left(-\\sqrt3\\right)\\left(-\\sqrt3\\right)+0\\times(-h)=3\\ne0$$\n不垂直。✗ A 错误。",
+          "B 项：$\\overrightarrow{B_1C_1}=C_1-B_1=(2,0,0)=2\\vec n$。\n\n方向向量与平面法向量平行，故 $B_1C_1\\perp$ 平面 $AA_1D$。✓ B 正确。\n\n（几何直观：正三角形中，中线 $AD\\perp BC$，又侧棱垂直底面，故 $BC\\perp$ 平面 $AA_1D$；而 $B_1C_1\\parallel BC$。）",
+          "C 项：$\\overrightarrow{AD}=\\left(0,-\\sqrt3,0\\right)$，$\\overrightarrow{A_1B_1}=B_1-A_1=\\left(-1,-\\sqrt3,0\\right)$。\n\n第一个分量 $0$ 与 $-1$ 不成比例，故不平行。✗ C 错误。",
+          "D 项：$\\overrightarrow{CC_1}=(0,0,h)$，与法向量 $\\vec n=(1,0,0)$ 的点积为 $0$，故 $CC_1$ 平行于平面或含于平面。\n\n又 $C(1,0,0)$ 的横坐标为 $1\\ne0$，即 $C\\notin$ 平面 $AA_1D$。\n\n故 $CC_1\\parallel$ 平面 $AA_1D$。✓ D 正确。\n书写提醒：判断线面平行时，「方向向量⊥法向量」只能得出平行或在平面内，必须再补一句「直线上某点不在平面内」才完整。"
+        ],
+        "pitfalls": [
+          "注意一个关键事实：$A$、$A_1$、$D$ 三点的横坐标全为 $0$，因此 $$\\text{平面 }AA_1D\\ \\text{就是平面 }x=0,\\qquad\\text{其法向量}\\ \\vec n=(1,0,0)$$"
+        ],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-n2-10",
+    "year": 2025,
+    "region": "新高考Ⅱ卷",
+    "exam": "2025 年全国 2 卷高考数学真题",
+    "number": "10",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，且当 $x>0$ 时，$f(x)=\\left(x^2-3\\right)\\mathrm{e}^{x}+2$，则（　　）",
+    "options": [
+      "A. $f(0)=0$",
+      "B. 当 $x<0$ 时，$f(x)=-\\left(x^2-3\\right)\\mathrm{e}^{-x}-2$",
+      "C. $f(x)\\ge 2$ 当且仅当 $x\\ge\\sqrt3$",
+      "D. $x=-1$ 是 $f(x)$ 的极大值点"
+    ],
+    "answer": "ABD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "A 项：奇函数定义在 $\\mathbf R$ 上，$0$ 在定义域内，取 $x=0$：\n$$f(-0)=-f(0)\\ \\Longrightarrow\\ f(0)=-f(0)\\ \\Longrightarrow\\ f(0)=0$$\n\n✓ A 正确。（注意「定义在 $\\mathbf R$ 上」这个条件不可少——若 $0$ 不在定义域内则无此结论。）",
+          "B 项：设 $x<0$，则 $-x>0$，可用已知解析式：\n$$f(-x)=\\left[(-x)^2-3\\right]\\mathrm{e}^{-x}+2=\\left(x^2-3\\right)\\mathrm{e}^{-x}+2$$\n\n由奇性 $f(x)=-f(-x)$：\n$$f(x)=-\\left(x^2-3\\right)\\mathrm{e}^{-x}-2$$\n\n与选项逐字相同。✓ B 正确。",
+          "C 项：先看 $x>0$ 的一半，此时\n$$f(x)\\ge2\\iff\\left(x^2-3\\right)\\mathrm{e}^{x}\\ge0\\iff x^2\\ge3\\iff x\\ge\\sqrt3$$\n\n这一半是对的，但「当且仅当」要求负半轴上不能有解。检验一个具体点 $x=-1$：\n$$f(-1)=-f(1)=-\\left[\\left(1-3\\right)\\mathrm{e}+2\\right]=2\\mathrm{e}-2\\approx3.44\\ \\ge2$$\n\n而 $-1<\\sqrt3$，构成反例。✗ C 错误。",
+          "（更完整地：令 $t=-x>0$，$f(x)\\ge2\\iff\\left(3-t^2\\right)\\mathrm{e}^{t}\\ge4$。左端在 $t=0$ 处为 $3$、在 $t=1$ 处为 $2\\mathrm{e}\\approx5.44$、在 $t=\\sqrt3$ 处为 $0$，故负半轴上的解集是一段区间，数值上约为 $x\\in[-1.429,\\,-0.323]$。）",
+          "D 项：先求 $x>0$ 时的导数：\n$$f'(x)=2x\\mathrm{e}^{x}+\\left(x^2-3\\right)\\mathrm{e}^{x}=\\left(x^2+2x-3\\right)\\mathrm{e}^{x}=(x+3)(x-1)\\mathrm{e}^{x}$$\n\n在 $(0,+\\infty)$ 上 $(x+3)\\mathrm{e}^x>0$，故 $f'$ 的符号由 $(x-1)$ 决定：$f$ 在 $(0,1)$ 递减、在 $(1,+\\infty)$ 递增，$x=1$ 是极小值点。",
+          "奇函数的导数是偶函数：由 $f(-x)=-f(x)$ 两边求导得 $-f'(-x)=-f'(x)$，即\n$$f'(-x)=f'(x)$$\n\n于是 $f'(-1)=f'(1)=0$，且\n$x\\in(-\\infty,-1)$ 时 $-x>1$，$f'(x)=f'(-x)>0$，$f$ 递增；\n$x\\in(-1,0)$ 时 $0<-x<1$，$f'(x)=f'(-x)<0$，$f$ 递减。",
+          "左增右减，故 $x=-1$ 是极大值点。✓ D 正确。\n命题设计：A、B 考奇函数的两个基本推论，D 考「奇函数把极小值点镜像成极大值点」，都是常规；真正的分水岭是 C——它在正半轴上完全正确，只要不去检查负半轴就会误判为真。凡看到「当且仅当」，必须两个方向都验，尤其是奇偶函数题里被忽略的另一半定义域。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-xg1-10",
+    "year": 2025,
+    "region": "新课标Ⅰ卷",
+    "exam": "2025 年全国 1 卷高考数学真题",
+    "number": "10",
+    "type": "多选",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知抛物线 $C:y^2=6x$ 的焦点为 $F$，过 $F$ 的一条直线交 $C$ 于 $A$，$B$ 两点，过 $A$ 作直线 $l:x=-\\dfrac32$ 的垂线，垂足为 $D$，过 $F$ 且与直线 $AB$ 垂直的直线交 $l$ 于点 $E$，则（　　）",
+    "options": [
+      "A. $|AD|=|AF|$",
+      "B. $|AE|=|AB|$",
+      "C. $|AB|\\ge 6$",
+      "D. $|AE|\\cdot|BE|\\ge 18$"
+    ],
+    "answer": "ACD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "首要认知（做对本题的前提）\n\n由 $y^2=6x=2px$ 得 $2p=6$，$p=3$。于是\n$$\\text{焦点 }F\\left(\\frac32,0\\right),\\qquad\\text{准线 }x=-\\frac32$$\n\n题中给出的直线 $l:x=-\\dfrac32$ 恰恰就是准线——这是命题人埋的关键信息。\n\nA 项\n\n由抛物线的定义：曲线上任一点到焦点的距离等于它到准线的距离。$D$ 是 $A$ 在准线上的垂足，故\n$$|AD|=|AF|$$\n✓ A 正确。\n\nC 项\n\n过焦点的弦中最短的是通径（垂直于对称轴的焦点弦），长度为 $2p=6$。故任意焦点弦满足\n$$|AB|\\ge6$$\n✓ C 正确。",
+          "（可用焦点弦公式验证：$|AB|=x_A+x_B+p\\ge2\\sqrt{x_Ax_B}+p$，而焦点弦有 $x_Ax_B=\\dfrac{p^2}{4}=\\dfrac94$，故 $|AB|\\ge3+3=6$。）\n\nB 项\n\n取特例即可否定。令 $AB$ 为通径（垂直 $x$ 轴）：\n\n此时 $x_A=x_B=\\dfrac32$，$y^2=6\\times\\dfrac32=9$，故 $A\\left(\\dfrac32,3\\right)$，$B\\left(\\dfrac32,-3\\right)$，$|AB|=6$。",
+          "过 $F$ 且垂直 $AB$ 的直线就是 $x$ 轴，与 $l$ 交于 $E\\left(-\\dfrac32,0\\right)$。\n$$|AE|=\\sqrt{\\left(\\frac32+\\frac32\\right)^2+(3-0)^2}=\\sqrt{9+9}=3\\sqrt2\\approx4.24$$\n\n$3\\sqrt2\\ne6$，故 $|AE|\\ne|AB|$。✗ B 错误。\n\nD 项\n\n设 $A\\left(\\dfrac{y_1^2}{6},y_1\\right)$，$B\\left(\\dfrac{y_2^2}{6},y_2\\right)$。焦点弦的经典性质：\n$$y_1y_2=-p^2=-9$$\n\n先求 $E$ 的坐标。 直线 $AB$ 的斜率\n$$k=\\frac{y_1-y_2}{\\frac{y_1^2-y_2^2}{6}}=\\frac{6}{y_1+y_2}$$",
+          "过 $F\\left(\\dfrac32,0\\right)$ 且垂直 $AB$ 的直线为 $y=-\\dfrac1k\\left(x-\\dfrac32\\right)$，令 $x=-\\dfrac32$：\n$$y_E=-\\frac1k\\times(-3)=\\frac3k=\\frac{y_1+y_2}{2}$$\n\n即\n$$E\\left(-\\frac32,\\ \\frac{y_1+y_2}{2}\\right)$$\n\n几何含义：$E$ 恰是 $A$、$B$ 在准线上两个垂足的中点。",
+          "再计算 $|AE|$。 令 $u=y_1^2>0$：\n$$|AE|^2=\\left(\\frac{y_1^2}{6}+\\frac32\\right)^2+\\left(y_1-\\frac{y_1+y_2}{2}\\right)^2=\\left(\\frac{u+9}{6}\\right)^2+\\left(\\frac{y_1-y_2}{2}\\right)^2$$\n\n由 $y_2=-\\dfrac9{y_1}$ 得 $y_1-y_2=y_1+\\dfrac9{y_1}$，故\n$$\\left(\\frac{y_1-y_2}{2}\\right)^2=\\frac{u+18+\\frac{81}{u}}{4}=\\frac{(u+9)^2}{4u}$$",
+          "于是\n$$|AE|^2=\\frac{(u+9)^2}{36}+\\frac{(u+9)^2}{4u}=(u+9)^2\\cdot\\frac{u+9}{36u}=\\frac{(u+9)^3}{36u}$$\n\n同理，令 $v=y_2^2=\\dfrac{81}{u}$，代入化简得\n$$|BE|^2=\\frac{(v+9)^3}{36v}=\\frac{(u+9)^3}{4u^2}$$\n\n相乘并开方：\n$$|AE|\\cdot|BE|=\\sqrt{\\frac{(u+9)^3}{36u}\\cdot\\frac{(u+9)^3}{4u^2}}=\\frac{(u+9)^3}{12\\,u^{3/2}}=\\frac1{12}\\left(\\frac{(u+9)^2}{u}\\right)^{3/2}$$",
+          "由基本不等式：\n$$\\frac{(u+9)^2}{u}=u+18+\\frac{81}{u}\\ \\ge\\ 18+2\\sqrt{81}=36\\qquad(u=9\\ \\text{时取等})$$\n\n所以\n$$|AE|\\cdot|BE|\\ \\ge\\ \\frac1{12}\\times36^{3/2}=\\frac{216}{12}=18$$\n✓ D 正确（$u=9$ 即通径情形取等，与前面 B 项的特例计算 $3\\sqrt2\\times3\\sqrt2=18$ 吻合）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-n2-11",
+    "year": 2025,
+    "region": "新高考Ⅱ卷",
+    "exam": "2025 年全国 2 卷高考数学真题",
+    "number": "11",
+    "type": "多选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "双曲线 $C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,\\ b>0)$ 的左、右焦点分别为 $F_1$，$F_2$，左、右顶点分别为 $A_1$，$A_2$，以 $F_1F_2$ 为直径的圆与 $C$ 的一条渐近线交于 $M$，$N$ 两点，且 $\\angle NA_1M=\\dfrac{5\\pi}{6}$，则（　　）",
+    "options": [
+      "A. $\\angle A_1MA_2=\\dfrac{\\pi}{6}$",
+      "B. $|MA_1|=2|MA_2|$",
+      "C. $C$ 的离心率为 $\\sqrt{13}$",
+      "D. 当 $a=\\sqrt2$ 时，四边形 $NA_1MA_2$ 的面积为 $8\\sqrt3$"
+    ],
+    "answer": "ACD",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步（全题的钥匙）：求出 $M$、$N$ 的坐标。\n\n以 $F_1F_2$ 为直径的圆是 $x^2+y^2=c^2$；取渐近线 $y=\\dfrac bax$，联立：\n$$x^2+\\frac{b^2}{a^2}x^2=c^2\\ \\Longrightarrow\\ \\frac{a^2+b^2}{a^2}x^2=c^2\\ \\Longrightarrow\\ \\frac{c^2}{a^2}x^2=c^2\\ \\Longrightarrow\\ x=\\pm a$$\n\n$$M(a,\\ b),\\qquad N(-a,\\ -b)$$\n\n这是双曲线的一条重要性质：以焦距为直径的圆与渐近线的交点，横坐标恰是 $\\pm a$、纵坐标恰是 $\\pm b$（即该点在过顶点的竖直线上）。",
+          "第二步，识别图形：$NA_1MA_2$ 是平行四边形。\n\n$M$ 与 $N$ 关于原点对称，$A_1(-a,0)$ 与 $A_2(a,0)$ 也关于原点对称，故对角线 $MN$ 与 $A_1A_2$ 互相平分，四边形 $NA_1MA_2$ 是平行四边形。\n\nA 项：平行四边形的邻角互补：\n$$\\angle A_1MA_2=\\pi-\\angle NA_1M=\\pi-\\frac{5\\pi}{6}=\\frac\\pi6$$\n\n✓ A 正确。\n\n第三步，把角度条件翻译成 $a$、$b$ 的关系。",
+          "$M(a,b)$ 与 $A_2(a,0)$ 横坐标相同，故 $MA_2\\perp A_1A_2$，$\\triangle MA_1A_2$ 是直角三角形（直角在 $A_2$），且 $\\angle A_1MA_2=\\dfrac\\pi6$。于是\n$$|MA_2|=b,\\qquad |A_1A_2|=2a,\\qquad \\tan\\frac\\pi6=\\frac{|A_1A_2|}{|MA_2|}=\\frac{2a}{b}$$\n\n$$\\frac{1}{\\sqrt3}=\\frac{2a}{b}\\ \\Longrightarrow\\ b=2\\sqrt3\\,a\\ \\Longrightarrow\\ b^2=12a^2$$",
+          "B 项：在该直角三角形中，$\\dfrac{|MA_1|}{|MA_2|}=\\dfrac1{\\cos\\frac\\pi6}=\\dfrac{2}{\\sqrt3}\\approx1.155\\ne2$。\n\n具体地 $|MA_1|=\\sqrt{(2a)^2+b^2}=\\sqrt{4a^2+12a^2}=4a$，而 $|MA_2|=b=2\\sqrt3a\\approx3.46a$。✗ B 错误。\n\nC 项：\n$$c^2=a^2+b^2=a^2+12a^2=13a^2\\ \\Longrightarrow\\ e=\\frac ca=\\sqrt{13}$$\n\n✓ C 正确。\n\nD 项：$a=\\sqrt2$ 时 $b=2\\sqrt3\\times\\sqrt2=2\\sqrt6$。",
+          "平行四边形 $NA_1MA_2$ 的面积 $=2\\times S_{\\triangle MA_1A_2}$，而 $\\triangle MA_1A_2$ 以 $A_1A_2$ 为底、以 $M$ 到 $x$ 轴的距离 $b$ 为高：\n$$S=2\\times\\frac12\\times|A_1A_2|\\times b=2a\\cdot b=2\\sqrt2\\times2\\sqrt6=4\\sqrt{12}=8\\sqrt3$$",
+          "✓ D 正确。\n通用结论（值得背）：此构型下平行四边形 $NA_1MA_2$ 的面积恒为 $2ab$。\n数值验算：取 $a=\\sqrt2$，则 $b=2\\sqrt6\\approx4.899$，$M\\left(\\sqrt2,\\,4.899\\right)$、$A_1\\left(-\\sqrt2,0\\right)$、$N\\left(-\\sqrt2,-4.899\\right)$。用向量算 $\\angle NA_1M$：$\\overrightarrow{A_1M}=(2\\sqrt2,\\,4.899)$，$\\overrightarrow{A_1N}=(0,\\,-4.899)$，夹角余弦 $=\\dfrac{-24}{5.657\\times4.899}=-0.866=\\cos150^\\circ$ ✓ 与题设 $\\dfrac{5\\pi}{6}$ 吻合；面积 $=2\\sqrt2\\times2\\sqrt6=8\\sqrt3\\approx13.86$ ✓。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD2_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2025-xg1-11",
+    "year": 2025,
+    "region": "新课标Ⅰ卷",
+    "exam": "2025 年全国 1 卷高考数学真题",
+    "number": "11",
+    "type": "多选",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "已知 $\\triangle ABC$ 的面积为 $\\dfrac14$，$\\cos 2A+\\cos 2B+2\\sin^2 C=2$，$\\cos A\\cos B\\sin C=\\dfrac14$，则（　　）",
+    "options": [
+      "A. $\\sin C=\\sin^2 A+\\sin^2 B$",
+      "B. $AB=\\sqrt2$",
+      "C. $\\sin A+\\sin B=\\dfrac{\\sqrt6}{2}$",
+      "D. $AC^2+BC^2=3$"
+    ],
+    "answer": "ABC",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步（题眼）：第一个条件其实在说「这是直角三角形」。\n\n用二倍角公式 $\\cos2\\alpha=1-2\\sin^2\\alpha$ 把条件降幂：\n$$\\left(1-2\\sin^2A\\right)+\\left(1-2\\sin^2B\\right)+2\\sin^2C=2$$\n$$2-2\\sin^2A-2\\sin^2B+2\\sin^2C=2$$\n$$\\sin^2C=\\sin^2A+\\sin^2B$$\n\n由正弦定理 $a=2R\\sin A$ 等（两边同乘 $4R^2$）：\n$$c^2=a^2+b^2$$",
+          "由勾股定理的逆定理，$\\triangle ABC$ 是以 $C$ 为直角的直角三角形：\n$$C=\\frac\\pi2,\\qquad \\sin C=1,\\qquad A+B=\\frac\\pi2$$\n\n第二步，化简第二个条件。\n\n$\\sin C=1$，故 $\\cos A\\cos B=\\dfrac14$。",
+          "由 $A+B=\\dfrac\\pi2$ 得 $B=\\dfrac\\pi2-A$，故 $\\cos B=\\sin A$：\n$$\\sin A\\cos A=\\frac14\\ \\Longrightarrow\\ \\frac12\\sin2A=\\frac14\\ \\Longrightarrow\\ \\sin2A=\\frac12$$\n\n第三步，用面积条件求边。\n\n$$S=\\frac12ab\\sin C=\\frac12ab=\\frac14\\ \\Longrightarrow\\ ab=\\frac12$$",
+          "又由直角三角形 $a=c\\sin A$，$b=c\\sin B=c\\cos A$：\n$$ab=c^2\\sin A\\cos A=c^2\\cdot\\frac14$$\n\n于是\n$$\\frac{c^2}{4}=\\frac12\\ \\Longrightarrow\\ c^2=2\\ \\Longrightarrow\\ c=\\sqrt2$$\n\n逐项判断\n\nA 项：$\\sin C=1$；而\n$$\\sin^2A+\\sin^2B=\\sin^2A+\\cos^2A=1$$\n两者相等 ✓ A 正确。（这正是第一步推导的直接结果。）",
+          "B 项：$AB$ 是角 $C$ 的对边，即 $c=\\sqrt2$ ✓ B 正确。\n\nC 项：\n$$(\\sin A+\\sin B)^2=\\sin^2A+2\\sin A\\sin B+\\sin^2B$$\n\n因 $\\sin B=\\cos A$：\n$$=\\underbrace{\\sin^2A+\\cos^2A}_{=1}+2\\sin A\\cos A=1+\\sin2A=1+\\frac12=\\frac32$$",
+          "故 $\\sin A+\\sin B=\\sqrt{\\dfrac32}=\\dfrac{\\sqrt6}{2}$（两角均为锐角，和为正）✓ C 正确。",
+          "D 项：$AC=b$，$BC=a$，而\n$$AC^2+BC^2=b^2+a^2=c^2=2\\ne3$$\n✗ D 错误。\n方法总结：形如 $\\cos2A+\\cos2B+\\cdots$ 的三角恒等条件，第一反应是降幂（$\\cos2\\alpha=1-2\\sin^2\\alpha$），降幂后往往出现 $\\sin^2$ 的齐次式，再用正弦定理换成边，就能识别出三角形的形状。本题「先定形状、再算边长」的顺序不能颠倒。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2025/2025_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2025 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

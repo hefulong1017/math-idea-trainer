@@ -1,0 +1,560 @@
+[
+  {
+    "id": "gk-2021-sh-11",
+    "year": 2021,
+    "region": "上海",
+    "exam": "2021 年上海高考数学",
+    "number": "11",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知抛物线 $C:y^2=2px\\ (p>0)$ 的焦点为 $F$，$A$、$B$ 两点位于第一象限且在 $C$ 上，若 $|AF|=2$，$|BF|=4$，$|AB|=3$，则直线 $AB$ 的斜率为______。",
+    "options": [],
+    "answer": "$\\dfrac{\\sqrt5}2$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设 $A(x_1,y_1)$、$B(x_2,y_2)$，均在 $y^2=2px$ 的第一象限分支上，故 $y$ 随 $x$ 增大而增大。由焦半径公式\n$$|AF|=x_1+\\frac p2=2,\\qquad|BF|=x_2+\\frac p2=4,$$\n得 $x_2-x_1=2$。又\n$$|AB|^2=(x_2-x_1)^2+(y_2-y_1)^2=9\\Longrightarrow(y_2-y_1)^2=5 .$$\n因 $x_2>x_1$ 且两点均在 $x$ 轴上方，$y_2>y_1$，故\n$$k=\\frac{y_2-y_1}{x_2-x_1}=\\frac{\\sqrt5}2 .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-sh-12",
+    "year": 2021,
+    "region": "上海",
+    "exam": "2021 年上海高考数学",
+    "number": "12",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "不等式"
+    ],
+    "stem": "已知 $a_i\\in\\mathbf N^*\\ (i=1,2,\\cdots,9)$，若对任意的 $k\\in\\mathbf N^*\\ (2\\leqslant k\\leqslant8)$，$a_k=a_{k-1}+1$ 或 $a_k=a_{k+1}-1$ 中有且仅有一个成立，且 $a_1=6$，$a_9=9$，则 $a_1+\\cdots+a_9$ 的最小值为______。",
+    "options": [],
+    "answer": "$31$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "记 $d_k=a_k-a_{k-1}\\ (k=2,\\cdots,9)$。条件“$a_k=a_{k-1}+1$ 或 $a_k=a_{k+1}-1$ 中有且仅有一个成立”即 $d_k=1$ 与 $d_{k+1}=1$ 中恰有一个成立，故 $d_2,\\cdots,d_9$ 中相邻两项恰有一个为 $1$，即 $1$ 与非 $1$ 交替出现。",
+          "又 $a_9-a_1=\\sum_{k=2}^9d_k=3$。",
+          "情形一：$d_2=d_4=d_6=d_8=1$，则 $d_3+d_5+d_7+d_9=-1$。由\n$$a_3=7+d_3\\geqslant1,\\quad a_5=8+d_3+d_5\\geqslant1,\\quad a_7=9+d_3+d_5+d_7\\geqslant1$$\n得 $d_3\\geqslant-6$，$d_5\\geqslant-7-d_3$，$d_7\\geqslant-8-d_3-d_5$。而\n$$\\sum_{i=1}^9a_i=9a_1+\\sum_{k=2}^9(10-k)d_k\n=74+7d_3+5d_5+3d_7+d_9 .$$\n用 $d_9=-1-d_3-d_5-d_7$ 消去：\n$$\\sum a_i=73+6d_3+4d_5+2d_7 .$$\n取最小的可行值 $d_3=-6$、$d_5=-1$、$d_7=-1$，得\n$$\\sum a_i=73-36-4-2=31 .$$\n此时数列为 $6,7,1,2,1,2,1,2,9$，满足全部条件。",
+          "情形二：$d_3=d_5=d_7=d_9=1$，则 $d_2+d_4+d_6+d_8=-1$，同理\n$$\\sum a_i=70+8d_2+6d_4+4d_6+2d_8=68+6d_2+4d_4+2d_6 .$$\n由正性约束取 $d_2=-5$、$d_4=-1$、$d_6=-1$，得 $\\sum a_i=32>31$。",
+          "故最小值为 $31$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-bj-14",
+    "year": 2021,
+    "region": "北京",
+    "exam": "2021 年北京高考数学",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "若点 $A(\\cos\\theta,\\sin\\theta)$ 关于 $y$ 轴的对称点为 $B\\left(\\cos\\left(\\theta+\\dfrac\\pi6\\right),\\sin\\left(\\theta+\\dfrac\\pi6\\right)\\right)$，则 $\\theta$ 的一个取值为______。",
+    "options": [],
+    "answer": "$\\dfrac{5\\pi}{12}$（一般地 $\\theta=\\dfrac{5\\pi}{12}+k\\pi$，$k\\in\\mathbf Z$）。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$A$ 关于 $y$ 轴的对称点为 $(-\\cos\\theta,\\sin\\theta)$，故\n$$\\cos\\left(\\theta+\\frac\\pi6\\right)=-\\cos\\theta,\\qquad\\sin\\left(\\theta+\\frac\\pi6\\right)=\\sin\\theta .$$\n第二式给出\n$$\\frac{\\sqrt3}2\\sin\\theta+\\frac12\\cos\\theta=\\sin\\theta\n\\Longrightarrow\\frac12\\cos\\theta=\\left(1-\\frac{\\sqrt3}2\\right)\\sin\\theta,$$\n故\n$$\\tan\\theta=\\frac{\\frac12}{1-\\frac{\\sqrt3}2}=\\frac1{2-\\sqrt3}=2+\\sqrt3=\\tan\\frac{5\\pi}{12} .$$\n取 $\\theta=\\dfrac{5\\pi}{12}$（通解 $\\theta=\\dfrac{5\\pi}{12}+k\\pi$）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-tj-14",
+    "year": 2021,
+    "region": "天津",
+    "exam": "2021 年天津高考数学",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "概率与统计"
+    ],
+    "stem": "甲、乙两人在每次猜谜活动中各猜一个谜语，若一方猜对且另一方猜错，则猜对的一方获胜，否则本次平局。已知每次活动中，甲、乙猜对的概率分别为 $\\dfrac56$ 和 $\\dfrac35$，且每次活动中甲、乙猜对与否互不影响，各次活动也互不影响，则一次活动中，甲获胜的概率为______；3 次活动中，甲至少获胜 2 次的概率为______。",
+    "options": [],
+    "answer": "$\\dfrac13$；$\\dfrac7{27}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "一次活动中甲获胜：甲猜对且乙猜错，\n$$P=\\frac56\\cdot\\left(1-\\frac35\\right)=\\frac56\\cdot\\frac25=\\frac13 .$$\n3 次活动中甲至少获胜 2 次：\n$$\\mathrm C_3^2\\left(\\frac13\\right)^2\\frac23+\\left(\\frac13\\right)^3\n=3\\cdot\\frac2{27}+\\frac1{27}=\\frac7{27} .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yil-14",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·理科",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "已知向量 $\\boldsymbol a=(1,3)$，$\\boldsymbol b=(3,4)$，$(\\boldsymbol a-\\lambda\\boldsymbol b)\\perp\\boldsymbol b$，则 $\\lambda=$ $\\underline{\\qquad\\qquad}$．",
+    "options": [],
+    "answer": "$\\dfrac35$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $(\\boldsymbol a-\\lambda\\boldsymbol b)\\cdot\\boldsymbol b=0$，\n$\\lambda=(\\boldsymbol a\\cdot\\boldsymbol b)/(\\boldsymbol b\\cdot\\boldsymbol b)$。\n计算 $\\boldsymbol a\\cdot\\boldsymbol b=1\\cdot3+3\\cdot4=15$、$\\boldsymbol b\\cdot\\boldsymbol b=3^2+4^2=25$，故 $\\lambda=3/5$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-bj-15",
+    "year": 2021,
+    "region": "北京",
+    "exam": "2021 年北京高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=|\\lg x|-kx-2$。给出下列四个结论： ① 当 $k=0$ 时，$f(x)$ 恰有 $2$ 个零点； ② 存在负数 $k$，使得 $f(x)$ 恰有 $1$ 个零点； ③ 存在负数 $k$，使得 $f(x)$ 恰有 $3$ 个零点； ④ 存在正数 $k$，使得 $f(x)$ 恰有 $3$ 个零点。 其中所有正确结论的序号是______。",
+    "options": [],
+    "answer": "①②④。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$f(x)=|\\lg x|-kx-2$，定义域 $x>0$。\n\n① $k=0$：$|\\lg x|=2$，得 $x=100$ 或 $x=\\dfrac1{100}$，恰 $2$ 个零点。正确。",
+          "设 $k<0$。在 $(1,+\\infty)$ 上 $f=\\lg x-kx-2$，$f'=\\dfrac1{x\\ln10}-k>0$，故 $f$ 单调递增，且 $x\\to+\\infty$ 时 $f\\to+\\infty$（因 $-kx\\to+\\infty$）。而 $f(1)=-k-2$：",
+          "若 $k<-2$，$f(1)>0$，$(1,+\\infty)$ 上无零点；\n若 $k=-2$，$x=1$ 为零点，且 $(1,+\\infty)$ 上无其他零点；\n若 $-2<k<0$，$f(1)<0$，$(1,+\\infty)$ 上恰有 $1$ 个零点。",
+          "在 $(0,1)$ 上 $f=-\\lg x-kx-2$，$f''=\\dfrac1{x^2\\ln10}>0$，为凸函数，$f(0^+)=+\\infty$，$f(1)=-k-2$：",
+          "$k<-2$ 时 $f(1)>0$，零点个数为 $0$、$1$（相切）或 $2$；\n$k=-2$ 时 $f(1)=0$，且最小值小于 $0$，故有 $1$ 个内点零点再加 $x=1$，共 $2$ 个；\n$-2<k<0$ 时 $f(1)<0$，恰有 $1$ 个零点。",
+          "② 当 $k<-2$ 且凸函数恰好相切时，$(0,1)$ 上有 $1$ 个零点，$(1,+\\infty)$ 上无零点，故存在负数 $k$ 使零点数为 $1$。正确。",
+          "③ 由上分类，负数 $k$ 时至多有 $2$ 个零点（$k<-2$ 时 $(1,+\\infty)$ 无零点，$(0,1)$ 至多 $2$ 个；$-2<k<0$ 时两段各 $1$ 个），故不存在负数 $k$ 使零点数为 $3$。错误。\n\n④ 取 $k>0$ 足够小，$(0,1)$ 上有 $1$ 个零点；在 $(1,+\\infty)$ 上 $f=\\lg x-kx-2$ 为凹函数，先增后减，最大值\n$$f\\left(\\frac1{k\\ln10}\\right)=-\\lg(k\\ln10)-\\frac1{\\ln10}-2 .$$\n当 $k$ 充分小时该值大于 $0$，从而在 $(1,+\\infty)$ 上有 $2$ 个零点，合计 $3$ 个。正确。\n\n故正确结论为 ①②④。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-jial-15",
+    "year": 2021,
+    "region": "全国甲卷",
+    "exam": "2021 年全国甲卷高考数学真题·理科",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知 $F_1$，$F_2$ 为椭圆 $C:\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1$ 的两个焦点，$P$，$Q$ 为 $C$ 上关于坐标原点对称的两点，且 $|PQ|=|F_1F_2|$，则四边形 $PF_1QF_2$ 的面积为 $\\underline{\\qquad\\qquad}$。",
+    "options": [],
+    "answer": "$8$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "椭圆半焦距 $c=\\sqrt{16-4}=2\\sqrt3$，所以 $F_1F_2=4\\sqrt3$。令 $P=(x,y)$，则 $Q=(-x,-y)$，而 $PQ=4\\sqrt3$ 给出 $x^2+y^2=12$。椭圆方程乘以 16 后为 $x^2+4y^2=16$，两式相减得 $3y^2=4$，故 $|y|=2/\\sqrt3$。",
+          "四边形 $PF_1QF_2$ 是以 $F_1F_2$ 为水平底边的平行四边形，其高为 $|y|$，面积为\n$$\n4\\sqrt3\\cdot\\frac2{\\sqrt3}=8.\n$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E7%94%B2%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-tj-15",
+    "year": 2021,
+    "region": "天津",
+    "exam": "2021 年天津高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在边长为 $1$ 的等边三角形 $ABC$ 中，$D$ 为线段 $BC$ 上的动点，$DE\\perp AB$ 且交 $AB$ 于点 $E$，$DF\\parallel AB$ 且交 $AC$ 于点 $F$，则 $\\left|2\\overrightarrow{BE}+\\overrightarrow{DF}\\right|$ 的值为______；$\\left(\\overrightarrow{DE}+\\overrightarrow{DF}\\right)\\cdot\\overrightarrow{DA}$ 的最小值为______。",
+    "options": [],
+    "answer": "$1$；$\\dfrac{11}{20}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "取 $A(0,0)$、$B(1,0)$、$C\\left(\\dfrac12,\\dfrac{\\sqrt3}2\\right)$，设\n$$D\\left(1-\\frac t2,\\frac{\\sqrt3 t}2\\right)\\quad(0\\leqslant t\\leqslant1).$$\n由 $DE\\perp AB$ 得 $E\\left(1-\\dfrac t2,0\\right)$；由 $DF\\parallel AB$ 且 $F\\in AC$ 得\n$$F\\left(\\frac t2,\\frac{\\sqrt3 t}2\\right).$$",
+          "于是\n$$\\overrightarrow{BE}=\\left(-\\frac t2,0\\right),\\qquad\\overrightarrow{DF}=(t-1,0),$$\n$$2\\overrightarrow{BE}+\\overrightarrow{DF}=(-t+t-1,0)=(-1,0),$$\n故其模为 $1$。",
+          "又\n$$\\overrightarrow{DE}=\\left(0,-\\frac{\\sqrt3t}2\\right),\\qquad\n\\overrightarrow{DA}=\\left(-1+\\frac t2,-\\frac{\\sqrt3t}2\\right),$$\n$$\\left(\\overrightarrow{DE}+\\overrightarrow{DF}\\right)\\cdot\\overrightarrow{DA}\n=(t-1)\\left(-1+\\frac t2\\right)+\\frac{3t^2}4\n=\\frac54t^2-\\frac32t+1 .$$\n该二次函数在 $t=\\dfrac{3/2}{2\\cdot5/4}=\\dfrac35$ 处取最小值\n$$\\frac54\\cdot\\frac9{25}-\\frac32\\cdot\\frac35+1=\\frac{11}{20} .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg1-15",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 I 卷数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "函数 $f(x)=|2x-1|-2\\ln x$ 的最小值为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$1$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "定义域：由 $\\ln x$ 要求 $x>0$。\n\n按绝对值的零点 $x=\\dfrac12$ 分段讨论。\n\n情形一：$x\\ge\\dfrac12$\n$$f(x)=2x-1-2\\ln x$$\n$$f'(x)=2-\\frac2x=\\frac{2(x-1)}x$$",
+          "$\\dfrac12\\le x<1$：$f'<0$，递减\n$x>1$：$f'>0$，递增\n\n故在 $x=1$ 处取得该段最小值：\n$$f(1)=2-1-2\\ln1=1$$\n\n情形二：$0<x<\\dfrac12$\n$$f(x)=1-2x-2\\ln x$$\n$$f'(x)=-2-\\frac2x<0$$",
+          "在 $\\left(0,\\dfrac12\\right)$ 上恒递减，故该段的下确界在右端点处：\n$$\\lim_{x\\to\\frac12^{-}}f(x)=1-1-2\\ln\\frac12=2\\ln2\\approx1.386$$\n\n该段的所有函数值都 $>2\\ln2>1$。",
+          "综合两段：全局最小值为\n$$f(1)=1$$\n方法总结：含绝对值的函数求最值，标准流程是\"按绝对值零点分段 → 每段分别求导找极值 → 比较各段最值与分界点的值\"。本题的关键是不要漏掉 $0<x<\\dfrac12$ 这一段的分析（虽然它最终不产生最小值，但必须验证）。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg2-15",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 Ⅱ 卷数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "已知向量 $\\boldsymbol a+\\boldsymbol b+\\boldsymbol c=\\boldsymbol 0$，$|\\boldsymbol a|=1$，$|\\boldsymbol b|=|\\boldsymbol c|=2$，则 $\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a=$ \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$-\\dfrac92$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "核心技巧：对向量等式两边取模的平方。\n\n由 $\\boldsymbol a+\\boldsymbol b+\\boldsymbol c=\\boldsymbol 0$ 得\n\n$$|\\boldsymbol a+\\boldsymbol b+\\boldsymbol c|^{2}=0$$\n\n展开左边（三项和的平方公式，向量版）：",
+          "$$|\\boldsymbol a+\\boldsymbol b+\\boldsymbol c|^{2}=|\\boldsymbol a|^{2}+|\\boldsymbol b|^{2}+|\\boldsymbol c|^{2}+2\\left(\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a\\right)$$",
+          "代入已知模长：\n\n$$0=1^{2}+2^{2}+2^{2}+2\\left(\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a\\right)$$\n\n$$0=1+4+4+2S=9+2S$$",
+          "其中 $S=\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a$。解得",
+          "$$S=-\\frac92$$\n合理性检验：三个向量首尾相接构成一个三角形，边长为 $1$、$2$、$2$（满足三角不等式，构型确实存在），故答案有效。\n方法总结：见到\"向量的和为零 + 只给模长 + 求数量积的对称和\"，标准动作只有一个——两边平方。因为 $|\\boldsymbol v|^{2}=\\boldsymbol v\\cdot\\boldsymbol v$，平方之后模长与数量积就被一个恒等式串起来了，完全不需要求出任何一个夹角。\n通用公式（值得背）：若 $\\boldsymbol a+\\boldsymbol b+\\boldsymbol c=\\boldsymbol 0$，则\n$$\\boldsymbol a\\cdot\\boldsymbol b+\\boldsymbol b\\cdot\\boldsymbol c+\\boldsymbol c\\cdot\\boldsymbol a=-\\frac{|\\boldsymbol a|^{2}+|\\boldsymbol b|^{2}+|\\boldsymbol c|^{2}}2$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-yil-15",
+    "year": 2021,
+    "region": "全国乙卷",
+    "exam": "2021 年全国乙卷高考数学真题·理科",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，面积为 $\\sqrt3$，$B=60^\\circ$，$a^2+c^2=3ac$，则 $b=$ $\\underline{\\qquad\\qquad}$．",
+    "options": [],
+    "answer": "$2\\sqrt2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "面积公式给出 $\\sqrt3=\\frac12ac\\sin60^\\circ=\\frac{\\sqrt3}{4}ac$，所以 $ac=4$。余弦定理得\n$b^2=a^2+c^2-2ac\\cos60^\\circ=3ac-ac=2ac=8$，\n故 $b=2\\sqrt2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg1-16",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 I 卷数学真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "某校学生在研究民间剪纸艺术时，发现剪纸时经常会沿纸的某条对称轴把纸对折。规格为 $20\\ \\mathrm{dm}\\times12\\ \\mathrm{dm}$ 的长方形纸，对折 $1$ 次共可以得到 $10\\ \\mathrm{dm}\\times12\\ \\mathrm{dm}$，$20\\ \\mathrm{dm}\\times6\\ \\mathrm{dm}$ 两种规格的图形，它们的面积之和 $S_1=240\\ \\mathrm{dm}^{2}$；对折 $2$ 次共可以得到 $5\\ \\mathrm{dm}\\times12\\ \\mathrm{dm}$，$10\\ \\mathrm{dm}\\times6\\ \\mathrm{dm}$，$20\\ \\mathrm{dm}\\times3\\ \\mathrm{dm}$ 三种规格的图形，它们的面积之和 $S_2=180\\ \\mathrm{dm}^{2}$，以此类推。则对折 $4$ 次共可以得到不同规格图形的种数为 \\_\\_\\_\\_\\_\\_；如果对折 $n$ 次，那么 $\\displaystyle\\sum_{k=1}^{n}S_k=$ \\_\\_\\_\\_\\_\\_ $\\mathrm{dm}^{2}$。",
+    "options": [],
+    "answer": "$5$ 种；$\\displaystyle\\sum_{k=1}^{n}S_k=720-\\dfrac{240(n+3)}{2^{n}}$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，找出规格的一般形式。\n\n每次对折可以沿长边或沿宽边。设对折 $n$ 次中，长边被折了 $i$ 次、宽边被折了 $n-i$ 次（$i=0,1,\\cdots,n$），则规格为\n$$\\frac{20}{2^{i}}\\ \\mathrm{dm}\\times\\frac{12}{2^{\\,n-i}}\\ \\mathrm{dm}$$\n\n不同的 $i$ 给出不同的规格，故对折 $n$ 次共有\n$$n+1\\ \\text{种规格}$$\n\n验证：$n=1$ 时 $2$ 种（$10\\times12$、$20\\times6$）✓；$n=2$ 时 $3$ 种 ✓",
+          "对折 $4$ 次：$4+1=5$ 种。\n\n第二步，求 $S_n$ 的表达式。\n\n关键观察：无论怎么折，对折 $n$ 次后每张纸的面积都是原面积的 $\\dfrac1{2^{n}}$：\n$$\\text{每种规格的面积}=\\frac{20\\times12}{2^{n}}=\\frac{240}{2^{n}}$$\n\n共 $n+1$ 种规格，故\n$$S_n=(n+1)\\cdot\\frac{240}{2^{n}}$$",
+          "验证：\n$$S_1=2\\times\\frac{240}2=240\\ \\checkmark,\\qquad S_2=3\\times\\frac{240}4=180\\ \\checkmark$$\n\n第三步，求和。\n$$\\sum_{k=1}^{n}S_k=240\\sum_{k=1}^{n}\\frac{k+1}{2^{k}}=240\\left(\\underbrace{\\sum_{k=1}^{n}\\frac k{2^{k}}}_{A}+\\underbrace{\\sum_{k=1}^{n}\\frac1{2^{k}}}_{B}\\right)$$",
+          "求 $B$（等比求和）：\n$$B=\\frac{\\frac12\\left(1-\\frac1{2^{n}}\\right)}{1-\\frac12}=1-\\frac1{2^{n}}$$\n\n求 $A$（错位相减的经典结果）：\n$$A=\\sum_{k=1}^{n}\\frac k{2^{k}}=2-\\frac{n+2}{2^{n}}$$",
+          "（推导：设 $A=\\dfrac12+\\dfrac2{4}+\\cdots+\\dfrac n{2^{n}}$，则 $\\dfrac A2=\\dfrac14+\\dfrac2 8+\\cdots+\\dfrac n{2^{n+1}}$，相减得 $\\dfrac A2=B-\\dfrac n{2^{n+1}}$，解出即可。）\n\n合并：\n$$A+B=2-\\frac{n+2}{2^{n}}+1-\\frac1{2^{n}}=3-\\frac{n+3}{2^{n}}$$",
+          "$$\\sum_{k=1}^{n}S_k=240\\left(3-\\frac{n+3}{2^{n}}\\right)=720-\\frac{240(n+3)}{2^{n}}$$",
+          "验证：\n$n=1$：$720-\\dfrac{240\\times4}2=720-480=240=S_1$ ✓\n$n=2$：$720-\\dfrac{240\\times5}4=720-300=420=240+180$ ✓\n方法总结：这是一道\"情境建模 + 错位相减\"的复合题。突破口有两个：① 意识到\"折 $n$ 次的规格数 = 长边折的次数的可能取值个数 = $n+1$\"；② 意识到\"每张纸的面积恒为 $\\dfrac{240}{2^{n}}$，与怎么折无关\"。这两点想通后，$S_n=(n+1)\\cdot\\dfrac{240}{2^{n}}$ 立刻得出，剩下就是标准的 $\\dfrac{\\text{一次式}}{\\text{指数}}$ 型求和。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-xg2-16",
+    "year": 2021,
+    "region": "新高考Ⅱ卷",
+    "exam": "2021 年新高考 Ⅱ 卷数学真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\left|\\mathrm e^{x}-1\\right|$，$x_1<0$，$x_2>0$，函数 $f(x)$ 的图象在点 $A\\left(x_1,f\\left(x_1\\right)\\right)$ 和点 $B\\left(x_2,f\\left(x_2\\right)\\right)$ 处的两条切线互相垂直，且分别交 $y$ 轴于 $M$，$N$ 两点，则 $\\dfrac{|AM|}{|BN|}$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$(0,1)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，脱去绝对值分段写出 $f$ 与 $f'$。\n\n$\\mathrm e^{x}-1$ 的符号以 $x=0$ 为界：\n\n$$f(x)=\\begin{cases}1-\\mathrm e^{x},&x<0\\\\ \\mathrm e^{x}-1,&x\\ge0\\end{cases}\\qquad f'(x)=\\begin{cases}-\\mathrm e^{x},&x<0\\\\ \\mathrm e^{x},&x>0\\end{cases}$$\n\n记 $x_1=t<0$、$x_2=s>0$，两条切线的斜率分别为\n\n$$k_A=-\\mathrm e^{t},\\qquad k_B=\\mathrm e^{s}$$\n\n第二步（本题的题眼）：由垂直条件锁死 $s$ 与 $t$ 的关系。",
+          "$$k_Ak_B=-1\\ \\Longrightarrow\\ -\\mathrm e^{t}\\cdot\\mathrm e^{s}=-1\\ \\Longrightarrow\\ \\mathrm e^{t+s}=1$$\n\n$$t+s=0\\quad\\Longrightarrow\\quad s=-t$$\n\n两个切点的横坐标互为相反数——这一步把双参数问题降为单参数。\n\n第三步，求 $|AM|$。\n\n$A\\left(t,\\ 1-\\mathrm e^{t}\\right)$，切线方程\n\n$$y-\\left(1-\\mathrm e^{t}\\right)=-\\mathrm e^{t}(x-t)$$\n\n令 $x=0$ 得 $M$ 的纵坐标：\n\n$$y_M=1-\\mathrm e^{t}+t\\mathrm e^{t}$$\n\n于是",
+          "$$|AM|=\\sqrt{(t-0)^{2}+\\left[\\left(1-\\mathrm e^{t}\\right)-y_M\\right]^{2}}=\\sqrt{t^{2}+\\left(t\\mathrm e^{t}\\right)^{2}}=|t|\\sqrt{1+\\mathrm e^{2t}}$$\n\n第四步，求 $|BN|$。\n\n$B\\left(s,\\ \\mathrm e^{s}-1\\right)$，切线方程\n\n$$y-\\left(\\mathrm e^{s}-1\\right)=\\mathrm e^{s}(x-s)$$\n\n令 $x=0$ 得 $y_N=\\mathrm e^{s}-1-s\\mathrm e^{s}$，于是\n\n$$|BN|=\\sqrt{s^{2}+\\left(s\\mathrm e^{s}\\right)^{2}}=s\\sqrt{1+\\mathrm e^{2s}}\\qquad(s>0)$$",
+          "统一记号：从切点到 $y$ 轴的这段切线长为\n\n$$\\text{切点横坐标的绝对值}\\times\\sqrt{1+(\\text{斜率})^{2}}$$\n\n第五步，作比并化简（关键的约分）。\n\n代入 $s=-t$（注意 $|t|=s$）：\n\n$$\\frac{|AM|}{|BN|}=\\frac{|t|\\sqrt{1+\\mathrm e^{2t}}}{s\\sqrt{1+\\mathrm e^{-2t}}}=\\frac{\\sqrt{1+\\mathrm e^{2t}}}{\\sqrt{1+\\mathrm e^{-2t}}}$$\n\n令 $u=\\mathrm e^{2t}$。因 $t<0$，有 $u\\in(0,1)$。上式化为",
+          "$$\\sqrt{\\frac{1+u}{1+\\dfrac1u}}=\\sqrt{\\frac{1+u}{\\dfrac{u+1}u}}=\\sqrt{\\frac{(1+u)\\,u}{u+1}}=\\sqrt u=\\mathrm e^{t}$$\n\n结果出奇地简洁：\n\n$$\\frac{|AM|}{|BN|}=\\mathrm e^{x_1}$$\n\n第六步，定值域。\n\n$x_1=t$ 取遍 $(-\\infty,0)$，$\\mathrm e^{t}$ 取遍 $(0,1)$（两端都取不到：$t\\to-\\infty$ 时趋于 $0$ 但不等于 $0$；$t\\to0^{-}$ 时趋于 $1$ 但 $t=0$ 不允许）。",
+          "$$\\frac{|AM|}{|BN|}\\in(0,1)$$\n方法总结：本题三步走，每一步都有明确的目的——\n1. 垂直条件把两个自变量捆成一个（$s=-t$），这是所有\"两切线垂直\"题的第一动作；\n2. 切线与坐标轴交点的距离不必真去解交点再算距离，用公式\n$$\\text{（切点到 }y\\text{ 轴的切线段长）}=\\left|x_0\\right|\\sqrt{1+k^{2}}$$\n可以直接写出（水平位移是 $\\left|x_0\\right|$，斜率为 $k$ 时斜边是它的 $\\sqrt{1+k^{2}}$ 倍）；\n3. 约分：$\\dfrac{\\sqrt{1+u}}{\\sqrt{1+u^{-1}}}=\\sqrt u$ 是本题设计得最精巧的一步，它让答案坍缩成 $\\mathrm e^{x_1}$，值域一眼可见。\n易错点：区间两端都是开的。写成 $(0,1]$（误以为 $t=0$ 可取）或 $[0,1)$ 都不对——$t=0$ 处 $f$ 不可导，$t\\to-\\infty$ 时比值只是无限接近 $0$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-zj-16",
+    "year": 2021,
+    "region": "浙江",
+    "exam": "2021 年浙江高考数学",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "解析几何"
+    ],
+    "stem": "已知椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$，焦点 $F_1(-c,0)$，$F_2(c,0)\\ (c>0)$，若过 $F_1$ 的直线和圆 $\\left(x-\\dfrac12c\\right)^2+y^2=c^2$ 相切，与椭圆在第一象限交于点 $P$，且 $PF_2\\perp x$ 轴，则该直线的斜率是______，椭圆的离心率是______。",
+    "options": [],
+    "answer": "斜率 $\\dfrac{2\\sqrt5}5$；离心率 $\\dfrac{\\sqrt5}5$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "设直线 $y=k(x+c)$，即 $kx-y+kc=0$。圆心 $\\left(\\dfrac c2,0\\right)$、半径 $c$，相切条件：\n$$\\frac{\\left|k\\cdot\\frac c2+kc\\right|}{\\sqrt{k^2+1}}=c\n\\Longrightarrow\\frac{3k}2=\\sqrt{k^2+1}\n\\Longrightarrow5k^2=4\\Longrightarrow k=\\frac{2\\sqrt5}5 .$$",
+          "$PF_2\\perp x$ 轴，故 $P$ 的横坐标为 $c$，纵坐标\n$$y_P=k(2c)=\\frac{4c}{\\sqrt5} .$$\n代入椭圆\n$$\\frac{c^2}{a^2}+\\frac{16c^2}{5b^2}=1 .$$\n令 $e=\\dfrac ca$，$b^2=a^2(1-e^2)$，得\n$$e^2+\\frac{16e^2}{5(1-e^2)}=1\n\\Longrightarrow5e^4-26e^2+5=0\n\\Longrightarrow e^2=\\frac15,$$\n故 $e=\\dfrac{\\sqrt5}5$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2021-zj-17",
+    "year": 2021,
+    "region": "浙江",
+    "exam": "2021 年浙江高考数学",
+    "number": "17",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "已知平面向量 $\\boldsymbol a$、$\\boldsymbol b$、$\\boldsymbol c\\ (\\boldsymbol c\\ne\\boldsymbol 0)$ 满足 $|\\boldsymbol a|=1$，$|\\boldsymbol b|=2$，$\\boldsymbol a\\cdot\\boldsymbol b=0$，$(\\boldsymbol a-\\boldsymbol b)\\cdot\\boldsymbol c=0$。记向量 $\\boldsymbol d$ 在 $\\boldsymbol a$、$\\boldsymbol b$ 方向上的投影分别为 $x$、$y$，$\\boldsymbol d-\\boldsymbol a$ 在 $\\boldsymbol c$ 方向上的投影为 $z$，则 $x^2+y^2+z^2$ 的最小值是______。",
+    "options": [],
+    "answer": "$\\dfrac{16}{37}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "取 $\\boldsymbol a=(1,0)$，$\\boldsymbol b=(0,2)$。由 $(\\boldsymbol a-\\boldsymbol b)\\cdot\\boldsymbol c=0$，$\\boldsymbol c$ 的方向为 $(2,1)$，单位向量 $\\boldsymbol e=\\dfrac{(2,1)}{\\sqrt5}$。",
+          "设 $\\boldsymbol d=(x,y/2,w)$，则 $\\boldsymbol d$ 在 $\\boldsymbol a$、$\\boldsymbol b$ 方向的投影分别为 $x$、$y$。且\n$$z=(\\boldsymbol d-\\boldsymbol a)\\cdot\\boldsymbol e\n=\\frac{2(x-1)+y/2}{\\sqrt5} .$$\n故\n$$x^2+y^2+z^2=x^2+y^2+\\frac{(2x-2+y/2)^2}5 .$$\n令 $v=\\dfrac y2$，则\n$$F=x^2+4v^2+\\frac{(2x-2+v)^2}5 .$$\n对 $x$、$v$ 求偏导并令其为零：\n$$2x+\\frac{4(2x-2+v)}5=0,\\qquad\n8v+\\frac{2(2x-2+v)}5=0 .$$\n化简得 $9x+2v=4$，$2x+21v=2$，解得\n$$x=\\frac{16}{37},\\qquad v=\\frac2{37} .$$\n于是 $y=\\dfrac4{37}$，$z=\\dfrac{2x-2+v}{\\sqrt5}=-\\dfrac{40}{37\\sqrt5}$，最小值\n$$x^2+y^2+z^2=\\frac{256+16+320}{1369}=\\frac{592}{1369}=\\frac{16}{37} .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2021/2021_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%B5%99%E6%B1%9F_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2021 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]

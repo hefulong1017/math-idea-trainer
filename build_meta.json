@@ -1,51 +1,167 @@
 {
-  "built_at": "2026-12-19T11:14:05+08:00",
+  "built_at": "2026-12-19T12:41:09+08:00",
   "mode": "static-github-pages",
   "total": 10000,
   "shards": [
     {
-      "file": "2024-单选.json",
+      "file": "2016-单选.json",
+      "count": 32
+    },
+    {
+      "file": "2016-填空.json",
+      "count": 35
+    },
+    {
+      "file": "2016-解答.json",
+      "count": 73
+    },
+    {
+      "file": "2017-单选.json",
+      "count": 19
+    },
+    {
+      "file": "2017-填空.json",
+      "count": 15
+    },
+    {
+      "file": "2017-解答.json",
+      "count": 54
+    },
+    {
+      "file": "2018-单选.json",
+      "count": 25
+    },
+    {
+      "file": "2018-填空.json",
+      "count": 25
+    },
+    {
+      "file": "2018-解答.json",
+      "count": 48
+    },
+    {
+      "file": "2019-单选.json",
+      "count": 21
+    },
+    {
+      "file": "2019-填空.json",
+      "count": 20
+    },
+    {
+      "file": "2019-解答.json",
+      "count": 52
+    },
+    {
+      "file": "2020-单选.json",
+      "count": 9
+    },
+    {
+      "file": "2020-填空.json",
+      "count": 22
+    },
+    {
+      "file": "2020-多选.json",
       "count": 1
+    },
+    {
+      "file": "2020-解答.json",
+      "count": 61
+    },
+    {
+      "file": "2021-单选.json",
+      "count": 16
+    },
+    {
+      "file": "2021-填空.json",
+      "count": 15
+    },
+    {
+      "file": "2021-多选.json",
+      "count": 7
+    },
+    {
+      "file": "2021-解答.json",
+      "count": 53
+    },
+    {
+      "file": "2022-单选.json",
+      "count": 17
+    },
+    {
+      "file": "2022-填空.json",
+      "count": 19
+    },
+    {
+      "file": "2022-多选.json",
+      "count": 6
+    },
+    {
+      "file": "2022-解答.json",
+      "count": 53
+    },
+    {
+      "file": "2023-单选.json",
+      "count": 17
+    },
+    {
+      "file": "2023-填空.json",
+      "count": 13
+    },
+    {
+      "file": "2023-多选.json",
+      "count": 8
+    },
+    {
+      "file": "2023-解答.json",
+      "count": 44
+    },
+    {
+      "file": "2024-单选.json",
+      "count": 9
     },
     {
       "file": "2024-填空.json",
-      "count": 1
+      "count": 12
     },
     {
       "file": "2024-多选.json",
-      "count": 1
+      "count": 5
     },
     {
       "file": "2024-解答.json",
-      "count": 2
+      "count": 29
     },
     {
       "file": "2025-单选.json",
-      "count": 1
+      "count": 6
     },
     {
       "file": "2025-填空.json",
-      "count": 1
+      "count": 11
+    },
+    {
+      "file": "2025-多选.json",
+      "count": 6
     },
     {
       "file": "2025-解答.json",
-      "count": 3
+      "count": 29
     },
     {
       "file": "2026-单选.json",
-      "count": 3198
+      "count": 2436
     },
     {
       "file": "2026-填空.json",
-      "count": 2398
+      "count": 2265
     },
     {
       "file": "2026-多选.json",
-      "count": 1599
+      "count": 1605
     },
     {
       "file": "2026-解答.json",
-      "count": 2795
+      "count": 2807
     }
   ],
   "total_from_shards": 10000

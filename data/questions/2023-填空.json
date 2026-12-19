@@ -1,0 +1,502 @@
+[
+  {
+    "id": "gk-2023-sh-11",
+    "year": 2023,
+    "region": "上海",
+    "exam": "2023 年上海高考数学",
+    "number": "11",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "某公园欲建设一段斜坡，斜坡面是一平面，坡面与水平地面所成角为 $\\theta$，坡顶距水平地面的高度为 $4$ m。游客从坡底沿着斜坡面向上直行，每走 $1$ m 消耗的体力为 $1.025-\\cos\\theta$。当 $\\theta=$______时，游客走斜坡所消耗的体力最小。",
+    "options": [],
+    "answer": "$\\arccos\\dfrac{40}{41}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "斜坡长为 $\\dfrac4{\\sin\\theta}$，总消耗体力\n$$E(\\theta)=\\frac4{\\sin\\theta}(1.025-\\cos\\theta)\n=4\\cdot\\frac{1.025-\\cos\\theta}{\\sin\\theta}.$$\n令\n$$u(\\theta)=\\frac{1.025-\\cos\\theta}{\\sin\\theta},$$\n则\n$$u'(\\theta)=\\frac{1-1.025\\cos\\theta}{\\sin^2\\theta}.$$\n令 $u'=0$ 得 $\\cos\\theta=\\dfrac1{1.025}=\\dfrac{40}{41}$，此时 $u$ 取最小值。故\n$$\\theta=\\arccos\\frac{40}{41}.$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-sh-12",
+    "year": 2023,
+    "region": "上海",
+    "exam": "2023 年上海高考数学",
+    "number": "12",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "空间中有三个定点 $A,B,C$，且 $AB=BC=CA=1$。若在空间中任取 $2$ 个不同的点，使得它们与 $A,B,C$ 恰好成为一个正四棱锥的五个顶点，则不同的取法共有______种。",
+    "options": [],
+    "answer": "$9$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "正四棱锥的五个顶点由一个正方形底面和一个顶点组成。已知 $A,B,C$ 两两距离均为 $1$。",
+          "若 $A,B,C$ 为底面三个顶点，则它们应构成等腰直角三角形，矛盾。故其中必有一个为棱锥顶点。",
+          "选定顶点（$3$ 种选法）后，另外两点为底面顶点：",
+          "若它们相邻，则底面边长为 $1$，侧棱长也为 $1$。以这两点为一条边、以选定点为顶点，底面可在该边的两侧各取一个，共 $2$ 种；\n若它们相对，则底面对角线长为 $1$，侧棱长为 $1$。此时正方形底面唯一确定，共 $1$ 种。",
+          "故不同取法共有\n$$3\\times(2+1)=9\\ (\\text{种}).$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E4%B8%8A%E6%B5%B7_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-bj-14",
+    "year": 2023,
+    "region": "北京",
+    "exam": "2023 年北京高考数学",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "我国度量衡的发展有着悠久的历史，战国时期就已经出现了类似于砝码的、用来测量物体质量的“环权”。已知 9 枚环权的质量（单位：铢）从小到大构成项数为 9 的数列 $\\{a_n\\}$，该数列的前 3 项成等差数列，后 7 项成等比数列，且 $a_1=1$，$a_5=12$，$a_9=192$，则 $a_7=$______；数列 $\\{a_n\\}$ 所有项的和为______。",
+    "options": [],
+    "answer": "$a_7=48$；所有项的和为 $387$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "后 7 项成等比数列，设公比为 $q$，则\n$$\\frac{a_9}{a_5}=q^4=\\frac{192}{12}=16\\Longrightarrow q=2\\ (q>0),$$\n故 $a_5=a_3q^2=4a_3=12$，得 $a_3=3$，从而\n$$a_7=a_3q^4=3\\times16=48 .$$\n前 3 项成等差数列，$a_1=1$，$a_3=3$，故 $a_2=2$。后 7 项为\n$$3,6,12,24,48,96,192,$$\n其和为 $3(2^7-1)=381$。所有项之和为\n$$1+2+3+381=387 .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-tj-14",
+    "year": 2023,
+    "region": "天津",
+    "exam": "2023 年天津高考数学",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量"
+    ],
+    "stem": "在 $\\triangle ABC$ 中，$BC=1$，$\\angle A=60^\\circ$，$\\overrightarrow{AD}=\\dfrac12\\overrightarrow{AB}$，$\\overrightarrow{CE}=\\dfrac12\\overrightarrow{CD}$。记 $\\overrightarrow{AB}=\\boldsymbol a$，$\\overrightarrow{AC}=\\boldsymbol b$。用 $\\boldsymbol a$ 和 $\\boldsymbol b$ 表示 $\\overrightarrow{AE}=$______；若 $\\overrightarrow{BF}=\\dfrac13\\overrightarrow{BC}$，则 $\\overrightarrow{AE}\\cdot\\overrightarrow{AF}$ 的最大值为______。",
+    "options": [],
+    "answer": "$\\overrightarrow{AE}=\\dfrac14\\boldsymbol a+\\dfrac12\\boldsymbol b$；最大值为 $\\dfrac{13}{24}$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "由 $\\overrightarrow{AD}=\\dfrac12\\overrightarrow{AB}$ 得 $D$ 为 $AB$ 中点，故 $\\overrightarrow{AD}=\\dfrac12\\boldsymbol a$。又 $\\overrightarrow{CE}=\\dfrac12\\overrightarrow{CD}$，即 $E$ 为 $CD$ 中点，故\n$$\\overrightarrow{AE}=\\frac{\\overrightarrow{AC}+\\overrightarrow{AD}}2\n=\\frac12\\boldsymbol b+\\frac14\\boldsymbol a .$$",
+          "由 $\\overrightarrow{BF}=\\dfrac13\\overrightarrow{BC}$，\n$$\\overrightarrow{AF}=\\overrightarrow{AB}+\\frac13(\\overrightarrow{AC}-\\overrightarrow{AB})\n=\\frac23\\boldsymbol a+\\frac13\\boldsymbol b .$$\n于是\n$$\\overrightarrow{AE}\\cdot\\overrightarrow{AF}\n=\\left(\\frac14\\boldsymbol a+\\frac12\\boldsymbol b\\right)\n\\left(\\frac23\\boldsymbol a+\\frac13\\boldsymbol b\\right)\n=\\frac16|\\boldsymbol a|^2+\\frac5{12}\\boldsymbol a\\cdot\\boldsymbol b+\\frac16|\\boldsymbol b|^2 .$$\n记 $x=|\\boldsymbol a|$，$y=|\\boldsymbol b|$。由 $BC=1$，$\\angle A=60^\\circ$ 得\n$$x^2+y^2-xy=1,\\qquad\\boldsymbol a\\cdot\\boldsymbol b=\\frac{xy}2 .$$\n故\n$$\\overrightarrow{AE}\\cdot\\overrightarrow{AF}\n=\\frac16(x^2+y^2)+\\frac5{24}xy\n=\\frac16(1+xy)+\\frac5{24}xy\n=\\frac16+\\frac38xy .$$\n又\n$$(x-y)^2+xy=1\\Longrightarrow xy=1-(x-y)^2\\leqslant1,$$\n当 $x=y=1$ 时取等。因此最大值为\n$$\\frac16+\\frac38=\\frac{13}{24} .$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-14",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "14",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何"
+    ],
+    "stem": "底面边长为 $4$ 的正四棱锥被平行于其底面的平面所截，截去一个底面边长为 $2$，高为 $3$ 的正四棱锥，所得棱台的体积为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$28$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，用相似比还原大棱锥的高（本题唯一的思维点）。",
+          "平行于底面的截面截得的小棱锥与原棱锥相似，相似比等于底面边长之比：\n$$k=\\frac24=\\frac12$$",
+          "相似比为 $\\dfrac12$，则高之比也是 $\\dfrac12$。小棱锥高为 $3$，故大棱锥高\n$$H=\\frac3k=3\\times2=6$$",
+          "第二步，作差求体积。\n$$V_{\\text{大}}=\\frac13\\times4^{2}\\times6=\\frac13\\times16\\times6=32$$\n$$V_{\\text{小}}=\\frac13\\times2^{2}\\times3=\\frac13\\times4\\times3=4$$\n$$V_{\\text{台}}=32-4=28$$",
+          "第三步，用棱台体积公式独立核验。",
+          "棱台的高 $h=H-3=6-3=3$，上下底面积 $S_1=4$、$S_2=16$：\n$$V=\\frac h3\\left(S_1+S_2+\\sqrt{S_1S_2}\\right)=\\frac33\\left(4+16+\\sqrt{64}\\right)=4+16+8=28\\ ✓$$",
+          "两法一致。\n易错点：把「小棱锥的高 $3$」误当成「棱台的高」而直接套棱台公式，会算出 $\\dfrac33(4+16+8)=28$ ——数值碰巧相同（因为本题恰好 $H-3=3$），但推理是错的，换一组数据就会翻车。先用相似比把大棱锥的高求出来才是可靠路径。\n相似比口诀：长度比 $k$、面积比 $k^{2}$、体积比 $k^{3}$。本题 $k=\\dfrac12$，故 $V_{\\text{小}}=\\dfrac18V_{\\text{大}}=\\dfrac{32}8=4$ ✓，可以用来秒验。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-bj-15",
+    "year": 2023,
+    "region": "北京",
+    "exam": "2023 年北京高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数",
+      "不等式"
+    ],
+    "stem": "设 $a>0$，函数 $$f(x)=\\begin{cases}x+2,&x<-a,\\\\\\sqrt{a^2-x^2},&-a\\leqslant x\\leqslant a,\\\\-\\sqrt x-1,&x>a.\\end{cases}$$ 给出下列四个结论： ① $f(x)$ 在区间 $(a-1,+\\infty)$ 上单调递减； ② 当 $a\\geqslant1$ 时，$f(x)$ 存在最大值； ③ 设 $M(x_1,f(x_1))$（$x_1\\leqslant a$），$N(x_2,f(x_2))$（$x_2>a$），则 $|MN|>1$； ④ 设 $P(x_3,f(x_3))$（$x_3<-a$），$Q(x_4,f(x_4))$（$x_4\\geqslant-a$）。若 $|PQ|$ 存在最小值，则 $a$ 的取值范围是 $\\left(0,\\dfrac12\\right]$。 其中所有正确结论的序号是______。",
+    "options": [],
+    "answer": "②③。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "① 取 $a=\\dfrac12$，则区间 $\\left(-\\dfrac12,+\\infty\\right)$ 含 $\\left(-\\dfrac12,0\\right)$。在该区间上 $f(x)=\\sqrt{a^2-x^2}$ 随 $x$ 增大而增大，不是递减，①错。",
+          "② 当 $a\\geqslant1$ 时，$x\\in[-a,a]$ 上 $f(x)=\\sqrt{a^2-x^2}$ 的最大值为 $a$（在 $x=0$ 处）；$x<-a$ 时 $f(x)=x+2<2-a\\leqslant1\\leqslant a$；$x>a$ 时 $f(x)<0$。故最大值为 $a$，②对。",
+          "③ 当 $x_2>a$ 时，$f(x_2)=-\\sqrt{x_2}-1<-\\sqrt a-1<-1$。而 $x_1\\leqslant a$ 时，若 $x_1\\in[-a,a]$，则 $f(x_1)\\geqslant0$，与 $f(x_2)$ 的差大于 $1$；若 $x_1<-a$，则 $f(x_1)=x_1+2$，当 $f(x_1)\\geqslant-1$ 时同样与 $f(x_2)$ 的差大于 $1$，当 $f(x_1)<-1$ 时距离更大。故 $|MN|>1$，③对。",
+          "④ 设 $P$ 在直线 $y=x+2$ 上（$x<-a$），$Q$ 在圆 $x^2+y^2=a^2$ 的上半部分。直线 $x-y+2=0$ 到圆心 $(0,0)$ 的距离为 $\\sqrt2$，故当 $a<1$ 时，最近点对为 $(-1,1)$ 与 $\\left(-\\dfrac a{\\sqrt2},\\dfrac a{\\sqrt2}\\right)$，此时 $x_3=-1<-a$，最小值 $\\sqrt2-a$ 能取到；当 $a\\geqslant1$ 时，最近点落在 $x_3=-a$ 的边界上，开区间 $x_3<-a$ 内不能取到最小值。因此 $a$ 的取值范围是 $(0,1)$，④错。",
+          "故正确结论为 ②③。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%8C%97%E4%BA%AC_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-tj-15",
+    "year": 2023,
+    "region": "天津",
+    "exam": "2023 年天津高考数学",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $a\\in\\mathbf R$，函数 $f(x)=ax^2-2x-|x^2-ax+1|$。若 $f(x)$ 恰有两个零点，则 $a$ 的取值范围为______。",
+    "options": [],
+    "answer": "$(-\\infty,0)\\cup(0,1)\\cup(1,+\\infty)$。",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "记 $g(x)=x^2-ax+1$。当 $g(x)\\geqslant0$ 时，\n$$f(x)=ax^2-2x-g(x)=(a-1)x^2+(a-2)x-1=(x+1)\\big[(a-1)x-1\\big].$$\n当 $g(x)<0$ 时，\n$$f(x)=ax^2-2x+g(x)=(a+1)x^2-(a+2)x+1=(x-1)\\big[(a+1)x-1\\big].$$",
+          "因此 $f$ 的零点只可能来自：",
+          "$x=-1$：$g(-1)=a+2$，故当 $a\\geqslant-2$ 时是零点；\n$x=\\dfrac1{a-1}$（$a\\ne1$）：需 $g\\left(\\dfrac1{a-1}\\right)=\\dfrac{2-a}{(a-1)^2}\\geqslant0$，即 $a<1$ 或 $1<a\\leqslant2$；\n$x=1$：$g(1)=2-a$，故当 $a\\geqslant2$ 时是零点；\n$x=\\dfrac1{a+1}$（$a\\ne-1$）：需 $g\\left(\\dfrac1{a+1}\\right)=\\dfrac{a+2}{(a+1)^2}<0$，即 $a<-2$。",
+          "逐段计数：",
+          "$a<-2$：$-1$ 不是零点，$\\dfrac1{a-1}$ 与 $\\dfrac1{a+1}$ 都是零点，共 $2$ 个；\n$a=-2$：$-1$ 与 $-\\dfrac13$ 是零点（$\\dfrac1{a+1}=-1$ 重合），共 $2$ 个；\n$-2<a<0$：$-1$ 与 $\\dfrac1{a-1}$ 是零点，共 $2$ 个；\n$a=0$：两零点重合于 $-1$，只有 $1$ 个；\n$0<a<1$：$-1$ 与 $\\dfrac1{a-1}$ 是零点，共 $2$ 个；\n$a=1$：$f(x)=-x-1$，只有 $1$ 个零点；\n$1<a<2$：$-1$ 与 $\\dfrac1{a-1}$ 是零点，共 $2$ 个；\n$a=2$：$-1$ 与 $1$ 是零点（$\\dfrac1{a-1}=1$ 重合），共 $2$ 个；\n$a>2$：$-1$ 与 $1$ 是零点，其余候选不满足条件，共 $2$ 个。",
+          "故 $f(x)$ 恰有两个零点当且仅当\n$$a\\in(-\\infty,0)\\cup(0,1)\\cup(1,+\\infty).$$"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%A4%A9%E6%B4%A5_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg1-15",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "已知函数 $f(x)=\\cos\\omega x-1\\ (\\omega>0)$ 在区间 $[0,2\\pi]$ 有且仅有 $3$ 个零点，则 $\\omega$ 的取值范围是 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$[2,3)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，解出零点。\n$$f(x)=0\\iff\\cos\\omega x=1\\iff\\omega x=2k\\pi\\ (k\\in\\mathbb Z)\\iff x=\\frac{2k\\pi}\\omega$$",
+          "因 $\\omega>0$ 且 $x\\in[0,2\\pi]$，零点依次为\n$$x_0=0,\\quad x_1=\\frac{2\\pi}\\omega,\\quad x_2=\\frac{4\\pi}\\omega,\\quad x_3=\\frac{6\\pi}\\omega,\\ \\cdots$$",
+          "注意 $x=0$ 也是零点（$\\cos0=1$），这一点最容易漏。\n\n第二步，\"恰有 3 个\"的条件。",
+          "要求 $x_0,x_1,x_2$ 落在 $[0,2\\pi]$ 内，而 $x_3$ 落在区间外：\n$$\\begin{cases}\\dfrac{4\\pi}\\omega\\le2\\pi\\\\[3mm] \\dfrac{6\\pi}\\omega>2\\pi\\end{cases}$$",
+          "解第一式（$\\omega>0$，可交叉相乘）：\n$$4\\pi\\le2\\pi\\omega\\ \\Longrightarrow\\ \\omega\\ge2$$\n\n解第二式：\n$$6\\pi>2\\pi\\omega\\ \\Longrightarrow\\ \\omega<3$$",
+          "取交集：\n$$2\\le\\omega<3$$\n端点检验（务必做）：\n$\\omega=2$：零点为 $0,\\pi,2\\pi$，恰好 3 个，且 $2\\pi$ 在闭区间内 ✓ 故左端点取到。\n$\\omega=3$：零点为 $0,\\dfrac{2\\pi}3,\\dfrac{4\\pi}3,2\\pi$，共 4 个 ✗ 故右端点取不到。\n这类题的分数几乎全在端点的开闭上，代入验算是最可靠的确认方式。"
+        ],
+        "pitfalls": [
+          "注意 $x=0$ 也是零点（$\\cos0=1$），这一点最容易漏。"
+        ],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg2-15",
+    "year": 2023,
+    "region": "新高考Ⅱ卷",
+    "exam": "2023 年新高考 Ⅱ 卷数学真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "三角与解三角形"
+    ],
+    "stem": "已知直线 $x-my+1=0$ 与 $\\odot C:(x-1)^{2}+y^{2}=4$ 交于 $A$，$B$ 两点，写出满足“$\\triangle ABC$ 面积为 $\\dfrac85$”的 $m$ 的一个值 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$2$（$-2$、$\\dfrac12$、$-\\dfrac12$ 均可）",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，把面积写成圆心距 $d$ 的一元函数。\n\n圆心 $C(1,0)$，半径 $r=2$。设圆心到直线的距离为 $d$，则半弦长 $=\\sqrt{r^{2}-d^{2}}$，弦长 $|AB|=2\\sqrt{4-d^{2}}$。$\\triangle ABC$ 以 $AB$ 为底、$d$ 为高：\n$$S=\\frac12\\cdot|AB|\\cdot d=d\\sqrt{4-d^{2}}$$\n\n第二步，解出 $d$。",
+          "令 $u=d^{2}\\in(0,4)$：\n$$u(4-u)=\\left(\\frac85\\right)^{2}=\\frac{64}{25}\\ \\Longrightarrow\\ 25u^{2}-100u+64=0$$\n\n$$u=\\frac{100\\pm\\sqrt{10000-6400}}{50}=\\frac{100\\pm60}{50}$$\n\n$$u=\\frac{16}5\\quad\\text{或}\\quad u=\\frac45$$\n\n（这对应「弦近圆心」与「弦远圆心」两种构型，都是合法解。）",
+          "第三步，回代求 $m$。\n\n直线 $x-my+1=0$，圆心 $C(1,0)$：\n$$d=\\frac{|1-m\\cdot0+1|}{\\sqrt{1+m^{2}}}=\\frac2{\\sqrt{1+m^{2}}}\\ \\Longrightarrow\\ d^{2}=\\frac4{1+m^{2}}$$",
+          "$\\dfrac4{1+m^{2}}=\\dfrac{16}5\\Rightarrow 1+m^{2}=\\dfrac54\\Rightarrow m^{2}=\\dfrac14\\Rightarrow m=\\pm\\dfrac12$；\n$\\dfrac4{1+m^{2}}=\\dfrac45\\Rightarrow 1+m^{2}=5\\Rightarrow m^{2}=4\\Rightarrow m=\\pm2$。\n\n四个值都满足 $d<r=2$（相交条件），全部合法。",
+          "数值核验（取 $m=2$）：$d=\\dfrac2{\\sqrt5}$，$S=\\dfrac2{\\sqrt5}\\sqrt{4-\\dfrac45}=\\dfrac2{\\sqrt5}\\cdot\\dfrac4{\\sqrt5}=\\dfrac85$ ✓\n（取 $m=\\dfrac12$：$d=\\dfrac2{\\sqrt{5/4}}=\\dfrac4{\\sqrt5}$，$S=\\dfrac4{\\sqrt5}\\sqrt{4-\\dfrac{16}5}=\\dfrac4{\\sqrt5}\\cdot\\dfrac2{\\sqrt5}=\\dfrac85$ ✓）\n开放题的作答策略：这类「写出一个值」的题只需给一个，但推导时务必把二次方程的两根都解出来再挑最好写的那个——若只凑一个而漏掉 $u$ 的另一根，遇到「写出所有值」的变式就会失分。\n几何直观：$S=d\\sqrt{4-d^{2}}$ 在 $d=\\sqrt2$ 处取最大值 $2$（此时 $\\angle ACB=90^\\circ$）。因为 $\\dfrac85<2$，方程必有两组解，一组 $d>\\sqrt2$、一组 $d<\\sqrt2$——这解释了为什么会出现四个 $m$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E6%96%B0%E9%AB%98%E8%80%83%E2%85%A1_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-yil-15",
+    "year": 2023,
+    "region": "全国乙卷",
+    "exam": "2023 年 全国乙理 高考真题",
+    "number": "15",
+    "type": "填空",
+    "difficulty": "较难",
+    "difficulty_stars": 4,
+    "time_limit": null,
+    "knowledge": [
+      "数列"
+    ],
+    "stem": "已知 $\\{a_n\\}$ 为等比数列，$a_2a_4a_5=a_3a_6$，$a_9a_{10}=-8$，则 $a_7=$\\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$-2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "令 $a_n=a_1q^{n-1}$。第一条件化为 $a_1^3q^8=a_1^2q^7$。又 $a_9a_{10}=-8$ 非零，所以 $a_1q\\ne0$，可约去公因子得到 $a_1q=1$。于是",
+          "$$\na_9a_{10}=(a_1q)^2q^{15}=q^{15}=-8,\n$$",
+          "故 $q^5=-2$，并且 $a_7=a_1q^6=(a_1q)q^5=-2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-xg1-16",
+    "year": 2023,
+    "region": "新课标Ⅰ卷",
+    "exam": "2023 年新高考 I 卷数学真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "平面向量",
+      "解析几何"
+    ],
+    "stem": "已知双曲线 $C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1\\ (a>0,\\ b>0)$ 的左、右焦点分别为 $F_1$，$F_2$。点 $A$ 在 $C$ 上，点 $B$ 在 $y$ 轴上，$\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$，$\\overrightarrow{F_2A}=-\\dfrac23\\overrightarrow{F_2B}$，则 $C$ 的离心率为 \\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\dfrac{3\\sqrt5}5$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "第一步，用向量关系定出 $A$ 的坐标。\n\n设 $F_1(-c,0)$，$F_2(c,0)$，$B\\left(0,b_0\\right)$（$B$ 在 $y$ 轴上）。\n\n$$\\overrightarrow{F_2B}=(0-c,\\ b_0-0)=\\left(-c,\\ b_0\\right)$$\n\n由 $\\overrightarrow{F_2A}=-\\dfrac23\\overrightarrow{F_2B}$：\n$$\\overrightarrow{F_2A}=\\left(\\frac{2c}3,\\ -\\frac{2b_0}3\\right)$$",
+          "$$A=F_2+\\overrightarrow{F_2A}=\\left(c+\\frac{2c}3,\\ -\\frac{2b_0}3\\right)=\\left(\\frac{5c}3,\\ -\\frac{2b_0}3\\right)$$\n\n第二步，用垂直条件消去 $b_0$。\n\n$$\\overrightarrow{F_1A}=A-F_1=\\left(\\frac{5c}3+c,\\ -\\frac{2b_0}3\\right)=\\left(\\frac{8c}3,\\ -\\frac{2b_0}3\\right)$$\n$$\\overrightarrow{F_1B}=\\left(0+c,\\ b_0\\right)=\\left(c,\\ b_0\\right)$$",
+          "由 $\\overrightarrow{F_1A}\\cdot\\overrightarrow{F_1B}=0$：\n$$\\frac{8c}3\\cdot c+\\left(-\\frac{2b_0}3\\right)b_0=0\\ \\Longrightarrow\\ \\frac{8c^{2}}3=\\frac{2b_0^{2}}3\\ \\Longrightarrow\\ b_0^{2}=4c^{2}$$\n\n取 $b_0=2c$（取 $-2c$ 时由对称性结果相同），于是\n$$A\\left(\\frac{5c}3,\\ -\\frac{4c}3\\right)$$",
+          "第三步，代入双曲线方程。\n$$\\frac{\\left(\\dfrac{5c}3\\right)^{2}}{a^{2}}-\\frac{\\left(\\dfrac{4c}3\\right)^{2}}{b^{2}}=1\\ \\Longrightarrow\\ \\frac{25c^{2}}{9a^{2}}-\\frac{16c^{2}}{9b^{2}}=1$$",
+          "用 $b^{2}=c^{2}-a^{2}$，并令 $e=\\dfrac ca$（即 $c^{2}=e^{2}a^{2}$）：\n$$\\frac{25e^{2}}9-\\frac{16e^{2}a^{2}}{9\\left(e^{2}a^{2}-a^{2}\\right)}=1\\ \\Longrightarrow\\ \\frac{25e^{2}}9-\\frac{16e^{2}}{9\\left(e^{2}-1\\right)}=1$$",
+          "两边乘 $9\\left(e^{2}-1\\right)$：\n$$25e^{2}\\left(e^{2}-1\\right)-16e^{2}=9\\left(e^{2}-1\\right)$$\n$$25e^{4}-25e^{2}-16e^{2}=9e^{2}-9$$\n$$25e^{4}-50e^{2}+9=0$$\n\n第四步，解关于 $e^{2}$ 的二次方程。\n$$e^{2}=\\frac{50\\pm\\sqrt{2500-900}}{50}=\\frac{50\\pm40}{50}$$\n\n$$e^{2}=\\frac95\\quad\\text{或}\\quad e^{2}=\\frac15$$",
+          "双曲线要求 $e>1$，故舍去 $e^{2}=\\dfrac15$：\n$$e=\\sqrt{\\frac95}=\\frac3{\\sqrt5}=\\frac{3\\sqrt5}5$$\n检验：$\\dfrac{3\\sqrt5}5=\\dfrac35\\sqrt5\\approx1.342>1$ ✓ 符合双曲线离心率的要求。\n方法总结：解析几何中\"多个向量条件求离心率\"的通法是——用向量关系把动点坐标全部化成 $c$ 的倍数，代入曲线方程后除以 $a^2$，自然出现关于 $e$ 的方程。本题中 $b_0$ 是一个\"过渡量\"，它在第二步被消掉，这是设参数时值得预判的。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-yil-16",
+    "year": 2023,
+    "region": "全国乙卷",
+    "exam": "2023 年 全国乙理 高考真题",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "函数与导数"
+    ],
+    "stem": "设 $a\\in(0,1)$，若函数 $f(x)=a^x+(1+a)^x$ 在 $(0,+\\infty)$ 单调递增，则 $a$ 的取值范围是\\_\\_\\_\\_\\_\\_．",
+    "options": [],
+    "answer": "$\\left[\\dfrac{\\sqrt5-1}{2},1\\right)$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "$$\nf'(x)=a^x\\ln a+(1+a)^x\\ln(1+a).\n$$",
+          "令 $L=-\\ln a>0$、$R=\\ln(1+a)>0$。$f'(x)>0$ 等价于",
+          "$$\n\\left(\\frac{1+a}{a}\\right)^x>\\frac LR.\n$$",
+          "左侧底数大于 $1$，在 $x>0$ 上严格大于 $1$，且 $x\\to0^+$ 时趋于 $1$。因此对每个 $x>0$ 成立的充要条件是 $L/R\\leqslant1$，即 $-\\ln a\\leqslant\\ln(1+a)$，等价于 $a(1+a)\\geqslant1$。结合 $a\\in(0,1)$，得 $a\\in[(\\sqrt5-1)/2,1)$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E7%90%86_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  },
+  {
+    "id": "gk-2023-yiw-16",
+    "year": 2023,
+    "region": "全国乙卷",
+    "exam": "2023 全国乙卷文科数学解析正文（独立推导）（高考真题）",
+    "number": "16",
+    "type": "填空",
+    "difficulty": "压轴",
+    "difficulty_stars": 5,
+    "time_limit": null,
+    "knowledge": [
+      "立体几何",
+      "三角与解三角形"
+    ],
+    "stem": "已知点 $S,A,B,C$ 均在半径为 $2$ 的球面上，$\\triangle ABC$ 是边长为 $3$ 的等边三角形，$SA\\perp$ 平面 $ABC$，则 $SA=$ ________．",
+    "options": [],
+    "answer": "$2$",
+    "methods": [
+      {
+        "name": "完整解析（开源作者独立推导）",
+        "idea": "梳理题设条件，按关键转化逐步推导；完整推导与关键结论见步骤。",
+        "steps": [
+          "底面等边三角形的外接圆半径为 $3/\\sqrt3=\\sqrt3$。设 $A=(0,0,0)$、$S=(0,0,h)$，平面 $ABC$ 为 $z=0$。球心在底面外接圆心的法线上，到平面距离记为 $c$。由球半径为 $2$，有 $3+c^2=4$，故 $|c|=1$。球心到 $A,S$ 等距，比较两距离平方得 $c^2=(c-h)^2$；非退化情形下 $h=2c$，所以 $SA=|h|=2$。"
+        ],
+        "pitfalls": [],
+        "condition": "按题干条件求解；注意定义域、端点与取等条件。",
+        "source": "LightYourJourney/gaokao-math-latex（CC BY 4.0）"
+      }
+    ],
+    "ai_generated": false,
+    "source_url": "https://github.com/LightYourJourney/gaokao-math-latex/blob/main/2023/2023_%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98_%E5%85%A8%E5%9B%BD%E4%B9%99%E6%96%87_%E5%90%AB%E8%A7%A3%E6%9E%90.md",
+    "methods_limited": true,
+    "origin": "real_exam",
+    "curation_note": "2026-12 整理自开源项目 LightYourJourney/gaokao-math-latex（CC BY 4.0） 的 2023 年高考数学真题 LaTeX 文档；题干、选项、答案与解析均来自该仓库。解析为原作者依据试题独立推导，非官方标准答案；已做 Markdown→题库字段整理，并剔除需配图才能作答的题目。",
+    "answer_source": "LightYourJourney/gaokao-math-latex（CC BY 4.0） 作者独立推导解析（非官方标准答案）"
+  }
+]
