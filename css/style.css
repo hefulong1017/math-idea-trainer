@@ -362,6 +362,18 @@ html[data-theme="dark"] .toast { background: #e2e8f0; color: #0f172a; }
 .origin-note { display: flex; gap: 8px; align-items: flex-start; font-size: 12.5px; color: var(--muted); margin-top: 10px; line-height: 1.6; }
 .math { font-family: "Cambria Math", "Times New Roman", var(--font); }
 .math sup, .math sub { font-size: .72em; }
+
+/* KaTeX 数学公式排版 */
+.katex-wrap { display: inline; }
+.katex-wrap .katex { font-size: 1.06em; line-height: 1.25; }
+.q-card .q-stem .katex-wrap .katex,
+.answer-text .katex-wrap .katex,
+.m-row .katex-wrap .katex { font-size: 1.08em; }
+.q-option .opt-label { font-weight: 700; color: var(--text); margin-right: 2px; }
+.q-option .katex-wrap .katex { font-size: 1.04em; }
+.katex-display { margin: .55em 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.math-blank { display: inline-block; min-width: 4.6em; height: 1.05em; margin: 0 .25em; border-bottom: 1.6px solid currentColor; vertical-align: -.18em; }
+.math-fallback { font-family: "Cambria Math", "Times New Roman", var(--font); white-space: normal; }
 .vec { position: relative; display: inline-block; }
 .vec::after { content: "→"; position: absolute; left: 0; right: 0; top: -0.62em; text-align: center; font-size: .7em; line-height: 1; }
 

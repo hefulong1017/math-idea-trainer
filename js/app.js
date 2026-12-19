@@ -361,7 +361,7 @@ async function renderHome() {
   const originOptions = [
     ['', '全部来源'],
     ['real_exam', '真题（公开来源）'],
-    ['ai_example', 'AI 生成示例（非真题）'],
+    ['ai_example', 'AI 生成题（非真题）'],
     ['real', '用户导入题'],
   ].map(([v, label]) => `<option value="${escAttr(v)}" ${f.origin === v ? 'selected' : ''}>${esc(label)}</option>`).join('');
 
@@ -370,13 +370,15 @@ async function renderHome() {
       <span class="c-ico">${icon('alert')}</span>
       <div>
         <strong>题库规模提示：</strong>当前题库共 <strong>${total}</strong> 道，距 ${BANNER_QUESTION_TOTAL_TARGET} 道目标还差 <strong>${gap}</strong> 道。
-        其中可追溯公开真题 <strong>${realCount}</strong> 道、AI 生成示例 <strong>${aiCount}</strong> 道（AI 题均已标注“AI 生成 / 非真题”，不计入真题数）。
+        其中可追溯公开真题 <strong>${realCount}</strong> 道、AI 生成题 <strong>${aiCount}</strong> 道（AI 题均已标注“AI 生成 / 非真题”，不计入真题数）。
         可在下方“导入题库”导入自有题源，或参考 README 运行采集脚本继续扩充。
       </div>
     </div>` : `
     <div class="callout success mt-16">
       <span class="c-ico">${icon('check')}</span>
-      <div>当前题库共 <strong>${total}</strong> 道，已达到 ${BANNER_QUESTION_TOTAL_TARGET} 道规模目标。</div>
+      <div>当前题库共 <strong>${total}</strong> 道，已达到 ${BANNER_QUESTION_TOTAL_TARGET} 道规模目标。
+        其中可追溯公开真题 <strong>${realCount}</strong> 道、AI 参数化原创题（非真题）<strong>${aiCount}</strong> 道；AI 题均已标注“AI 生成 / 非真题”，不计入真题数。若以 ${BANNER_QUESTION_TOTAL_TARGET} 道可追溯真题为目标，仍差 <strong>${Math.max(0, BANNER_QUESTION_TOTAL_TARGET - realCount)}</strong> 道。
+      </div>
     </div>`;
 
   const staticCallout = (app.config && app.config.static_mode) ? `
@@ -402,9 +404,9 @@ async function renderHome() {
     </section>
 
     <section class="stat-grid">
-      <div class="stat-card accent"><div class="s-label">${icon('book')} 题库总量</div><div class="s-value">${total}</div><div class="s-sub">四类压轴题 · 分片按需加载</div></div>
+      <div class="stat-card accent"><div class="s-label">${icon('book')} 题库总量</div><div class="s-value">${total}</div><div class="s-sub">四类压轴题 · 10 个知识点</div></div>
       <div class="stat-card"><div class="s-label">${icon('flag')} 可追溯真题</div><div class="s-value">${realCount}</div><div class="s-sub">公开来源 · 附来源链接</div></div>
-      <div class="stat-card"><div class="s-label">${icon('sparkles')} AI 生成示例</div><div class="s-value">${aiCount}</div><div class="s-sub">已标“AI 生成 · 非真题”</div></div>
+      <div class="stat-card"><div class="s-label">${icon('sparkles')} AI 生成题（非真题）</div><div class="s-value">${aiCount}</div><div class="s-sub">参数化原创 · 已标“非真题”</div></div>
       <div class="stat-card"><div class="s-label">${icon('target')} 已做 / 平均分</div><div class="s-value">${seen.length}</div><div class="s-sub">${stats.count ? `有效判分 ${stats.count} 次 · 平均 ${stats.avgScore} 分` : '还没有练习记录'}</div></div>
     </section>
     ${gapCallout}
@@ -514,7 +516,7 @@ async function loadHomeList() {
             ${(q.knowledge || []).map((k) => `<span class="chip">${esc(k)}</span>`).join('')}
           </div>
           <div class="small muted">${esc(q.year)} 年 · ${esc(q.region)} · ${esc(q.exam)} · 第 ${esc(q.number)} 题</div>
-          <div class="q-stem mt-4">${esc(plainPreview(q.stem, 110))}</div>
+          <div class="q-stem mt-4">${fmtMath(q.stem || '')}</div>
         </div>
         <div class="q-side">
           <button type="button" class="btn btn-soft btn-sm" data-practice-qid="${escAttr(q.id)}">${icon('play')} 练这题</button>
@@ -1049,7 +1051,7 @@ function questionCardHtml(q) {
   const noteHtml = q.figure_note ? `<div class="callout info q-note"><span class="c-ico">${icon('info')}</span><div><strong>图形说明：</strong>${esc(q.figure_note)}</div></div>` : '';
   let originNote = '';
   if (q.origin === 'ai_example' || q.ai_generated) {
-    originNote = `<div class="callout warn q-note"><span class="c-ico">${icon('sparkles')}</span><div><strong>AI 生成示例（非真题）：</strong>${esc(q.generation_note || '本题由 AI 原创生成，仅用于思路训练，不是各地模考/联考真题，请勿当作真题引用。')}</div></div>`;
+    originNote = `<div class="callout warn q-note"><span class="c-ico">${icon('sparkles')}</span><div><strong>AI 生成题（非真题）：</strong>${esc(q.generation_note || '本题由 AI 原创生成，仅用于思路训练，不是各地模考/联考真题，请勿当作真题引用。')}</div></div>`;
   } else if (q.origin === 'real_exam') {
     originNote = `<div class="callout success q-note"><span class="c-ico">${icon('check')}</span><div><strong>真实公开试题：</strong>题干与参考答案整理自公开试卷页面${srcUrl ? `（<a href="${escAttr(srcUrl)}" target="_blank" rel="noopener noreferrer">查看公开来源 ↗</a>）` : ''}。整理说明与存疑之处见下方折叠说明。</div></div>`;
   }
